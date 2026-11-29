@@ -1,0 +1,1116 @@
+{
+ "date": "2026-11-29",
+ "date_long": "Sunday, November 29, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "OPEC+ meets today with Brent near $95 and oil flows through Hormuz at 31% of prewar levels.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "1pm GMT",
+    "text": "OPEC+ ministers from all 21 members, including Saudi Arabia and Russia, meet at 1pm GMT on Sunday, November 29. Two people told Reuters the group is expected to keep output targets unchanged at least through the first quarter of 2027, Bloggoto reports."
+   },
+   {
+    "label": "The driver",
+    "value": "31%",
+    "text": "Kpler data put Strait of Hormuz oil flows at 31% of prewar levels. Iran's ambassador to Pakistan said on November 28 that message exchanges with the US through Pakistan and Qatar continue but have slowed, Republic World reports citing ANI."
+   },
+   {
+    "label": "The price",
+    "value": "Brent $95.44",
+    "text": "Brent settled at $95.44 a barrel on Friday, its first weekly gain in five weeks, CappNotes and Rigzone report. That is down from $117.64 on October 30."
+   },
+   {
+    "label": "The ripple",
+    "value": "Jet fuel $190",
+    "text": "IATA figures show jet fuel near $190 a barrel in early October, up from about $99 on February 27. Norse Atlantic's Norwegian unit filed for bankruptcy on Friday; its CEO told NRK, \"Fuel is what toppled this company.\""
+   },
+   {
+    "label": "You",
+    "value": "Gas $3.53",
+    "text": "At the pump, prices are still easing: AAA's US average was $3.53 on November 28, down from $3.72 on November 19. A decision to hold OPEC+ output steady would leave Hormuz as the main swing factor."
+   }
+  ],
+  "caption": "Sources: Bloggoto citing Reuters, Republic World citing ANI, Political.org citing Kpler, CappNotes, Rigzone, SSBCrack News and AAA, November 19 to 28, 2026. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,297.49",
+   "note": "Fri, +1.60%",
+   "dir": "up"
+  },
+  {
+   "label": "10 year Treasury",
+   "value": "4.94%",
+   "note": "Fri, +9 bp",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$95.44",
+   "note": "Fri settle, weekly gain",
+   "dir": "up"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "24,129.50",
+   "note": "Fri, +2.31%",
+   "dir": "up"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,668.50",
+   "note": "Fri, futures close",
+   "dir": "up"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$59,747",
+   "note": "Sat 11:00 UTC, CoinGecko",
+   "dir": "down"
+  }
+ ],
+ "stories": [
+  {
+   "id": "world",
+   "topic": "Oil and the Gulf",
+   "headline": "OPEC+ meets Sunday as Iran says talks with the US have slowed and Houthi missiles target Riyadh.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for fuel prices"
+   },
+   "happened": "Iran's ambassador to Pakistan, Reza Amiri Moghadam, said on November 28 that message exchanges with the US through Pakistan and Qatar continue but have slowed, and that Tehran has \"more surprises\" if large scale US attacks resume, Republic World reports citing ANI. The same day the Saudi led coalition said it intercepted a Houthi cruise missile launched toward the Riyadh region, AFP reports.",
+   "happening": "OPEC+ ministers meet at 1pm GMT on Sunday. Two people told Reuters targets are expected to stay unchanged at least through the first quarter of 2027; Iraq objects to a preliminary capacity assessment of 4.9 million barrels a day and wants a 6 million baseline, Bloggoto reports. Brent settled at $95.44 on Friday and US crude at $83.08, CappNotes says, with Hormuz flows at 31% of prewar levels per Kpler.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent below $100 on Dec 27",
+      "pct": 60
+     },
+     {
+      "label": "Brent at or above $100 on Dec 27",
+      "pct": 40
+     }
+    ],
+    "text": "",
+    "note": "FIOPO read for the next 30 days, unchanged from November 28, given the OPEC+ meeting and repeated attacks on Gulf energy sites. Judgment, not fact."
+   },
+   "you": [
+    "Driving this week? AAA's US average was $3.53 on November 28; compare posted prices before you fill up.",
+    "Heat with heating oil or propane? Get two supplier quotes, since crude moves reach heating fuel quickly.",
+    "Flying through the Gulf? Check your airline's updates on the day you travel."
+   ],
+   "watch": "The OPEC+ statement on Sunday, November 29.",
+   "sources": [
+    {
+     "name": "Bloggoto citing Reuters, Nov 28",
+     "url": "https://www.bloggoto.com/2026/11/28/opec-plus-november-29-meeting-2027-oil-quotas/"
+    },
+    {
+     "name": "The Rio Times, Nov 26",
+     "url": "https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026/"
+    },
+    {
+     "name": "Republic World citing ANI, Nov 28",
+     "url": "https://www.republicworld.com/world-news/tehran-has-more-surprises-if-us-resumes-large-scale-attacks-iranian-envoy-to-pakistan-amid-slowed-down-talks-2026-11-28-142053"
+    },
+    {
+     "name": "Malay Mail citing AFP, Nov 28",
+     "url": "https://www.malaymail.com/news/world/2026/11/28/houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition/245138"
+    },
+    {
+     "name": "CappNotes closing look, Nov 27",
+     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+    },
+    {
+     "name": "Rigzone, Nov 27",
+     "url": "https://www.rigzone.com/news/brent_heads_for_1st_weekly_gain_in_5_weeks-27-nov-2026-185182-article/"
+    },
+    {
+     "name": "Political.org, Nov 27",
+     "url": "https://political.org/2026/11/27/irans-foreign-minister-confirms-qatari-and-pakistani-mediation-with-u-s-as-hormuz-demands-persist/"
+    },
+    {
+     "name": "AAA, Nov 28",
+     "url": "https://gasprices.aaa.com/2026/"
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "topic": "Jobs, rates and your savings",
+   "headline": "A heavy data week, ending with Friday's US jobs report, leads into the Fed's December 9 decision.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for borrowers and savers"
+   },
+   "happened": "US stocks posted their best week since April 2025, with the S&P 500 up 5.6%, N Globe reports, while the 10 year Treasury yield rose 9 basis points to 4.94% on Friday, CappNotes says. Bitcoin traded at $59,747 at 11:00 UTC on Saturday, about 20% lower for November, its biggest monthly loss since June, Eurasia Business News reports.",
+   "happening": "ISM manufacturing and JOLTS job openings come Tuesday, December 1, and the November jobs report Friday, December 4, at 8:30 a.m. ET. Economists expect payrolls of 90,000 after 165,000 in October, with unemployment at 4.1%, Newsquawk and The Rio Times report. Eurozone flash inflation is due Tuesday; CMC Markets expects 4.0%. Salesforce reports Wednesday.",
+   "could": {
+    "odds": [
+     {
+      "label": "Quarter point Fed hike on Dec 9",
+      "pct": 94.5
+     },
+     {
+      "label": "No change on Dec 9",
+      "pct": 3.8
+     }
+    ],
+    "text": "A jobs number far from 90,000 could shift those odds, but markets already treat a December hike as close to settled.",
+    "note": "Market odds from Polymarket at 3:14 a.m. ET on November 29, via The Rio Times. Not a FIOPO call."
+   },
+   "you": [
+    "Carrying a credit card balance? Pay down the highest rate card first; card rates tend to follow Fed hikes.",
+    "Shopping for a mortgage? Ask lenders for a rate lock before Friday's jobs report.",
+    "Holding cash? Compare high yield savings and certificate rates this week."
+   ],
+   "watch": "ISM and JOLTS on Tuesday and US jobs on Friday, December 4.",
+   "sources": [
+    {
+     "name": "Newsquawk week in focus, Nov 27",
+     "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+    },
+    {
+     "name": "The Rio Times week ahead, Nov 29",
+     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+    },
+    {
+     "name": "CMC Markets week ahead, Nov 27",
+     "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+    },
+    {
+     "name": "N Globe, Nov 27",
+     "url": "https://nglobenews.com/en/article/us-stocks-black-friday-close-best-week-2026-11-27"
+    },
+    {
+     "name": "CappNotes closing look, Nov 27",
+     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+    },
+    {
+     "name": "Eurasia Business News, Nov 28",
+     "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/"
+    }
+   ]
+  },
+  {
+   "id": "deals",
+   "topic": "Banks and companies",
+   "headline": "Regulators seize United Fidelity Bank, the biggest US bank failure since 2024.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for depositors"
+   },
+   "happened": "Federal regulators closed Evansville, Indiana based United Fidelity Bank, which had about $5.9 billion in assets and $5.4 billion in deposits at the end of September, AP reports. First Citizens Bank takes over all deposits and assets. The OCC said the bank was in \"unsafe or unsound condition to transact business.\" The FDIC estimates the cost to its insurance fund at $1.83 billion.",
+   "happening": "The bank's 22 branches in Indiana, Illinois, Florida, Colorado and the US Virgin Islands will reopen as First Citizens branches by Monday, and accounts transfer automatically, the FDIC says. It is the largest failure by assets since Republic First Bank, with roughly $6 billion, in 2024. First Citizens CEO Frank B. Holding Jr. called the deal \"both financially and strategically compelling.\"",
+   "could": {
+    "odds": [],
+    "text": "A single failure of this size is a reminder to check deposit insurance limits, not by itself a sign of wider banking stress.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Keep no more than $250,000 per depositor, per bank, per ownership category, the FDIC's insured limit.",
+    "Were you a United Fidelity customer? Your cards and checks should keep working; watch for First Citizens letters.",
+    "Unsure about your bank? Look it up in the FDIC's BankFind tool to confirm it is insured."
+   ],
+   "watch": "Branches reopen as First Citizens by Monday, November 30.",
+   "sources": [
+    {
+     "name": "AP via ABC News, Nov 28",
+     "url": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489"
+    },
+    {
+     "name": "FDIC failed bank page",
+     "url": "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "topic": "Airlines and fuel",
+   "headline": "Norse Atlantic's Norwegian unit files for bankruptcy as jet fuel costs bite.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for travelers"
+   },
+   "happened": "The board of Norse Atlantic Airways AS filed for bankruptcy on Friday, November 27, after the listed parent said it could not secure enough funding for its short term needs, SSBCrack News reports. All flights were cancelled and ticket sales stopped. CEO Eivind Roald told NRK: \"We were unable to absorb the extra cost ... Fuel is what toppled this company.\"",
+   "happening": "IATA figures show jet fuel at about $99 a barrel on February 27, $209 in April and about $190 in early October. Norse had cancelled more than 700 flights since late February. The airline told passengers, \"Do not go to the airport,\" and UK passengers who paid by credit card may be covered by Section 75 of the Consumer Credit Act, Global 1 News reports.",
+   "could": {
+    "odds": [],
+    "text": "Other airlines without fuel hedges face the same pressure, so more fare rises and route cuts are possible this winter.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Holding a Norse ticket? Contact your card issuer about a chargeback or Section 75 claim and keep every receipt.",
+    "Booking a winter flight? Pay by credit card, which gives more protection if an airline fails.",
+    "Consider travel insurance that covers airline insolvency; read the policy wording before you buy."
+   ],
+   "watch": "Updates from Norway's bankruptcy court and the UK CAA.",
+   "sources": [
+    {
+     "name": "SSBCrack News, Nov 28",
+     "url": "https://news.ssbcrack.com/norse-atlantic-files-for-bankruptcy-as-soaring-fuel-costs-force-flight-cancellations/"
+    },
+    {
+     "name": "Global 1 News, Nov 29",
+     "url": "https://global1.news/norse-atlantic-norway-unit-bankruptcy-jet-fuel"
+    }
+   ]
+  }
+ ],
+ "calc": {
+  "gas_now": 3.53,
+  "gas_year_ago": 3.04,
+  "gas_note": "US average $3.53 on November 28, 2026 vs about $3.04 a year earlier (AAA)."
+ },
+ "social": {
+  "kicker": "Morning: the big story",
+  "headline": "OPEC+ meets as Hormuz keeps oil tight",
+  "points": [
+   "All 21 members meet at 1pm GMT",
+   "Hormuz flows at 31% of prewar",
+   "Output seen unchanged into 2027"
+  ],
+  "watch": "Brent settled at $95.44 on Friday.",
+  "chart": {
+   "title": "Brent crude, $ a barrel",
+   "items": [
+    {
+     "label": "Oct 30",
+     "value": 117.64,
+     "display": "$117.64"
+    },
+    {
+     "label": "Nov 26",
+     "value": 96.57,
+     "display": "$96.57"
+    },
+    {
+     "label": "Nov 27",
+     "value": 95.44,
+     "display": "$95.44"
+    }
+   ],
+   "source": "Bloggoto citing Reuters; CappNotes, Nov 2026"
+  },
+  "caption": "OPEC+ ministers meet on Sunday, November 29, at 1pm GMT, and two people told Reuters output targets are expected to stay unchanged at least through early 2027. Brent settled at $95.44 on Friday, down from $117.64 on October 30, with Hormuz flows at 31% of prewar levels.\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #Oil #OPEC #Energy #Markets"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "headline": "Regulators seize United Fidelity Bank",
+   "points": [
+    "About $5.9 billion in assets",
+    "First Citizens takes deposits",
+    "Biggest US failure since 2024"
+   ],
+   "watch": "FDIC puts the cost to its fund at $1.83 billion. Insured to $250,000.",
+   "stats": [
+    {
+     "label": "Total assets",
+     "value": "$5.9B",
+     "note": "FDIC via AP, Nov 28"
+    }
+   ],
+   "icon": "bank",
+   "caption": "US regulators closed Indiana based United Fidelity Bank, with about $5.9 billion in assets, the biggest US bank failure since 2024, AP reports. First Citizens Bank takes over all deposits and assets, and the 22 branches reopen as First Citizens by Monday. The FDIC estimates a $1.83 billion cost to its insurance fund.\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #Banking #FDIC #Business #Finance"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "headline": "US jobs report caps a heavy data week",
+   "points": [
+    "Payrolls forecast: 90,000",
+    "October payrolls: 165,000",
+    "Jobless rate seen at 4.1%"
+   ],
+   "watch": "China PMI Mon, ISM and euro inflation Tue, RBI and US jobs Fri. Fed hike odds: 94.5%.",
+   "chart": {
+    "title": "US payrolls, thousands",
+    "items": [
+     {
+      "label": "Oct actual",
+      "value": 165,
+      "display": "165k"
+     },
+     {
+      "label": "3 mo avg",
+      "value": 137,
+      "display": "137k"
+     },
+     {
+      "label": "Nov forecast",
+      "value": 90,
+      "display": "90k"
+     },
+     {
+      "label": "12 mo avg",
+      "value": 74,
+      "display": "74k"
+     }
+    ],
+    "source": "Newsquawk, Nov 27, 2026"
+   },
+   "caption": "The US November jobs report on Friday, December 4, closes a heavy data week before the Fed's December 9 decision. Economists expect 90,000 new jobs after 165,000 in October, with unemployment at 4.1%, Newsquawk reports. Polymarket puts a quarter point hike at 94.5%.\n\nAlso watch China's PMI Monday and India's RBI Friday. General information. More at fiopoin.com\n\n#FIOPO #Jobs #Fed #Economy #Markets"
+  }
+ },
+ "yesterday": {
+  "label": "Saturday, November 28",
+  "items": [
+   {
+    "label": "Football",
+    "text": "Palmeiras beat Estudiantes 1 to 0 to win the Copa Libertadores."
+   },
+   {
+    "label": "Taiwan",
+    "text": "The KMT kept Taipei; the DPP declared wins in 9 of 22 cities and counties."
+   },
+   {
+    "label": "Banks",
+    "text": "United Fidelity Bank, with $5.9 billion in assets, was taken over by First Citizens."
+   },
+   {
+    "label": "Saudi Arabia",
+    "text": "The coalition said it intercepted a Houthi cruise missile aimed at Riyadh."
+   },
+   {
+    "label": "Crypto",
+    "text": "Bitcoin traded at $59,747, down about 20% for November."
+   },
+   {
+    "label": "F1",
+    "text": "George Russell took pole for the Qatar Grand Prix."
+   }
+  ],
+  "sources": [
+   {
+    "name": "AP via ABC News, Nov 28",
+    "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+   },
+   {
+    "name": "AP via PBS NewsHour, Nov 28",
+    "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
+   },
+   {
+    "name": "AP via ABC News, Nov 28",
+    "url": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489"
+   },
+   {
+    "name": "Malay Mail citing AFP, Nov 28",
+    "url": "https://www.malaymail.com/news/world/2026/11/28/houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition/245138"
+   },
+   {
+    "name": "Eurasia Business News, Nov 28",
+    "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/"
+   },
+   {
+    "name": "Formula 1, Nov 28",
+    "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+   }
+  ]
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan, Southeast Asia",
+   "headline": "Taiwan's KMT keeps Taipei as the DPP declares wins in 9 of 22 cities and counties.",
+   "text": "Incumbent Taipei mayor Chiang Wan-an of the KMT had about 53.8% to 45.6% for the DPP's Puma Shen with nearly 90% of polling stations counted, AP reports, and Shen conceded. The DPP declared victory in nine of 22 cities and counties, up from five in 2022, and two counties were too close to call. Voters also cast ballots in a referendum on overturning a ban on nuclear power.",
+   "you": "Hold Taiwan or Asia tech funds? Local results rarely move chip stocks for long; avoid trading on headlines alone.",
+   "sources": [
+    {
+     "name": "AP via PBS NewsHour, Nov 28",
+     "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
+    },
+    {
+     "name": "Al Jazeera, Nov 28",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Nepal, Sri Lanka",
+   "headline": "India says a US trade deal is \"close to culmination\" as growth data lands Monday.",
+   "text": "Trade Minister Piyush Goyal said on November 27 that \"the U.S. trade deal is close to culmination,\" Reuters reports. US Trade Representative Jamieson Greer said Washington would cap tariffs on Indian imports at 17% if a deal is reached, averting a rise to 25%. India's July to September GDP is due November 30; India Ratings expects 7.6%, PTI reports.",
+   "you": "Export to the US or buy Indian goods for a business? Price contracts now with a tariff clause until the deal text is published.",
+   "sources": [
+    {
+     "name": "Reuters via BNN Bloomberg, Nov 27",
+     "url": "https://bnnbloomberg.ca/tariffs/2026/11/27/india-us-trade-deal-is-nearing-completion-minister-says"
+    },
+    {
+     "name": "PTI via Upstox, Nov 26",
+     "url": "https://upstox.com/news/business-news/economy/india-s-gdp-growth-seen-at-7-6-in-q2-led-by-investments-ind-ra/article-204039/"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Ukraine, Russia",
+   "headline": "Spain votes today in a snap election shaped by housing and immigration.",
+   "text": "About 38.7 million people are eligible to vote, and 176 of 350 seats are needed for a majority, Al Jazeera reports. Polls are open 9am to 8pm local time, with the picture expected before midnight. Prime Minister Pedro Sanchez faces the PP's Alberto Nunez Feijoo and Vox. The Bank of Spain estimates a shortage of 750,000 homes, and average rent is 1,176 euros a month, per the Spanish Youth Council.",
+   "you": "Hold Spanish stocks or bonds? Expect moves at Monday's open; avoid trading on partial counts.",
+   "sources": [
+    {
+     "name": "Al Jazeera, Nov 29",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+    },
+    {
+     "name": "Al Jazeera explainer, Nov 27",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf, Levant, Iran, Turkey",
+   "headline": "Saudi coalition says it intercepted a Houthi cruise missile aimed at Riyadh.",
+   "text": "Coalition spokesman Turki Al-Malki said on X that air defenses \"intercepted and destroyed a cruise missile\" launched toward the Riyadh region on November 28, AFP reports. Houthi run outlets said Saudi strikes on Sanaa damaged homes and wounded 13 people, claims AFP could not verify. Iran's envoy to Pakistan said indirect talks with the US have slowed.",
+   "you": "Traveling to Saudi Arabia or Yemen's neighbors? Check your government's travel advice and your airline before you go.",
+   "sources": [
+    {
+     "name": "Malay Mail citing AFP, Nov 28",
+     "url": "https://www.malaymail.com/news/world/2026/11/28/houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition/245138"
+    },
+    {
+     "name": "Republic World citing ANI, Nov 28",
+     "url": "https://www.republicworld.com/world-news/tehran-has-more-surprises-if-us-resumes-large-scale-attacks-iranian-envoy-to-pakistan-amid-slowed-down-talks-2026-11-28-142053"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, Kenya, South Africa, Egypt, Uganda",
+   "headline": "Uganda starts Africa's first trial of an mRNA vaccine against Bundibugyo Ebola.",
+   "text": "The state run Uganda Virus Research Institute, with Moderna, launched a trial on November 27 testing the vaccine's safety and immune response in people aged one year and above, Africanews reports with AFP. The WHO says the outbreak in the Democratic Republic of Congo has caused more than 5,700 confirmed deaths out of more than 11,000 cases. Uganda was declared Ebola free in August.",
+   "you": "Traveling to East or Central Africa? Check your health agency's travel notices and recommended vaccines before you book.",
+   "sources": [
+    {
+     "name": "Africanews with AFP, Nov 28",
+     "url": "https://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "Brazil's third quarter GDP on Wednesday is expected to show a 0.3% contraction.",
+   "text": "Economists expect Brazil's economy to shrink 0.3% from the previous quarter in July to September, after 0.5% growth in the second quarter, and to grow 1.2% from a year earlier, The Rio Times reports. October formal job creation, due Monday, is forecast at 77,500 after 121,300 in September. Chile's October activity index is expected to fall 0.9% from a year earlier.",
+   "you": "Hold a Latin America fund? Wednesday's GDP figure can move the real; rebalance rather than react to one number.",
+   "sources": [
+    {
+     "name": "The Rio Times week ahead, Nov 29",
+     "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Football, South America",
+   "headline": "Palmeiras beat Estudiantes 1 to 0 to win the Copa Libertadores and $25 million.",
+   "text": "Paraguayan forward Ramon Sosa scored in the 52nd minute in front of more than 60,000 fans at Estadio Centenario in Montevideo, AP reports. It is Palmeiras' fourth title, after 1999, 2020 and 2021, and extends Brazilian clubs' run to eight straight years. Palmeiras earn $25 million and a place in the FIFA Intercontinental Cup, which starts December 9 in Qatar.",
+   "you": "Planning to follow the Intercontinental Cup? Check which service holds the rights where you live before December 9.",
+   "sources": [
+    {
+     "name": "AP via ABC News, Nov 28",
+     "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+    },
+    {
+     "name": "Goal.com, Nov 28",
+     "url": "https://www.goal.com/en/news/palmeiras-estudiantes-copa-libertadores-final-ramon-sosa-abel-ferreira-fourth-title/blt20a0de620b61adb8"
+    }
+   ]
+  },
+  {
+   "topic": "Formula 1, Qatar",
+   "headline": "George Russell takes pole for Sunday's Qatar Grand Prix ahead of Kimi Antonelli.",
+   "text": "Russell set 1:21.695 to edge his Mercedes teammate Antonelli by 0.128 seconds, with McLaren's Lando Norris and Oscar Piastri third and fourth, Formula 1 reports. The race starts at 19:00 local time on Sunday, November 29.",
+   "you": "Watching live? Check your local start time; 19:00 in Qatar is 16:00 UTC.",
+   "sources": [
+    {
+     "name": "Formula 1, Nov 28",
+     "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+    }
+   ]
+  },
+  {
+   "topic": "Baseball, United States",
+   "headline": "MLB's labor deal expires Tuesday night after the league sued the players' union.",
+   "text": "MLB filed a federal complaint in New York on November 25 asking the court to declare a lockout lawful under antitrust law, MLB.com reports. The league seeks no damages and called the suit defensive; the players' union called it \"completely frivolous.\" The labor deal expires at 11:59 p.m. ET on Tuesday, December 1.",
+   "you": "Buying 2027 tickets or season plans? Check the refund policy in case games are affected.",
+   "sources": [
+    {
+     "name": "MLB.com, Nov 25",
+     "url": "https://www.mlb.com/news/mlb-files-lawsuit-with-goal-of-preserving-collective-bargaining-process"
+    },
+    {
+     "name": "Yahoo Sports, Nov 25",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mlb-sues-mlbpa-days-before-possible-lockout-union-calls-lawsuit-incredibly-disappointing-174451966.html"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Film, US holiday box office",
+   "headline": "Sunrise on the Reaping leads the Thanksgiving box office with more than $83 million over five days.",
+   "text": "Lionsgate's The Hunger Games: Sunrise on the Reaping is tracking above $83 million for the five day holiday, Deadline reports, after $11.6 million on Thanksgiving Day, per Variety. Universal's Focker-in-Law and Disney's Hexed follow.",
+   "you": "Going this weekend? Matinee and weekday tickets are usually cheaper than evening shows.",
+   "sources": [
+    {
+     "name": "Deadline, Nov 2026",
+     "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
+    },
+    {
+     "name": "Variety via Yahoo, Nov 27",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/thanksgiving-box-office-hunger-games-163526026.html"
+    }
+   ]
+  },
+  {
+   "topic": "Music, South Korea",
+   "headline": "K-pop closes a 247 release November with a new TAEYEON album on Monday.",
+   "text": "KpopComebacks counts 247 confirmed K-pop releases in November 2026: 15 full albums, 36 mini albums or EPs and 180 singles, plus 15 Japanese releases and one US release. TAEYEON of Girls' Generation releases the full album Unspecial at 6 p.m. Korea time on November 30, after releases this month from ATEEZ, NCT DREAM, ENHYPEN, NAYEON and BIGBANG.",
+   "you": "Buying albums or concert tickets? Use official stores and ticket sites to avoid resale markups and fakes.",
+   "sources": [
+    {
+     "name": "KpopComebacks, updated Nov 28",
+     "url": "https://www.kpopcomebacks.com/calendar/2026/11/"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Space",
+   "headline": "A Falcon 9 is set to launch 11,000 pounds of cargo to the space station today.",
+   "text": "NASA's Northrop Grumman CRS-25 mission is scheduled to launch a Cygnus XL cargo craft on a SpaceX Falcon 9 at 10:47 a.m. EST on November 29 from Cape Canaveral, Florida, NASA says, with a 60% chance of favorable weather.",
+   "you": "Near Florida's Space Coast? Launches are free to watch from public beaches; confirm the time on launch morning.",
+   "sources": [
+    {
+     "name": "NASA, Nov 27",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+    }
+   ]
+  },
+  {
+   "topic": "AI and shopping",
+   "headline": "AI shopping agents are hitting barriers at Amazon and other retailers.",
+   "text": "Shopping agents from OpenAI, Meta, Google and Instinct are running into blocks at Amazon and other retailers during the holiday season, World in Summary reports citing CNBC. A separate Groundwork Collaborative analysis found two thirds of Amazon's Black Friday and Cyber Monday deals had been listed at the same or a lower price earlier; Amazon disputes it.",
+   "you": "Using an AI agent to shop? Confirm the final price and seller on the retailer's own page before paying.",
+   "sources": [
+    {
+     "name": "World in Summary, Nov 28",
+     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
+    }
+   ]
+  },
+  {
+   "topic": "Chips and AI",
+   "headline": "Nvidia brings its GTC conference to Washington this week as Jensen Huang faces a Senate hearing.",
+   "text": "Nvidia's GTC Washington DC runs November 30 to December 3, and Newsquawk lists testimony by Jensen Huang to the Senate Banking Committee on Thursday at 10:00 ET. US Section 232 tariffs on polysilicon, used in chips and solar panels, take effect Friday, December 4, Newsquawk says.",
+   "you": "Hold chip stocks or a tech fund? Expect headline driven swings this week; check your position size, not the daily move.",
+   "sources": [
+    {
+     "name": "Newsquawk week in focus, Nov 27",
+     "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "Curaçao: Caribbean winter sun that more travelers are searching for.",
+   "text": "Expedia's winter outlook, based on Canadian searches for December to February stays, shows Curaçao up 45%, Turks and Caicos up 30% and Aruba up 20%. Curaçao's all inclusive average daily rate is $337.",
+   "you": "Expedia's data says international hotels are cheapest around January 7 and February 1, 2027; build your dates around those.",
+   "sources": [
+    {
+     "name": "Drift Travel citing Expedia, Nov 23",
+     "url": "https://drifttravel.com/winter-travel-trends-2027-expedia/"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Cancun tops winter searches; the trick is when you fly.",
+   "text": "Cancun is the most searched international winter destination in Expedia's outlook. Expedia says international flights are cheapest around February 22 and 23, 2027 and costliest around December 19 and 26.",
+   "you": "Can travel in late February? Set fare alerts now and compare all inclusive rates; Puerto Vallarta averages $235 a day.",
+   "sources": [
+    {
+     "name": "Drift Travel citing Expedia, Nov 23",
+     "url": "https://drifttravel.com/winter-travel-trends-2027-expedia/"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Hotel chains' Black Friday sales end in the next few weeks.",
+   "text": "Marriott Bonvoy offers members 25% off in its app through December 1, IHG up to 30% through December 3, Wyndham up to 30% for four or more nights through December 4 and Hilton 20% for members through December 22, Packzup reports.",
+   "you": "Book only refundable rates unless your dates are fixed, and compare with the hotel's normal price before you pay.",
+   "sources": [
+    {
+     "name": "Packzup, updated Nov 27",
+     "url": "https://packzup.com/black-friday-travel-deals-2026/"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "The Invisible Hand of Maria Edgeworth",
+   "by": "Jeanna Smialek",
+   "where": "Knopf, published October 6, 2026",
+   "text": "The New York Times journalist and author of Limitless profiles Maria Edgeworth, a Regency era novelist who corresponded with Thomas Malthus and David Ricardo and wove lessons on money and trade into her fiction. Named one of the New York Times Book Review's 100 Notable Books of 2026.",
+   "sources": [
+    {
+     "name": "Penguin Random House",
+     "url": "https://www.penguinrandomhouse.com/books/742170/the-invisible-hand-of-maria-edgeworth-by-jeanna-smialek/9780593801512"
+    },
+    {
+     "name": "Penguin Random House, NYT notable list",
+     "url": "https://www.penguinrandomhouse.com/the-read-down/nytimes-notable-nonfiction-books/"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Oobah: Scams for a Better Tomorrow",
+   "by": "Oobah Butler, directed by Daniel Lucchesi",
+   "where": "HBO and HBO Max, weekly from November 22",
+   "text": "A five episode documentary comedy in which journalist Oobah Butler tests industries from wine and wellness to dating apps by gaming online reviews and building invented brands. A practical look at how fake reviews and made up businesses can move real money.",
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/bwwtv/article/Video-OOBAH-SCAMS-FOR-A-BETTER-TOMORROW-Trailer-on-HBO-Max-20261105"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oobah:_Scams_for_a_Better_Tomorrow"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Nov 18",
+     "text": "NASA ran a developmental RS-25 Moon rocket engine for its full 200 seconds at Stennis Space Center.",
+     "source": "ScienceDaily, NASA",
+     "url": "https://sciencedaily.com/releases/2026/11/261120075551.htm"
+    },
+    {
+     "date": "Nov 19",
+     "text": "Scientists found bacteria that removed about 98% of radioactive promethium-147 in 60 hours.",
+     "source": "Everything Science",
+     "url": "https://everythingscience.substack.com/p/10-positive-science-stories-worth"
+    },
+    {
+     "date": "Nov 21",
+     "text": "India declared at 720 for 9 in Wellington, the highest Test innings ever made in New Zealand.",
+     "source": "Dainik Jagran English",
+     "url": "https://english.dainikjagranmpcg.com/special-news/november-22-2026-todays-top-news-headlines/article-45743"
+    }
+   ]
+  },
+  "month": {
+   "label": "November",
+   "items": [
+    {
+     "date": "Nov",
+     "text": "NASA's Voyager 1 reached one light-day from Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Nov 21",
+     "text": "ESA and JAXA's BepiColombo entered orbit around Mercury after nearly eight years in space.",
+     "source": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    },
+    {
+     "date": "Nov",
+     "text": "ESA's Hera is arriving at the asteroid Didymos to study the crater from NASA's DART impact.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Nov 29, 1pm GMT",
+    "what": "OPEC+ ministerial meeting on 2027 output",
+    "where": "Format not yet announced",
+    "url": "https://www.opec.org/pr-detail/620-1-november-2026.html"
+   },
+   {
+    "when": "Nov 29",
+    "what": "Spain general election",
+    "where": "Spain",
+    "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+   },
+   {
+    "when": "Nov 29, 10:47 a.m. EST",
+    "what": "Northrop Grumman CRS-25 cargo launch to the space station",
+    "where": "Cape Canaveral, Florida",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+   },
+   {
+    "when": "Nov 29, 19:00 local",
+    "what": "Formula 1 Qatar Grand Prix",
+    "where": "Qatar",
+    "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+   },
+   {
+    "when": "Nov 30",
+    "what": "China official manufacturing PMI",
+    "where": "Beijing",
+    "url": "https://whtc.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
+   },
+   {
+    "when": "Nov 30",
+    "what": "India July to September GDP release",
+    "where": "New Delhi",
+    "url": "https://upstox.com/news/business-news/economy/india-s-gdp-growth-seen-at-7-6-in-q2-led-by-investments-ind-ra/article-204039/"
+   },
+   {
+    "when": "Nov 30 to Dec 3",
+    "what": "Nvidia GTC Washington DC",
+    "where": "Washington, D.C., venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+   },
+   {
+    "when": "Dec 1, 11:59 p.m. ET",
+    "what": "MLB labor deal expires",
+    "where": "United States",
+    "url": "https://www.espn.com/mlb/story/_/id/50370123/lockout-salary-cap-cba-labor-battle-faq"
+   },
+   {
+    "when": "Dec 1",
+    "what": "Dangote refinery shares begin trading",
+    "where": "Nigerian Exchange, Lagos",
+    "url": "https://www.billionaires.africa/2026/11/27/african-wealth-briefing-fri-nov-27-2026/"
+   },
+   {
+    "when": "Dec 1, 10 a.m. ET",
+    "what": "US ISM manufacturing and JOLTS job openings",
+    "where": "United States",
+    "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+   },
+   {
+    "when": "Dec 1",
+    "what": "Eurozone flash inflation for November",
+    "where": "Eurostat, Luxembourg",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+   },
+   {
+    "when": "Dec 2 to 4",
+    "what": "Reserve Bank of India rate meeting, decision Dec 4",
+    "where": "Mumbai, India",
+    "url": "https://www.tribuneindia.com/news/business/retail-inflation-hits-24-month-high-of-6-09-in-october-crosses-rbis-upper-tolerance-limit-ahead-of-december-mpc-meet"
+   },
+   {
+    "when": "Dec 2",
+    "what": "Brazil third quarter GDP",
+    "where": "IBGE, Rio de Janeiro",
+    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+   },
+   {
+    "when": "Dec 4",
+    "what": "Spain official election count",
+    "where": "Spain",
+    "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+   },
+   {
+    "when": "Dec 4, 8:30 a.m. ET",
+    "what": "US November jobs report",
+    "where": "Bureau of Labor Statistics, Washington, D.C.",
+    "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   {
+    "when": "Dec 5 to 6",
+    "what": "Asia Artist Awards",
+    "where": "Kaohsiung National Stadium, Taiwan",
+    "url": "https://en.koreadaily.com/asia-artist-awards-2026-lineup/"
+   },
+   {
+    "when": "Dec 9",
+    "what": "US Federal Reserve rate decision",
+    "where": "Washington, D.C.",
+    "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Dec 9",
+    "what": "Brazil central bank rate decision",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-monday-november-16-2026/"
+   },
+   {
+    "when": "Dec 9 to 10",
+    "what": "BepiColombo's two orbiters separate at Mercury",
+    "where": "Mercury orbit, ESA and JAXA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+   },
+   {
+    "when": "Dec 9",
+    "what": "FIFA Intercontinental Cup begins",
+    "where": "Qatar",
+    "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+   },
+   {
+    "when": "Dec 11",
+    "what": "US government funding deadline",
+    "where": "Washington, D.C.",
+    "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+   },
+   {
+    "when": "Dec 16",
+    "what": "IPL 2027 player auction",
+    "where": "Goa, India",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+   },
+   {
+    "when": "Dec 17",
+    "what": "Bank of England rate decision",
+    "where": "London",
+    "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+   },
+   {
+    "when": "Dec 17 to 18",
+    "what": "Bank of Japan rate decision",
+    "where": "Tokyo",
+    "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+   },
+   {
+    "when": "Dec 18",
+    "what": "Avengers: Doomsday opens in theaters",
+    "where": "Worldwide",
+    "url": "https://creatordb.app/free-tools/whats-trending-on-youtube-today/united-states/"
+   },
+   {
+    "when": "Dec 24, 5 p.m. UK",
+    "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Sugar Land Marriott, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/sugarland/"
+   },
+   {
+    "when": "April",
+    "what": "4th Annual African Conference",
+    "where": "Venue not yet listed",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "April",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "June",
+    "what": "Aberdeen edition",
+    "where": "Aberdeen, United Kingdom",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "August",
+    "what": "Midland edition",
+    "where": "Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "September",
+    "what": "Argentina Edition",
+    "where": "Argentina, city not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia Edition",
+    "where": "Asia, city not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition",
+    "where": "UAE, city not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Exact dates after February are not yet published. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Federal Reserve",
+    "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/world/story/trump-xi-putin-set-for-unprecedented-trilateral-talks-at-apec-summit-in-shenzhen-567494-2026-11-14"
+   },
+   {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+   },
+   {
+    "name": "IC Markets",
+    "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+   },
+   {
+    "name": "FinChannel",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "The Rio Times",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-19-2026"
+   },
+   {
+    "name": "AAA",
+    "url": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/"
+   },
+   {
+    "name": "The Nigeria Brief",
+    "url": "https://frontierbriefmedia.substack.com/p/the-nigeria-brief-thursday-19-november"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+   },
+   {
+    "name": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-23-2026"
+   },
+   {
+    "name": "Korea Daily",
+    "url": "https://en.koreadaily.com/asia-artist-awards-2026-lineup/"
+   },
+   {
+    "name": "The Rio Times, Africa",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-november-21-2026/"
+   },
+   {
+    "name": "Yahoo Finance earnings calendar",
+    "url": "https://finance.yahoo.com/calendar/earnings?day=2026-11-24"
+   },
+   {
+    "name": "The Rio Times, Africa",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-november-25-2026/"
+   },
+   {
+    "name": "The Rio Times, sports",
+    "url": "https://www.riotimesonline.com/latin-america-sports-daily-thursday-november-26-2026/"
+   },
+   {
+    "name": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+   },
+   {
+    "name": "Imperial Brands statement, Nov 26",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "investingLive citing Reuters, Nov 27",
+    "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+   },
+   {
+    "name": "NASA, Nov 27",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+   },
+   {
+    "name": "Reuters via WHTC, Nov 27",
+    "url": "https://whtc.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
+   },
+   {
+    "name": "PTI via Upstox, Nov 26",
+    "url": "https://upstox.com/news/business-news/economy/india-s-gdp-growth-seen-at-7-6-in-q2-led-by-investments-ind-ra/article-204039/"
+   },
+   {
+    "name": "Billionaires.Africa, Nov 27",
+    "url": "https://www.billionaires.africa/2026/11/27/african-wealth-briefing-fri-nov-27-2026/"
+   },
+   {
+    "name": "The Rio Times, Spain election, Nov 27",
+    "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+   },
+   {
+    "name": "Newsquawk week in focus, Nov 27",
+    "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+   },
+   {
+    "name": "The Rio Times week ahead, Nov 29",
+    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+   },
+   {
+    "name": "CMC Markets week ahead, Nov 27",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+   },
+   {
+    "name": "Formula 1, Nov 28",
+    "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+   },
+   {
+    "name": "AP via ABC News, Nov 28",
+    "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+   }
+  ]
+ }
+}

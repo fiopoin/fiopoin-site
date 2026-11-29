@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Wall Street posts its best week since April 2025 as a December Fed rate hike looks near certain.](https://fiopoin.com/): Saturday, November 28, 2026. US stocks posted their best week since April 2025: the S&P 500 rose 5.6%, the Nasdaq 6.7% and the Dow 5.5% in the week to November 27, while the 10 year Treasury yield rose to 4.94% and markets priced a December Fed hike.
-- [Stocks and your savings: US stocks post their best week since April 2025 while bond yields climb.](https://fiopoin.com/#money)
-- [Oil and the Gulf: Iran says it is negotiating with the US through Qatar and Pakistan as OPEC+ meets Sunday.](https://fiopoin.com/#world)
-- [Deals and companies: Dangote's refinery is set to start trading in Lagos on Tuesday after a $2.08 billion share sale.](https://fiopoin.com/#deals)
-- [Spending and prices: Adobe expects $12.9 billion in US online Black Friday spending, up 9.2% from last year.](https://fiopoin.com/#shopping)
+- [OPEC+ meets today with Brent near $95 and oil flows through Hormuz at 31% of prewar levels.](https://fiopoin.com/): Sunday, November 29, 2026. OPEC+ ministers meet on Sunday, November 29, at 1pm GMT, and two people told Reuters output targets are expected to stay unchanged at least through early 2027. Brent settled at $95.44 on Friday, down from $117.64 on October 30, with Hormuz flows at 31% of prewar levels.
+- [Oil and the Gulf: OPEC+ meets Sunday as Iran says talks with the US have slowed and Houthi missiles target Riyadh.](https://fiopoin.com/#world)
+- [Jobs, rates and your savings: A heavy data week, ending with Friday's US jobs report, leads into the Fed's December 9 decision.](https://fiopoin.com/#money)
+- [Banks and companies: Regulators seize United Fidelity Bank, the biggest US bank failure since 2024.](https://fiopoin.com/#deals)
+- [Airlines and fuel: Norse Atlantic's Norwegian unit files for bankruptcy as jet fuel costs bite.](https://fiopoin.com/#travel)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Sunday, November 29, 2026: OPEC+ meets today with Brent near $95 and oil flows through Hormuz at 31% of prewar levels.](https://fiopoin.com/archive/2026-11-29.html)
 - [Saturday, November 28, 2026: Wall Street posts its best week since April 2025 as a December Fed rate hike looks near certain.](https://fiopoin.com/archive/2026-11-28.html)
 - [Friday, November 27, 2026: Oil nears $97 after reported mine hits on two tankers and a strike on a Saudi refinery.](https://fiopoin.com/archive/2026-11-27.html)
 - [Thursday, November 26, 2026: The US proposes new tariffs of 15% to 35% on China, the EU, India and 11 other economies.](https://fiopoin.com/archive/2026-11-26.html)
