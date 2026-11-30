@@ -110,7 +110,7 @@
     {% for s in d.stories %}
     <article class="story" id="{{ s.id }}">
       <header>
-        <div><div class="topic">{{ s.topic }}</div><h3>{{ s.headline }}</h3></div>
+        <div><div class="topic">{{ s.topic }}</div><h3>{% if s.permalink %}<a class="pl" href="{{ root }}{{ s.permalink }}">{{ s.headline }}</a>{% else %}{{ s.headline }}{% endif %}</h3></div>
         <span class="stake {{ s.stake.level }}">{{ s.stake.text }}</span>
       </header>
       <div class="tenses">

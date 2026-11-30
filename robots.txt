@@ -68,3 +68,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fiopoin.com/sitemap.xml
+Sitemap: https://fiopoin.com/news-sitemap.xml

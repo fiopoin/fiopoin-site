@@ -94,6 +94,38 @@ def ld_for(d, archived):
                       "publisher": {"@id": SITE + "#org"}, "inLanguage": "en-US"})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
 
+# One page per story (tools/permalinks.py) so search engines index stories, not only the front page.
+import sys; sys.path.insert(0, "tools")
+import permalinks
+def extract(d):
+    out = []
+    for st in d.get("stories", []):
+        c = st.get("could", {})
+        odds = "; ".join(f"{o['label']}: {o['pct']}%" for o in c.get("odds", []))
+        could = " ".join(x for x in (c.get("text", ""), odds + "." if odds else "", c.get("note", "")) if x)
+        out.append({"key": st["id"], "obj": st, "section": st.get("topic", ""), "headline": st["headline"],
+                    "paras": [st.get("happened", ""), st.get("happening", "")],
+                    "blocks": [{"title": "What could happen", "text": could},
+                               {"title": "What it means for you", "items": st.get("you", [])},
+                               {"title": "What to watch", "text": st.get("watch", "")}],
+                    "sources": st.get("sources", [])})
+    return out
+stories = permalinks.plan(data, extract)
+for _items in stories.values():
+    for _s in _items: _s["obj"]["permalink"] = _s["rel"]
+def shell(title, desc, canonical, body, root="", head=""):
+    ver = (f'<meta name="google-site-verification" content="{CFG["google_site_verification"]}">' if CFG.get("google_site_verification") else "") + \
+          (f'<meta name="msvalidate.01" content="{CFG["bing_site_verification"]}">' if CFG.get("bing_site_verification") else "")
+    ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={CFG["ga_id"]}"></script><script src="{root}assets/ga.js?v={V}" data-id="{CFG["ga_id"]}"></script>' if CFG.get("ga_id") else "")
+    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{CSP}"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{html.escape(title)} | FIOPO Intelligence (fiopoin)</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><link rel="icon" type="image/svg+xml" href="{root}brand/fiopoin-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}">{head}{ver}{ga}</head>
+<body><header class="top"><div class="wrap"><a class="brand fi" href="{root}"><span class="fi-r"><img src="{root}brand/fiopo-white.svg" alt="FIOPO" width="106" height="44"><span class="fi-int">Intelligence</span></span></a>
+<nav class="main"><a href="{root}">Today</a><a href="{root}archive/">Past editions</a></nav></div></header>
+<main><section class="block"><div class="wrap">{body}</div></section></main>
+<footer><div class="wrap"><div class="fgrid"><a class="lockup" href="{root}"><img src="{root}brand/fiopoin-logo-white.svg" alt="fiopoin"></a><div><p>FIOPO Intelligence. Intelligence for prosperity. fiopoin.com. General information, not financial advice. <a href="{root}about.html">About</a> <a href="{root}privacy.html">Privacy</a></p><p class="sister" style="margin-top:8px">Also from the FIOPO family: <a href="https://carbonenergynexus.com/">Carbon Energy Nexus</a> · <a href="https://uticamidstream.com/">Utica Midstream</a> · <a href="https://watercapitalwire.com/">Water Capital Wire</a></p></div></div></div></footer></body></html>"""
+story_rows = permalinks.write(data, stories, site=SITE, name="FIOPO Intelligence", me="fiopoin", org=ORG, published=published, shell=shell,
+    desk_url=SITE + "about.html", image_for=lambda d: SITE + f"social/{d['date']}.png", theme="#0091D2")
+
 open("index.html", "w").write(page.render(d=latest, root="", archived=False, v=V, score=score_for(latest["date"]), cfg=CFG, csp=CSP,
                                           url=SITE, published=published(latest), desc=summary(latest), ld=ld_for(latest, False)))
 for d in data:
@@ -155,8 +187,9 @@ about = priv.split("<main>")[0].replace("<title>Privacy | FIOPO Intelligence</ti
     'href="https://fiopoin.com/privacy.html"', 'href="https://fiopoin.com/about.html"').replace("</head>", f'<script type="application/ld+json">{about_ld}</script></head>')
 about += """<main><section class="block"><div class="wrap" style="max-width:760px"><div class="shead"><h2>About FIOPO Intelligence</h2></div>
 <p><strong>FIOPO Intelligence</strong>, known online as <strong>fiopoin</strong> (FIOPO + IN), is a free morning brief at fiopoin.com. Each edition connects what happened, what is happening and what could happen next in markets, energy, policy and the world to what it means for your money.</p>
-<h3>Sister publications</h3><p><a href="https://carbonenergynexus.com/">Carbon Energy Nexus</a> covers carbon, energy, water and capital. <a href="https://uticamidstream.com/">Utica Midstream</a> covers oil and gas. <a href="https://watercapitalwire.com/">Water Capital Wire</a> is also part of the family.</p>
+<h3>Sister publications</h3><p><a href="https://carbonenergynexus.com/">Carbon Energy Nexus</a> covers carbon, energy, water and capital. <a href="https://uticamidstream.com/">Utica Midstream</a> covers oil and gas. <a href="https://watercapitalwire.com/">Water Capital Wire</a> covers the business of water: utilities, reuse, desalination and water capital.</p>
 <h3>How we work</h3><p>Every fact is sourced, dated and linked. Outlooks and odds are labeled as our judgment, not fact. We stay politically neutral and write in plain language. Nothing here is personalized financial advice.</p>
+<h3>Independence and corrections</h3><p>No company, government or campaign pays for coverage, and we do not run sponsored stories. Every story is written and checked by the FIOPO Intelligence news desk before it is published. When we get something wrong, we correct it on the edition and the story page. Flag an error at <a href="mailto:hello@fiopoin.com">hello@fiopoin.com</a>.</p>
 <h3>Not to be confused with</h3><p>fiopoin and FIOPO Intelligence are not affiliated with any internet service provider, fiber optic company or cryptocurrency project with a similar name.</p>
 <h3>Follow and contact</h3><p><a href="https://www.linkedin.com/company/fiopoin/">LinkedIn</a>, <a href="https://www.instagram.com/fiopoin/">Instagram @fiopoin</a>, <a href="https://www.facebook.com/profile.php?id=61596657421058">Facebook</a> and <a href="https://x.com/fiopoinx">X @fiopoinx</a>. Email <a href="mailto:hello@fiopoin.com">hello@fiopoin.com</a>.</p>
 </div></section></main>""" + priv.split("</main>")[1]
@@ -165,6 +198,7 @@ open("about.html", "w").write(about.replace("<h3>", '<h3 style="margin:26px 0 8p
 # sitemap.xml, robots.txt and llms.txt so search engines and AI assistants can find and cite every edition
 urls = [(SITE, latest["date"], "daily", "1.0"), (SITE + "archive/", latest["date"], "daily", "0.6")]
 urls += [(page_url(d, True), d["date"], "monthly", "0.7") for d in reversed(data)]
+urls += [(u, m, "monthly", "0.8") for u, m, _, _ in sorted(story_rows, key=lambda r: r[1], reverse=True)]
 urls.append((SITE + "privacy.html", "2026-11-17", "yearly", "0.2"))
 urls.append((SITE + "about.html", "2026-11-19", "monthly", "0.6"))
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -176,13 +210,13 @@ bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-Search
 open("robots.txt", "w").write("# FIOPO Intelligence welcomes search engines and AI assistants.\n"
     "# Quote and link freely; please credit FIOPO Intelligence and link to fiopoin.com.\n\n"
     + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)
-    + "User-agent: *\nAllow: /\n\nSitemap: https://fiopoin.com/sitemap.xml\n")
+    + "User-agent: *\nAllow: /\n\nSitemap: https://fiopoin.com/sitemap.xml\nSitemap: https://fiopoin.com/news-sitemap.xml\n")
 lines = ["# FIOPO Intelligence", "",
          "> A free daily news site from fiopoin.com. Every morning (Central Time) it explains what happened, what is happening and what could happen next in markets, energy, geopolitics, technology, sports and entertainment, and what each story means for ordinary people's money. Facts are sourced and dated; odds and outlooks are labeled as FIOPO judgment or market odds. General information, not financial advice.", "",
          "Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com", "",
          "## Today's edition", f"- [{latest['hero']['headline']}]({SITE}): {latest['date_long']}. {summary(latest)}"]
 for s in latest.get("stories", []):
-    lines.append(f"- [{s.get('topic','Story')}: {s['headline']}]({SITE}#{s['id']})")
+    lines.append(f"- [{s.get('topic','Story')}: {s['headline']}]({SITE}{s.get('permalink', '#' + s['id'])})")
 lines += ["", "## Archive and feeds", f"- [Past editions]({SITE}archive/): every edition, kept so readers can check FIOPO calls against what happened",
           f"- [RSS feed]({SITE}feed.xml)", f"- [Sitemap]({SITE}sitemap.xml)", "", "## Recent editions"]
 lines += [f"- [{d['date_long']}: {d['hero']['headline']}]({page_url(d, True)})" for d in list(reversed(data))[:30]]
