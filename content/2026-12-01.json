@@ -1,0 +1,1149 @@
+{
+ "date": "2026-12-01",
+ "date_long": "Tuesday, December 1, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "Euro area inflation cools to 3.7%, yet the ECB and the Fed are still expected to raise rates this month.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "3.7%",
+    "text": "Euro area inflation slowed to 3.7% in November from 4.0% in October, Eurostat's flash estimate shows, below the 3.9% economists polled by Reuters expected. Core inflation eased to 2.4% from 2.6% and services to 3.1% from 3.3%, JBizNews reports citing CNBC and Reuters."
+   },
+   {
+    "label": "The driver",
+    "value": "Energy",
+    "text": "Reuters attributed the slowdown to cooling energy prices. This year's jump followed the Iran war, which pushed up oil and gas costs, and inflation is still close to twice the ECB's 2% target. Brent fell about 19% in November, CappNotes reports."
+   },
+   {
+    "label": "The price",
+    "value": "96%",
+    "text": "Before the data, money markets priced about a 96% chance of another ECB hike at its December 17 meeting, CNBC reported, after increases in June and September took the key rate from 2% to 2.5%. In the US, a quarter point Fed hike on December 9 is fully priced, according to CME FedWatch data cited by Saxo."
+   },
+   {
+    "label": "The ripple",
+    "value": "4.97%",
+    "text": "The US 10 year Treasury yield rose as much as 3 basis points to 4.9655% in Asian trading on Tuesday, and the dollar index stood at 104.39, just below Monday's 20 month high, PiQ Markets reports. Bond yields feed into mortgage and business loan rates."
+   },
+   {
+    "label": "You",
+    "value": "Dec 9 and 17",
+    "text": "Two rate decisions in eight days. Card and variable loan rates tend to follow central bank hikes, while savings and certificate rates can rise too. Friday's US jobs report is the last big data point before the Fed meets."
+   }
+  ],
+  "caption": "Sources: Eurostat flash estimate via JBizNews citing CNBC and Reuters, Saxo, PiQ Markets and CappNotes, November 30 to December 1, 2026. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,344.73",
+   "note": "Mon, +0.65%; Nov -3.1%",
+   "dir": "up"
+  },
+  {
+   "label": "10 year Treasury",
+   "value": "4.966%",
+   "note": "Tue Asia, up to +3 bp",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$92.21",
+   "note": "Tue 0730 GMT, about +2%",
+   "dir": "up"
+  },
+  {
+   "label": "Euro area inflation",
+   "value": "3.7%",
+   "note": "Nov flash, from 4.0%",
+   "dir": "down"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,642",
+   "note": "Tue early, after dip below $3,600",
+   "dir": "flat"
+  },
+  {
+   "label": "Dollar index",
+   "value": "104.39",
+   "note": "Tue, near 20 month high",
+   "dir": "up"
+  }
+ ],
+ "stories": [
+  {
+   "id": "world",
+   "topic": "Oil and the Gulf",
+   "headline": "Iran says two more tankers hit mines near Hormuz as Brent climbs back above $92.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for fuel prices"
+   },
+   "happened": "Iran's IRGC Navy said on Tuesday, via the semi official Tasnim news agency, that two tankers exploded after hitting naval mines while trying to leave the strait by a southern route Iran considers unauthorized, Reuters reports; the claim has not been independently verified. Iran aligned Houthis claimed strikes on Jeddah port and Saudi gas facilities. Saudi authorities said a strike at Khamis Mushait caused a limited fire but did not affect operations, and the Saudi led coalition said it destroyed two cruise missiles aimed at the Riyadh region and six drones.",
+   "happening": "Brent rose $1.77, about 2%, to $92.21 a barrel and US crude rose $1.73 to $84.13 by 0730 GMT, Reuters reports, after both posted monthly losses in November. Moomoo strategist Tapas Strickland said empty tanker capacity heading into the Gulf has reportedly fallen 40% since late August. A Reuters survey expects Saudi Arabia to cut its January Arab Light price for Asia for a third month, and Iraq denied a report that it was considering leaving OPEC.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent below $100 on Dec 27",
+      "pct": 60
+     },
+     {
+      "label": "Brent at or above $100 on Dec 27",
+      "pct": 40
+     }
+    ],
+    "text": "Supply is ample on paper, so the price path still depends mostly on whether ships keep moving through the strait.",
+    "note": "FIOPO read for the next 30 days, unchanged since November 27. Judgment, not fact."
+   },
+   "you": [
+    "Driving this week? AAA's average was $3.52 on November 29; compare posted prices before you fill up.",
+    "Heat with heating oil or propane? Get two supplier quotes; crude moves reach heating fuel quickly.",
+    "Run a fleet or ship goods? Ask carriers how fuel surcharges are set before you sign winter contracts."
+   ],
+   "watch": "Shipping reports from the strait and Saudi Arabia's January official selling prices.",
+   "sources": [
+    {
+     "name": "Reuters via The Star, Dec 1",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/01/oil-gains-more-than-us1-as-mideast-disruptions-counter-supply-glut-concern"
+    },
+    {
+     "name": "Reuters via RTE, Dec 1",
+     "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices/"
+    },
+    {
+     "name": "OilPrice.com, Dec 1",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"
+    },
+    {
+     "name": "CappNotes closing look, Nov 30",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+    },
+    {
+     "name": "Jewel City Times citing AAA, Nov 29",
+     "url": "https://jewelcitytimes.com/2026/11/29/national-gas-prices-keep-falling-after-thanksgiving/"
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "topic": "Markets, rates and your savings",
+   "headline": "Wall Street rebounds on tech after a losing November, as Treasury yields and the dollar climb before the Fed.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for savers and borrowers"
+   },
+   "happened": "The S&P 500 rose 0.65% to 7,344.73 on Monday, the Nasdaq 1.45% to 24,479.21 and the Dow 0.10% to 50,823.73, the Motley Fool reports. Alphabet gained 7.35% and Anthropic 15.86% to $106.45, CappNotes reports. The S&P 500 still fell 3.1% in November, its third monthly loss in a row, CappNotes says citing MarketWatch; the Motley Fool calls it the worst November for the S&P 500 and Nasdaq since 2008.",
+   "happening": "On Tuesday South Korea's Kospi rose 1.5% and the Nikkei 0.7% while Hong Kong's Hang Seng fell 0.8%, Saxo reports. The dollar index was at 104.39 and the yen at 159.59 per dollar, near the 160 level some traders see as an intervention trigger, PiQ Markets says. US ISM manufacturing and JOLTS job openings come at 10 a.m. ET today and the November jobs report on Friday.",
+   "could": {
+    "odds": [
+     {
+      "label": "Quarter point Fed hike on Dec 9",
+      "pct": 95
+     },
+     {
+      "label": "Another hike in January",
+      "pct": 54
+     }
+    ],
+    "text": "The debate in markets has moved from whether the Fed hikes in December to whether it keeps going in January.",
+    "note": "Market odds from Polymarket, via Reuters and CappNotes, November 30. Not a FIOPO call."
+   },
+   "you": [
+    "Carrying a credit card balance? Pay down the highest rate card first; card rates tend to follow Fed hikes.",
+    "Holding cash? Compare high yield savings and certificate rates before the December 9 decision.",
+    "Planning a big purchase abroad? A strong dollar stretches further; check your card's foreign transaction fee."
+   ],
+   "watch": "ISM and JOLTS today and the US jobs report on Friday, December 4.",
+   "sources": [
+    {
+     "name": "Motley Fool, Nov 30",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    },
+    {
+     "name": "CappNotes closing look, Nov 30",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+    },
+    {
+     "name": "Saxo Market Quick Take, Dec 1",
+     "url": "https://www.home.saxo/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    },
+    {
+     "name": "PiQ Markets, Dec 1",
+     "url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+    }
+   ]
+  },
+  {
+   "id": "deals",
+   "topic": "Business and deals",
+   "headline": "SpaceX and Tesla are in talks on a $3.4 trillion all stock merger, the Wall Street Journal reports.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for investors and index funds"
+   },
+   "happened": "The Wall Street Journal, citing people familiar with the talks, reported that SpaceX and Tesla are nearing an all stock merger that would value the pair at about $3.4 trillion, with SpaceX at about $1.8 trillion and Tesla at about $1.6 trillion, CEO Economy reports. Tesla holders would receive SpaceX shares; the exchange ratio is not set and no deal has been signed. Tesla rose 3.43% and SpaceX 3.24% on Monday, CappNotes reports.",
+   "happening": "Special committees are negotiating, with Musk excluded from the talks: Tesla's is chaired by Robyn Denholm and advised by Evercore, SpaceX's is advised by Goldman Sachs and Morgan Stanley. A majority of all outstanding Tesla shares would have to approve. Monday also brought Targa Resources' $13.3 billion deal for Kinetik and Advance's purchase of Lindblad Expeditions for about $3.2 billion including debt, QUE.com reports.",
+   "could": {
+    "odds": [],
+    "text": "The WSJ said an agreement could come by the end of 2026 or soon after, but talks could take longer and regulators in China and the EU are expected to review any deal.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Own an S&P 500 or Nasdaq index fund? You likely hold Tesla already; a merger could change your fund's weightings.",
+    "Hold Tesla shares? Read the proxy materials when they arrive; unvoted shares would count against a deal.",
+    "Avoid trading on merger reports; terms, timing and approval are all still open."
+   ],
+   "watch": "Tesla's annual meeting on December 3 in Austin, where the merger is not on the agenda.",
+   "sources": [
+    {
+     "name": "CEO Economy citing the WSJ, Nov 30",
+     "url": "https://ceoeconomy.com/article/spacex-tesla-near-3-4-trillion-all-stock-merger-wsj"
+    },
+    {
+     "name": "CappNotes closing look, Nov 30",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+    },
+    {
+     "name": "QUE.com deal roundup, Nov 30",
+     "url": "https://que.com/musks-3-4-trillion-merger-leads-a-monday-deal-rush-worth-more-than-200-billion/"
+    },
+    {
+     "name": "Tesla Mag, Nov 30",
+     "url": "https://www.tesla-mag.com/en/spacex-tesla-merger-what-we-know/"
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "topic": "Europe's inflation",
+   "headline": "Euro area inflation slows to 3.7% in November, below forecasts, as the ECB weighs a third hike this year.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for European borrowers and savers"
+   },
+   "happened": "Eurostat's flash estimate puts November inflation at 3.7%, down from 4.0% and below the 3.9% Reuters poll forecast. Core inflation fell to 2.4% from 2.6%, services to 3.1% from 3.3% and non energy goods to 1.1% from 1.2%, JBizNews reports citing CNBC and Reuters. Earlier, Germany's preliminary figure came in at 2.7% and Italy's at 5.6% against 5.7% expected, Saxo reports.",
+   "happening": "The ECB raised rates in June and September, from 2% to 2.5%, and meets next on December 17. Reuters said the data likely keep the bank on track for a third increase this year, though it may be in no rush after December. Christine Lagarde chairs her last policy meeting on February 4, and Pablo Hernandez de Cos takes over in the following days. The euro traded at $1.0889, PiQ Markets reports.",
+   "could": {
+    "odds": [],
+    "text": "A softer reading gives the ECB room to hike in December and then pause, which would ease pressure on variable rate loans in 2027.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Have a variable rate mortgage in the euro area? Ask your lender how a December hike would change your payment.",
+    "Saving in euros? Compare deposit rates now; banks often reprice soon after an ECB move.",
+    "Paying in euros from abroad? The euro is near a 19 month low against the dollar; compare transfer fees as well as the rate."
+   ],
+   "watch": "The ECB decision on December 17.",
+   "sources": [
+    {
+     "name": "JBizNews citing CNBC and Reuters, Dec 1",
+     "url": "https://jbiznews.com/euro-zone-inflation-eases-to-3-7-in-november-as-markets-still-price-an-ecb-hike/"
+    },
+    {
+     "name": "Saxo Market Quick Take, Dec 1",
+     "url": "https://www.home.saxo/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    },
+    {
+     "name": "PiQ Markets, Dec 1",
+     "url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+    },
+    {
+     "name": "CappNotes closing look, Nov 30",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+    }
+   ]
+  }
+ ],
+ "calc": {
+  "gas_now": 3.52,
+  "gas_year_ago": 3.01,
+  "gas_note": "US average $3.52 on November 29, 2026 vs $3.01 a year earlier (AAA, via Jewel City Times)."
+ },
+ "social": {
+  "kicker": "Morning: the big story",
+  "headline": "Iran says two tankers hit mines near Hormuz",
+  "points": [
+   "Claim not independently verified",
+   "Houthis claim Saudi energy strikes",
+   "Empty tankers to Gulf down 40%"
+  ],
+  "watch": "Brent $92.21, up about 2% by 0730 GMT Tuesday.",
+  "icon": "ship",
+  "caption": "Iran's IRGC Navy said two tankers exploded after hitting mines near the Strait of Hormuz, a claim not independently verified, Reuters reports. Houthis claimed strikes on Saudi energy sites. Brent rose about 2% to $92.21. Separately, euro area inflation slowed to 3.7% in November.\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #Oil #Hormuz #MiddleEast #Energy"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "headline": "SpaceX and Tesla in $3.4 trillion merger talks",
+   "points": [
+    "All stock deal, the WSJ reports",
+    "SpaceX about $1.8T, Tesla $1.6T",
+    "No deal signed yet"
+   ],
+   "watch": "Tesla rose 3.43% Monday. Annual meeting Dec 3.",
+   "chart": {
+    "title": "Reported valuations, $ trillions",
+    "items": [
+     {
+      "label": "SpaceX",
+      "value": 1.8,
+      "display": "$1.8T"
+     },
+     {
+      "label": "Tesla",
+      "value": 1.6,
+      "display": "$1.6T"
+     },
+     {
+      "label": "Combined",
+      "value": 3.4,
+      "display": "$3.4T"
+     }
+    ],
+    "source": "WSJ via CEO Economy, Nov 30, 2026"
+   },
+   "icon": "briefcase",
+   "caption": "SpaceX and Tesla are nearing an all stock merger that would value the pair at about $3.4 trillion, the Wall Street Journal reports citing people familiar with the talks. No deal has been signed and the exchange ratio is open. Tesla rose 3.43% on Monday. Targa also agreed a $13.3 billion deal for Kinetik.\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #Business #Deals #Tesla #SpaceX"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "headline": "Euro area inflation slows to 3.7% in November",
+   "points": [
+    "Down from 4.0% in October",
+    "Core inflation eases to 2.4%",
+    "ECB meets on December 17"
+   ],
+   "watch": "US jobs report Friday. Fed Dec 9, ECB Dec 17.",
+   "chart": {
+    "title": "Euro area inflation, November, %",
+    "items": [
+     {
+      "label": "Headline",
+      "value": 3.7,
+      "display": "3.7%"
+     },
+     {
+      "label": "Services",
+      "value": 3.1,
+      "display": "3.1%"
+     },
+     {
+      "label": "Core",
+      "value": 2.4,
+      "display": "2.4%"
+     },
+     {
+      "label": "Goods",
+      "value": 1.1,
+      "display": "1.1%"
+     }
+    ],
+    "source": "Eurostat flash via JBizNews, Dec 1, 2026"
+   },
+   "icon": "bank",
+   "caption": "Euro area inflation slowed to 3.7% in November from 4.0%, below the 3.9% forecast, Eurostat's flash estimate shows. Core eased to 2.4%. Markets had priced about a 96% chance of an ECB hike on December 17, CNBC reported, and a Fed hike on December 9 is fully priced.\n\nGeneral information. More at fiopoin.com\n\n#FIOPO #Europe #Inflation #ECB #Economy"
+  }
+ },
+ "yesterday": {
+  "label": "Monday, November 30",
+  "items": [
+   {
+    "label": "Stocks",
+    "text": "The S&P 500 rose 0.65% but fell 3.1% for November."
+   },
+   {
+    "label": "Deals",
+    "text": "The WSJ reported SpaceX and Tesla are nearing a $3.4 trillion merger."
+   },
+   {
+    "label": "Argentina",
+    "text": "YPF, Eni and XRG took the final decision on a 12 million ton a year LNG export project."
+   },
+   {
+    "label": "OPEC",
+    "text": "Iraq denied a report that it was considering leaving OPEC."
+   },
+   {
+    "label": "Baseball",
+    "text": "41 MLB free agents agreed deals worth over $1.6 billion before the labor deadline."
+   },
+   {
+    "label": "Science",
+    "text": "Google and Molecule.one described an AI run lab that found a new chemical reaction."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Motley Fool, Nov 30",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+   },
+   {
+    "name": "CappNotes closing look, Nov 30",
+    "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+   },
+   {
+    "name": "CEO Economy citing the WSJ, Nov 30",
+    "url": "https://ceoeconomy.com/article/spacex-tesla-near-3-4-trillion-all-stock-merger-wsj"
+   },
+   {
+    "name": "World Oil, Nov 30",
+    "url": "https://www.worldoil.com/news/2026/11/30/argentina-lng-reaches-fid-as-partners-commit-to-12-mmtpa-vaca-muerta-export-project/"
+   },
+   {
+    "name": "Reuters via RTE, Dec 1",
+    "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices/"
+   },
+   {
+    "name": "AP via ABC News, Nov 30",
+    "url": "https://abcnews.com/Sports/wireStory/mlb-heads-lockout-5-years-players-teams-rush-138552092"
+   },
+   {
+    "name": "TechCrunch, Nov 30",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+   }
+  ]
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan, Southeast Asia",
+   "headline": "Washington warns US companies of a \"significant deterioration\" in China's business climate as the Hang Seng slips.",
+   "text": "The Trump administration warned US companies of a \"significant deterioration\" in China's business environment, Saxo reports. Hong Kong's Hang Seng fell 0.8% on Tuesday while the Kospi rose 1.5%, led by chipmakers, and SoftBank jumped 5.7%. Bank of Japan Governor Kazuo Ueda said rates will be decided at every meeting, including December 17 to 18, and swaps price about an 80% chance of a hike. South Korea's exports for the year passed $1 trillion for the first time on November 19, AFP reported.",
+   "you": "Hold Asia or emerging markets funds? Check how much rides on chipmakers; a few stocks now drive much of the region's gains.",
+   "sources": [
+    {
+     "name": "Saxo Market Quick Take, Dec 1",
+     "url": "https://www.home.saxo/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    },
+    {
+     "name": "AFP via Cambodianess, Nov 19",
+     "url": "https://cambodianess.com/article/south-korean-exports-hit-1-trillion-for-first-time-on-ai-demand"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Nepal, Sri Lanka",
+   "headline": "India's factory PMI rises to a nine month high of 55.7 as cost pressures ease.",
+   "text": "The HSBC India Manufacturing PMI, compiled by S&P Global, rose to 55.7 in November from 54.7, the highest since February, Business Standard reports. New orders grew at the fastest pace since February and hiring at the fastest since April, while input cost inflation slowed to an 11 month low. \"India's manufacturing PMI rose to its highest level since February,\" said HSBC chief India economist Pranjul Bhandari. The Reserve Bank of India decides rates on December 4.",
+   "you": "Borrowing in India? Easing factory costs could shape the RBI's decision on December 4; compare fixed and floating loan offers before then.",
+   "sources": [
+    {
+     "name": "Business Standard, Dec 1",
+     "url": "https://www.business-standard.com/amp/economy/news/manufacturing-pmi-rises-to-9-mth-high-as-output-grows-cost-pressures-ease-126120100375_1.html"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Ukraine, Russia",
+   "headline": "UK shop price inflation rises to 2.2%, its highest since February 2024.",
+   "text": "British shop prices rose 2.2% from a year earlier in November, up from 2.1%, the British Retail Consortium said, and the BRC warned of pressure on households in 2027, Saxo reports. Europe's STOXX 600 was flat on Monday and Germany's DAX fell 0.3%. Germany's preliminary November inflation was 2.7%, down from 2.8%.",
+   "you": "Shopping in the UK this month? Compare unit prices and own brand options; small weekly savings add up over the holidays.",
+   "sources": [
+    {
+     "name": "Saxo Market Quick Take, Dec 1",
+     "url": "https://www.home.saxo/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf, Levant, Iran, Turkey",
+   "headline": "Saudi Arabia is expected to cut January oil prices for Asia as Iraq denies a plan to leave OPEC.",
+   "text": "A Reuters survey expects Saudi Arabia to cut its January official selling price for Arab Light to Asia for a third straight month, possibly to a record discount, because supply is ample. Three people told Reuters Iraq was considering leaving OPEC after a dispute with Saudi Arabia over a capacity review; Iraq denied on Monday any plan to leave. The Saudi led coalition said on Tuesday it intercepted two Houthi cruise missiles aimed at the Riyadh region.",
+   "you": "Following Gulf energy shares? Official selling prices and OPEC unity both move margins; watch the Saudi price announcement.",
+   "sources": [
+    {
+     "name": "Reuters via RTE, Dec 1",
+     "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices/"
+    },
+    {
+     "name": "Reuters via The Star, Dec 1",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/01/oil-gains-more-than-us1-as-mideast-disruptions-counter-supply-glut-concern"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, Kenya, South Africa, Egypt, Uganda",
+   "headline": "Dangote Refinery starts trading in Lagos after Africa's largest share sale.",
+   "text": "Dangote Petroleum Refinery listed 125.46 billion shares on the Nigerian Exchange's Main Board on Tuesday at N525 each, after an IPO that raised N2.8 trillion ($2.05 billion), ThisDay reports. Investors applied for 11.15 billion shares, nearly three times the original offer, and 3,599,619 applicants in 123 countries received shares. NGX Group chairman Umaru Kwairanga called the response \"a strong expression of investor confidence in the Nigerian private sector.\"",
+   "you": "Bought IPO shares? Check that they show in your CSCS account, and expect large price swings on the first trading days.",
+   "sources": [
+    {
+     "name": "ThisDay, Dec 1",
+     "url": "https://www.thisdaylive.com/2026/12/01/dangote-refinery-begins-trading-on-ngx-today-raises-2bn-from-ipo/"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "Argentina LNG gets its final investment decision, a project worth about $51 billion over its life.",
+   "text": "YPF, Eni and ADNOC's XRG formalized the decision at a ceremony in Buenos Aires on November 30, World Oil reports. The project will export 12 million tons of LNG a year from two floating units off Rio Negro, fed by Vaca Muerta gas, with first gas planned in 2030, Eni says. YPF holds 36% and Eni and XRG 32% each. Brazil reports third quarter GDP on Wednesday.",
+   "you": "Invested in Argentine energy or bonds? Large projects take years; judge them by construction milestones, not headlines.",
+   "sources": [
+    {
+     "name": "World Oil, Nov 30",
+     "url": "https://www.worldoil.com/news/2026/11/30/argentina-lng-reaches-fid-as-partners-commit-to-12-mmtpa-vaca-muerta-export-project/"
+    },
+    {
+     "name": "Eni press release, Nov 30",
+     "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Baseball, United States",
+   "headline": "MLB heads for its second lockout in five years as the labor deal expires tonight.",
+   "text": "The labor deal expires at 11:59 p.m. EST on Tuesday and owners are expected to lock out players immediately, AP reports. By Monday evening 41 of 183 free agents had agreed deals worth more than $1.6 billion. Owners propose a salary cap; union subcommittee member Cedric Mullins called the two sides' positions a \"non-starter up to this point.\" Big economic movement is not expected before spring training.",
+   "you": "Holding 2027 tickets or season plans? Check the team's refund policy for games lost to a work stoppage.",
+   "sources": [
+    {
+     "name": "AP via ABC News, Nov 30",
+     "url": "https://abcnews.com/Sports/wireStory/mlb-heads-lockout-5-years-players-teams-rush-138552092"
+    }
+   ]
+  },
+  {
+   "topic": "Football, World Cup rights",
+   "headline": "FIFA's reported $2 billion ask for US rights to the 2030 World Cup thins the bidders to three.",
+   "text": "FIFA is seeking about $2 billion for English and Spanish language US rights to the 2030 tournament, Awful Announcing reports, compared with a combined $1.085 billion that Fox and Telemundo paid for 2026. Netflix, Amazon and a joint Fox and Univision bid remain. FIFA is also seeking $1 billion to $1.5 billion for 2034.",
+   "you": "Planning how you watch big tournaments? Rights moving to streamers can mean a new subscription; watch for bundle deals.",
+   "sources": [
+    {
+     "name": "Awful Announcing via Yahoo Sports, Nov 30",
+     "url": "https://sports.yahoo.com/sports-business/articles/fifa-reportedly-scared-bidders-away-154009391.html"
+    }
+   ]
+  },
+  {
+   "topic": "Football, England",
+   "headline": "Premier League midweek: leaders Arsenal visit Brentford while Manchester City seek to end a five game winless run.",
+   "text": "Arsenal top the table and have lost once all season, The National reports. Manchester City host Leeds after five games without a win, their longest run since 2009, and Bournemouth host Brighton on 11 straight wins in all competitions. Chelsea, on three straight defeats under Xabi Alonso, host bottom club Crystal Palace on Wednesday.",
+   "you": "Streaming midweek games? Check which service holds each match where you live before kickoff.",
+   "sources": [
+    {
+     "name": "The National, Dec 1",
+     "url": "https://www.thenationalnews.com/sport/football/2026/12/01/premier-league-predictions-newcastle-add-to-man-united-woes-relief-for-chelsea-and-alonso/"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Streaming, Norway",
+   "headline": "Norway will require streamers to invest 4% of local turnover in Norwegian films and series from 2027.",
+   "text": "From January 1, 2027, services including Netflix, TV 2 and HBO must put 4% of their Norwegian turnover into local productions and report each year to the Media Authority, the Further and Better roundup reports citing Rushprint. Separately, Mnet and Bandai Namco are developing a virtual K-pop competition for TV, music, games and merchandise.",
+   "you": "Subscribed to several services? Rules like this can bring more local shows; review which subscriptions you actually use.",
+   "sources": [
+    {
+     "name": "Further and Better media roundup, Nov 30",
+     "url": "https://furtherandbetter.substack.com/p/global-tv-film-and-media-industry-316"
+    }
+   ]
+  },
+  {
+   "topic": "Music, global",
+   "headline": "Amazon Music names Taylor Swift its most streamed artist of 2026 and Ella Langley's \"Choosin' Texas\" its top song.",
+   "text": "Ella Langley's Dandelion was the top album worldwide on Amazon Music, which also lists Mrs. GREEN APPLE sixth among artists and Shakira and Burna Boy's \"Dai Dai\" seventh among songs. \"Dai Dai\" was also the top YouTube Music song in Canada this year, MobileSyrup reports.",
+   "you": "Paying for more than one music service? Compare family and student plans before renewals come due.",
+   "sources": [
+    {
+     "name": "Amazon, Nov 30",
+     "url": "https://aboutamazon.com/news/entertainment/amazon-music-most-streamed-2026"
+    },
+    {
+     "name": "MobileSyrup, Dec 1",
+     "url": "https://mobilesyrup.com/2026/12/01/youtube-canada-shares-highlights-from-2026"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "AI and chemistry",
+   "headline": "Google and Molecule.one say an AI run lab found a new one pot chemical reaction.",
+   "text": "An AI system using Gemini 4 Argon and Molecule.one's Maria platform proposed the idea, planned 384 experiments and ran them on robotic equipment, TechCrunch reports. The \"skeletal editing\" reaction removes a nitrogen atom to join two building blocks, and worked across a broad range of compounds by November 1. The team posted a preprint on ChemRxiv; the system also hallucinated some citations.",
+   "you": "Reading claims about AI discoveries? Look for a preprint or peer review and for whether humans checked the results.",
+   "sources": [
+    {
+     "name": "TechCrunch, Nov 30",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+   ]
+  },
+  {
+   "topic": "Medicine",
+   "headline": "A pill called giredestrant cut early breast cancer recurrence or death by 30% in a major trial.",
+   "text": "In the lidERA trial, published in the New England Journal of Medicine and led by a UPMC Hillman investigator, giredestrant reduced the risk of early recurrence or death by 30% compared with standard hormone therapy in early stage ER positive breast cancer, BrightSurf reports.",
+   "you": "Affected by breast cancer? Ask your oncologist whether new trial results apply to your treatment plan.",
+   "sources": [
+    {
+     "name": "UPMC Hillman via BrightSurf, Nov 30",
+     "url": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
+    }
+   ]
+  },
+  {
+   "topic": "Markets and trading",
+   "headline": "The NYSE and Nasdaq are set to expand to 23 hour trading, five days a week, from December 6.",
+   "text": "US stock exchanges plan to extend trading to 23 hours a day on weekdays starting December 6, CappNotes reports citing CNBC. Longer sessions let investors react to overseas news outside regular US hours.",
+   "you": "Trading outside regular hours? Use limit orders; overnight sessions can have thinner volume and wider price gaps.",
+   "sources": [
+    {
+     "name": "CappNotes closing look, Nov 30",
+     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "Curaçao: Caribbean winter sun that more travelers are searching for.",
+   "text": "Expedia's winter outlook, based on Canadian searches for December to February stays, shows Curaçao up 45%, Turks and Caicos up 30% and Aruba up 20%. Curaçao's all inclusive average daily rate is $337.",
+   "you": "Expedia's data says international hotels are cheapest around January 7 and February 1, 2027; build your dates around those.",
+   "sources": [
+    {
+     "name": "Drift Travel citing Expedia, Nov 23",
+     "url": "https://drifttravel.com/winter-travel-trends-2027-expedia/"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Cancun tops winter searches; the trick is when you fly.",
+   "text": "Cancun is the most searched international winter destination in Expedia's outlook. Expedia says international flights are cheapest around February 22 and 23, 2027 and costliest around December 19 and 26.",
+   "you": "Can travel in late February? Set fare alerts now and compare all inclusive rates; Puerto Vallarta averages $235 a day.",
+   "sources": [
+    {
+     "name": "Drift Travel citing Expedia, Nov 23",
+     "url": "https://drifttravel.com/winter-travel-trends-2027-expedia/"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Hotel chains' Black Friday sales end in the next few weeks.",
+   "text": "Marriott Bonvoy offers members 25% off in its app through December 1, IHG up to 30% through December 3, Wyndham up to 30% for four or more nights through December 4 and Hilton 20% for members through December 22, Packzup reports.",
+   "you": "Book only refundable rates unless your dates are fixed, and compare with the hotel's normal price before you pay.",
+   "sources": [
+    {
+     "name": "Packzup, updated Nov 27",
+     "url": "https://packzup.com/black-friday-travel-deals-2026/"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "The Invisible Hand of Maria Edgeworth",
+   "by": "Jeanna Smialek",
+   "where": "Knopf, published October 6, 2026",
+   "text": "The New York Times journalist and author of Limitless profiles Maria Edgeworth, a Regency era novelist who corresponded with Thomas Malthus and David Ricardo and wove lessons on money and trade into her fiction. Named one of the New York Times Book Review's 100 Notable Books of 2026.",
+   "sources": [
+    {
+     "name": "Penguin Random House",
+     "url": "https://www.penguinrandomhouse.com/books/742170/the-invisible-hand-of-maria-edgeworth-by-jeanna-smialek/9780593801512"
+    },
+    {
+     "name": "Penguin Random House, NYT notable list",
+     "url": "https://www.penguinrandomhouse.com/the-read-down/nytimes-notable-nonfiction-books/"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Oobah: Scams for a Better Tomorrow",
+   "by": "Oobah Butler, directed by Daniel Lucchesi",
+   "where": "HBO and HBO Max, weekly from November 22",
+   "text": "A five episode documentary comedy in which journalist Oobah Butler tests industries from wine and wellness to dating apps by gaming online reviews and building invented brands. A practical look at how fake reviews and made up businesses can move real money.",
+   "sources": [
+    {
+     "name": "BroadwayWorld",
+     "url": "https://www.broadwayworld.com/bwwtv/article/Video-OOBAH-SCAMS-FOR-A-BETTER-TOMORROW-Trailer-on-HBO-Max-20261105"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oobah:_Scams_for_a_Better_Tomorrow"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Nov 27",
+     "text": "Uganda began Africa's first trial of an mRNA vaccine against Bundibugyo Ebola.",
+     "source": "Africanews with AFP",
+     "url": "https://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/"
+    },
+    {
+     "date": "Nov 28",
+     "text": "Palmeiras won a fourth Copa Libertadores, extending Brazilian clubs' run to eight straight titles.",
+     "source": "AP via ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+    },
+    {
+     "date": "Nov 29",
+     "text": "A Cygnus XL named for Apollo astronaut Jim Lovell launched 11,000 pounds of cargo to the space station.",
+     "source": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+    }
+   ]
+  },
+  "month": {
+   "label": "November",
+   "items": [
+    {
+     "date": "Nov",
+     "text": "NASA's Voyager 1 reached one light-day from Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Nov 21",
+     "text": "ESA and JAXA's BepiColombo entered orbit around Mercury after nearly eight years in space.",
+     "source": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    },
+    {
+     "date": "Nov",
+     "text": "ESA's Hera is arriving at the asteroid Didymos to study the crater from NASA's DART impact.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Nov 30 to Dec 3",
+    "what": "Nvidia GTC Washington DC",
+    "where": "Washington, D.C., venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+   },
+   {
+    "when": "Dec 1, 11:59 p.m. ET",
+    "what": "MLB labor deal expires",
+    "where": "United States",
+    "url": "https://www.espn.com/mlb/story/_/id/50370123/lockout-salary-cap-cba-labor-battle-faq"
+   },
+   {
+    "when": "Dec 1",
+    "what": "Dangote refinery shares begin trading",
+    "where": "Nigerian Exchange, Lagos",
+    "url": "https://www.billionaires.africa/2026/11/27/african-wealth-briefing-fri-nov-27-2026/"
+   },
+   {
+    "when": "Dec 1, 10 a.m. ET",
+    "what": "US ISM manufacturing and JOLTS job openings",
+    "where": "United States",
+    "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+   },
+   {
+    "when": "Dec 1",
+    "what": "Eurozone flash inflation for November",
+    "where": "Eurostat, Luxembourg",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+   },
+   {
+    "when": "Dec 1",
+    "what": "Cygnus XL arrives at the space station",
+    "where": "International Space Station",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   },
+   {
+    "when": "Dec 1",
+    "what": "South Africa third quarter GDP",
+    "where": "Stats SA, Pretoria",
+    "url": "https://thesouthafricabrief.substack.com/p/the-week-ahead-30-november-3-december"
+   },
+   {
+    "when": "Dec 11",
+    "what": "US government funding deadline",
+    "where": "Washington, D.C.",
+    "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+   },
+   {
+    "when": "Dec 16",
+    "what": "IPL 2027 player auction",
+    "where": "Goa, India",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+   },
+   {
+    "when": "Dec 17",
+    "what": "Bank of England rate decision",
+    "where": "London",
+    "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+   },
+   {
+    "when": "Dec 17 to 18",
+    "what": "Bank of Japan rate decision",
+    "where": "Tokyo",
+    "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+   },
+   {
+    "when": "Dec 18",
+    "what": "Avengers: Doomsday opens in theaters",
+    "where": "Worldwide",
+    "url": "https://creatordb.app/free-tools/whats-trending-on-youtube-today/united-states/"
+   },
+   {
+    "when": "Dec 17",
+    "what": "European Central Bank rate decision",
+    "where": "Frankfurt",
+    "url": "https://jbiznews.com/euro-zone-inflation-eases-to-3-7-in-november-as-markets-still-price-an-ecb-hike/"
+   },
+   {
+    "when": "Dec 2 to 4",
+    "what": "Reserve Bank of India rate meeting, decision Dec 4",
+    "where": "Mumbai, India",
+    "url": "https://www.tribuneindia.com/news/business/retail-inflation-hits-24-month-high-of-6-09-in-october-crosses-rbis-upper-tolerance-limit-ahead-of-december-mpc-meet"
+   },
+   {
+    "when": "Dec 2",
+    "what": "Brazil third quarter GDP",
+    "where": "IBGE, Rio de Janeiro",
+    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+   },
+   {
+    "when": "Dec 24, 5 p.m. UK",
+    "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Dec 3",
+    "what": "Tesla annual shareholder meeting",
+    "where": "Austin, Texas, venue not yet listed in source",
+    "url": "https://www.tesla-mag.com/en/spacex-tesla-merger-what-we-know/"
+   },
+   {
+    "when": "Dec 3, 10 a.m. ET",
+    "what": "Nvidia's Jensen Huang testifies to the Senate Banking Committee",
+    "where": "Washington, D.C.",
+    "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+   },
+   {
+    "when": "Dec 4",
+    "what": "Spain official election count",
+    "where": "Spain",
+    "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+   },
+   {
+    "when": "Dec 4, 8:30 a.m. ET",
+    "what": "US November jobs report",
+    "where": "Bureau of Labor Statistics, Washington, D.C.",
+    "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   {
+    "when": "Dec 5 to 6",
+    "what": "Asia Artist Awards",
+    "where": "Kaohsiung National Stadium, Taiwan",
+    "url": "https://en.koreadaily.com/asia-artist-awards-2026-lineup/"
+   },
+   {
+    "when": "Dec 6, 8:00 a.m. ET",
+    "what": "Formula 1 Abu Dhabi Grand Prix, season finale",
+    "where": "Abu Dhabi, venue not yet listed in source",
+    "url": "https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-qatar-grand-prix"
+   },
+   {
+    "when": "Dec 6",
+    "what": "NYSE and Nasdaq begin 23 hour weekday trading",
+    "where": "New York",
+    "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+   },
+   {
+    "when": "Dec 7",
+    "what": "Last trading day for Abu Dhabi Ports Group shares",
+    "where": "Abu Dhabi Securities Exchange",
+    "url": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
+   },
+   {
+    "when": "Dec 9",
+    "what": "US Federal Reserve rate decision",
+    "where": "Washington, D.C.",
+    "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Dec 9",
+    "what": "Brazil central bank rate decision",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-monday-november-16-2026/"
+   },
+   {
+    "when": "Dec 9 to 10",
+    "what": "BepiColombo's two orbiters separate at Mercury",
+    "where": "Mercury orbit, ESA and JAXA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+   },
+   {
+    "when": "Dec 9",
+    "what": "FIFA Intercontinental Cup begins",
+    "where": "Qatar",
+    "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Sugar Land Marriott, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/sugarland/"
+   },
+   {
+    "when": "April",
+    "what": "4th Annual African Conference",
+    "where": "Venue not yet listed",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "April",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "June",
+    "what": "Aberdeen edition",
+    "where": "Aberdeen, United Kingdom",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "August",
+    "what": "Midland edition",
+    "where": "Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "September",
+    "what": "Argentina Edition",
+    "where": "Argentina, city not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia Edition",
+    "where": "Asia, city not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition",
+    "where": "UAE, city not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Exact dates after February are not yet published. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Federal Reserve",
+    "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/world/story/trump-xi-putin-set-for-unprecedented-trilateral-talks-at-apec-summit-in-shenzhen-567494-2026-11-14"
+   },
+   {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+   },
+   {
+    "name": "IC Markets",
+    "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+   },
+   {
+    "name": "FinChannel",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "The Rio Times",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-19-2026"
+   },
+   {
+    "name": "AAA",
+    "url": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/"
+   },
+   {
+    "name": "The Nigeria Brief",
+    "url": "https://frontierbriefmedia.substack.com/p/the-nigeria-brief-thursday-19-november"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+   },
+   {
+    "name": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-23-2026"
+   },
+   {
+    "name": "Korea Daily",
+    "url": "https://en.koreadaily.com/asia-artist-awards-2026-lineup/"
+   },
+   {
+    "name": "The Rio Times, Africa",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-november-21-2026/"
+   },
+   {
+    "name": "Yahoo Finance earnings calendar",
+    "url": "https://finance.yahoo.com/calendar/earnings?day=2026-11-24"
+   },
+   {
+    "name": "The Rio Times, Africa",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-november-25-2026/"
+   },
+   {
+    "name": "The Rio Times, sports",
+    "url": "https://www.riotimesonline.com/latin-america-sports-daily-thursday-november-26-2026/"
+   },
+   {
+    "name": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+   },
+   {
+    "name": "Imperial Brands statement, Nov 26",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "investingLive citing Reuters, Nov 27",
+    "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+   },
+   {
+    "name": "NASA, Nov 27",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+   },
+   {
+    "name": "Reuters via WHTC, Nov 27",
+    "url": "https://whtc.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
+   },
+   {
+    "name": "PTI via Upstox, Nov 26",
+    "url": "https://upstox.com/news/business-news/economy/india-s-gdp-growth-seen-at-7-6-in-q2-led-by-investments-ind-ra/article-204039/"
+   },
+   {
+    "name": "Billionaires.Africa, Nov 27",
+    "url": "https://www.billionaires.africa/2026/11/27/african-wealth-briefing-fri-nov-27-2026/"
+   },
+   {
+    "name": "The Rio Times, Spain election, Nov 27",
+    "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+   },
+   {
+    "name": "Newsquawk week in focus, Nov 27",
+    "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+   },
+   {
+    "name": "The Rio Times week ahead, Nov 29",
+    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+   },
+   {
+    "name": "CMC Markets week ahead, Nov 27",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+   },
+   {
+    "name": "Formula 1, Nov 28",
+    "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+   },
+   {
+    "name": "AP via ABC News, Nov 28",
+    "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+   },
+   {
+    "name": "Space.com, Nov 29",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   },
+   {
+    "name": "The South Africa Brief, Nov 30",
+    "url": "https://thesouthafricabrief.substack.com/p/the-week-ahead-30-november-3-december"
+   },
+   {
+    "name": "Sports Illustrated, Nov 29",
+    "url": "https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-qatar-grand-prix"
+   },
+   {
+    "name": "Gulf News, Nov 30",
+    "url": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
+   },
+   {
+    "name": "Traders Agency citing OPEC statement, Nov 29",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Tesla Mag, Nov 30",
+    "url": "https://www.tesla-mag.com/en/spacex-tesla-merger-what-we-know/"
+   },
+   {
+    "name": "CappNotes closing look, Nov 30",
+    "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+   },
+   {
+    "name": "JBizNews citing CNBC and Reuters, Dec 1",
+    "url": "https://jbiznews.com/euro-zone-inflation-eases-to-3-7-in-november-as-markets-still-price-an-ecb-hike/"
+   }
+  ]
+ }
+}
