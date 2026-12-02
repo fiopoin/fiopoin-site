@@ -7,5 +7,74 @@
       "Berkeley Lab (164691)",
       "Bureau of Economic Geology (5916924)"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "theme": "Wednesday: beneficial reuse, regulation, permits",
+    "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
+    "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
+    "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nDisposal capacity is not the gap; the basin handles 722 today. It is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the Water Life Cycle and Strategy section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
+    "figures": {
+      "units": "million gallons per day",
+      "produced_2025": 1063,
+      "disposal_2025": 722,
+      "frac_reuse": 218,
+      "eor": 122,
+      "pecos_permits_final": {
+        "NGL WQ0005445000": 16.9,
+        "Solaris WQ0005471000": 10,
+        "Solaris WQ0005474000": 10,
+        "Select WQ0005495000": 4.2,
+        "Texas Pacific WQ0005454000": 2.73,
+        "total": 43.83
+      },
+      "pecos_2030_doubling": 21.29,
+      "pecos_2030_tripling": 48.33,
+      "harc_texas_dc_today": 68,
+      "harc_texas_dc_2030": [
+        79,
+        441
+      ],
+      "halving_case": {
+        "recovery": 0.5,
+        "feed": 722,
+        "clean": 361,
+        "concentrate": 361,
+        "clean_share_of_harc_high": 0.82,
+        "multiple_of_five_permits": 8.2
+      }
+    },
+    "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
+    "sources": [
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+      "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
+      "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
+      "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
+      "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
+    ],
+    "tags": [
+      "NGL Energy Partners LP (5023318)",
+      "Western Midstream (46264341)",
+      "Select Water Solutions (744442)",
+      "Texas Pacific Land Corporation (TPL) (8278656)",
+      "Texas Commission on Environmental Quality (2955)",
+      "HARC | Houston Advanced Research Center (38891)",
+      "Bureau of Economic Geology (5916924)",
+      "U.S. Department of Energy (DOE) (5556)",
+      "US Environmental Protection Agency (EPA) (4495)",
+      "Railroad Commission of Texas (1395385)",
+      "New Mexico Environment Department (66766192)",
+      "New Mexico Produced Water Research Consortium (97470421)",
+      "Society of Petroleum Engineers International (23356)"
+    ],
+    "post_urn": "urn:li:share:7533914989909393408",
+    "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
+    "posted": true
   }
 ]
