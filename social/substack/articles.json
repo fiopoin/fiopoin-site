@@ -1,36 +1,84 @@
 [
- {
-  "date": "2026-12-03",
-  "title": "The Price of Permian Salt",
-  "draft_url": "https://rajendraghimire.substack.com/publish/post/227715757",
-  "status": "published 2026-12-03T20:45:53Z (emailed)",
-  "built_from": [
-   "LinkedIn posts Nov 30, Dec 1, Dec 2, Dec 3 2026",
-   "comments by John Pantano, Robert Ballantyne, Zacariah Hildenbrand (cleared by Raj Dec 3)",
-   "sources in article"
-  ],
-  "charts": [
-   "social/linkedin/2026-12-03.png",
-   "social/substack/2026-12-price-of-permian-salt/art_brine_mix.png",
-   "social/substack/2026-12-price-of-permian-salt/art_scale.png",
-   "social/substack/2026-12-price-of-permian-salt/art_money_100k.png"
-  ],
-  "url": "https://rajendraghimire.substack.com/p/the-price-of-permian-salt"
- },
- {
-  "date": "2026-12-03",
-  "title": "Power First, Water Second",
-  "draft_url": "https://rajendraghimire.substack.com/publish/post/227733375",
-  "status": "scheduled 2026-12-04T13:00:00Z (7:00 AM CT), pre-publish comment check 6:15 AM CT",
-  "built_from": [
-   "LinkedIn posts Nov 30, Dec 1, Dec 2, Dec 3 2026",
-   "Vistra/Diamondback/Helix release Dec 2 2026",
-   "comments by Joe Kramer and John Saylor (Saylor naming pending Raj's OK)"
-  ],
-  "charts": [
-   "social/linkedin/2026-12-01.png",
-   "social/linkedin/2026-12-02.png",
-   "social/substack/2026-12-power-first-water-second/art_dc_deals.png"
-  ]
- }
+  {
+    "date": "2026-12-03",
+    "title": "The Price of Permian Salt",
+    "draft_url": "https://rajendraghimire.substack.com/publish/post/227715757",
+    "status": "published 2026-12-03T20:45:53Z (emailed)",
+    "built_from": [
+      "LinkedIn posts Nov 30, Dec 1, Dec 2, Dec 3 2026",
+      "comments by John Pantano, Robert Ballantyne, Zacariah Hildenbrand (cleared by Raj Dec 3)",
+      "sources in article"
+    ],
+    "charts": [
+      "social/linkedin/2026-12-03.png",
+      "social/substack/2026-12-price-of-permian-salt/art_brine_mix.png",
+      "social/substack/2026-12-price-of-permian-salt/art_scale.png",
+      "social/substack/2026-12-price-of-permian-salt/art_money_100k.png"
+    ],
+    "url": "https://rajendraghimire.substack.com/p/the-price-of-permian-salt"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Power First, Water Second",
+    "draft_url": "https://rajendraghimire.substack.com/publish/post/227733375",
+    "status": "scheduled 2026-12-04T13:00:00Z (7:00 AM CT), pre-publish comment check 6:15 AM CT",
+    "built_from": [
+      "LinkedIn posts Nov 30, Dec 1, Dec 2, Dec 3 2026",
+      "Vistra/Diamondback/Helix release Dec 2 2026",
+      "comments by Joe Kramer and John Saylor (Saylor naming pending Raj's OK)"
+    ],
+    "charts": [
+      "social/linkedin/2026-12-01.png",
+      "social/linkedin/2026-12-02.png",
+      "social/substack/2026-12-power-first-water-second/art_dc_deals.png"
+    ]
+  },
+  {
+    "title": "The Permian's Next Boom Has a Water Problem",
+    "draft_id": 227298906,
+    "status": "scheduled",
+    "scheduled_utc": "2026-12-05T14:00:00Z",
+    "note": "Moved from Dec 4 to Sat Dec 5 8:00 AM CT on Raj's request (Dec 3).",
+    "charts": [
+      "https://fiopoin.com/social/substack/2026-12-next-boom/nb_supply_demand.png",
+      "https://fiopoin.com/social/substack/2026-12-next-boom/nb_salinity_recovery.png"
+    ],
+    "chart_count": 3
+  },
+  {
+    "title": "Hydrogen Did Not Come Back Quietly. It Came Back Because It Had To",
+    "draft_id": 227297789,
+    "status": "scheduled",
+    "scheduled_utc": "2026-12-06T14:00:00Z",
+    "charts": [
+      "https://fiopoin.com/social/substack/2026-12-hydrogen/h2_policy.png",
+      "https://fiopoin.com/social/substack/2026-12-hydrogen/h2_china.png",
+      "https://fiopoin.com/social/substack/2026-12-hydrogen/h2_funnel.png"
+    ],
+    "chart_count": 4
+  },
+  {
+    "title": "From Brine to Breakthrough",
+    "draft_id": 227298598,
+    "status": "scheduled",
+    "scheduled_utc": "2026-12-08T14:00:00Z",
+    "charts": [
+      "https://fiopoin.com/social/substack/2026-12-brine-to-breakthrough/b2b_scale.png",
+      "https://fiopoin.com/social/substack/2026-12-brine-to-breakthrough/b2b_timeline.png",
+      "https://fiopoin.com/social/substack/2026-12-brine-to-breakthrough/b2b_txnm.png"
+    ],
+    "chart_count": 4
+  },
+  {
+    "title": "The Brine Is the Business",
+    "draft_id": 227299212,
+    "status": "scheduled",
+    "scheduled_utc": "2026-12-10T14:00:00Z",
+    "charts": [
+      "https://fiopoin.com/social/substack/2026-12-brine-is-the-business/bib_tds.png",
+      "https://fiopoin.com/social/substack/2026-12-brine-is-the-business/bib_lithium.png",
+      "https://fiopoin.com/social/substack/2026-12-brine-is-the-business/bib_pathways.png"
+    ],
+    "chart_count": 5
+  }
 ]
