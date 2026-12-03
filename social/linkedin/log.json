@@ -1,80 +1,154 @@
 [
-  {
-    "date": "2026-12-01",
-    "post_id": "urn:li:share:7533522077102882816",
-    "image_url": "https://fiopoin.com/social/linkedin/2026-12-01.png",
-    "tags": [
-      "Berkeley Lab (164691)",
-      "Bureau of Economic Geology (5916924)"
-    ]
+ {
+  "date": "2026-12-01",
+  "post_id": "urn:li:share:7533522077102882816",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-01.png",
+  "tags": [
+   "Berkeley Lab (164691)",
+   "Bureau of Economic Geology (5916924)"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "theme": "Wednesday: beneficial reuse, regulation, permits",
+  "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
+  "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
+  "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nBasin-wide disposal capacity is not the gap; the basin handles 722 today. The squeeze is local: pressure and seismicity limits are closing pore space in parts of the basin, which is what I meant Monday by filling up. The gap is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the @Society of Petroleum Engineers (SPE) Water Life Cycle and Strategy Technical Section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
+  "figures": {
+   "units": "million gallons per day",
+   "produced_2025": 1063,
+   "disposal_2025": 722,
+   "frac_reuse": 218,
+   "eor": 122,
+   "pecos_permits_final": {
+    "NGL WQ0005445000": 16.9,
+    "Solaris WQ0005471000": 10,
+    "Solaris WQ0005474000": 10,
+    "Select WQ0005495000": 4.2,
+    "Texas Pacific WQ0005454000": 2.73,
+    "total": 43.83
+   },
+   "pecos_2030_doubling": 21.29,
+   "pecos_2030_tripling": 48.33,
+   "harc_texas_dc_today": 68,
+   "harc_texas_dc_2030": [
+    79,
+    441
+   ],
+   "halving_case": {
+    "recovery": 0.5,
+    "feed": 722,
+    "clean": 361,
+    "concentrate": 361,
+    "clean_share_of_harc_high": 0.82,
+    "multiple_of_five_permits": 8.2
+   }
   },
-  {
-    "date": "2026-12-02",
-    "theme": "Wednesday: beneficial reuse, regulation, permits",
-    "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
-    "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
-    "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nDisposal capacity is not the gap; the basin handles 722 today. It is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the Water Life Cycle and Strategy section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
-    "figures": {
-      "units": "million gallons per day",
-      "produced_2025": 1063,
-      "disposal_2025": 722,
-      "frac_reuse": 218,
-      "eor": 122,
-      "pecos_permits_final": {
-        "NGL WQ0005445000": 16.9,
-        "Solaris WQ0005471000": 10,
-        "Solaris WQ0005474000": 10,
-        "Select WQ0005495000": 4.2,
-        "Texas Pacific WQ0005454000": 2.73,
-        "total": 43.83
-      },
-      "pecos_2030_doubling": 21.29,
-      "pecos_2030_tripling": 48.33,
-      "harc_texas_dc_today": 68,
-      "harc_texas_dc_2030": [
-        79,
-        441
-      ],
-      "halving_case": {
-        "recovery": 0.5,
-        "feed": 722,
-        "clean": 361,
-        "concentrate": 361,
-        "clean_share_of_harc_high": 0.82,
-        "multiple_of_five_permits": 8.2
-      }
-    },
-    "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
-    "sources": [
-      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
-      "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
-      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
-      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
-      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
-      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
-      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
-      "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
-      "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
-      "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
-    ],
-    "tags": [
-      "NGL Energy Partners LP (5023318)",
-      "Western Midstream (46264341)",
-      "Select Water Solutions (744442)",
-      "Texas Pacific Land Corporation (TPL) (8278656)",
-      "Texas Commission on Environmental Quality (2955)",
-      "HARC | Houston Advanced Research Center (38891)",
-      "Bureau of Economic Geology (5916924)",
-      "U.S. Department of Energy (DOE) (5556)",
-      "US Environmental Protection Agency (EPA) (4495)",
-      "Railroad Commission of Texas (1395385)",
-      "New Mexico Environment Department (66766192)",
-      "New Mexico Produced Water Research Consortium (97470421)",
-      "Society of Petroleum Engineers International (23356)"
-    ],
-    "post_urn": "urn:li:share:7533914989909393408",
-    "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
-    "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
-    "posted": true
-  }
+  "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
+  "sources": [
+   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+   "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
+   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
+   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
+   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
+   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
+   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
+   "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
+   "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
+   "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
+  ],
+  "tags": [
+   "NGL Energy Partners LP (5023318)",
+   "Western Midstream (46264341)",
+   "Select Water Solutions (744442)",
+   "Texas Pacific Land Corporation (TPL) (8278656)",
+   "Texas Commission on Environmental Quality (2955)",
+   "HARC | Houston Advanced Research Center (38891)",
+   "Bureau of Economic Geology (5916924)",
+   "U.S. Department of Energy (DOE) (5556)",
+   "US Environmental Protection Agency (EPA) (4495)",
+   "Railroad Commission of Texas (1395385)",
+   "New Mexico Environment Department (66766192)",
+   "New Mexico Produced Water Research Consortium (97470421)",
+   "Society of Petroleum Engineers International (23356)"
+  ],
+  "post_urn": "urn:li:share:7533914989909393408",
+  "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
+  "posted": true,
+  "edited_note": "Text updated Dec 3 to match the live edited post (pore-space wording)."
+ },
+ {
+  "date": "2026-12-03",
+  "theme": "Thursday: energy innovation (minerals from brine, salt as a managed solid)",
+  "hook": "mountain of salt or mountain of dollars in disguise; a ton of salt as a solid saves $39 to $64 of disposal vs $54 rock salt",
+  "main_figure": "$39 to $64 avoided disposal per ton of salt; 100,000 bbl/d project: 710,000 t salt, $27 to $46M a year",
+  "text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from @New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the @Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The @U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what @Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. @Select Water Solutions hosts @LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from @U.S. Department of Energy (DOE), @Railroad Commission of Texas, @Bureau of Economic Geology and @New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com\n\n#ProducedWater #PermianBasin #Lithium #CriticalMinerals #SaltManagement",
+  "note_text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. Select Water Solutions hosts LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from U.S. Department of Energy (DOE), Railroad Commission of Texas, Bureau of Economic Geology and New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com",
+  "figures": {
+   "salt_kg_per_bbl": 19.44,
+   "bbl_per_t_salt": 51.4,
+   "avoided_disposal_usd_per_t": [
+    38.58,
+    64.3
+   ],
+   "rock_salt_usd_per_t": 54,
+   "salt_in_brine_usd_per_t": 11,
+   "solar_salt_usd_per_t": 150,
+   "vacuum_pan_salt_usd_per_t": 260,
+   "basin_salt_Mt_yr": 122.0,
+   "basin_disposal_spend_usd_bn": [
+    4.71,
+    7.85
+   ],
+   "basin_LCE_t_yr": 159373,
+   "basin_LCE_usd_bn": [
+    1.59,
+    3.98
+   ],
+   "project_100k_salt_t_yr": 709518,
+   "project_100k_avoided_usd_m": [
+    27.4,
+    45.6
+   ],
+   "project_100k_LCE_t_yr": 927,
+   "project_100k_LCE_usd_m": [
+    9.3,
+    23.2
+   ],
+   "dune_express_2025_Mt": 5.9,
+   "share_of_dune_2025": 0.12,
+   "na_cl_share_of_tds": 0.943,
+   "iodine_target_t_yr_2030": 3000,
+   "iodine_value_usd_m": 204
+  },
+  "assumptions": "What-ifs, not forecasts. Median TDS 122,280 mg/L (Jiang 2022, 46 samples). Disposal $0.75 to $1.25/bbl (TXPWC). Lithium 30 mg/L average and $10,000 to $25,000/t LCE (TXPWC), full recovery, LCE = Li x 5.323. 1 bbl = 158.97 L. Disposal volume 17.2 MMbbl/d (TXPWC 2025).",
+  "sources": [
+   "https://nmpwrc.nmsu.edu/resources/documents/2022-JHM-Characterization-of-PW-and-Pecos-River-quality.pdf",
+   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
+   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iodine.pdf",
+   "https://www.sec.gov/Archives/edgar/data/0002107904/000162828026075512/libertystream-sx1.htm",
+   "https://www.finanznachrichten.de/nachrichten-2026-06/68872202-select-water-solutions-inc-select-water-solutions-announces-definitive-agreement-with-ise-chemicals-corporation-providing-for-the-development-of-co-008.htm",
+   "https://finance.yahoo.com/news/critical-minerals-leader-element3-launches-193300431.html",
+   "https://www.sec.gov/Archives/edgar/data/1984060/000119312526064170/aesi-ex99_1.htm"
+  ],
+  "tags": [
+   "New Mexico State University (10188)",
+   "Texas Produced Water Consortium (112149139)",
+   "U.S. Geological Survey (USGS) (7234)",
+   "Atlas Energy Solutions (27003379)",
+   "Select Water Solutions (744442)",
+   "LibertyStream Infrastructure Partners (89780717)",
+   "U.S. Department of Energy (DOE) (5556)",
+   "Railroad Commission of Texas (1395385)",
+   "Bureau of Economic Geology (5916924)",
+   "New Mexico Produced Water Research Consortium (97470421)"
+  ],
+  "post_urn": "urn:li:share:7534246957750435840",
+  "image_urn": "urn:li:image:D5610AQH0JYclGKZIlQ",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-03.png",
+  "posted": true,
+  "note_url": "https://substack.com/@rajendraghimire/note/c-403080037"
+ }
 ]
