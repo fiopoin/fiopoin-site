@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/): Wednesday, December 2, 2026. Warren Buffett, who built Berkshire Hathaway into a company worth about $1.2 trillion, died on December 1 at 96, Berkshire said. Greg Abel is CEO and Howard Buffett chairs the board. He pledged 99% of his wealth to philanthropy. Separately, the US 10 year yield rose above 5%.
-- [Markets, rates and your savings: The 10 year Treasury yield breaks above 5% on strong factory and jobs data, yet stocks rise on a tech rebound.](https://fiopoin.com/news/2026-12-02/the-10-year-treasury-yield-breaks-above-5-percent-on-strong-factory-and.html)
-- [Oil and the Gulf: Iran says three tankers hit mines near Hormuz, and oil jumps almost 5% to reverse November's slide.](https://fiopoin.com/news/2026-12-02/iran-says-three-tankers-hit-mines-near-hormuz-and-oil-jumps-almost-5.html)
-- [Business and investing: Warren Buffett, who built Berkshire Hathaway over six decades, has died at 96, the company says.](https://fiopoin.com/news/2026-12-02/warren-buffett-who-built-berkshire-hathaway-over-six-decades-has-died.html)
-- [Trade and chips: South Korea's exports nearly double to a record $121.6 billion in November as chip sales more than triple.](https://fiopoin.com/news/2026-12-02/south-korea-s-exports-nearly-double-to-a-record-121-6-billion-in.html)
+- [Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/): Thursday, December 3, 2026. Nvidia chief Jensen Huang testifies before the Senate Banking Committee on Thursday after agreeing in an 11 hour House interview that some Nvidia chips were diverted to China, Fortune reports. Nvidia fell about 3% Wednesday. Neither Nvidia nor Huang has been charged.
+- [Markets, rates and your savings: The Dow rises for a seventh day as investors move from tech into health care and utilities before next week's Fed decision.](https://fiopoin.com/news/2026-12-03/the-dow-rises-for-a-seventh-day-as-investors-move-from-tech-into-health.html)
+- [Oil and the Gulf: Iran says two more tankers hit mines near Hormuz as Brent holds near $95 and US crude stocks rise.](https://fiopoin.com/news/2026-12-03/iran-says-two-more-tankers-hit-mines-near-hormuz-as-brent-holds-near-95.html)
+- [Tech and chips: Nvidia's chief testifies to the Senate today after telling House committees some of its chips were diverted to China.](https://fiopoin.com/news/2026-12-03/nvidia-s-chief-testifies-to-the-senate-today-after-telling-house.html)
+- [Business and earnings: Salesforce beats forecasts but shares fall about 10% after hours on a weaker outlook for the coming quarter.](https://fiopoin.com/news/2026-12-03/salesforce-beats-forecasts-but-shares-fall-about-10-percent-after-hours.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
 - [Wednesday, December 2, 2026: The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/archive/2026-12-02.html)
 - [Tuesday, December 1, 2026: Euro area inflation cools to 3.7%, yet the ECB and the Fed are still expected to raise rates this month.](https://fiopoin.com/archive/2026-12-01.html)
 - [Monday, November 30, 2026: OPEC+ delays 2027 oil quotas to June as Iran says mines hit three tankers near Hormuz.](https://fiopoin.com/archive/2026-11-30.html)
