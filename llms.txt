@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/): Thursday, December 3, 2026. Nvidia chief Jensen Huang testifies before the Senate Banking Committee on Thursday after agreeing in an 11 hour House interview that some Nvidia chips were diverted to China, Fortune reports. Nvidia fell about 3% Wednesday. Neither Nvidia nor Huang has been charged.
-- [Markets, rates and your savings: The Dow rises for a seventh day as investors move from tech into health care and utilities before next week's Fed decision.](https://fiopoin.com/news/2026-12-03/the-dow-rises-for-a-seventh-day-as-investors-move-from-tech-into-health.html)
-- [Oil and the Gulf: Iran says two more tankers hit mines near Hormuz as Brent holds near $95 and US crude stocks rise.](https://fiopoin.com/news/2026-12-03/iran-says-two-more-tankers-hit-mines-near-hormuz-as-brent-holds-near-95.html)
-- [Tech and chips: Nvidia's chief testifies to the Senate today after telling House committees some of its chips were diverted to China.](https://fiopoin.com/news/2026-12-03/nvidia-s-chief-testifies-to-the-senate-today-after-telling-house.html)
-- [Business and earnings: Salesforce beats forecasts but shares fall about 10% after hours on a weaker outlook for the coming quarter.](https://fiopoin.com/news/2026-12-03/salesforce-beats-forecasts-but-shares-fall-about-10-percent-after-hours.html)
+- [Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/): Friday, December 4, 2026. Bitcoin fell about 14% to near $51,000, a two-year low, after the NSA warned AI discoveries could threaten encryption and urged a move to post-quantum systems, CBS News reports. Cybersecurity stocks rose as much as 14%. CISA says there is no immediate, widespread threat.
+- [Markets, rates and your savings: Services growth beats forecasts and jobless claims fall to 181,000 as markets await today's jobs report and a likely Fed hike.](https://fiopoin.com/news/2026-12-04/services-growth-beats-forecasts-and-jobless-claims-fall-to-181-000-as.html)
+- [Crypto and cybersecurity: Bitcoin falls to a two-year low after the NSA warns AI discoveries could threaten today's encryption.](https://fiopoin.com/news/2026-12-04/bitcoin-falls-to-a-two-year-low-after-the-nsa-warns-ai-discoveries.html)
+- [Oil and the Gulf: Oil slips toward $92 despite Iran's claim of another tanker mine strike in the Strait of Hormuz.](https://fiopoin.com/news/2026-12-04/oil-slips-toward-92-despite-iran-s-claim-of-another-tanker-mine-strike.html)
+- [Business and deals: Tesla's chair says there is no SpaceX merger deal yet, as CNBC reports both aim to announce one before Christmas.](https://fiopoin.com/news/2026-12-04/tesla-s-chair-says-there-is-no-spacex-merger-deal-yet-as-cnbc-reports.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
 - [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
 - [Wednesday, December 2, 2026: The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/archive/2026-12-02.html)
 - [Tuesday, December 1, 2026: Euro area inflation cools to 3.7%, yet the ECB and the Fed are still expected to raise rates this month.](https://fiopoin.com/archive/2026-12-01.html)
