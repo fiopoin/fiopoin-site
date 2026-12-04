@@ -169,6 +169,27 @@ def motif(name, box, b, rnd, dark):
         for _ in range(8):
             fx, fy = x0 + w * R(0.05, 0.95), y0 + h * R(0.05, 0.5)
             P.append(f'<circle cx="{fx:.0f}" cy="{fy:.0f}" r="8" fill="#F7C548" opacity=".9"/><circle cx="{fx:.0f}" cy="{fy:.0f}" r="24" fill="#F7C548" opacity=".18"/>')
+    elif name == 'candles':
+        # Hanukkah: nine freestanding candles in a row, the middle one raised (no menorah, no symbols)
+        n = 9
+        s = min(w / 900, h / 420)
+        cw, gap = 34 * s, w * 0.8 / (n - 1)
+        base = y0 + h * 0.9
+        cols = ['#3E7CC9', '#F4F1E8', '#5FA8E6', '#E9C46A', '#F4F1E8', '#E9C46A', '#5FA8E6', '#F4F1E8', '#3E7CC9']
+        for i in range(n):
+            x = x0 + w * 0.1 + gap * i
+            ch = (h * 0.5 if i == 4 else h * 0.38)
+            top = base - ch
+            P.append(f'<circle cx="{x:.0f}" cy="{top - 34*s:.0f}" r="{46*s:.0f}" fill="#F7C548" opacity=".18"/>'
+                     f'<rect x="{x - cw/2:.0f}" y="{top:.0f}" width="{cw:.0f}" height="{ch:.0f}" rx="{6*s:.0f}" fill="{cols[i]}"/>'
+                     f'<line x1="{x:.0f}" y1="{top:.0f}" x2="{x:.0f}" y2="{top - 10*s:.0f}" stroke="#3a3a3a" stroke-width="{3*s:.1f}"/>'
+                     f'<g transform="translate({x:.0f},{top - 10*s:.0f}) scale({s*0.9:.2f})">'
+                     f'<path d="M0 -62 C 16 -38 14 -18 0 -10 C -14 -18 -16 -38 0 -62 Z" fill="#F7C548"/>'
+                     f'<path d="M0 -50 C 7 -36 6 -24 0 -18 C -6 -24 -7 -36 0 -50 Z" fill="#fff3c4"/></g>')
+        P.append(f'<rect x="{x0 + w*0.06:.0f}" y="{base:.0f}" width="{w*0.88:.0f}" height="{8*s:.0f}" rx="{4*s:.0f}" fill="{gold}"/>')
+        for _ in range(7):
+            fx, fy = x0 + w * R(0.05, 0.95), y0 + h * R(0.02, 0.3)
+            P.append(f'<circle cx="{fx:.0f}" cy="{fy:.0f}" r="6" fill="#F7C548" opacity=".85"/><circle cx="{fx:.0f}" cy="{fy:.0f}" r="18" fill="#F7C548" opacity=".16"/>')
     elif name == 'blooms':
         cols = ['#E58FB0', '#B07CC6', b['accent'], '#F2C14E', '#E86A6A']
         for i in range(9):
