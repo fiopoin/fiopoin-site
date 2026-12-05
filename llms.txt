@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/): Friday, December 4, 2026. Bitcoin fell about 14% to near $51,000, a two-year low, after the NSA warned AI discoveries could threaten encryption and urged a move to post-quantum systems, CBS News reports. Cybersecurity stocks rose as much as 14%. CISA says there is no immediate, widespread threat.
-- [Markets, rates and your savings: Services growth beats forecasts and jobless claims fall to 181,000 as markets await today's jobs report and a likely Fed hike.](https://fiopoin.com/news/2026-12-04/services-growth-beats-forecasts-and-jobless-claims-fall-to-181-000-as.html)
-- [Crypto and cybersecurity: Bitcoin falls to a two-year low after the NSA warns AI discoveries could threaten today's encryption.](https://fiopoin.com/news/2026-12-04/bitcoin-falls-to-a-two-year-low-after-the-nsa-warns-ai-discoveries.html)
-- [Oil and the Gulf: Oil slips toward $92 despite Iran's claim of another tanker mine strike in the Strait of Hormuz.](https://fiopoin.com/news/2026-12-04/oil-slips-toward-92-despite-iran-s-claim-of-another-tanker-mine-strike.html)
-- [Business and deals: Tesla's chair says there is no SpaceX merger deal yet, as CNBC reports both aim to announce one before Christmas.](https://fiopoin.com/news/2026-12-04/tesla-s-chair-says-there-is-no-spacex-merger-deal-yet-as-cnbc-reports.html)
+- [The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/): Saturday, December 5, 2026. The US lost 6,000 jobs in November against forecasts for an 86,000 gain, and unemployment fell to 4.0%, BLS data show. The S&P 500 fell 1.47% Friday as Nvidia slid 7.81%, and bitcoin briefly dropped below $42,000. Futures still point to a Fed hike on December 9.
+- [Jobs, rates and your savings: The US unexpectedly lost 6,000 jobs in November, yet futures still point to a Fed rate hike on Tuesday.](https://fiopoin.com/news/2026-12-05/the-us-unexpectedly-lost-6-000-jobs-in-november-yet-futures-still-point.html)
+- [Crypto: Bitcoin breaks below $50,000 and briefly $42,000 as encryption fears trigger billions in forced selling.](https://fiopoin.com/news/2026-12-05/bitcoin-breaks-below-50-000-and-briefly-42-000-as-encryption-fears.html)
+- [Business and tech: Nvidia delays its quarterly filing and reports control weaknesses, and chip stocks fall as much as 10%.](https://fiopoin.com/news/2026-12-05/nvidia-delays-its-quarterly-filing-and-reports-control-weaknesses-and.html)
+- [Oil and the Gulf: Oil falls about 4% this week as US supply builds outweigh new Iranian claims of tanker strikes in Hormuz.](https://fiopoin.com/news/2026-12-05/oil-falls-about-4-percent-this-week-as-us-supply-builds-outweigh-new.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Saturday, December 5, 2026: The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/archive/2026-12-05.html)
 - [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
 - [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
 - [Wednesday, December 2, 2026: The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/archive/2026-12-02.html)
