@@ -150,5 +150,48 @@
   "image_url": "https://fiopoin.com/social/linkedin/2026-12-03.png",
   "posted": true,
   "note_url": "https://substack.com/@rajendraghimire/note/c-403080037"
+ },
+ {
+  "date": "2026-12-06",
+  "theme": "weekend recap plus SPE Live promotion",
+  "hook": "This week I built one argument in four posts",
+  "main_figure": "722 vs 361 vs 441 MGD",
+  "text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the @Texas Produced Water Consortium. @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: @Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the @Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu of @Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #WaterReuse #SPE",
+  "note_text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu of Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+  "figures": {
+   "disposal_2025_mgd": 722,
+   "clean_if_all_desalinated_mgd": 361,
+   "harc_2030_high_mgd": 441,
+   "harc_today_mgd": 68,
+   "pecos_permits_full_build_mgd": 43.8,
+   "lbnl_2023_building_bgal": 17,
+   "lbnl_2023_power_bgal": 211,
+   "avoided_disposal_per_ton_usd": "39 to 64"
+  },
+  "assumptions": [
+   "about 50% recovery (Bureau of Economic Geology)",
+   "HARC figures include water used to make power"
+  ],
+  "sources": [
+   "Texas Produced Water Consortium 2026 Report",
+   "HARC Thirsty Data",
+   "LBNL 2024 Data Center Energy Usage Report",
+   "TCEQ records",
+   "Vistra, Diamondback, Helix release Dec 2 2026"
+  ],
+  "tags": [
+   "Texas Produced Water Consortium",
+   "HARC | Houston Advanced Research Center",
+   "Berkeley Lab",
+   "Society of Petroleum Engineers International",
+   "Texas Pacific Land Corporation (TPL)",
+   "Rice University's Baker Institute for Public Policy",
+   "Stantec"
+  ],
+  "post_urn": "urn:li:share:7535334855102943232",
+  "image_urn": "urn:li:image:D5610AQHiQGG5RUNM2Q",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-06.png",
+  "posted": true,
+  "note_url": "https://substack.com/@rajendraghimire/note/c-405600996"
  }
 ]
