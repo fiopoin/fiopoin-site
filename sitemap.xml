@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://fiopoin.com/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://fiopoin.com/archive/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://fiopoin.com/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://fiopoin.com/archive/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://fiopoin.com/archive/2026-12-06.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-05.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-04.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-03.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -22,6 +23,10 @@
 <url><loc>https://fiopoin.com/archive/2026-11-18.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-11-17.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-11-16.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-06/iran-says-five-tankers-caught-fire-east-of-hormuz-as-an-indian-tanker.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-06/central-banks-from-washington-to-ottawa-and-sydney-decide-on-rates-this.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-06/us-stocks-start-trading-23-hours-a-day-from-9-p-m-eastern-on-sunday-as.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-06/tsmc-pledges-another-100-billion-for-arizona-as-it-breaks-ground-on-its.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-05/the-us-unexpectedly-lost-6-000-jobs-in-november-yet-futures-still-point.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-05/bitcoin-breaks-below-50-000-and-briefly-42-000-as-encryption-fears.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-05/nvidia-delays-its-quarterly-filing-and-reports-control-weaknesses-and.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

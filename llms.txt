@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/): Saturday, December 5, 2026. The US lost 6,000 jobs in November against forecasts for an 86,000 gain, and unemployment fell to 4.0%, BLS data show. The S&P 500 fell 1.47% Friday as Nvidia slid 7.81%, and bitcoin briefly dropped below $42,000. Futures still point to a Fed hike on December 9.
-- [Jobs, rates and your savings: The US unexpectedly lost 6,000 jobs in November, yet futures still point to a Fed rate hike on Tuesday.](https://fiopoin.com/news/2026-12-05/the-us-unexpectedly-lost-6-000-jobs-in-november-yet-futures-still-point.html)
-- [Crypto: Bitcoin breaks below $50,000 and briefly $42,000 as encryption fears trigger billions in forced selling.](https://fiopoin.com/news/2026-12-05/bitcoin-breaks-below-50-000-and-briefly-42-000-as-encryption-fears.html)
-- [Business and tech: Nvidia delays its quarterly filing and reports control weaknesses, and chip stocks fall as much as 10%.](https://fiopoin.com/news/2026-12-05/nvidia-delays-its-quarterly-filing-and-reports-control-weaknesses-and.html)
-- [Oil and the Gulf: Oil falls about 4% this week as US supply builds outweigh new Iranian claims of tanker strikes in Hormuz.](https://fiopoin.com/news/2026-12-05/oil-falls-about-4-percent-this-week-as-us-supply-builds-outweigh-new.html)
+- [Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/): Sunday, December 6, 2026. Iran's Revolutionary Guards said five tankers caught fire east of the Strait of Hormuz on Saturday, a claim the AP could not verify. The Indian-flagged Desh Viraat was hit off Fujairah with all 33 crew safe, and a US F-16 went down near Oman; the pilot was rescued. Brent settled at $91.63 on Friday.
+- [Oil and the Gulf: Iran says five tankers caught fire east of Hormuz as an Indian tanker is hit off Fujairah and a US jet goes down.](https://fiopoin.com/news/2026-12-06/iran-says-five-tankers-caught-fire-east-of-hormuz-as-an-indian-tanker.html)
+- [Rates and your savings: Central banks from Washington to Ottawa and Sydney decide on rates this week, with a Fed hike priced in for Wednesday.](https://fiopoin.com/news/2026-12-06/central-banks-from-washington-to-ottawa-and-sydney-decide-on-rates-this.html)
+- [Markets and investing: US stocks start trading 23 hours a day from 9 p.m. Eastern on Sunday as Nasdaq and NYSE Arca add a night session.](https://fiopoin.com/news/2026-12-06/us-stocks-start-trading-23-hours-a-day-from-9-p-m-eastern-on-sunday-as.html)
+- [Business and tech: TSMC pledges another $100 billion for Arizona as it breaks ground on its fifth chip plant there.](https://fiopoin.com/news/2026-12-06/tsmc-pledges-another-100-billion-for-arizona-as-it-breaks-ground-on-its.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Sunday, December 6, 2026: Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/archive/2026-12-06.html)
 - [Saturday, December 5, 2026: The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/archive/2026-12-05.html)
 - [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
 - [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
