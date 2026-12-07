@@ -194,5 +194,39 @@
   "posted": true,
   "note_url": "https://substack.com/@rajendraghimire/note/c-405600996",
   "article_note_url": "https://substack.com/@rajendraghimire/note/c-405624529"
+ },
+ {
+  "date": "2026-12-07",
+  "theme": "SPE Live day",
+  "hook": "Today at 9:00 AM Central I moderate",
+  "main_figure": "7.65 / 2.67 / 0.486 GW announced",
+  "text": "Today at 9:00 AM Central I moderate the @Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, @ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
+  "note_text": "Today at 9:00 AM Central I moderate the Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+  "figures": {
+   "amazon_pecos_gw": 7.65,
+   "kilby_gw": 2.67,
+   "bryant_ranch_mw": 486,
+   "ercot_batch_zero_projects": 204,
+   "ercot_batch_zero_gw": 66.4
+  },
+  "sources": [
+   "Chevron release Jun 22 2026",
+   "E&E News Aug 11 2026",
+   "Albuquerque Journal Nov 20 2026",
+   "Vistra, Diamondback, Helix release Dec 2 2026",
+   "ERCOT Batch Zero update Sep 11 2026"
+  ],
+  "tags": [
+   "Society of Petroleum Engineers International",
+   "ERCOT",
+   "Texas Pacific Land Corporation (TPL)",
+   "Rice University's Baker Institute for Public Policy",
+   "Stantec"
+  ],
+  "post_urn": "urn:li:share:7535659548552933376",
+  "image_urn": "urn:li:image:D5610AQEhIaQ1GsObug",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-07.png",
+  "posted": true,
+  "note_url": "https://substack.com/@rajendraghimire/note/c-406345328"
  }
 ]
