@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/): Sunday, December 6, 2026. Iran's Revolutionary Guards said five tankers caught fire east of the Strait of Hormuz on Saturday, a claim the AP could not verify. The Indian-flagged Desh Viraat was hit off Fujairah with all 33 crew safe, and a US F-16 went down near Oman; the pilot was rescued. Brent settled at $91.63 on Friday.
-- [Oil and the Gulf: Iran says five tankers caught fire east of Hormuz as an Indian tanker is hit off Fujairah and a US jet goes down.](https://fiopoin.com/news/2026-12-06/iran-says-five-tankers-caught-fire-east-of-hormuz-as-an-indian-tanker.html)
-- [Rates and your savings: Central banks from Washington to Ottawa and Sydney decide on rates this week, with a Fed hike priced in for Wednesday.](https://fiopoin.com/news/2026-12-06/central-banks-from-washington-to-ottawa-and-sydney-decide-on-rates-this.html)
-- [Markets and investing: US stocks start trading 23 hours a day from 9 p.m. Eastern on Sunday as Nasdaq and NYSE Arca add a night session.](https://fiopoin.com/news/2026-12-06/us-stocks-start-trading-23-hours-a-day-from-9-p-m-eastern-on-sunday-as.html)
-- [Business and tech: TSMC pledges another $100 billion for Arizona as it breaks ground on its fifth chip plant there.](https://fiopoin.com/news/2026-12-06/tsmc-pledges-another-100-billion-for-arizona-as-it-breaks-ground-on-its.html)
+- [The Fed is set to raise rates on Wednesday even though the US lost 6,000 jobs in November.](https://fiopoin.com/): Monday, December 7, 2026. The Federal Reserve is expected to raise rates by a quarter point on Wednesday after the US lost 6,000 jobs in November. Markets fully price the hike, Saxo reports. The 10 year Treasury yield ended Friday at 5.02% and 30 year mortgages averaged 7.21%. US inflation data follow on Thursday.
+- [Rates and your savings: The Fed is set to raise rates on Wednesday after a surprise loss of 6,000 jobs in November, with US inflation data due a day later.](https://fiopoin.com/news/2026-12-07/the-fed-is-set-to-raise-rates-on-wednesday-after-a-surprise-loss-of-6.html)
+- [Oil and the Gulf: Iran says two more tankers hit mines near Hormuz and a Houthi drone strikes a Riyadh tower, as oil rises 1.5%.](https://fiopoin.com/news/2026-12-07/iran-says-two-more-tankers-hit-mines-near-hormuz-and-a-houthi-drone.html)
+- [Markets and investing: Nvidia delays its quarterly report and discloses control weaknesses, as the US attorney general says there is no evidence of a crime.](https://fiopoin.com/news/2026-12-07/nvidia-delays-its-quarterly-report-and-discloses-control-weaknesses-as.html)
+- [Business and tech: Japan's Kioxia plans a $13.7 billion share buyback and a US listing, and its shares jump in Tokyo.](https://fiopoin.com/news/2026-12-07/japan-s-kioxia-plans-a-13-7-billion-share-buyback-and-a-us-listing-and.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Monday, December 7, 2026: The Fed is set to raise rates on Wednesday even though the US lost 6,000 jobs in November.](https://fiopoin.com/archive/2026-12-07.html)
 - [Sunday, December 6, 2026: Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/archive/2026-12-06.html)
 - [Saturday, December 5, 2026: The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/archive/2026-12-05.html)
 - [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
