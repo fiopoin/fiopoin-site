@@ -549,19 +549,63 @@ def render(slot, d, s, W, H, path):
     elif room > 60:
         card(d, s, slot, W, H, path, pad=min(room // 2, 420))
 
+import formats as FX  # story formats (Raj, Dec 7, 2026): number, versus, timeline, question, quote, classic
+from cards import fiopo as BRAND  # "The Board" card system (Raj approved Dec 7, 2026)
+from cards.common import BRAND_FORMATS, prepare
+
+def theme(d, slot):
+    # FIOPO colors: navy board, amber happened, blue happening, green next
+    acc2 = {"morning": BLUE, "midday": AMBER, "evening": GREEN}[slot]
+    def logo(im, x, y, w):
+        s2 = small_logo_w(w); im.paste(s2, (x, y), s2); return s2.height
+    def foot(im, dr, dd, W, H):
+        y = H - 84 - 70
+        dr.rectangle((84, y - 26, W - 84, y - 22), fill=acc2)
+        dr.text((84, y), dd["date_long"], font=F("Regular", 28), fill=MUTE)
+        dr.text((84, y + 36), "Full story: fiopoin.com", font=F("Bold", 32), fill=WHITE)
+        sm = small.resize((210, int(210 * small.height / small.width)), Image.LANCZOS)
+        im.paste(sm, (W - 84 - 210, y + 2), sm)
+    return dict(F=F, head="ExtraBold", quote="Bold", label="Bold", body="Regular", bodyM="SemiBold", bodyB="Bold",
+                mono="SemiBold", logo=logo, footer=foot, bg=INK, fg=WHITE, mute=MUTE, acc=AMBER if slot != "evening" else GREEN,
+                acc2=acc2, line=(45, 62, 98))
+
+_LOCK = Image.open("brand/fiopo-intelligence-white-1000.png").convert("RGBA")
+_LOCK = _LOCK.crop(_LOCK.getbbox())
+def small_logo_w(w): return _LOCK.resize((int(w), int(w * _LOCK.height / _LOCK.width)), Image.LANCZOS)
+
+def render_slot(d, s, base, slot="morning", fmt="classic"):
+    if fmt in BRAND_FORMATS:
+        bs = prepare(s, FX.stat_of)
+        feed = BRAND.card(fmt, d, bs, slot, 1080, 1350)
+        story = BRAND.card(fmt, d, bs, slot, 1080, 1920)
+        if feed and story:
+            feed.save(f"social/{base}.png", optimize=True); story.save(f"social/{base}-story.png", optimize=True)
+            return fmt
+    if fmt != "classic":
+        T = theme(d, slot)
+        if FX.render(fmt, d, s, T, 1080, 1350, f"social/{base}.png"):
+            end = FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png")
+            free = (1920 - 84 - 300) - (end or 0)
+            if end and free > 80: FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png", pad=free // 2)
+            if end: return fmt
+    sl = slot if slot in THEMES else "evening"
+    render(sl, d, s, 1080, 1350, f"social/{base}.png")
+    render(sl, d, s, 1080, 1920, f"social/{base}-story.png")
+    return "classic"
+
 for d in data:
     if "social" not in d:
         continue
     p = f"social/{d['date']}.png"
     if d is latest or not os.path.exists(p):
-        render("morning", d, d["social"], 1080, 1350, p)
-        render("morning", d, d["social"], 1080, 1920, f"social/{d['date']}-story.png")
+        allslots = {"morning": d["social"], **d.get("social_slots", {})}
+        fm = FX.pick_formats(d, allslots) if d["date"] >= "2026-12-08" else {k: "classic" for k in allslots}
+        got = {"morning": render_slot(d, d["social"], d["date"], "morning", fm["morning"])}
         open(f"social/{d['date']}.txt", "w").write(d["social"]["caption"] + "\n")
         for slot, ss in d.get("social_slots", {}).items():
-            sl = slot if slot in THEMES else "evening"
-            render(sl, d, ss, 1080, 1350, f"social/{d['date']}-{slot}.png")
-            render(sl, d, ss, 1080, 1920, f"social/{d['date']}-{slot}-story.png")
+            got[slot] = render_slot(d, ss, f"{d['date']}-{slot}", slot, fm[slot])
             open(f"social/{d['date']}-{slot}.txt", "w").write(ss["caption"] + "\n")
+        if d is latest: print("formats", got)
 
 # Posting manifest for the scheduled social task: three posts a day
 slots = {"morning": {"image": f"https://fiopoin.com/social/{latest['date']}.png",

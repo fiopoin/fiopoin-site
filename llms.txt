@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The Fed is set to raise rates on Wednesday even though the US lost 6,000 jobs in November.](https://fiopoin.com/): Monday, December 7, 2026. The Federal Reserve is expected to raise rates by a quarter point on Wednesday after the US lost 6,000 jobs in November. Markets fully price the hike, Saxo reports. The 10 year Treasury yield ended Friday at 5.02% and 30 year mortgages averaged 7.21%. US inflation data follow on Thursday.
-- [Rates and your savings: The Fed is set to raise rates on Wednesday after a surprise loss of 6,000 jobs in November, with US inflation data due a day later.](https://fiopoin.com/news/2026-12-07/the-fed-is-set-to-raise-rates-on-wednesday-after-a-surprise-loss-of-6.html)
-- [Oil and the Gulf: Iran says two more tankers hit mines near Hormuz and a Houthi drone strikes a Riyadh tower, as oil rises 1.5%.](https://fiopoin.com/news/2026-12-07/iran-says-two-more-tankers-hit-mines-near-hormuz-and-a-houthi-drone.html)
-- [Markets and investing: Nvidia delays its quarterly report and discloses control weaknesses, as the US attorney general says there is no evidence of a crime.](https://fiopoin.com/news/2026-12-07/nvidia-delays-its-quarterly-report-and-discloses-control-weaknesses-as.html)
-- [Business and tech: Japan's Kioxia plans a $13.7 billion share buyback and a US listing, and its shares jump in Tokyo.](https://fiopoin.com/news/2026-12-07/japan-s-kioxia-plans-a-13-7-billion-share-buyback-and-a-us-listing-and.html)
+- [Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/): Tuesday, December 8, 2026. Brent fell to $89.63 on Tuesday, down $3.42 from early Monday, a cushion for fuel buyers. Reuters reports a fourth straight daily fall as a supply surplus outweighed Iran's claims that four tankers hit mines near Hormuz. Saudi Aramco cut its January Asia price to the widest discount since 2020.
+- [Rates and your savings: The Fed decides on Wednesday with a rate hike priced at 94.6%, after Australia's central bank held at an 18 year high.](https://fiopoin.com/news/2026-12-08/the-fed-decides-on-wednesday-with-a-rate-hike-priced-at-94-6-percent.html)
+- [Oil and the Gulf: Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/news/2026-12-08/oil-falls-for-a-fourth-day-to-under-90-as-a-supply-surplus-outweighs.html)
+- [Stocks: Tesla loses about $175 billion in value as merger talks with SpaceX end, and Nvidia faces a Wednesday filing deadline.](https://fiopoin.com/news/2026-12-08/tesla-loses-about-175-billion-in-value-as-merger-talks-with-spacex-end.html)
+- [Deals: Samsung is in talks to buy cooling maker Modexus for about $15 billion as Verizon agrees to $8 billion of deals.](https://fiopoin.com/news/2026-12-08/samsung-is-in-talks-to-buy-cooling-maker-modexus-for-about-15-billion.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Tuesday, December 8, 2026: Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/archive/2026-12-08.html)
 - [Monday, December 7, 2026: The Fed is set to raise rates on Wednesday even though the US lost 6,000 jobs in November.](https://fiopoin.com/archive/2026-12-07.html)
 - [Sunday, December 6, 2026: Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/archive/2026-12-06.html)
 - [Saturday, December 5, 2026: The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/archive/2026-12-05.html)
