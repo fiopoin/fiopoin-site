@@ -279,3 +279,5 @@ footer .lockup img{height:38px}
 @media(max-width:640px){.sp{font-size:17px;padding:24px 0 40px}}
 
 a.pl{color:inherit;text-decoration:none}a.pl:hover{text-decoration:underline}
+
+.sp-deep{margin:22px 0 0}.sp-deep h2{color:var(--sp-accent)}
