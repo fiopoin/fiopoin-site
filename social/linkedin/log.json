@@ -244,7 +244,8 @@
       "12 to 15 million bbl/d unconventional disposal (Gabriel)"
     ],
     "assumptions": [
-      "8 to 10 GW = 1,000,000 / 125,000 to 100,000 bbl/d per GW; 7 to 8% = 1 / 15 to 12... rounded as stated"
+      "8 to 10 GW = 1,000,000 bbl/d divided by 125,000 to 100,000 bbl/d per GW",
+      "7 to 8% = 1 million divided by 15 to 12 million bbl/d (6.7% to 8.3%, stated as about 7 to 8%)"
     ],
     "sources": [
       "SPE Live, Produced Water to Cooling Water, Dec 7, 2026 (transcript https://claude.ai/artifact/3VHL6HM3qME5hakvfNULHT)"
