@@ -1,232 +1,287 @@
 [
- {
-  "date": "2026-12-01",
-  "post_id": "urn:li:share:7533522077102882816",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-01.png",
-  "tags": [
-   "Berkeley Lab (164691)",
-   "Bureau of Economic Geology (5916924)"
-  ]
- },
- {
-  "date": "2026-12-02",
-  "theme": "Wednesday: beneficial reuse, regulation, permits",
-  "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
-  "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
-  "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nBasin-wide disposal capacity is not the gap; the basin handles 722 today. The squeeze is local: pressure and seismicity limits are closing pore space in parts of the basin, which is what I meant Monday by filling up. The gap is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the @Society of Petroleum Engineers (SPE) Water Life Cycle and Strategy Technical Section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
-  "figures": {
-   "units": "million gallons per day",
-   "produced_2025": 1063,
-   "disposal_2025": 722,
-   "frac_reuse": 218,
-   "eor": 122,
-   "pecos_permits_final": {
-    "NGL WQ0005445000": 16.9,
-    "Solaris WQ0005471000": 10,
-    "Solaris WQ0005474000": 10,
-    "Select WQ0005495000": 4.2,
-    "Texas Pacific WQ0005454000": 2.73,
-    "total": 43.83
-   },
-   "pecos_2030_doubling": 21.29,
-   "pecos_2030_tripling": 48.33,
-   "harc_texas_dc_today": 68,
-   "harc_texas_dc_2030": [
-    79,
-    441
-   ],
-   "halving_case": {
-    "recovery": 0.5,
-    "feed": 722,
-    "clean": 361,
-    "concentrate": 361,
-    "clean_share_of_harc_high": 0.82,
-    "multiple_of_five_permits": 8.2
-   }
+  {
+    "date": "2026-12-01",
+    "post_id": "urn:li:share:7533522077102882816",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-01.png",
+    "tags": [
+      "Berkeley Lab (164691)",
+      "Bureau of Economic Geology (5916924)"
+    ]
   },
-  "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
-  "sources": [
-   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
-   "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
-   "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
-   "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
-   "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
-  ],
-  "tags": [
-   "NGL Energy Partners LP (5023318)",
-   "Western Midstream (46264341)",
-   "Select Water Solutions (744442)",
-   "Texas Pacific Land Corporation (TPL) (8278656)",
-   "Texas Commission on Environmental Quality (2955)",
-   "HARC | Houston Advanced Research Center (38891)",
-   "Bureau of Economic Geology (5916924)",
-   "U.S. Department of Energy (DOE) (5556)",
-   "US Environmental Protection Agency (EPA) (4495)",
-   "Railroad Commission of Texas (1395385)",
-   "New Mexico Environment Department (66766192)",
-   "New Mexico Produced Water Research Consortium (97470421)",
-   "Society of Petroleum Engineers International (23356)"
-  ],
-  "post_urn": "urn:li:share:7533914989909393408",
-  "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
-  "posted": true,
-  "edited_note": "Text updated Dec 3 to match the live edited post (pore-space wording)."
- },
- {
-  "date": "2026-12-03",
-  "theme": "Thursday: energy innovation (minerals from brine, salt as a managed solid)",
-  "hook": "mountain of salt or mountain of dollars in disguise; a ton of salt as a solid saves $39 to $64 of disposal vs $54 rock salt",
-  "main_figure": "$39 to $64 avoided disposal per ton of salt; 100,000 bbl/d project: 710,000 t salt, $27 to $46M a year",
-  "text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from @New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the @Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The @U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what @Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. @Select Water Solutions hosts @LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from @U.S. Department of Energy (DOE), @Railroad Commission of Texas, @Bureau of Economic Geology and @New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com\n\n#ProducedWater #PermianBasin #Lithium #CriticalMinerals #SaltManagement",
-  "note_text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. Select Water Solutions hosts LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from U.S. Department of Energy (DOE), Railroad Commission of Texas, Bureau of Economic Geology and New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com",
-  "figures": {
-   "salt_kg_per_bbl": 19.44,
-   "bbl_per_t_salt": 51.4,
-   "avoided_disposal_usd_per_t": [
-    38.58,
-    64.3
-   ],
-   "rock_salt_usd_per_t": 54,
-   "salt_in_brine_usd_per_t": 11,
-   "solar_salt_usd_per_t": 150,
-   "vacuum_pan_salt_usd_per_t": 260,
-   "basin_salt_Mt_yr": 122.0,
-   "basin_disposal_spend_usd_bn": [
-    4.71,
-    7.85
-   ],
-   "basin_LCE_t_yr": 159373,
-   "basin_LCE_usd_bn": [
-    1.59,
-    3.98
-   ],
-   "project_100k_salt_t_yr": 709518,
-   "project_100k_avoided_usd_m": [
-    27.4,
-    45.6
-   ],
-   "project_100k_LCE_t_yr": 927,
-   "project_100k_LCE_usd_m": [
-    9.3,
-    23.2
-   ],
-   "dune_express_2025_Mt": 5.9,
-   "share_of_dune_2025": 0.12,
-   "na_cl_share_of_tds": 0.943,
-   "iodine_target_t_yr_2030": 3000,
-   "iodine_value_usd_m": 204
+  {
+    "date": "2026-12-02",
+    "theme": "Wednesday: beneficial reuse, regulation, permits",
+    "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
+    "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
+    "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nBasin-wide disposal capacity is not the gap; the basin handles 722 today. The squeeze is local: pressure and seismicity limits are closing pore space in parts of the basin, which is what I meant Monday by filling up. The gap is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the @Society of Petroleum Engineers (SPE) Water Life Cycle and Strategy Technical Section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
+    "figures": {
+      "units": "million gallons per day",
+      "produced_2025": 1063,
+      "disposal_2025": 722,
+      "frac_reuse": 218,
+      "eor": 122,
+      "pecos_permits_final": {
+        "NGL WQ0005445000": 16.9,
+        "Solaris WQ0005471000": 10,
+        "Solaris WQ0005474000": 10,
+        "Select WQ0005495000": 4.2,
+        "Texas Pacific WQ0005454000": 2.73,
+        "total": 43.83
+      },
+      "pecos_2030_doubling": 21.29,
+      "pecos_2030_tripling": 48.33,
+      "harc_texas_dc_today": 68,
+      "harc_texas_dc_2030": [
+        79,
+        441
+      ],
+      "halving_case": {
+        "recovery": 0.5,
+        "feed": 722,
+        "clean": 361,
+        "concentrate": 361,
+        "clean_share_of_harc_high": 0.82,
+        "multiple_of_five_permits": 8.2
+      }
+    },
+    "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
+    "sources": [
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+      "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
+      "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
+      "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
+      "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
+    ],
+    "tags": [
+      "NGL Energy Partners LP (5023318)",
+      "Western Midstream (46264341)",
+      "Select Water Solutions (744442)",
+      "Texas Pacific Land Corporation (TPL) (8278656)",
+      "Texas Commission on Environmental Quality (2955)",
+      "HARC | Houston Advanced Research Center (38891)",
+      "Bureau of Economic Geology (5916924)",
+      "U.S. Department of Energy (DOE) (5556)",
+      "US Environmental Protection Agency (EPA) (4495)",
+      "Railroad Commission of Texas (1395385)",
+      "New Mexico Environment Department (66766192)",
+      "New Mexico Produced Water Research Consortium (97470421)",
+      "Society of Petroleum Engineers International (23356)"
+    ],
+    "post_urn": "urn:li:share:7533914989909393408",
+    "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
+    "posted": true,
+    "edited_note": "Text updated Dec 3 to match the live edited post (pore-space wording)."
   },
-  "assumptions": "What-ifs, not forecasts. Median TDS 122,280 mg/L (Jiang 2022, 46 samples). Disposal $0.75 to $1.25/bbl (TXPWC). Lithium 30 mg/L average and $10,000 to $25,000/t LCE (TXPWC), full recovery, LCE = Li x 5.323. 1 bbl = 158.97 L. Disposal volume 17.2 MMbbl/d (TXPWC 2025).",
-  "sources": [
-   "https://nmpwrc.nmsu.edu/resources/documents/2022-JHM-Characterization-of-PW-and-Pecos-River-quality.pdf",
-   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
-   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
-   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iodine.pdf",
-   "https://www.sec.gov/Archives/edgar/data/0002107904/000162828026075512/libertystream-sx1.htm",
-   "https://www.finanznachrichten.de/nachrichten-2026-06/68872202-select-water-solutions-inc-select-water-solutions-announces-definitive-agreement-with-ise-chemicals-corporation-providing-for-the-development-of-co-008.htm",
-   "https://finance.yahoo.com/news/critical-minerals-leader-element3-launches-193300431.html",
-   "https://www.sec.gov/Archives/edgar/data/1984060/000119312526064170/aesi-ex99_1.htm"
-  ],
-  "tags": [
-   "New Mexico State University (10188)",
-   "Texas Produced Water Consortium (112149139)",
-   "U.S. Geological Survey (USGS) (7234)",
-   "Atlas Energy Solutions (27003379)",
-   "Select Water Solutions (744442)",
-   "LibertyStream Infrastructure Partners (89780717)",
-   "U.S. Department of Energy (DOE) (5556)",
-   "Railroad Commission of Texas (1395385)",
-   "Bureau of Economic Geology (5916924)",
-   "New Mexico Produced Water Research Consortium (97470421)"
-  ],
-  "post_urn": "urn:li:share:7534246957750435840",
-  "image_urn": "urn:li:image:D5610AQH0JYclGKZIlQ",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-03.png",
-  "posted": true,
-  "note_url": "https://substack.com/@rajendraghimire/note/c-403080037"
- },
- {
-  "date": "2026-12-06",
-  "theme": "weekend recap plus SPE Live promotion",
-  "hook": "This week I built one argument in four posts",
-  "main_figure": "722 vs 361 vs 441 MGD",
-  "text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the @Texas Produced Water Consortium. @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: @Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the @Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu of @Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #WaterReuse #SPE",
-  "note_text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu of Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": {
-   "disposal_2025_mgd": 722,
-   "clean_if_all_desalinated_mgd": 361,
-   "harc_2030_high_mgd": 441,
-   "harc_today_mgd": 68,
-   "pecos_permits_full_build_mgd": 43.8,
-   "lbnl_2023_building_bgal": 17,
-   "lbnl_2023_power_bgal": 211,
-   "avoided_disposal_per_ton_usd": "39 to 64"
+  {
+    "date": "2026-12-03",
+    "theme": "Thursday: energy innovation (minerals from brine, salt as a managed solid)",
+    "hook": "mountain of salt or mountain of dollars in disguise; a ton of salt as a solid saves $39 to $64 of disposal vs $54 rock salt",
+    "main_figure": "$39 to $64 avoided disposal per ton of salt; 100,000 bbl/d project: 710,000 t salt, $27 to $46M a year",
+    "text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from @New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the @Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The @U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what @Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. @Select Water Solutions hosts @LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from @U.S. Department of Energy (DOE), @Railroad Commission of Texas, @Bureau of Economic Geology and @New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com\n\n#ProducedWater #PermianBasin #Lithium #CriticalMinerals #SaltManagement",
+    "note_text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. Select Water Solutions hosts LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from U.S. Department of Energy (DOE), Railroad Commission of Texas, Bureau of Economic Geology and New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com",
+    "figures": {
+      "salt_kg_per_bbl": 19.44,
+      "bbl_per_t_salt": 51.4,
+      "avoided_disposal_usd_per_t": [
+        38.58,
+        64.3
+      ],
+      "rock_salt_usd_per_t": 54,
+      "salt_in_brine_usd_per_t": 11,
+      "solar_salt_usd_per_t": 150,
+      "vacuum_pan_salt_usd_per_t": 260,
+      "basin_salt_Mt_yr": 122.0,
+      "basin_disposal_spend_usd_bn": [
+        4.71,
+        7.85
+      ],
+      "basin_LCE_t_yr": 159373,
+      "basin_LCE_usd_bn": [
+        1.59,
+        3.98
+      ],
+      "project_100k_salt_t_yr": 709518,
+      "project_100k_avoided_usd_m": [
+        27.4,
+        45.6
+      ],
+      "project_100k_LCE_t_yr": 927,
+      "project_100k_LCE_usd_m": [
+        9.3,
+        23.2
+      ],
+      "dune_express_2025_Mt": 5.9,
+      "share_of_dune_2025": 0.12,
+      "na_cl_share_of_tds": 0.943,
+      "iodine_target_t_yr_2030": 3000,
+      "iodine_value_usd_m": 204
+    },
+    "assumptions": "What-ifs, not forecasts. Median TDS 122,280 mg/L (Jiang 2022, 46 samples). Disposal $0.75 to $1.25/bbl (TXPWC). Lithium 30 mg/L average and $10,000 to $25,000/t LCE (TXPWC), full recovery, LCE = Li x 5.323. 1 bbl = 158.97 L. Disposal volume 17.2 MMbbl/d (TXPWC 2025).",
+    "sources": [
+      "https://nmpwrc.nmsu.edu/resources/documents/2022-JHM-Characterization-of-PW-and-Pecos-River-quality.pdf",
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+      "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
+      "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iodine.pdf",
+      "https://www.sec.gov/Archives/edgar/data/0002107904/000162828026075512/libertystream-sx1.htm",
+      "https://www.finanznachrichten.de/nachrichten-2026-06/68872202-select-water-solutions-inc-select-water-solutions-announces-definitive-agreement-with-ise-chemicals-corporation-providing-for-the-development-of-co-008.htm",
+      "https://finance.yahoo.com/news/critical-minerals-leader-element3-launches-193300431.html",
+      "https://www.sec.gov/Archives/edgar/data/1984060/000119312526064170/aesi-ex99_1.htm"
+    ],
+    "tags": [
+      "New Mexico State University (10188)",
+      "Texas Produced Water Consortium (112149139)",
+      "U.S. Geological Survey (USGS) (7234)",
+      "Atlas Energy Solutions (27003379)",
+      "Select Water Solutions (744442)",
+      "LibertyStream Infrastructure Partners (89780717)",
+      "U.S. Department of Energy (DOE) (5556)",
+      "Railroad Commission of Texas (1395385)",
+      "Bureau of Economic Geology (5916924)",
+      "New Mexico Produced Water Research Consortium (97470421)"
+    ],
+    "post_urn": "urn:li:share:7534246957750435840",
+    "image_urn": "urn:li:image:D5610AQH0JYclGKZIlQ",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-03.png",
+    "posted": true,
+    "note_url": "https://substack.com/@rajendraghimire/note/c-403080037"
   },
-  "assumptions": [
-   "about 50% recovery (Bureau of Economic Geology)",
-   "HARC figures include water used to make power"
-  ],
-  "sources": [
-   "Texas Produced Water Consortium 2026 Report",
-   "HARC Thirsty Data",
-   "LBNL 2024 Data Center Energy Usage Report",
-   "TCEQ records",
-   "Vistra, Diamondback, Helix release Dec 2 2026"
-  ],
-  "tags": [
-   "Texas Produced Water Consortium",
-   "HARC | Houston Advanced Research Center",
-   "Berkeley Lab",
-   "Society of Petroleum Engineers International",
-   "Texas Pacific Land Corporation (TPL)",
-   "Rice University's Baker Institute for Public Policy",
-   "Stantec"
-  ],
-  "post_urn": "urn:li:share:7535334855102943232",
-  "image_urn": "urn:li:image:D5610AQHiQGG5RUNM2Q",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-06.png",
-  "posted": true,
-  "note_url": "https://substack.com/@rajendraghimire/note/c-405600996",
-  "article_note_url": "https://substack.com/@rajendraghimire/note/c-405624529"
- },
- {
-  "date": "2026-12-07",
-  "theme": "SPE Live day",
-  "hook": "Today at 9:00 AM Central I moderate",
-  "main_figure": "7.65 / 2.67 / 0.486 GW announced",
-  "text": "Today at 9:00 AM Central I moderate the @Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, @ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
-  "note_text": "Today at 9:00 AM Central I moderate the Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": {
-   "amazon_pecos_gw": 7.65,
-   "kilby_gw": 2.67,
-   "bryant_ranch_mw": 486,
-   "ercot_batch_zero_projects": 204,
-   "ercot_batch_zero_gw": 66.4
+  {
+    "date": "2026-12-06",
+    "theme": "weekend recap plus SPE Live promotion",
+    "hook": "This week I built one argument in four posts",
+    "main_figure": "722 vs 361 vs 441 MGD",
+    "text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the @Texas Produced Water Consortium. @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: @Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the @Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu of @Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #WaterReuse #SPE",
+    "note_text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu of Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": {
+      "disposal_2025_mgd": 722,
+      "clean_if_all_desalinated_mgd": 361,
+      "harc_2030_high_mgd": 441,
+      "harc_today_mgd": 68,
+      "pecos_permits_full_build_mgd": 43.8,
+      "lbnl_2023_building_bgal": 17,
+      "lbnl_2023_power_bgal": 211,
+      "avoided_disposal_per_ton_usd": "39 to 64"
+    },
+    "assumptions": [
+      "about 50% recovery (Bureau of Economic Geology)",
+      "HARC figures include water used to make power"
+    ],
+    "sources": [
+      "Texas Produced Water Consortium 2026 Report",
+      "HARC Thirsty Data",
+      "LBNL 2024 Data Center Energy Usage Report",
+      "TCEQ records",
+      "Vistra, Diamondback, Helix release Dec 2 2026"
+    ],
+    "tags": [
+      "Texas Produced Water Consortium",
+      "HARC | Houston Advanced Research Center",
+      "Berkeley Lab",
+      "Society of Petroleum Engineers International",
+      "Texas Pacific Land Corporation (TPL)",
+      "Rice University's Baker Institute for Public Policy",
+      "Stantec"
+    ],
+    "post_urn": "urn:li:share:7535334855102943232",
+    "image_urn": "urn:li:image:D5610AQHiQGG5RUNM2Q",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-06.png",
+    "posted": true,
+    "note_url": "https://substack.com/@rajendraghimire/note/c-405600996",
+    "article_note_url": "https://substack.com/@rajendraghimire/note/c-405624529"
   },
-  "sources": [
-   "Chevron release Jun 22 2026",
-   "E&E News Aug 11 2026",
-   "Albuquerque Journal Nov 20 2026",
-   "Vistra, Diamondback, Helix release Dec 2 2026",
-   "ERCOT Batch Zero update Sep 11 2026"
-  ],
-  "tags": [
-   "Society of Petroleum Engineers International",
-   "ERCOT",
-   "Texas Pacific Land Corporation (TPL)",
-   "Rice University's Baker Institute for Public Policy",
-   "Stantec"
-  ],
-  "post_urn": "urn:li:share:7535659548552933376",
-  "image_urn": "urn:li:image:D5610AQEhIaQ1GsObug",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-07.png",
-  "posted": true,
-  "note_url": "https://substack.com/@rajendraghimire/note/c-406345328"
- }
+  {
+    "date": "2026-12-07",
+    "theme": "SPE Live day",
+    "hook": "Today at 9:00 AM Central I moderate",
+    "main_figure": "7.65 / 2.67 / 0.486 GW announced",
+    "text": "Today at 9:00 AM Central I moderate the @Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, @ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
+    "note_text": "Today at 9:00 AM Central I moderate the Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": {
+      "amazon_pecos_gw": 7.65,
+      "kilby_gw": 2.67,
+      "bryant_ranch_mw": 486,
+      "ercot_batch_zero_projects": 204,
+      "ercot_batch_zero_gw": 66.4
+    },
+    "sources": [
+      "Chevron release Jun 22 2026",
+      "E&E News Aug 11 2026",
+      "Albuquerque Journal Nov 20 2026",
+      "Vistra, Diamondback, Helix release Dec 2 2026",
+      "ERCOT Batch Zero update Sep 11 2026"
+    ],
+    "tags": [
+      "Society of Petroleum Engineers International",
+      "ERCOT",
+      "Texas Pacific Land Corporation (TPL)",
+      "Rice University's Baker Institute for Public Policy",
+      "Stantec"
+    ],
+    "post_urn": "urn:li:share:7535659548552933376",
+    "image_urn": "urn:li:image:D5610AQEhIaQ1GsObug",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-07.png",
+    "posted": true,
+    "note_url": "https://substack.com/@rajendraghimire/note/c-406345328"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "Tuesday: SPE Live recap, six tests, viewer Q&A",
+    "hook": "Yesterday I moderated the SPE Live on produced water and data center cooling",
+    "main_figure": "1 million bbl/d in the permitting queue could cool about 8 to 10 GW, about 7 to 8% of 12 to 15 million bbl/d unconventional disposal",
+    "text": "Yesterday I moderated the @Society of Petroleum Engineers International SPE Live on produced water and data center cooling with Adrianne Lopez Billings of Texas Pacific Water Resources, the water business of @Texas Pacific Land Corporation (TPL), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec. Viewers joined from Angola, Canada, Ghana, Libya, Pakistan, South Sudan, Sudan and Ukraine.\n\nWhy now: @Chevron is building power for a @Microsoft campus near Pecos, @Amazon plans non drinking water for its Pecos County campus, and @Diamondback Energy, @Vistra Corp. and @Helix Digital Infrastructure announced a Midland campus that names treated produced water.\n\nDemand is real, but seasonal. Campuses can air cool most of the year and need extra water mainly in July and August. Gabriel's rule of thumb: about 100,000 to 125,000 barrels a day per gigawatt with evaporative cooling.\n\nQuality is not the bottleneck. Scale, timing and cost are. Plants analyzed by the @Texas Produced Water Consortium beat drinking water quality, taking about 120,000 mg/L of dissolved solids down to about 200. About 1 million barrels a day of desalinated produced water is in the permitting queue. Cost runs three to five times brackish water, up to five to ten fold in some cases.\n\nCo-location is the key. Adrianne's biggest point: build data centers, desalination plants and power plants together as one set of key infrastructure. Power plant heat can drive thermal desalination such as MVR or freeze and cut power, the main cost. No separate gas or power lines, and immediate demand for the water.\n\nReliability is the other side of price. Shil noted these facilities run 30 years or more, so long term contracted water from more than one source buys security.\n\nOn trust: engage communities early, explain plainly, publish the data.\n\nMy math: the 1 million in the queue could cool about 8 to 10 gigawatts, about 7 to 8% of the 12 to 15 million barrels a day Gabriel attributes to unconventional disposal. Data centers help. They do not solve disposal alone.\n\nYour questions, answered on air and in the comments on the SPE event post:\n@Mahta Vishkai: who verifies the water? TCEQ regulates, with third party NELAP accredited labs and independent Consortium sampling.\n@Michael Okoh: where does it go after cooling? Much evaporates; blowdown is treated, recycled or disposed of under permit.\n@Surendra Bateja: can minerals cut cost? Lithium and salts can be recovered from the brine.\n@Saeed Ahmed: why so costly? Gabriel: it is a trade off between water, power and the value of the compute.\n\nWhich breaks first: cost, timing or trust?\n\nDisclosure: I lead business development at @Badwater Alchemy and serve as VP of the @Produced Water Society. Replay on SPE Energy Stream.\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
+    "figures": [
+      "100,000 to 125,000 bbl/d per GW evaporative cooling (Gabriel Collins, on air)",
+      "about 120,000 mg/L TDS to about 200 (Adrianne Lopez Billings, on air)",
+      "about 1 million bbl/d desalinated produced water in Permian permitting queue (Adrianne, on air)",
+      "3 to 5 times brackish water cost (Adrianne); 5 to 10 fold in some cases (Gabriel)",
+      "30 years or more facility life (Shil)",
+      "12 to 15 million bbl/d unconventional disposal (Gabriel)"
+    ],
+    "assumptions": [
+      "8 to 10 GW = 1,000,000 / 125,000 to 100,000 bbl/d per GW; 7 to 8% = 1 / 15 to 12... rounded as stated"
+    ],
+    "sources": [
+      "SPE Live, Produced Water to Cooling Water, Dec 7, 2026 (transcript https://claude.ai/artifact/3VHL6HM3qME5hakvfNULHT)"
+    ],
+    "tags": [
+      "Society of Petroleum Engineers International",
+      "Texas Pacific Land Corporation (TPL)",
+      "Rice University's Baker Institute for Public Policy",
+      "Stantec",
+      "Chevron",
+      "Microsoft",
+      "Amazon",
+      "Diamondback Energy",
+      "Vistra Corp.",
+      "Helix Digital Infrastructure",
+      "Texas Produced Water Consortium",
+      "Badwater Alchemy",
+      "Produced Water Society"
+    ],
+    "person_tags": [
+      "Adrianne Lopez Billings",
+      "Gabriel Collins",
+      "Shiladitya Basu, P.E.",
+      "Mahta Vishkai",
+      "Surendra Bateja (ex ONGC)",
+      "added by Raj: Zacariah Hildenbrand, Ph.D., Steve Coffee, Jonna D Smoot"
+    ],
+    "person_untagged": [
+      "Michael Okoh",
+      "Saeed Ahmed"
+    ],
+    "first_comment": "SPE Live link https://www.linkedin.com/feed/update/urn:li:activity:7535777914923954177/ and tag of SPE Water Life Cycle and Strategy Technical Section",
+    "post_urn": "urn:li:share:7536058486603005952",
+    "image_urn": "urn:li:image:D5610AQGO7JwANhvA6Q",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-08.png",
+    "note_url": "https://substack.com/@rajendraghimire/note/c-407308888",
+    "article_note_url": "https://substack.com/@rajendraghimire/note/c-407336831",
+    "posted": true
+  }
 ]
