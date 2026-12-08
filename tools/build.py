@@ -206,7 +206,8 @@ open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset 
     + "\n</urlset>\n")
 bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot",
         "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended",
-        "Applebot-Extended", "meta-externalagent", "Meta-ExternalFetcher", "FacebookBot", "CCBot", "Amazonbot", "cohere-ai"]
+        "Applebot-Extended", "meta-externalagent", "Meta-ExternalFetcher", "FacebookBot", "CCBot", "Amazonbot", "cohere-ai",
+        "DuckAssistBot", "MistralAI-User", "YouBot", "YandexBot", "SeznamBot", "Yeti", "PetalBot", "Bytespider"]
 open("robots.txt", "w").write("# FIOPO Intelligence welcomes search engines and AI assistants.\n"
     "# Quote and link freely; please credit FIOPO Intelligence and link to fiopoin.com.\n\n"
     + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)

@@ -1,0 +1,16 @@
+name: Crawler access check
+# Daily: can search engines and AI crawlers reach all five sites? (tools/checks/crawler_access.py)
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/checks
+      - run: python3 tools/checks/crawler_access.py
