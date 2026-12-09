@@ -1,11 +1,18 @@
-# Raj's personal LinkedIn series: who may publish (Raj, Dec 9, 2026)
+# Raj's personal LinkedIn series: one post a day, one publisher (Raj, Dec 9, 2026)
 
-On Dec 9, 2026 two Claude sessions each published a post to Raj's personal LinkedIn 4 minutes apart. Raj had one deleted and asked that this never happen again.
+## What went wrong on Dec 9, 2026
+Two Claude sessions in the same account each held a 7:25 AM one-shot scheduled publish for Wednesday Dec 9:
+- "Wednesday NPC findings post and Note" (trig_012ino9Ugjoi96EKMvYXotzT), set Dec 7 evening by a chat session (session_01WoQpzxwUQc2PrQLk7GFfwR) after Raj said "yes let's post wednesday". It posted urn:li:share:7536421052629856257 at 7:26 AM.
+- The daily series task's own publish (trig_01Fde5KNKACme7zNmwBPxZau, session_01WoQpzy4Bxy6PL3Lc3wBjfV), approved Dec 8 evening. It posted urn:li:share:7536421987368222720 at 7:30 AM.
+Neither knew about the other: the evening run never listed scheduled tasks, both checked only log.json, and each logged only after posting, so at 7:25 both saw an empty log. The 7:26 post was deleted on Raj's instruction.
 
-## Rule
-Only ONE task publishes to Raj's personal LinkedIn profile and posts his Ghimire Wall daily Notes: the fiopoin account's scheduled task "Raj personal LinkedIn daily data post and comment replies" (and the session it resumes at 7:25 AM). Any other session or task, in either Claude account, may draft, research or make charts for this series, but must NOT publish, schedule a publish, or set a send_later that publishes. Hand drafts to Raj instead.
-
-## Lock (required before every publish)
-1. `git pull --rebase`, then check `social/linkedin/log.json` for an entry with this date and `"posted": true`, and check `social/linkedin/locks/<date>.json`. If either exists, do not publish. Tell Raj.
-2. Create `social/linkedin/locks/<date>.json` with {"date", "session", "claimed_at_utc", "text_first_line"}, commit, `git pull --rebase`, push. If the pull shows a lock for that date written by another session, or the push fails, stop and do not publish.
-3. Publish only after the lock push succeeds, then log the post.
+## Rules (every session, every account, every chat)
+1. Only ONE post a day on Raj's personal LinkedIn and one daily Ghimire Wall Note.
+2. Before scheduling a publish (send_later or any scheduled task) for a date: list the account's scheduled tasks (list_triggers, enabled, one-shot) and read every prompt; if another task already publishes to Raj's personal LinkedIn on that date, do NOT schedule a second one. Tell Raj and let him pick one; disable the other only when he says so. Then run `python3 tools/linkedin_guard.py check DATE`.
+3. Right before publishing, in this order:
+   a. `python3 tools/linkedin_guard.py claim DATE SESSION "first line"` must print OK (it pulls, checks log.json and locks, writes the lock, pushes, waits 90 seconds and re-checks).
+   b. Check list_triggers again for another enabled publish for the same date firing within an hour.
+   c. Live check: open https://www.linkedin.com/in/rajendraghimire/recent-activity/all/ (built-in browser, else Chrome) and confirm Raj has no post of his own from the last 12 hours. If no browser can be reached, rely on a and b and say so to Raj.
+   If any check fails: do not publish; SendUserMessage and PushNotification Raj.
+4. Right after publishing: `python3 tools/linkedin_guard.py done DATE POST_URN`, then append log.json and push at once.
+5. Exit code 3 from the guard always means STOP.
