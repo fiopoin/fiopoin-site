@@ -1,0 +1,33 @@
+# Raj's daily LinkedIn post and Ghimire Wall Note: what can go wrong and the backup for each (Raj, Dec 9, 2026)
+
+Raj, Dec 9, 2026: "make sure we don't go through the same cycle every morning... think forward what else could happen and plan ahead. have the task ready if it hits a wall and have a backup plan to complete the task." Every run of the daily task reads this file and follows it.
+
+## Evening preflight (before sending the draft for approval)
+Check each item and put one "Readiness" line per item in the approval message (OK, or the exact fix Raj needs to make tonight):
+1. Built-in browser reachable (Claude_Browser tools present and a navigate works).
+2. Built-in browser signed in to Substack as rajendraghimire (https://substack.com/api/v1/user/profile/self shows that handle).
+3. Built-in browser signed in to LinkedIn as Raj (https://www.linkedin.com/in/me/ lands on /in/rajendraghimire/, not an authwall).
+4. Chrome reachable and signed in to LinkedIn as Raj (backup for comments, replies and person tags).
+5. Zapier LinkedIn connection works (a harmless GET, for example an organization lookup, returns 200).
+6. Chart hosted: https://fiopoin.com/social/linkedin/<date>.png deployed (newest "pages build and deployment" run for its commit succeeded).
+7. No other publish for the date: python3 tools/linkedin_guard.py check <date> and list_triggers (see PUBLISHING.md).
+Known cause of sign outs (Dec 8 to 9, 2026): the built-in browser keeps separate sign ins per Claude account signed into the desktop app. If a site is signed out, tell Raj: keep the Claude desktop app signed in to the account that runs this task overnight, open the browser panel and sign in to Substack and LinkedIn as himself. Never sign in, type a password or a code.
+
+## Morning failures and backups
+| Wall | Backup, in order |
+|---|---|
+| Built-in browser unreachable at 7:25 (computer asleep, app closed) | The LinkedIn post does not need it (Zapier is cloud). Publish on time. For the Note and person tags, schedule retries (send_later) at +45 min, +90 min and 11:30 AM. At each retry check again; when it works, do only the pending steps. After the last retry, send Raj the exact Note text and the chart to post himself, and the list of people to tag. |
+| Built-in browser signed out of Substack | Never use Chrome (brand account). Message Raj once with the fix, schedule the same retries, then fall back to sending him the Note text and chart. |
+| Built-in browser signed out of LinkedIn | Use Chrome for replies, person tags and live checks. |
+| Chrome unreachable | Use the built-in browser for LinkedIn steps. If both are down, retries as above; person tags can wait, they are added by editing the post later the same day. |
+| Zapier call errors | Do not retry blindly. Check Raj's activity page (either browser) for the post. If absent, retry once. If the image URL is the issue, use post_member_image_base64. If the connection is expired, send Raj the reconnect link from the error and the exact text plus chart to post by hand, and PushNotification. |
+| Chart not deployed | Use post_member_image_base64 with the local PNG. |
+| A mention is rejected | Retry once without that mention and tell Raj. |
+| Guard says STOP (another post or lock for the date) | Do not publish. Tell Raj what exists and wait. |
+| Raj has not replied "post" by 7:25 | SendUserMessage plus PushNotification with the final text; publish as soon as he replies, until 11:00 AM; then the draft lapses. |
+| Raj edits wording after approval | Show the exact final text and get "post" again. Edit a live post in the browser editor (keeps person tags), not through the API (an API commentary update drops person mentions). |
+| git push conflict | git pull --rebase and push again; never force push. |
+| Article Note: article not live by 9:00 AM | Skip and tell Raj. |
+
+## Track pending work
+After the 7:30 publish, write "pending": [...] on the day's log.json entry for every step not yet done (note, person_tags, article_note, replies). Each retry clears what it finishes. The evening run reads yesterday's entry and finishes or reports anything still pending before drafting.
