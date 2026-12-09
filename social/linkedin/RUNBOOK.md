@@ -31,3 +31,6 @@ Known cause of sign outs (Dec 8 to 9, 2026): the built-in browser keeps separate
 
 ## Track pending work
 After the 7:30 publish, write "pending": [...] on the day's log.json entry for every step not yet done (note, person_tags, article_note, replies). Each retry clears what it finishes. The evening run reads yesterday's entry and finishes or reports anything still pending before drafting.
+
+## Golden Rule of FIOPOIN
+Also follow GOLDEN-RULE.md at the repo root every run (Lessons log read at the start, one Lessons row for any wall).

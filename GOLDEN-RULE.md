@@ -1,0 +1,11 @@
+# Golden Rule of FIOPOIN (Raj, Dec 9, 2026)
+
+Every task, every account, every run follows this loop. Guide book: "Golden Rule of FIOPOIN: Task Playbook" (Claude Doc https://claude.ai/artifact/A3ceU5WZYzZGEpPBbrbZh3). Running Lessons log: Google Sheet "Claude Handoff Queue" (1ki8vuQMrdPYq_h1CkRskt0ldy8MJHjAUz9Lb199BsLM), tab "Lessons" (date, task, wall, root_cause, done_this_run, permanent_fix, fix_status, fix_owner, notes).
+
+1. LESSONS: read the Lessons tab rows from the last 14 days for this task (Google Sheets connector; if it is missing in this account, skip). Make sure today's run checks for each past wall up front.
+2. PREFLIGHT: before the main work, confirm each dependency with a harmless read: connectors answer, the right browser is reachable and signed in to the right account, the computer is awake, images are deployed, and no other scheduled task or session is doing the same job for the same date (list_triggers).
+3. WALL: never stop silently. Name the failed dependency and its root cause in one line. Backups in order: another connector; the other browser (only where the task allows it; never Chrome for Ghimire Wall); a Handoff Queue row (first tab, needs_profile BWA or FIOPO); send_later retries at +45 and +90 minutes; finally hand Raj the finished output plus the one manual step left. Never break a standing rule to get around a wall: no sign ins, passwords or codes, no publishing without approval, no new recipients.
+4. LOG: if anything failed or needed a backup, append one row to the Lessons tab (fix_status "proposed"). Without the Sheets connector, put the row in the final reply after "LESSON:" and in the PushNotification. Do not log normal runs; never log the same wall twice in a day.
+5. REPORT: "Lesson logged: <wall> -> <proposed fix>" in the final reply.
+
+The nightly "Task Health Check" scheduled task (BWA account) reads the log and every task's last run, applies safe fixes (preflight checks, backups, expired dates, stale titles) and asks Raj before any change to what gets published, who gets emailed, or what needs approval. It also updates the guide book.

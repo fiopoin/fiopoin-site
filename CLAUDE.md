@@ -121,3 +121,6 @@ On Dec 9 two sessions each published a post to Raj's personal LinkedIn 4 minutes
 
 ## Every scheduled task: plan ahead and have a backup (Raj, Dec 9, 2026)
 Raj: "think forward what else could happen and plan ahead. have the task ready if it hits a wall and have a backup plan to complete the task. make that part of every task, each time." For any scheduled or recurring task working in this repo: check prerequisites before the work is due (browsers reachable and signed in to the right accounts, connectors working, files deployed, no other task doing the same job), report anything Raj must fix while there is still time, and when a step hits a wall use the backup (other browser or route, scheduled retries, then hand Raj exactly what he needs to finish it himself). Never let the same failure repeat silently the next day. The LinkedIn series has its own list in social/linkedin/RUNBOOK.md.
+
+## Golden Rule of FIOPOIN (Raj, Dec 9, 2026)
+Every task or session working in this repo follows GOLDEN-RULE.md at the repo root: read the Lessons log first, preflight every dependency, never stop at a wall (backups, retries, then hand Raj the finished output), and log each wall with its root cause and a permanent fix.
