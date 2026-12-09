@@ -16,3 +16,8 @@ Neither knew about the other: the evening run never listed scheduled tasks, both
    If any check fails: do not publish; SendUserMessage and PushNotification Raj.
 4. Right after publishing: `python3 tools/linkedin_guard.py done DATE POST_URN`, then append log.json and push at once.
 5. Exit code 3 from the guard always means STOP.
+
+## Content rules for every post (Raj, Dec 9, 2026)
+- Always tag @Produced Water Society (organization 15980345) in every personal LinkedIn post, whatever the topic (for example a closing line "I serve as VP of the @Produced Water Society.").
+- Always tag the people involved in the story (authors, committee and study leads, panelists, speakers, people credited from comments): pick 7 to 10 key people and tag them as person mentions in step 6e. Draft the text so it stays under 2,800 characters WITH those 7 to 10 names and the Substack line included, so there is always room for the tags.
+- When Raj took part in the work being covered (a workshop, panel, committee or study), say so in one plain sentence (for example "I was glad to contribute to its technology workshop in September.").
