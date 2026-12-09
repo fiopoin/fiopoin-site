@@ -330,13 +330,14 @@
     "post_urn": "urn:li:share:7536421052629856257",
     "image_urn": "urn:li:image:D5610AQGo0eYEO7hKIg",
     "image_url": "https://fiopoin.com/social/linkedin/2026-12-09.png",
-    "posted": true,
-    "note_status": "not posted: built-in browser unavailable; sent to Raj to post"
+    "posted": false,
+    "note_status": "not posted: built-in browser unavailable; sent to Raj to post",
+    "deleted": true,
+    "deleted_note": "Duplicate. Deleted via API 2026-12-09 ~13:50 UTC on Raj's instruction; kept urn:li:share:7536421987368222720 (the version Raj approved Dec 8 evening). Not posted to Substack from here."
   },
   {
     "date": "2026-12-09",
-    "second_post_same_day": true,
-    "note": "DUPLICATE: a second NPC post published 7:30 AM CT by session_01WoQpzy4Bxy6PL3Lc3wBjfV (text Raj approved in that session) about 4 minutes after session_01WoQpzx posted urn:li:share:7536421052629856257. Awaiting Raj's decision on which to delete.",
+    "note": "Live post for Dec 9 (Raj approved Dec 8 evening). A duplicate from session_01WoQpzx (7:26 AM) was deleted on Raj's instruction.",
     "theme": "Wednesday: regulation, beneficial reuse, permits (NPC 2026 produced water study)",
     "text": "This week the @National Petroleum Council posted its 2026 produced water study for the @U.S. Department of Energy (DOE), still marked as a draft. I read it as a rulebook and a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nSix findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day (4.2 million gallons) per facility.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nRules lag. The federal limits for discharging produced water for agriculture and wildlife are substantially unchanged since 1979. New Mexico's rules effectively ban discharge and reuse of treated produced water outside the oilfield. The NPC asks @US Environmental Protection Agency (EPA), New Mexico's Oil Conservation Division and the @Railroad Commission of Texas to confirm that treatment concentrate stays oil and gas waste, eligible for disposal wells. It also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, and clear, bounded liability as water changes hands.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\n@Sitebraid. added a Texas step on my Dec 2 post. Treated water sent down the Pecos to a downstream buyer needs a second @Texas Commission on Environmental Quality approval, a bed and banks authorization, and the buyer can divert only what was discharged, less carriage losses. The Texas Water Code lets that and the water quality permit move in one consolidated proceeding.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nShould liability and concentrate rules be settled before capital moves, or will the first plants write them?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PermianBasin #WaterPolicy #BeneficialReuse #EnergyPolicy",
     "tags": [
@@ -350,6 +351,14 @@
     "post_urn": "urn:li:share:7536421987368222720",
     "image_urn": "urn:li:image:D5610AQFfBWBUp-88Vw",
     "image_url": "https://fiopoin.com/social/linkedin/2026-12-09.png",
-    "posted": true
+    "posted": true,
+    "hook": "This week the NPC posted its 2026 produced water study; read as a rulebook and a capital plan",
+    "main_figure": "500 trains avoid 5 MMbbl/d (210 MGD) yet 2036 disposal ~ 2026; $2.37/bbl base, grant -16%, combined -41%/-9%",
+    "sources": [
+      "https://www.energy.gov/documents/2026producedwaterreport",
+      "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+      "https://texas.public.law/statutes/tex._water_code_section_11.042"
+    ],
+    "person_tags": []
   }
 ]
