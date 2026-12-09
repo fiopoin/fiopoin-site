@@ -199,5 +199,21 @@
   "weeks": {},
   "notes_policy": "Substack Notes post as the signed in user (FIOPO Intelligence); no option to post as a publication, so Notes are only posted for FIOPO Intelligence.",
   "last_run_at": "2026-12-09T09:55:33-06:00",
-  "cover_policy": "Each post gets a 1456x816 cover with the lead graphic shown whole and centered, so the publication homepage does not crop it."
+  "cover_policy": "Each post gets a 1456x816 cover with the lead graphic shown whole and centered, so the publication homepage does not crop it.",
+  "backfill": {
+    "Evan & Aama": {
+      "done": "2026-12-09",
+      "note": "Jokes from Nov 28 to Dec 5 published web only on Dec 9, post dates set to the morning after each joke",
+      "posts": {
+        "2026-11-28": "https://evanaama.substack.com/p/evan-and-aama-sunday-november-29",
+        "2026-11-29": "https://evanaama.substack.com/p/evan-and-aama-monday-november-30",
+        "2026-11-30": "https://evanaama.substack.com/p/evan-and-aama-tuesday-december-1",
+        "2026-12-01": "https://evanaama.substack.com/p/evan-and-aama-wednesday-december-de1",
+        "2026-12-02": "https://evanaama.substack.com/p/evan-and-aama-thursday-december-3",
+        "2026-12-03": "https://evanaama.substack.com/p/evan-and-aama-friday-december-4-2026",
+        "2026-12-04": "https://evanaama.substack.com/p/evan-and-aama-saturday-december-5",
+        "2026-12-05": "https://evanaama.substack.com/p/evan-and-aama-sunday-december-6-2026"
+      }
+    }
+  }
 }
