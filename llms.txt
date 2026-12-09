@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/): Tuesday, December 8, 2026. Brent fell to $89.63 on Tuesday, down $3.42 from early Monday, a cushion for fuel buyers. Reuters reports a fourth straight daily fall as a supply surplus outweighed Iran's claims that four tankers hit mines near Hormuz. Saudi Aramco cut its January Asia price to the widest discount since 2020.
-- [Rates and your savings: The Fed decides on Wednesday with a rate hike priced at 94.6%, after Australia's central bank held at an 18 year high.](https://fiopoin.com/news/2026-12-08/the-fed-decides-on-wednesday-with-a-rate-hike-priced-at-94-6-percent.html)
-- [Oil and the Gulf: Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/news/2026-12-08/oil-falls-for-a-fourth-day-to-under-90-as-a-supply-surplus-outweighs.html)
-- [Stocks: Tesla loses about $175 billion in value as merger talks with SpaceX end, and Nvidia faces a Wednesday filing deadline.](https://fiopoin.com/news/2026-12-08/tesla-loses-about-175-billion-in-value-as-merger-talks-with-spacex-end.html)
-- [Deals: Samsung is in talks to buy cooling maker Modexus for about $15 billion as Verizon agrees to $8 billion of deals.](https://fiopoin.com/news/2026-12-08/samsung-is-in-talks-to-buy-cooling-maker-modexus-for-about-15-billion.html)
+- [The Fed is set to raise rates to 4.00% to 4.25% today, its second hike this year, with inflation at 3.3%.](https://fiopoin.com/): Wednesday, December 9, 2026. A Fed hike today would lift rates to 4.00% to 4.25%, raising costs on cards and variable loans. CME FedWatch priced a quarter point move at 94.6% on December 4, with core PCE inflation at 3.3% and payrolls down 6,000 in November. The decision is at 2 p.m. ET.
+- [Rates and your savings: The Fed is set to raise rates to 4.00% to 4.25% today, its second hike this year, with inflation at 3.3%.](https://fiopoin.com/news/2026-12-09/the-fed-is-set-to-raise-rates-to-4-00-percent-to-4-25-percent-today-its.html)
+- [Oil and the Gulf: Oil climbs back above $90 after a Houthi drone hits a Saudi gas station, and Goldman lifts its forecast to $105.](https://fiopoin.com/news/2026-12-09/oil-climbs-back-above-90-after-a-houthi-drone-hits-a-saudi-gas-station.html)
+- [Stocks: Microsoft leads a tech rebound with a 4% gain as Nvidia's delayed quarterly filing comes due today.](https://fiopoin.com/news/2026-12-09/microsoft-leads-a-tech-rebound-with-a-4-percent-gain-as-nvidia-s.html)
+- [Deals: Samsung agrees to buy Modexus for $14.5 billion in cash, and Franco-Nevada pays Rio Tinto $2.75 billion for Utah silver.](https://fiopoin.com/news/2026-12-09/samsung-agrees-to-buy-modexus-for-14-5-billion-in-cash-and-franco.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Wednesday, December 9, 2026: The Fed is set to raise rates to 4.00% to 4.25% today, its second hike this year, with inflation at 3.3%.](https://fiopoin.com/archive/2026-12-09.html)
 - [Tuesday, December 8, 2026: Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/archive/2026-12-08.html)
 - [Monday, December 7, 2026: The Fed is set to raise rates on Wednesday even though the US lost 6,000 jobs in November.](https://fiopoin.com/archive/2026-12-07.html)
 - [Sunday, December 6, 2026: Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/archive/2026-12-06.html)
