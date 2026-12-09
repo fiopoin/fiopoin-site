@@ -193,6 +193,18 @@
         "source": "LinkedIn org 15980345 daily 7:00 post",
         "items": 1,
         "cover_image": true
+      },
+      "Evan & Aama (afternoon)": {
+        "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-and-time-fixers",
+        "note": false,
+        "emailed": false,
+        "items": 2,
+        "cover_image": true,
+        "source": "Instagram @evanandaama: joke 2026-12-09 17:00 UTC, Time Fixers 2026-12-09 22:00 UTC",
+        "images": [
+          "https://evanaama.com/social/daily/2026-12-09.png",
+          "https://evanaama.com/social/timefixers/2026-12-09.png"
+        ]
       }
     }
   },
@@ -215,5 +227,12 @@
         "2026-12-05": "https://evanaama.substack.com/p/evan-and-aama-sunday-december-6-2026"
       }
     }
+  },
+  "posted_sources": {
+    "Evan & Aama": [
+      "https://www.instagram.com/p/DgtBwzCDCUu/",
+      "https://www.instagram.com/p/DgvEM2SlzTU/",
+      "https://www.instagram.com/p/Dgvmi5plzT4/"
+    ]
   }
 }
