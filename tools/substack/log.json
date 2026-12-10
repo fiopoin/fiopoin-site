@@ -206,11 +206,54 @@
           "https://evanaama.com/social/timefixers/2026-12-09.png"
         ]
       }
+    },
+    "2026-12-10": {
+      "FIOPO Intelligence": {
+        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-thursday-december",
+        "note": true,
+        "note_url": "https://substack.com/@fiopoin/note/c-409090494",
+        "emailed": false,
+        "source": "social/today.json 2026-12-10",
+        "items": 3,
+        "cover_image": true
+      },
+      "Carbon Energy Nexus": {
+        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-thursday-december",
+        "note": false,
+        "emailed": false,
+        "source": "LinkedIn org 144146855 via Zapier",
+        "items": 3,
+        "cover_image": true
+      },
+      "Utica Midstream": {
+        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-thursday-december",
+        "note": false,
+        "emailed": false,
+        "source": "LinkedIn org 144153050 via Zapier (Boardwalk post of Dec 9 already in Dec 9 post)",
+        "items": 2,
+        "cover_image": true
+      },
+      "Water Capital Wire": {
+        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-thursday-december",
+        "note": false,
+        "emailed": false,
+        "source": "LinkedIn org 144158416 via Zapier (Leader of the Week has no image, text only)",
+        "items": 3,
+        "cover_image": true
+      },
+      "Produced Water Society": {
+        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-thursday-december",
+        "note": false,
+        "emailed": false,
+        "source": "LinkedIn org 15980345 daily 7:00 post",
+        "items": 1,
+        "cover_image": true
+      }
     }
   },
   "weeks": {},
   "notes_policy": "Substack Notes post as the signed in user (FIOPO Intelligence); no option to post as a publication, so Notes are only posted for FIOPO Intelligence.",
-  "last_run_at": "2026-12-09T09:55:33-06:00",
+  "last_run_at": "2026-12-10T07:52:45-06:00",
   "cover_policy": "Each post gets a 1456x816 cover with the lead graphic shown whole and centered, so the publication homepage does not crop it.",
   "backfill": {
     "Evan & Aama": {
