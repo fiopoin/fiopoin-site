@@ -1,0 +1,15 @@
+{
+  "note": "One entry per published post on Raj's personal LinkedIn. Evening runs update numbers for the last 7 days of posts (impressions, reactions, comments, reposts as shown on the activity page) and add followers, a lesson and the next experiment. Numbers only; no private details.",
+  "followers": [{"date": "2026-12-09", "linkedin": 7580}],
+  "posts": [
+    {"date": "2026-12-02", "topic": "Permian disposal 722 MGD, Pecos discharge permits, data centers", "format": "chart", "impressions": 1593, "reactions": 52, "comments": 13, "reposts": 11, "as_of": "2026-12-09"},
+    {"date": "2026-12-03", "topic": "salt as a managed solid, value per ton", "format": "chart", "impressions": 1100, "reactions": 16, "comments": 10, "reposts": 2, "as_of": "2026-12-09"},
+    {"date": "2026-12-06", "topic": "weekly recap plus SPE Live promotion", "format": "chart", "impressions": 543, "reactions": 15, "comments": 2, "reposts": 5, "as_of": "2026-12-09"},
+    {"date": "2026-12-07", "topic": "SPE Live day announcement", "format": "chart", "impressions": 544, "reactions": 9, "comments": 1, "reposts": 1, "as_of": "2026-12-09"},
+    {"date": "2026-12-08", "topic": "SPE Live recap, data center cooling", "format": "chart", "impressions": 518, "reactions": 14, "comments": 9, "reposts": 3, "as_of": "2026-12-09"},
+    {"date": "2026-12-09", "topic": "NPC study findings", "format": "chart", "impressions": 665, "reactions": 26, "comments": 5, "reposts": 6, "as_of": "2026-12-09"}
+  ],
+  "lessons": [
+    {"date": "2026-12-09", "lesson": "Same skeleton and white chart every day lost reach after Dec 3.", "experiment": "Dec 10: question-led trust post, humorous cartoon plus before and after card, broad tags across regulators and outlets, ask-not-tell framing."}
+  ]
+}

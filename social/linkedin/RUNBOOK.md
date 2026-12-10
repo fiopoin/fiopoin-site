@@ -32,6 +32,9 @@ Known cause of sign outs (Dec 8 to 9, 2026): the built-in browser keeps separate
 ## Track pending work
 After the 7:30 publish, write "pending": [...] on the day's log.json entry for every step not yet done (note, person_tags, article_note, replies). Each retry clears what it finishes. The evening run reads yesterday's entry and finishes or reports anything still pending before drafting.
 
+## Thought leadership loop (Raj, Dec 9, 2026)
+Every run: read VOICE.md and learnings.json before choosing the topic; in the evening run, update learnings.json with the last 7 days of post numbers from the activity page (impressions, reactions, comments, reposts) and the follower count, add one lesson and one experiment, and add any new insight about Raj's thinking to VOICE.md section 3. Mention the lesson and the planned experiment in one line of the approval message.
+
 ## Briefs for upcoming posts
 Before drafting, read social/linkedin/briefs/<post date>.md if it exists and follow it (Raj's direction for that day). Briefs never hold private details; the repo is public.
 

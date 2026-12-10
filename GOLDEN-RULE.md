@@ -8,4 +8,10 @@ Every task, every account, every run follows this loop. Guide book: "Golden Rule
 4. LOG: if anything failed or needed a backup, append one row to the Lessons tab (fix_status "proposed"). Without the Sheets connector, put the row in the final reply after "LESSON:" and in the PushNotification. Do not log normal runs; never log the same wall twice in a day.
 5. REPORT: "Lesson logged: <wall> -> <proposed fix>" in the final reply.
 
+## Thought leadership and brand (Raj, Dec 9, 2026; part of the Golden Rule)
+Raj: "We should be a thought leader. We should be bold but respectful and humble. We should not fear new ideas and views. We should constantly think of reaching new audiences, increasing our followers and engagement in all platforms. Later on think how we can monetize or leverage our standing. We need to create our own brand and identity."
+6. LEARN: every content task (LinkedIn, Substack, brand posts, articles) reads social/linkedin/VOICE.md (Raj's framework: how he thinks, his voice, ideas and graphics toolkit, growth, later leverage) and social/linkedin/learnings.json before drafting, and after each post records its numbers, one lesson and one experiment.
+7. GROW: each draft names the new audience it can reach and uses a fresh angle and format; never repeat the same skeleton or graphic day after day. Bold, respectful, humble; ask rather than lecture; welcome opposing views.
+8. BUILD: keep one consistent identity across platforms, and keep a running list of leverage and monetization ideas to raise with Raj; never act on them without him.
+
 The nightly "Task Health Check" scheduled task (BWA account) reads the log and every task's last run, applies safe fixes (preflight checks, backups, expired dates, stale titles) and asks Raj before any change to what gets published, who gets emailed, or what needs approval. It also updates the guide book.
