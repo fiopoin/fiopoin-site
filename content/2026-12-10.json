@@ -1,0 +1,1527 @@
+{
+ "date": "2026-12-10",
+ "date_long": "Thursday, December 10, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "4.25%",
+    "text": "The Federal Reserve raised its target range by a quarter point on Wednesday to 4.00% to 4.25%, in a unanimous vote. It is the second hike of 2026. Nine officials project two more hikes in 2027 and eight project three, Schwab reports."
+   },
+   {
+    "label": "The driver",
+    "value": "3.8%",
+    "text": "PCE inflation ran at 3.8% in October, and the core measure at 3.3%, against a 2% target. The Fed does not expect to reach 2% until 2029."
+   },
+   {
+    "label": "The markets",
+    "value": "4.94%",
+    "text": "The 10 year Treasury yield fell to about 4.94% and the S&P 500 closed almost unchanged at 7,258.07. The gap between 2 year and 10 year yields narrowed to 16 basis points, the lowest since late 2024, Saxo says."
+   },
+   {
+    "label": "Your home",
+    "value": "3.49M",
+    "text": "Existing home sales fell 6.2% in November to an annual pace of 3.49 million, the lowest since July 2010, the National Association of Realtors says. The 30 year mortgage averaged 7.20% in November, against 6.24% a year earlier."
+   },
+   {
+    "label": "You",
+    "value": "3.7%",
+    "text": "November consumer prices arrive at 8:30 a.m. ET today, and Dow Jones economists expect a 3.7% annual rise. A higher number would strengthen the case for a January hike, which traders priced at 67%."
+   }
+  ],
+  "caption": "Sources: Charles Schwab; J.P. Morgan Wealth Management; National Association of Realtors, citing Freddie Mac; VistaP Global; Saxo, December 9 to 10, 2026. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,258.07",
+   "note": "Wed, +0.01%",
+   "dir": "flat"
+  },
+  {
+   "label": "10 year Treasury",
+   "value": "4.94%",
+   "note": "Thu Europe, -4 bp",
+   "dir": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$89.70",
+   "note": "Wed settle, -1.16%",
+   "dir": "down"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$48,896",
+   "note": "Thu Europe, -2.96%",
+   "dir": "down"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,775",
+   "note": "Thu Europe, -1.5%",
+   "dir": "down"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.46",
+   "note": "Dec 9, AAA",
+   "dir": "down"
+  }
+ ],
+ "yesterday": {
+  "label": "Wednesday, December 9",
+  "items": [
+   {
+    "label": "Rates",
+    "text": "The Fed raised rates to 4.00% to 4.25%, the Bank of Canada went to 2.75%, and Brazil held at 13.75%."
+   },
+   {
+    "label": "Stocks",
+    "text": "The S&P 500 rose 0.01% and the Nasdaq 0.16%. Micron jumped 11%, and Microsoft fell about 4%."
+   },
+   {
+    "label": "Nvidia",
+    "text": "Nvidia filed its late quarterly report and said fines over Taiwan deliveries could be material."
+   },
+   {
+    "label": "Deals",
+    "text": "Melrose received an £8.8 billion takeover proposal from Advent and Bain, and its shares jumped nearly 22%."
+   },
+   {
+    "label": "Housing",
+    "text": "US existing home sales fell 6.2% in November to the lowest pace since July 2010."
+   },
+   {
+    "label": "Oil",
+    "text": "Brent settled at $89.70, down 1.16%, after US crude stocks rose 2.4 million barrels."
+   }
+  ],
+  "sources": [
+   {
+    "name": "VistaP Global market summary, Dec 9",
+    "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+   },
+   {
+    "name": "Bank of Canada, Dec 9",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "The Rio Times on Copom, Dec 9",
+    "url": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026"
+   },
+   {
+    "name": "StockAnalysis, Dec 9",
+    "url": "https://stockanalysis.com/news/nvidia-cuts-jensen-huang-salary-to-1/"
+   },
+   {
+    "name": "Saxo quick take, Dec 10",
+    "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+   },
+   {
+    "name": "National Association of Realtors, Dec 9",
+    "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+   },
+   {
+    "name": "The Star, Dec 10",
+    "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "money",
+   "topic": "Rates and housing",
+   "headline": "The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for loans and homes"
+   },
+   "happened": "The Fed raised its target range by a quarter point to 4.00% to 4.25% on Wednesday, in a 12 to 0 vote. Payrolls fell by 6,000 in November, but PCE inflation was 3.8% in October and the third quarter economy grew at a 4.3% annual rate. The same morning, the National Association of Realtors said existing home sales fell 6.2% in November to a 3.49 million annual pace, the lowest since July 2010, with the median price down 0.1% from a year earlier at $409,400.",
+   "happening": "The median Fed official now sees rates at 4.6% at the end of 2027, up from 4.1% in September, J.P. Morgan Wealth Management reports. Traders priced a 67% chance of another quarter point in January. The Fed lifted its 2027 core inflation forecast to 2.7% from 2.5%, Redfin reports. Chair Kevin Warsh said he does not believe the Fed is behind the curve, and that a different practice could replace the rate forecasts known as the dot plot.",
+   "could": {
+    "odds": [
+     {
+      "label": "10 year yield at or below 5% on Jan 8",
+      "pct": 58
+     },
+     {
+      "label": "10 year yield above 5% on Jan 8",
+      "pct": 42
+     }
+    ],
+    "text": "Long yields fell after the hike even as the Fed signaled more, which suggests investors expect slower growth. A hot inflation number today is the quickest way back above 5%.",
+    "note": "FIOPO read for the next 30 days. Our December 2 call of above 5% on January 1 stays open and will be scored. The 67% January figure is market odds. Judgment, not fact."
+   },
+   "you": [
+    "Buying a home? Supply is 5.2 months, up from 4.2 a year ago, so you have more room to negotiate price and repairs.",
+    "Carry a card balance or home equity line? Expect a quarter point more within one or two statements, and pay the highest rate first.",
+    "Holding cash? Compare your savings rate with Treasury bills now that the Fed's range starts at 4.00%."
+   ],
+   "watch": "US consumer prices at 8:30 a.m. ET today, PCE inflation on December 23, and the next Fed meeting on January 26 to 27.",
+   "sources": [
+    {
+     "name": "Charles Schwab on the Fed, Dec 9",
+     "url": "https://www.schwab.com/learn/story/fomc-meeting"
+    },
+    {
+     "name": "J.P. Morgan Wealth Management on the Fed, Dec 9",
+     "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+    },
+    {
+     "name": "Redfin on the Fed, Dec 9",
+     "url": "https://www.redfin.com/news/fed-hikes-rates-december-2026/"
+    },
+    {
+     "name": "National Association of Realtors, Dec 9",
+     "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+    },
+    {
+     "name": "VistaP Global market summary, Dec 9",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+     "name": "Saxo quick take, Dec 10",
+     "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Fed raised rates in September, paused in October and raised again on Wednesday, J.P. Morgan Wealth Management reports. In November, Governor Christopher Waller said a half point move was probably necessary, according to Schwab. The committee settled on a quarter point without a dissent, despite President Trump's repeated calls for lower rates, AP reports.",
+       "Housing is feeling it. Mortgage rates averaged 7.33% in October and 7.20% in November, and sales fell in all four US regions in November, the Realtors group says. The West was hit hardest, with sales down 21.3% from a year earlier."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Core PCE inflation at 3.3% is the highest since 1992 outside the 2021 to 2023 surge, Schwab says. The Fed's September forecast put the end of 2027 rate at 4.1%; it is now 4.6%, half a point higher. Its estimate of where rates settle in the long run also rose, to 3.4% from 3.2%.",
+       "Home prices have barely moved, down 0.1% in a year, while sales are down 14.7%. The Realtors' affordability index stands at 104.3, against an average of 126.2 since 1981."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "First time buyers made up 31% of November sales, and cash buyers 30%, up from 27% a year ago. Cash buyers avoid the mortgage rate, so higher rates tilt the market toward them. Sellers in the West face the weakest demand.",
+       "Outside the US, central banks are splitting. Canada raised its rate to 2.75% on Wednesday; Switzerland held at 0% on Thursday, though it said inflation rose to 1.4% in November from 0.8% in August."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "November CPI is due today, PCE inflation on December 23, the jobs report on January 8 and December CPI on January 13. The Fed meets on January 26 to 27. J.P. Morgan Wealth Management expects one more quarter point hike in early 2027, likely the last of the cycle, which is fewer than the Fed itself projects."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "AP via ClickOrlando, Dec 10",
+      "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+     },
+     {
+      "name": "Bank of Canada, Dec 9",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+     },
+     {
+      "name": "Swiss National Bank, Dec 10",
+      "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "topic": "The Gulf and oil",
+   "headline": "A Houthi missile attack damages Riyadh's Kingdom Tower and injures 13, yet oil falls as US stockpiles grow.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for Gulf security and fuel"
+   },
+   "happened": "A projectile struck the Kingdom Tower in central Riyadh, injuring seven Saudi citizens and six foreign residents, Saudi Civil Defence said, Al Jazeera reports. The Saudi led coalition said it intercepted two ballistic missiles and that a tower sustained material damage. Houthi spokesperson Yahya Saree had urged people on Tuesday to evacuate the tower, calling it a legitimate target. Prince Alwaleed bin Talal confirmed the attack and ordered repairs, and the UAE condemned it.",
+   "happening": "Oil fell anyway. Brent settled at $89.70 on Wednesday, down 1.16% and its lowest close in over two weeks, after US crude stocks rose 2.4 million barrels and distillates 5.9 million, The Star reports. Goldman Sachs data showed Gulf oil exports in November at 88% of their 2025 daily average. Separately, Iran's navy said a tanker caught fire after hitting a mine in the eastern Strait of Hormuz, and Secretary of State Marco Rubio said economic pressure on Iran would continue, Gulf News reports.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent below $100 on Jan 9",
+      "pct": 75
+     },
+     {
+      "label": "Brent at or above $100 on Jan 9",
+      "pct": 25
+     }
+    ],
+    "text": "Brent has stayed near $90 for days through repeated attacks, because exports keep moving and US fuel stocks are rising. Damage to a major oil site or a long closure in Hormuz would change that.",
+    "note": "FIOPO read for the next 30 days. Our November 27 call of below $100 on December 27 stays open. Judgment, not fact."
+   },
+   "you": [
+    "Filling up? AAA's US average was $3.46 on December 9, down three cents in a week, so there is no reason to rush.",
+    "Heating with oil or running diesel? Distillate stocks just had their biggest weekly rise since January 2025; ask your supplier for a fresh quote.",
+    "Traveling through Riyadh? Check your airline's status and your government's travel advice before you leave."
+   ],
+   "watch": "Any new strikes on Saudi cities or energy sites, and Iraq's proposal for regional ministers to mediate between the US and Iran.",
+   "sources": [
+    {
+     "name": "Al Jazeera, Dec 9",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    {
+     "name": "The Star, Dec 10",
+     "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build"
+    },
+    {
+     "name": "Gulf News live updates, Dec 10",
+     "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
+    },
+    {
+     "name": "Saxo quick take, Dec 10",
+     "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+    },
+    {
+     "name": "Yahoo News citing AAA, Dec 9",
+     "url": "https://www.yahoo.com/news/us/articles/gas-prices-12-09-26-182450151.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Kingdom Tower is the latest of several Riyadh sites hit or threatened since fighting resumed over the summer between the Houthis and the Saudi backed Yemeni government, Al Jazeera reports. A drone caused minor damage to the Faisaliah Tower on Sunday. Missile debris wounded at least four people near the Taawanyah tower on December 3, and November brought attacks on the Public Investment Fund tower and an Aramco building. On Tuesday a drone hit a gas station in Khamis Mushait, injuring four workers, The National reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Brent near $90 is well above the roughly $72 it traded at before the Iran war began in late February, but well below this year's peak, AP reports. Prices have dropped more than 5% since early December, Gulf News says. The US stock build explains part of it: crude inventories reached 424.6 million barrels, gasoline rose 4.4 million and distillates rose nearly 4 million more than forecast.",
+       "Forecasters disagree on what follows. Goldman Sachs raised its December Brent forecast to $105 from $90, Reuters reported on Wednesday, while Morgan Stanley cut its first quarter 2027 forecast to $95 from $100."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Riyadh's business districts are now among the targets, along with energy sites and shipping in the Gulf. Airlines pay too: IATA says carriers flew an extra 73.3 million kilometers between March and October to avoid restricted airspace, though the detour had shrunk to about 19 kilometers a flight by October, from 461 in March."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Iraq's foreign minister proposed a group of regional ministers to mediate, and a separate meeting of Iran, Iraq and six Gulf states. In Washington, Senate Democrats want to limit funding for new offensive operations against Iran in spending talks, which Rubio said the White House would oppose. Government funding expires on Friday."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "AP via ClickOrlando, Dec 10",
+      "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+     },
+     {
+      "name": "The National, Dec 8",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/four-workers-injured-as-houthi-drone-attack-causes-fire-at-saudi-gas-station/"
+     },
+     {
+      "name": "WiseVoter citing Reuters, Dec 9",
+      "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
+     }
+    ]
+   }
+  },
+  {
+   "id": "markets",
+   "topic": "AI chips",
+   "headline": "Nvidia files its late report, warns fines could be material, and cuts Jensen Huang's salary to $1.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for index funds"
+   },
+   "happened": "Nvidia filed its delayed quarterly report on Wednesday, the last day of its extension. It said it is reviewing certain Taiwan deliveries of controlled products involving one customer, and that fines and penalties are reasonably possible and could be material, with no estimate of the amount. The company cited material weaknesses, saying senior management failed to set an appropriate tone at the top. Results did not change: revenue was $115.8 billion and net income $65.3 billion.",
+   "happening": "Chief executive Jensen Huang's base salary drops to $1 through fiscal 2028, with no cash bonus or new stock awards, StockAnalysis reports. The SEC, the Justice and Commerce departments and several states are investigating, and Huang testifies to the House Intelligence Committee behind closed doors today. Nvidia closed up 2.3% at $132.82 before the filing. Broadcom, also reporting on Wednesday, said AI chip revenue rose 245% to $22.3 billion and forecast $26.0 billion for this quarter.",
+   "could": {
+    "odds": [
+     {
+      "label": "No Nvidia fine or charge announced by Jan 9",
+      "pct": 88
+     },
+     {
+      "label": "A fine or charge announced by Jan 9",
+      "pct": 12
+     }
+    ],
+    "text": "Export control cases usually take far longer than a month, and Nvidia's own review is still open. New disclosures are more likely than a penalty.",
+    "note": "FIOPO read for the next 30 days. Our call that Nvidia would file by December 9 came true. Judgment, not fact."
+   },
+   "you": [
+    "Own an S&P 500 or Nasdaq fund? You likely own both Nvidia and Broadcom, so check how much of your balance sits in chip stocks.",
+    "Hold Nvidia shares directly? Read the legal and controls sections of the 10-Q before deciding anything.",
+    "Work in hardware sales? Expect tighter checks on where AI servers end up, and keep end user paperwork complete."
+   ],
+   "watch": "Huang's closed session with the House Intelligence Committee today, and Micron's results on December 17.",
+   "sources": [
+    {
+     "name": "Nvidia Form 10-Q, SEC, Dec 9",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "name": "StockAnalysis, Dec 9",
+     "url": "https://stockanalysis.com/news/nvidia-cuts-jensen-huang-salary-to-1/"
+    },
+    {
+     "name": "Stocktwits via Yahoo Finance, Dec 9",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html"
+    },
+    {
+     "name": "Broadcom results release, SEC, Dec 9",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+     "name": "VistaP Global market summary, Dec 9",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Nvidia's board opened an investigation on November 8 into Huang's relationship with a former executive of Megaspeed International, his relationships with employees, and possible export control violations, StockAnalysis reports. Huang resigned on November 11 over violations of the company's code of conduct, giving up unvested stock worth about $189 million. The board brought him back on November 22. The report, due in early December, slipped to December 9, the last day allowed before Nasdaq would have issued a deficiency notice, according to The Motley Fool."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Taiwan brought in $30.3 billion of revenue in the quarter, more than a quarter of Nvidia's total and up from $13.8 billion a year earlier. The review covers certain deliveries to one customer, not all of that business. Five direct customers based in Taiwan made up 91% of it.",
+       "Nvidia has also committed $390 billion to suppliers and capacity, against quarterly revenue of $115.8 billion. Broadcom's whole quarter was $35.4 billion, up 97%, and it now expects $125 billion of AI chip revenue next year, up from $115 billion, Yahoo Finance reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Index funds carry both stocks. Past assurances are affected too: Nvidia says PwC's report on its controls as of January 25 can no longer be relied on. Shareholders have filed class action and derivative lawsuits. Broadcom, despite its growth, was down more than 8% for the year at Wednesday's close of $316.37."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Nvidia plans to hire a chief compliance officer who reports to the board, and says it cannot estimate how long the fixes will take. Four executives received stock awards of $15 million each to stay. Huang speaks to lawmakers today, and Micron, which rose 11.1% on Wednesday when limits on its buybacks ended, reports on December 17."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Motley Fool on Nvidia's 10-Q, Dec 8",
+      "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+     },
+     {
+      "name": "Yahoo Finance on Broadcom, Dec 10",
+      "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html"
+     },
+     {
+      "name": "FinanceFeeds on Micron, Dec 10",
+      "url": "https://financefeeds.com/micron-mu-stock-739-thursday-after-11-percent-buyback-jump-bull-775-bear-665/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Deals",
+   "headline": "Advent and Bain propose £8.8 billion for Melrose, the UK maker of jet engine and aircraft parts.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for UK shares and aerospace"
+   },
+   "happened": "Melrose Industries said on Wednesday it received a possible cash offer from funds run by Advent International and Bain Capital, worth up to 705.4 pence a share: 700 pence in cash plus a final dividend of up to 5.4 pence. That values the company at about £8.8 billion and sits 31.3% above its prior close of 537.4 pence, FinChannel reports. The board said it would be minded to recommend the terms if the bidders make a firm offer.",
+   "happening": "No firm offer exists yet. UK rules give Advent and Bain until 5 p.m. London time on January 6 to bid or walk away, and the Takeover Panel can extend that. Melrose shares traded near 663 pence on Wednesday, about 6% below the full package, which shows investors see some risk that it fails. The bid lifted the sector: Safran rose 3.6% and MTU Aero Engines 4.3%, Saxo reports. The FTSE 100 closed at a record high.",
+   "could": {
+    "odds": [
+     {
+      "label": "Firm Melrose offer by Jan 6",
+      "pct": 60
+     },
+     {
+      "label": "Extension or no bid by Jan 6",
+      "pct": 40
+     }
+    ],
+    "text": "The board already supports the price and the bidders have access to its books. Checking a large aerospace and defense group over the holidays is the main reason the date could slip.",
+    "note": "FIOPO read for the next 30 days. Judgment, not fact."
+   },
+   "you": [
+    "Own Melrose shares? There is nothing to accept yet; wait for a firm offer document before you decide.",
+    "Hold a UK index fund? Takeovers replace listed shares with cash, so check whether your fund leans on a few large names.",
+    "Supply aircraft makers? Ask Melrose contacts whether contracts carry change of ownership terms."
+   ],
+   "watch": "A firm bid, an extension or a rival by January 6.",
+   "sources": [
+    {
+     "name": "FinChannel on Melrose, Dec 10",
+     "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+    },
+    {
+     "name": "MarketScreener on Melrose, Dec 9",
+     "url": "https://www.marketscreener.com/news/melrose-industries-shares-leap-as-receives-gbp8-8-billion-takeover-bid-ce7850dad181f52d"
+    },
+    {
+     "name": "Saxo quick take, Dec 10",
+     "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Melrose is largely the former GKN, which it bought in a hostile takeover in 2018 before spinning off the automotive arm, MarketScreener reports. The company said this proposal followed several earlier approaches from the same group. It arrived while Melrose was recovering from a disruption at its Garden Grove, California site, which it estimates will cost £70 million to £80 million in cash in 2026."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The 31.3% premium is well below that of this week's other large bid. Samsung agreed on Tuesday to pay 87% above the market price for Modexus, according to Bloomberg. It also sits between broker views on Melrose: RBC's target was 800 pence, Barclays' 710 pence, J.P. Morgan's 650 pence and UBS's 430 pence, FinChannel reports, though several of those targets are months old.",
+       "Excluding Garden Grove, Melrose expects 2026 revenue of £3.75 billion to £3.95 billion and adjusted operating profit of £700 million to £750 million. Net debt before leases is forecast near £1.48 billion. At 663.4 pence the shares cost about 19 times expected earnings."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Shareholders gain the most, and lose the most if the bid collapses back toward 537 pence. Shares of Safran and MTU rose on the news. The buyers face the cost of money: the Fed raised rates the same day, and higher rates make buyouts funded with debt more expensive. European banks fell 0.5% and technology shares 1.1% early on Thursday, Reuters reports."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The bidders are checking Melrose's accounts and must declare by January 6, 2027. A firm offer would start the formal process and a shareholder decision. If they withdraw, attention returns to Melrose's own forecast of £150 million to £200 million in free cash flow this year, excluding Garden Grove."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg via Business Standard, Dec 9",
+      "url": "https://www.business-standard.com/amp/world-news/samsung-to-buy-modexus-for-14-5-bn-in-south-korea-s-biggest-overseas-deal-126120900142_1.html"
+     },
+     {
+      "name": "Reuters via Business Recorder, Dec 10",
+      "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs"
+     },
+     {
+      "name": "Charles Schwab on the Fed, Dec 9",
+      "url": "https://www.schwab.com/learn/story/fomc-meeting"
+     }
+    ]
+   }
+  }
+ ],
+ "calc": {
+  "gas_now": 3.46,
+  "gas_year_ago": 2.94,
+  "gas_note": "US average $3.46 on December 9, 2026 vs $2.94 a year earlier (AAA, via Yahoo News)."
+ },
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "number",
+  "headline": "Nvidia says export fines could be material",
+  "points": [
+   "Late report filed on final day",
+   "SEC, Justice and Commerce investigating",
+   "Review covers one Taiwan customer"
+  ],
+  "stat": {
+   "value": "$1",
+   "label": "Jensen Huang's yearly base salary at Nvidia through January 2028, down from $1.5 million."
+  },
+  "watch": "Huang faces a House panel today. Nvidia closed Wednesday at $132.82.",
+  "icon": "chip",
+  "caption": "Nvidia cut CEO Jensen Huang's salary to $1 and told investors that export fines could be material. The company's delayed report, filed on December 9, says it is reviewing Taiwan deliveries to one customer. The SEC, Justice and Commerce departments are investigating.\n\nHuang testifies to a House committee in a closed session today.\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #Nvidia #Semiconductors #AI #Business"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "versus",
+   "headline": "Advent and Bain propose £8.8B for Melrose",
+   "points": [
+    "Up to 705.4 pence a share",
+    "Board minded to recommend it",
+    "Firm bid due by January 6"
+   ],
+   "versus": {
+    "title": "Melrose Industries, pence a share",
+    "a": {
+     "label": "Prior close",
+     "value": "537.4",
+     "n": 537.4
+    },
+    "b": {
+     "label": "Proposal",
+     "value": "705.4",
+     "n": 705.4
+    },
+    "delta": "+31.3%",
+    "note": "Private equity wants the UK maker of jet engine and aircraft parts. No firm offer yet."
+   },
+   "watch": "Shares traded near 663 pence Wednesday, below the proposal. Deadline: January 6.",
+   "icon": "plane",
+   "caption": "Melrose shareholders could get 31% more than Tuesday's price if an £8.8 billion private equity bid goes firm. Advent and Bain proposed up to 705.4 pence a share for the UK aircraft parts maker, and its board is minded to recommend it. They have until January 6 to make a firm offer.\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #MergersAndAcquisitions #PrivateEquity #Aerospace #Business"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "question",
+   "headline": "Fed lifts rates to 4.25%, hints at less guidance",
+   "points": [
+    "Unanimous quarter point hike",
+    "Two or three more seen in 2027",
+    "Dot plot may be replaced"
+   ],
+   "question": {
+    "ask": "Should the Fed keep publishing its interest rate forecasts?",
+    "a": "Yes, they help people plan",
+    "b": "No, they can mislead",
+    "fact": "Chair Warsh hinted at a different practice in 2027."
+   },
+   "watch": "Friday: US funding deadline and Brazil inflation. ECB and Bank of England decide Dec 17.",
+   "icon": "bank",
+   "caption": "The Fed may stop publishing the rate forecasts that borrowers and investors plan around. Chair Kevin Warsh said Wednesday the dot plot stays until the Fed settles on a different practice. The Fed had just raised rates to 4.00% to 4.25%, and most officials see two or three more hikes in 2027.\n\nShould the Fed keep publishing its interest rate forecasts? A: yes, they help people plan. B: no, they can mislead. A or B?\n\nGeneral information, not financial advice. More at fiopoin.com\n\n#FIOPO #FederalReserve #InterestRates #Economy"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan, Southeast Asia",
+   "headline": "Asian shares climb after the Fed, while China's November lending is seen far below last year.",
+   "text": "The Nikkei rose 0.9% and SoftBank 5.9% on Thursday, the Kospi gained 2% and Shanghai 1.1%, AP reports. Economists expect China's new bank loans at about 145 billion yuan in November, after a contraction of 100 billion in October but well below 390 billion a year earlier; official data are due by December 15. Japan's wholesale prices rose 7.7%, above forecasts, Saxo reports.",
+   "you": "Sell into China? Weak borrowing points to cautious buyers, so plan 2027 orders on signed contracts rather than forecasts.",
+   "sources": [
+    {
+     "name": "AP via ClickOrlando, Dec 10",
+     "url": "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+    },
+    {
+     "name": "IUX on China lending, Dec 9",
+     "url": "https://www.iux24.com/news/china-new-bank-lending-expected-to-rebound-in-november-despite-weak-demand-20261209/"
+    },
+    {
+     "name": "Saxo quick take, Dec 10",
+     "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+   "headline": "India's Nifty slips below 25,800 as technology shares give back part of a four day rally.",
+   "text": "The Nifty 50 was down 167 points at 25,796.10 on Thursday afternoon and the Sensex down 369 at 84,143.41, The Library reports. Infosys, HCLTech and Wipro each fell about 2% after the Nifty IT index had gained 8.8% over four sessions, and Reliance Industries fell 3.15%. Traders tied the technology selling to the Fed's signal of more hikes.",
+   "you": "Hold Indian technology funds? Their sales depend on US clients, so US inflation data can move them as much as local news.",
+   "sources": [
+    {
+     "name": "The Library on Indian markets, Dec 10",
+     "url": "https://thelibraryestate.com/india-markets-mid-afternoon-update-sensex-and-nifty-deepen-losses-as-it-drags-dec-10-2026/"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Switzerland, Norway, Ukraine, Turkey",
+   "headline": "Switzerland holds its rate at 0% and says it will act if inflation builds.",
+   "text": "The Swiss National Bank left its policy rate at 0% on Thursday, though inflation rose to 1.4% in November from 0.8% in August. It forecasts 0.9% for 2027 and 2028 and growth of 1.7% this year. The STOXX 600 opened down 0.27% at 654.22, Reuters reports, with ASML off 1.2% after warning about a US bill that could further restrict its sales in China. German inflation was confirmed at 2.7%.",
+   "you": "Borrow or bank in Swiss francs? Saxo says markets price hikes starting in March, so ask about fixed rates early in the new year.",
+   "sources": [
+    {
+     "name": "Swiss National Bank, Dec 10",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
+    {
+     "name": "Reuters via Business Recorder, Dec 10",
+     "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs"
+    },
+    {
+     "name": "Saxo quick take, Dec 10",
+     "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf states, Iran, Iraq, Israel, Egypt, Levant",
+   "headline": "Iraq offers to bring in regional ministers to mediate between the US and Iran.",
+   "text": "Iraqi Foreign Minister Fuad Hussein proposed a group of regional foreign ministers to mediate, after meeting Iran's Abbas Araghchi in Baghdad, Gulf News reports. In Israel, Gadi Eisenkot said he would submit a government to parliament on Thursday; he may have up to 54 of 120 seats, which could mean a minority government. IATA said airlines flew an extra 73.3 million kilometers from March to October to avoid war restricted airspace.",
+   "you": "Flying between Europe and Asia? Routes are nearly back to normal length, so compare fares again instead of assuming a war premium.",
+   "sources": [
+    {
+     "name": "Gulf News live updates, Dec 10",
+     "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Sub-Saharan Africa and North Africa",
+   "headline": "Kenya keeps its rate at 8.75% as inflation climbs to 7.6%, just above the target range.",
+   "text": "The Central Bank of Kenya held for a fifth straight meeting on Wednesday, The Rio Times reports. Inflation rose to 7.6% in November from 7.3%, above the 7.5% ceiling, with milk, maize products and air fares cited. The bank expects growth of 5.0% in 2026 and 5.3% in 2027, and private credit grew 10.6% in the year to September. It next meets in February.",
+   "you": "Saving in shillings? At these rates the gap over inflation is about 1.15 points, so compare Treasury bill yields before locking money up.",
+   "sources": [
+    {
+     "name": "The Rio Times on Kenya, Dec 9",
+     "url": "https://www.riotimesonline.com/kenya-keeps-rate-8-75-percent-december-2026"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru and neighbors",
+   "headline": "Brazil holds its Selic rate at 13.75% and raises its 2027 inflation forecast to 5.1%.",
+   "text": "All seven members of Brazil's rate committee voted on Wednesday to hold for a second meeting, The Rio Times reports. The bank lifted its 2027 inflation forecast to 5.1% from 4.7%, above the 4.5% ceiling. The real firmed to about 5.68 per dollar. Polymarket priced a 77% chance of no change in January. November inflation is due on Friday.",
+   "you": "Doing business in Brazil? Budget for high borrowing costs through 2027; economists in the Focus survey see the Selic at 13% by the end of that year.",
+   "sources": [
+    {
+     "name": "The Rio Times on Copom, Dec 9",
+     "url": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Football, France",
+   "headline": "beIN Sports buys all Ligue 1 TV rights from the 2027/28 season until 2032, beating Disney+.",
+   "text": "The Qatari broadcaster confirmed on Tuesday that it bought 100% of the rights to France's top football league, Yahoo Sports reports. Disney+ had also bid, and both sides raised their offers before a Monday meeting. The league had wanted to reach 300 million euros. Experts expect beIN to resell some matches, most likely to Canal+.",
+   "you": "Follow Ligue 1 in France? Wait for any resale deal before signing a long TV package for 2027.",
+   "sources": [
+    {
+     "name": "Yahoo Sports, Dec 9",
+     "url": "https://sports.yahoo.com/sports-business/articles/official-bein-sports-confirm-purchase-152400454.html"
+    }
+   ]
+  },
+  {
+   "topic": "Football, Qatar",
+   "headline": "Palmeiras beat Toluca 2 to 1 in Doha and meet South Africa's Mamelodi Sundowns on Saturday.",
+   "text": "Ramón Sosa scored the winner in the 81st minute on Wednesday, ESPN reports. The Palmeiras and Sundowns winner plays Paris Saint-Germain on December 16 for the Intercontinental Cup. The trip cost Toluca at home: with many of its best players in Qatar, it lost its Mexican league semifinal to Cruz Azul.",
+   "you": "Run a club or league? Crowded calendars carry a price, and Toluca's lost semifinal shows how global cups can clash with home income.",
+   "sources": [
+    {
+     "name": "ESPN, Dec 9",
+     "url": "https://www.espn.com/soccer/story/_/id/50733844/intercontinental-cup-2026-palmeiras-toluca-psg-derby-americas"
+    }
+   ]
+  },
+  {
+   "topic": "NFL, Washington",
+   "headline": "NFL owners approve a $300 million loan for the Commanders' new stadium.",
+   "text": "The loan is the most the league's stadium program allows, up from $200 million under the previous one, Front Office Sports reports. The project at the RFK Stadium site is put at roughly $3.7 billion, seats up to about 70,000 under a roof and is projected to open in 2030. Teams repay from premium seat income that would otherwise go to visiting teams.",
+   "you": "Live or invest near the RFK site? Ask the city for the construction schedule before signing a lease or a purchase.",
+   "sources": [
+    {
+     "name": "Front Office Sports, Dec 9",
+     "url": "https://frontofficesports.com/article/nfl-owners-approve-300m-for-commanders-new-stadium/"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Film, Spain",
+   "headline": "La Bola Negra earns seven Golden Globe nominations, a record for a Spanish production.",
+   "text": "The film by Javier Ambrossi and Javier Calvo is up for best drama, best film not in English, directing, screenplay, score, song and supporting actor, Latin Times reports. Musician Guitarricadelafuente is nominated twice, for acting and for the song La Nieve. The awards are on January 10.",
+   "you": "Want to see it before the awards? Search Netflix, which carries the film's official page, for the release date in your country.",
+   "sources": [
+    {
+     "name": "Latin Times, Dec 7",
+     "url": "https://www.latintimes.com/la-bola-negra-record-seven-golden-globe-nominations-602329"
+    },
+    {
+     "name": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/la-bola-negra-release-date-cast-photos"
+    }
+   ]
+  },
+  {
+   "topic": "Film and TV, US",
+   "headline": "The Odyssey leads the Golden Globes with nine nominations, and Beef tops television with five.",
+   "text": "The Invite also has seven film nominations and The Debut six, High On Films reports. Nikki Glaser hosts for a third straight year on January 10, live on CBS and streaming in the US on Paramount+ Premium.",
+   "you": "Only want the ceremony? A single month of streaming is cheaper than a yearly plan; set a reminder to cancel.",
+   "sources": [
+    {
+     "name": "High On Films, Dec 9",
+     "url": "https://www.highonfilms.com/where-to-watch-golden-globe-nominees-2027/"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Space",
+   "headline": "BepiColombo's two orbiters separate at Mercury, and both are in contact with Earth.",
+   "text": "ESA said it acquired a signal from its Mercury Planetary Orbiter after it split from Japan's Mio, Alo Japan reports. Teams are still checking that both are healthy. A software fault in November cut one engine burn short, but the craft still reached orbit. Mio's sunshield is due to be ejected on December 16, and science should start in April 2027.",
+   "you": "Teach or follow science? The two craft carry 16 instruments and the main mission lasts a year, so new Mercury data should arrive through 2027.",
+   "sources": [
+    {
+     "name": "Alo Japan citing ESA Operations, Dec 10",
+     "url": "https://www.alojapan.com/1574918/signal-acquired-europe-and-japans-bepicolombo-orbiters-separate-at-mercury/"
+    }
+   ]
+  },
+  {
+   "topic": "Medicine",
+   "headline": "A daily pill nearly doubled survival in a pancreatic cancer trial, one of 2026's medical milestones.",
+   "text": "Daraxonrasib is the first RAS inhibitor approved for pancreatic cancer. Patients in a Phase 3 trial lived a median of 13.2 months, against 6.7 months on standard chemotherapy, a Forbes contributor writes in a review of the year. It also lists the first gene therapy approved for a form of deafness.",
+   "you": "Facing this diagnosis in your family? Ask the oncologist whether the pill fits the case. This is general information, not medical advice.",
+   "sources": [
+    {
+     "name": "Forbes, Dec 9",
+     "url": "https://www.forbes.com/sites/juergeneckhardt/2026/12/09/six-life-changing-medical-advances-of-2026/"
+    }
+   ]
+  },
+  {
+   "topic": "AI chips",
+   "headline": "Broadcom now expects $125 billion of AI chip revenue next year, up from $115 billion.",
+   "text": "AI chip revenue more than tripled to $22.3 billion last quarter, and Broadcom forecasts $26 billion for this one, Yahoo Finance reports. The board approved a $20 billion buyback. The shares remain more than 8% lower this year, as investors question how the AI build out is paid for.",
+   "you": "Buying AI computing for a business? Custom chips are giving cloud providers alternatives to Nvidia, so ask for prices on both.",
+   "sources": [
+    {
+     "name": "Yahoo Finance on Broadcom, Dec 10",
+     "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html"
+    },
+    {
+     "name": "Broadcom results release, SEC, Dec 9",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "Bolivia's Salar de Uyuni turns into a giant mirror in the rainy season that starts in January.",
+   "text": "The Points Guy named Bolivia among its underrated winter destinations on December 1, pointing to the Salar de Uyuni, a salt flat of about 4,000 square miles at roughly 12,000 feet. It says the flat is especially mirror-like during the rainy season from January to March, and that nearby Laguna Colorada and Laguna Verde show red and green water.",
+   "you": "If you go between January and March, plan a day or two in La Paz or Uyuni first to adjust to the altitude before heading onto the salt flat.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_13-15_HDR.JPG/1280px-Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_13-15_HDR.JPG",
+    "alt": "The flat white salt crust of Salar de Uyuni in Bolivia stretching to the horizon under a wide sky.",
+    "credit": "Photo: Diego Delso, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_13-15_HDR.JPG"
+   },
+   "sources": [
+    {
+     "name": "The Points Guy, Dec 1",
+     "url": "https://thepointsguy.com/travel/underrated-winter-travel-destinations/"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Machu Picchu's conservation charge is waived through December 31 and returns on January 1.",
+   "text": "Peru's park service Sernanp set its conservation charge to zero from November 14 to December 31, 2026, so a foreign adult ticket costs S/152 now and S/163 from January 1, Latin Times reported on December 1. Culture Minister Alberto Beingolea said 2027 tickets are not yet on sale, and tourism groups estimate 150,000 to 200,000 January to March tickets are still pending. The reduced rates do not cover the Inca Trail.",
+   "you": "Going in early 2027? Watch the Culture Ministry's ticket site for the sales calendar and confirm the Inca Trail charge separately before you book flights.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Machu_Picchu,_Peru.jpg/1280px-Machu_Picchu,_Peru.jpg",
+    "alt": "The stone terraces and ruins of Machu Picchu in early morning light with Huayna Picchu peak behind.",
+    "credit": "Photo: Pedro Szekely, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg"
+   },
+   "sources": [
+    {
+     "name": "Latin Times, Dec 1",
+     "url": "https://www.latintimes.com/machu-picchu-ticket-prices-2027-602030"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "City visitor fees are adding to trip costs, and a survey finds many US travelers would change plans over them.",
+   "text": "Edinburgh began charging a 5% levy on overnight stays on July 24, 2026, and Venice charged day visitors 5 to 10 euros on 60 peak days this year, with about 30 euros on peak days under consideration for 2027 pending national approval, JayWay Travel reported via Stacker on December 2. In its survey of 1,000 US adults, 34% said a fee of $25 a day or less would make them switch destinations.",
+   "you": "Before you book a European city break, check the local visitor levy and day-tripper fee rules and add them to your per-night budget, since they are often charged on top of the room rate.",
+   "sources": [
+    {
+     "name": "KIRO 7 via Stacker and JayWay Travel, Dec 2",
+     "url": "https://kiro7.com/news/25-day-tourist-fees/7FFFIWKVEU3QNCYWPQ2BRB7EXU"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence",
+   "by": "Sebastian Mallaby",
+   "where": "Penguin Press, March 2026; Allen Lane in the UK",
+   "text": "Mallaby's profile of DeepMind co-founder Demis Hassabis draws on more than thirty hours of conversations with him and looks at the commercial and safety pressures behind the race toward advanced AI. This month it won the FT and Standard Chartered Business Book of the Year, making Mallaby the first author to win the award twice.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/books/the-infinity-machine"
+    },
+    {
+     "name": "The Bookseller, Dec 4",
+     "url": "https://www.thebookseller.com/news/sebastian-mallaby-becomes-first-author-to-win-ft-business-book-of-the-year-award-twice"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "The Real Wolf of Wall Street",
+   "by": "Directed by Jesse Sweet",
+   "where": "Paramount+, all three episodes from July 14, 2026",
+   "text": "A three part documentary series on the penny stock fraud run through the brokerage Stratton Oakmont and its aftermath, told through home videos and interviews with former brokers and investigators. A clear look at how high pressure sales tactics separate investors from their money.",
+   "sources": [
+    {
+     "name": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/tv/the_real_wolf_of_wall_street/s01"
+    },
+    {
+     "name": "Paramount+",
+     "url": "https://www.paramountplus.com/sneak-peak/the-real-wolf-of-wall-street-everything-you-need-to-know/"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 3",
+     "text": "NASA's Europa Clipper swung past Earth for a gravity boost toward Jupiter.",
+     "source": "BBC Sky at Night Magazine",
+     "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
+    },
+    {
+     "date": "Dec 4",
+     "text": "Zap Energy reported fusion plasma pressures peaking at 2.4 GPa, meeting a DOE milestone.",
+     "source": "Nuclear Newswire",
+     "url": "https://ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability"
+    },
+    {
+     "date": "Dec 5",
+     "text": "EPFL physicists published a theory for a fusion puzzle open since 1982: when plasmas reach high confinement.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 4",
+     "text": "TSMC broke ground on its fifth Arizona chip plant and pledged another $100 billion.",
+     "source": "Dealroom citing Reuters",
+     "url": "https://dealroom.co/news/179052-tsmc-adds-another-100b-to-its-arizona-chip-campus-lifting-planned-us-inv/"
+    },
+    {
+     "date": "Dec 7",
+     "text": "NASA released the first images from the Roman Space Telescope, including a 10 gigapixel view of the Milky Way's core with over 300 million stars.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+    },
+    {
+     "date": "Dec 10",
+     "text": "ESA and JAXA's BepiColombo split into two orbiters at Mercury, and both are in contact with Earth.",
+     "source": "Alo Japan citing ESA",
+     "url": "https://www.alojapan.com/1574918/signal-acquired-europe-and-japans-bepicolombo-orbiters-separate-at-mercury/"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Dec 10, 8:30 a.m. ET",
+    "what": "US consumer price index for November",
+    "where": "Bureau of Labor Statistics, Washington, D.C.",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   {
+    "when": "Dec 10",
+    "what": "Nobel Prize award ceremonies",
+    "where": "Stockholm Concert Hall; Peace Prize at Oslo City Hall",
+    "url": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+   },
+   {
+    "when": "Dec 10",
+    "what": "Jensen Huang testifies to the House Intelligence Committee, closed session",
+    "where": "Washington, D.C.",
+    "url": "https://stockanalysis.com/news/nvidia-cuts-jensen-huang-salary-to-1/"
+   },
+   {
+    "when": "Dec 10",
+    "what": "Costco quarterly results",
+    "where": "Online, company release",
+    "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+   },
+   {
+    "when": "Dec 10",
+    "what": "Central Reserve Bank of Peru rate decision",
+    "where": "Lima",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/"
+   },
+   {
+    "when": "Dec 11",
+    "what": "US government funding deadline",
+    "where": "Washington, D.C.",
+    "url": "https://gov.house/government-shutdown/"
+   },
+   {
+    "when": "Dec 11",
+    "what": "Tyson Fury vs. Anthony Joshua, streamed on Netflix",
+    "where": "Principality Stadium, Cardiff",
+    "url": "https://www.espn.com/boxing/story/_/id/49668253/tyson-fury-vs-anthony-joshua-cardiff-start-friday"
+   },
+   {
+    "when": "Dec 11",
+    "what": "Brazil November consumer prices (IPCA)",
+    "where": "IBGE, Rio de Janeiro",
+    "url": "https://www.riotimesonline.com/fed-brazil-copom-rate-decision-december-9-2026/"
+   },
+   {
+    "when": "Dec 12",
+    "what": "Intercontinental Cup, Palmeiras vs. Mamelodi Sundowns",
+    "where": "Qatar, venue not yet listed",
+    "url": "https://www.espn.com/soccer/story/_/id/50733844/intercontinental-cup-2026-palmeiras-toluca-psg-derby-americas"
+   },
+   {
+    "when": "Dec 15",
+    "what": "Central Bank of Chile rate decision, Governor Costa's last",
+    "where": "Santiago",
+    "url": "https://finance.yahoo.com/economy/articles/chile-economy-minister-concedes-zero-173621850.html"
+   },
+   {
+    "when": "Dec 16",
+    "what": "IPL 2027 player auction",
+    "where": "Goa, India",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+   },
+   {
+    "when": "Dec 16",
+    "what": "India and EU sign their free trade agreement",
+    "where": "Brussels",
+    "url": "https://www.business-standard.com/amp/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html"
+   },
+   {
+    "when": "Dec 16",
+    "what": "FIFA Intercontinental Cup final, Paris Saint-Germain vs. Challenger Cup winner",
+    "where": "Qatar, venue not yet listed",
+    "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/match-schedule-announced-qatar-2026"
+   },
+   {
+    "when": "Dec 17",
+    "what": "Bank of England rate decision",
+    "where": "London",
+    "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+   },
+   {
+    "when": "Dec 17 to 18",
+    "what": "Bank of Japan rate decision",
+    "where": "Tokyo",
+    "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+   },
+   {
+    "when": "Dec 17",
+    "what": "European Central Bank rate decision",
+    "where": "Frankfurt",
+    "url": "https://jbiznews.com/euro-zone-inflation-eases-to-3-7-in-november-as-markets-still-price-an-ecb-hike/"
+   },
+   {
+    "when": "Dec 17",
+    "what": "Micron quarterly results",
+    "where": "Online, company release",
+    "url": "https://financefeeds.com/micron-mu-stock-739-thursday-after-11-percent-buyback-jump-bull-775-bear-665/"
+   },
+   {
+    "when": "Dec 17 to 18",
+    "what": "European Council summit on the 2028 to 2034 EU budget",
+    "where": "Brussels",
+    "url": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
+   },
+   {
+    "when": "Dec 18",
+    "what": "Avengers: Doomsday opens in theaters",
+    "where": "Worldwide",
+    "url": "https://creatordb.app/free-tools/whats-trending-on-youtube-today/united-states/"
+   },
+   {
+    "when": "Dec 23",
+    "what": "US PCE inflation for November",
+    "where": "Bureau of Economic Analysis",
+    "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+   },
+   {
+    "when": "Dec 24, 5 p.m. UK",
+    "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Dec 24",
+    "what": "Shah Rukh Khan's King opens in theaters",
+    "where": "India",
+    "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+   },
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "Las Vegas Convention Center and other venues, Las Vegas",
+    "url": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "US-China trade truce expires",
+    "where": "Washington and Beijing",
+    "url": "https://whtc.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards",
+    "where": "On CBS and Paramount+, venue not yet listed",
+    "url": "https://www.highonfilms.com/where-to-watch-golden-globe-nominees-2027/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos Congress Centre, Davos, Switzerland",
+    "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Sugar Land Marriott, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/calendar-event/37th-annual-conference/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/calendar-event/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/calendar-event/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "Aberdeen edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/calendar-event/aberdeen/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "Midland edition",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/calendar-event/midland-texas/"
+   },
+   {
+    "when": "Sep 16 to 17",
+    "what": "Neuquén and Buenos Aires edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/calendar-event/neuquen-buenos-aires/"
+   },
+   {
+    "when": "Nov 1",
+    "what": "Asia Edition",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/calendar-event/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/calendar-event/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates are from the Produced Water Society calendar; the UAE listing gives November 30 but describes the event as December 2027. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society calendar",
+    "url": "https://producedwatersociety.com/calendar/"
+   },
+   {
+    "name": "Federal Reserve",
+    "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/world/story/trump-xi-putin-set-for-unprecedented-trilateral-talks-at-apec-summit-in-shenzhen-567494-2026-11-14"
+   },
+   {
+    "name": "Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   {
+    "name": "Nobel Prize",
+    "url": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+   },
+   {
+    "name": "audioXpress on CES dates, Oct 8",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "name": "Davos",
+    "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027"
+   },
+   {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+   },
+   {
+    "name": "IC Markets",
+    "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+   },
+   {
+    "name": "FinChannel",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "The Rio Times",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-19-2026"
+   },
+   {
+    "name": "AAA",
+    "url": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/"
+   },
+   {
+    "name": "The Nigeria Brief",
+    "url": "https://frontierbriefmedia.substack.com/p/the-nigeria-brief-thursday-19-november"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+   },
+   {
+    "name": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-23-2026"
+   },
+   {
+    "name": "Korea Daily",
+    "url": "https://en.koreadaily.com/asia-artist-awards-2026-lineup/"
+   },
+   {
+    "name": "The Rio Times, Africa",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-november-21-2026/"
+   },
+   {
+    "name": "Yahoo Finance earnings calendar",
+    "url": "https://finance.yahoo.com/calendar/earnings?day=2026-11-24"
+   },
+   {
+    "name": "The Rio Times, Africa",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-november-25-2026/"
+   },
+   {
+    "name": "The Rio Times, sports",
+    "url": "https://www.riotimesonline.com/latin-america-sports-daily-thursday-november-26-2026/"
+   },
+   {
+    "name": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+   },
+   {
+    "name": "Imperial Brands statement, Nov 26",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "investingLive citing Reuters, Nov 27",
+    "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+   },
+   {
+    "name": "NASA, Nov 27",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+   },
+   {
+    "name": "Reuters via WHTC, Nov 27",
+    "url": "https://whtc.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
+   },
+   {
+    "name": "PTI via Upstox, Nov 26",
+    "url": "https://upstox.com/news/business-news/economy/india-s-gdp-growth-seen-at-7-6-in-q2-led-by-investments-ind-ra/article-204039/"
+   },
+   {
+    "name": "Billionaires.Africa, Nov 27",
+    "url": "https://www.billionaires.africa/2026/11/27/african-wealth-briefing-fri-nov-27-2026/"
+   },
+   {
+    "name": "The Rio Times, Spain election, Nov 27",
+    "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+   },
+   {
+    "name": "Newsquawk week in focus, Nov 27",
+    "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+   },
+   {
+    "name": "The Rio Times week ahead, Nov 29",
+    "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+   },
+   {
+    "name": "CMC Markets week ahead, Nov 27",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+   },
+   {
+    "name": "Formula 1, Nov 28",
+    "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+   },
+   {
+    "name": "AP via ABC News, Nov 28",
+    "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+   },
+   {
+    "name": "Space.com, Nov 29",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   },
+   {
+    "name": "The South Africa Brief, Nov 30",
+    "url": "https://thesouthafricabrief.substack.com/p/the-week-ahead-30-november-3-december"
+   },
+   {
+    "name": "Sports Illustrated, Nov 29",
+    "url": "https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-qatar-grand-prix"
+   },
+   {
+    "name": "Gulf News, Nov 30",
+    "url": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
+   },
+   {
+    "name": "Traders Agency citing OPEC statement, Nov 29",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Tesla Mag, Nov 30",
+    "url": "https://www.tesla-mag.com/en/spacex-tesla-merger-what-we-know/"
+   },
+   {
+    "name": "CappNotes closing look, Nov 30",
+    "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+   },
+   {
+    "name": "JBizNews citing CNBC and Reuters, Dec 1",
+    "url": "https://jbiznews.com/euro-zone-inflation-eases-to-3-7-in-november-as-markets-still-price-an-ecb-hike/"
+   },
+   {
+    "name": "IC Markets, Dec 2",
+    "url": "https://www.ic.com/blog/u-s-futures-steady-as-ai-stocks-drive-market-gains-2nd-december-2026-ic/"
+   },
+   {
+    "name": "Unite.AI, Dec 1",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "AP via ClickOnDetroit, Dec 2",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Pinkvilla, Dec 1",
+    "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+   },
+   {
+    "name": "Kotak Neo, Dec 3",
+    "url": "https://kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations"
+   },
+   {
+    "name": "The Rio Times Africa brief, Dec 2",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-2-2026/"
+   },
+   {
+    "name": "IC Markets Asia forecast, Dec 3",
+    "url": "https://www.ic.com/blog/asia-fundamental-forecast-03-december-2026-ic/"
+   },
+   {
+    "name": "Fortune, Dec 2",
+    "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
+   },
+   {
+    "name": "Reuters via TimesLIVE, Dec 5",
+    "url": "https://www.timeslive.co.za/news/africa/2026-12-05-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
+   },
+   {
+    "name": "TechCrunch, Dec 4",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+   },
+   {
+    "name": "StockTitan, Dec 4",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+   },
+   {
+    "name": "Euronews, Dec 4",
+    "url": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
+   },
+   {
+    "name": "Sidley Austin, Dec 4",
+    "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies"
+   },
+   {
+    "name": "The Private Banker, Dec 5",
+    "url": "https://leprivatebanker.com/2026/12/05/fed-and-bank-of-canada-head-into-next-weeks-decisions-with-rate-hikes-priced-in-and-a-half-point-move-still-on-the-table/"
+   },
+   {
+    "name": "FXStreet week ahead, Dec 4",
+    "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-central-banks-and-us-inflation-come-to-the-fore-202612041826"
+   },
+   {
+    "name": "Saxo, Dec 7",
+    "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+   },
+   {
+    "name": "Reuters poll via WHTC, Dec 7",
+    "url": "https://whtc.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/"
+   },
+   {
+    "name": "TipRanks, Dec 7",
+    "url": "https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline"
+   },
+   {
+    "name": "Business Standard, Dec 7",
+    "url": "https://www.business-standard.com/amp/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html"
+   },
+   {
+    "name": "beIN Sports, Dec 7",
+    "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/how-much-prize-money-is-at-stake-in-the-2026-fifa-intercontinental-cup-2026-12-07"
+   },
+   {
+    "name": "The Rio Times global briefing, Dec 9",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/"
+   },
+   {
+    "name": "J.P. Morgan Wealth Management on the Fed, Dec 9",
+    "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+   },
+   {
+    "name": "ESPN, Dec 9",
+    "url": "https://www.espn.com/soccer/story/_/id/50733844/intercontinental-cup-2026-palmeiras-toluca-psg-derby-americas"
+   },
+   {
+    "name": "FinChannel on Melrose, Dec 10",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Bank of Canada, Dec 9",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "High On Films, Dec 9",
+    "url": "https://www.highonfilms.com/where-to-watch-golden-globe-nominees-2027/"
+   },
+   {
+    "name": "GOV.HOUSE shutdown tracker, Dec 10",
+    "url": "https://gov.house/government-shutdown/"
+   }
+  ]
+ },
+ "trending": {
+  "label": "Trending online",
+  "items": [
+   {
+    "where": "YouTube US",
+    "text": "The teaser for Godzilla x Kong: Supernova ranked second on the trending list on December 9."
+   },
+   {
+    "where": "YouTube US",
+    "text": "HBO Max's final trailer for its Harry Potter and the Philosopher's Stone series ranked fourth."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Trendoday, YouTube US, Dec 9",
+    "url": "https://trendoday.com/youtube/2026/12/09"
+   }
+  ]
+ }
+}
