@@ -1,31 +1,127 @@
 {
   "note": "Produced water community to invite in a first-hour comment on each of Raj's posts (Raj, Dec 10, 2026). LinkedIn links at most 13 people per comment. Pick the 13 most relevant to the topic, always including recent commenters on Raj's posts; rotate the rest. Use the exact LinkedIn display name and check the headline before picking.",
   "people": [
-    {"name": "Laura Capper", "headline": "President & CEO, EnergyMakers Advisory Group | CAP Resources", "source": "Raj's list"},
-    {"name": "Ted Wooten", "headline": "Director - Subsurface Engineering at NGL Energy Partners LP", "source": "Raj's list"},
-    {"name": "Zachary Stoll", "headline": "Assistant Director, New Mexico Produced Water Research Consortium (NMPWRC)", "source": "Raj's list"},
-    {"name": "Jonna D Smoot", "headline": "Strategic Business Development | Energy, Water & Infrastructure | Permian Basin", "source": "Raj's list"},
-    {"name": "Steve Coffee", "headline": "Advocate for Sustainability | Future of Water Treatment", "source": "Raj's list"},
-    {"name": "Zacariah Hildenbrand, Ph.D.", "headline": "Environmental and criminal forensics", "source": "Raj's list; commenter"},
-    {"name": "Michael Grossman", "headline": "Leading Innovation in Industrial Water Treatment", "source": "Raj's list"},
-    {"name": "Rick McCurdy", "headline": "Vice President - Innovation and Sustainability", "source": "Raj's list; commenter"},
-    {"name": "Joe de Almeida", "headline": "Board Member & Treasurer Produced Water Society", "source": "Raj's list"},
-    {"name": "Adrianne Lopez Billings", "headline": "Technical R&D Director at Texas Pacific Water Resources", "source": "Raj's list"},
-    {"name": "Wrye Mauldin", "headline": "Texas Produced Water Consortium", "source": "Raj's list"},
-    {"name": "Chad Unrau", "headline": "VP, Beneficial Reuse and Industrial Water at Western Midstream", "source": "Raj's list"},
-    {"name": "Robert Ballantyne", "headline": "SVP at RWI Enhanced Evaporation", "source": "Raj's list; frequent commenter"},
-    {"name": "John Saylor", "headline": "Water-Ready | Speed-to-Water for Data Centers", "source": "commenter"},
-    {"name": "Geoffrey Thyne", "headline": "Research Scientist in Wyoming", "source": "commenter"},
-    {"name": "Gabriel Collins", "headline": "Energy, food and water", "source": "commenter (ask Raj before tagging)"},
-    {"name": "Michael Stoltz", "headline": "Global Business Development Manager", "source": "commenter"},
-    {"name": "Teddy S. Everidge", "headline": "CEO, Can You Dig It, LLC, Hobbs, New Mexico", "source": "commenter"},
-    {"name": "Ira Yates", "headline": "Friends of the Pecos", "source": "commenter"},
-    {"name": "Shane Walker", "headline": "Director, Texas Produced Water Consortium", "source": "researcher"},
-    {"name": "Mike Hightower", "headline": "Director, New Mexico Produced Water Research Consortium", "source": "researcher"},
-    {"name": "Pei Xu", "headline": "Professor at New Mexico State University", "source": "researcher"}
+    {
+      "name": "Laura Capper",
+      "headline": "President & CEO, EnergyMakers Advisory Group | CAP Resources",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Ted Wooten",
+      "headline": "Director - Subsurface Engineering at NGL Energy Partners LP",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Zachary Stoll",
+      "headline": "Assistant Director, New Mexico Produced Water Research Consortium (NMPWRC)",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Jonna D Smoot",
+      "headline": "Strategic Business Development | Energy, Water & Infrastructure | Permian Basin",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Steve Coffee",
+      "headline": "Advocate for Sustainability | Future of Water Treatment",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Zacariah Hildenbrand, Ph.D.",
+      "headline": "Environmental and criminal forensics",
+      "source": "Raj's list; commenter"
+    },
+    {
+      "name": "Michael Grossman",
+      "headline": "Leading Innovation in Industrial Water Treatment",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Rick McCurdy",
+      "headline": "Vice President - Innovation and Sustainability",
+      "source": "Raj's list; commenter"
+    },
+    {
+      "name": "Joe de Almeida",
+      "headline": "Board Member & Treasurer Produced Water Society",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Adrianne Lopez Billings",
+      "headline": "Technical R&D Director at Texas Pacific Water Resources",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Wrye Mauldin",
+      "headline": "Texas Produced Water Consortium",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Chad Unrau",
+      "headline": "VP, Beneficial Reuse and Industrial Water at Western Midstream",
+      "source": "Raj's list"
+    },
+    {
+      "name": "Robert Ballantyne",
+      "headline": "SVP at RWI Enhanced Evaporation",
+      "source": "Raj's list; frequent commenter"
+    },
+    {
+      "name": "John Saylor",
+      "headline": "Water-Ready | Speed-to-Water for Data Centers",
+      "source": "commenter"
+    },
+    {
+      "name": "Geoffrey Thyne",
+      "headline": "Research Scientist in Wyoming",
+      "source": "commenter"
+    },
+    {
+      "name": "Gabriel Collins",
+      "headline": "Energy, food and water",
+      "source": "commenter (ask Raj before tagging)"
+    },
+    {
+      "name": "Michael Stoltz",
+      "headline": "Global Business Development Manager",
+      "source": "commenter"
+    },
+    {
+      "name": "Teddy S. Everidge",
+      "headline": "CEO, Can You Dig It, LLC, Hobbs, New Mexico",
+      "source": "commenter"
+    },
+    {
+      "name": "Ira Yates",
+      "headline": "Friends of the Pecos",
+      "source": "commenter"
+    },
+    {
+      "name": "Shane Walker",
+      "headline": "Director, Texas Produced Water Consortium",
+      "source": "researcher"
+    },
+    {
+      "name": "Mike Hightower",
+      "headline": "Director, New Mexico Produced Water Research Consortium",
+      "source": "researcher"
+    },
+    {
+      "name": "Pei Xu",
+      "headline": "Professor at New Mexico State University",
+      "source": "researcher"
+    }
   ],
   "unresolved": [
-    {"name": "Ryan Hall", "why": "no clear match in mention search on Dec 10 (Raj means Ryan Hall of NGL); ask Raj for his profile link"},
-    {"name": "Jason Magdole", "why": "no match in mention search on Dec 10; ask Raj for the spelling or profile link"}
+    {
+      "name": "Jason Magdole",
+      "why": "no match in mention search on Dec 10; ask Raj for the spelling or profile link"
+    }
+  ],
+  "skip": [
+    {
+      "name": "Ryan Hall",
+      "why": "Raj, Dec 10, 2026: his LinkedIn profile appears disabled; skip him, no need to retry"
+    }
   ]
 }
