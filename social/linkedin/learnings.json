@@ -1,15 +1,107 @@
 {
-  "note": "One entry per published post on Raj's personal LinkedIn. Evening runs update numbers for the last 7 days of posts (impressions, reactions, comments, reposts as shown on the activity page) and add followers, a lesson and the next experiment. Numbers only; no private details.",
-  "followers": [{"date": "2026-12-09", "linkedin": 7580}],
-  "posts": [
-    {"date": "2026-12-02", "topic": "Permian disposal 722 MGD, Pecos discharge permits, data centers", "format": "chart", "impressions": 1593, "reactions": 52, "comments": 13, "reposts": 11, "as_of": "2026-12-09"},
-    {"date": "2026-12-03", "topic": "salt as a managed solid, value per ton", "format": "chart", "impressions": 1100, "reactions": 16, "comments": 10, "reposts": 2, "as_of": "2026-12-09"},
-    {"date": "2026-12-06", "topic": "weekly recap plus SPE Live promotion", "format": "chart", "impressions": 543, "reactions": 15, "comments": 2, "reposts": 5, "as_of": "2026-12-09"},
-    {"date": "2026-12-07", "topic": "SPE Live day announcement", "format": "chart", "impressions": 544, "reactions": 9, "comments": 1, "reposts": 1, "as_of": "2026-12-09"},
-    {"date": "2026-12-08", "topic": "SPE Live recap, data center cooling", "format": "chart", "impressions": 518, "reactions": 14, "comments": 9, "reposts": 3, "as_of": "2026-12-09"},
-    {"date": "2026-12-09", "topic": "NPC study findings", "format": "chart", "impressions": 665, "reactions": 26, "comments": 5, "reposts": 6, "as_of": "2026-12-09"}
-  ],
-  "lessons": [
-    {"date": "2026-12-09", "lesson": "Same skeleton and white chart every day lost reach after Dec 3.", "experiment": "Dec 10: question-led trust post, humorous cartoon plus before and after card, broad tags across regulators and outlets, ask-not-tell framing."}
-  ]
+ "note": "One entry per published post on Raj's personal LinkedIn. Evening runs update numbers for the last 7 days of posts (impressions, reactions, comments, reposts as shown on the activity page) and add followers, a lesson and the next experiment. Numbers only; no private details.",
+ "followers": [
+  {
+   "date": "2026-12-09",
+   "linkedin": 7580
+  },
+  {
+   "date": "2026-12-10",
+   "linkedin": 7582
+  }
+ ],
+ "posts": [
+  {
+   "date": "2026-12-02",
+   "topic": "Permian disposal 722 MGD, Pecos discharge permits, data centers",
+   "format": "chart",
+   "impressions": 1593,
+   "reactions": 52,
+   "comments": 13,
+   "reposts": 11,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "salt as a managed solid, value per ton",
+   "format": "chart",
+   "impressions": 1100,
+   "reactions": 16,
+   "comments": 10,
+   "reposts": 2,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "weekly recap plus SPE Live promotion",
+   "format": "chart",
+   "impressions": 543,
+   "reactions": 15,
+   "comments": 2,
+   "reposts": 5,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "SPE Live day announcement",
+   "format": "chart",
+   "impressions": 544,
+   "reactions": 9,
+   "comments": 1,
+   "reposts": 1,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "SPE Live recap, data center cooling",
+   "format": "chart",
+   "impressions": 546,
+   "reactions": 14,
+   "comments": 13,
+   "reposts": 3,
+   "as_of": "2026-12-10"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "NPC study findings",
+   "format": "chart",
+   "impressions": 1118,
+   "reactions": 35,
+   "comments": 7,
+   "reposts": 6,
+   "as_of": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "public trust: how to respond to 'toxic' headlines (five-step question list)",
+   "format": "cartoon plus before and after card",
+   "impressions": 427,
+   "reactions": 8,
+   "comments": 6,
+   "reposts": 3,
+   "as_of": "2026-12-10 (about 9 hours in)"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "same-day share of the Ghimire Wall essay behind the morning post",
+   "format": "article share",
+   "impressions": 365,
+   "reactions": 3,
+   "comments": 5,
+   "reposts": 0,
+   "as_of": "2026-12-10 (about 7 hours in)"
+  }
+ ],
+ "lessons": [
+  {
+   "date": "2026-12-09",
+   "lesson": "Same skeleton and white chart every day lost reach after Dec 3.",
+   "experiment": "Dec 10: question-led trust post, humorous cartoon plus before and after card, broad tags across regulators and outlets, ask-not-tell framing."
+  },
+  {
+   "date": "2026-12-10",
+   "lesson": "The Dec 9 NPC study post kept climbing to 1,118 impressions, the best since Dec 3. The Dec 10 trust post drew the deepest discussion of the series (11 outside comments across the post and the essay share, from Jonna D Smoot, Richard C. Balmer, Zacariah Hildenbrand, Stewardship 1st and Robert Ballantyne) at lower reach so far. Question-led posts earn comments; named reports and deals earn reach.",
+   "experiment": "Dec 11 (Raj's Aquafortus Series B post): test whether a deal-led post with named investors lifts reach the way named-company posts did on the brand pages. Reply to every Dec 10 commenter within a day and see if replies pull the threads back into feeds."
+  }
+ ]
 }
