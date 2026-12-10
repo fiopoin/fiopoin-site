@@ -275,7 +275,18 @@
     "Evan & Aama": [
       "https://www.instagram.com/p/DgtBwzCDCUu/",
       "https://www.instagram.com/p/DgvEM2SlzTU/",
-      "https://www.instagram.com/p/Dgvmi5plzT4/"
+      "https://www.instagram.com/p/Dgvmi5plzT4/",
+      "https://www.instagram.com/p/Dgxo_iTiZLC/"
     ]
+  },
+  "ea_posts": {
+    "2026-12-10": {
+      "joke": {
+        "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december",
+        "source": "https://www.instagram.com/p/Dgxo_iTiZLC/",
+        "image": "https://evanaama.com/social/daily/2026-12-10.png",
+        "emailed": false
+      }
+    }
   }
 }
