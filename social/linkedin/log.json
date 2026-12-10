@@ -418,18 +418,6 @@
   "posted_via": "Zapier backup (Chrome and built-in browser unreachable at 7:25 AM, computer likely asleep)",
   "pending": [
    {
-    "step": "image2_comment",
-    "detail": "Post image 2 (2026-12-10-b.png) as Raj's first comment on the post with the line: The before and after, from the Texas Produced Water Consortium's 2026 pilot testing:"
-   },
-   {
-    "step": "person_tags",
-    "detail": "Edit post in the browser and turn the 9 person_tags names into mentions (clear matches only; never press Escape)."
-   },
-   {
-    "step": "note",
-    "detail": "Substack daily Note in the built-in browser only, text = note_text, both images in order."
-   },
-   {
     "step": "article_note",
     "detail": "After 8:00 AM CT, Note for The Brine Is the Business with this text: An updated version of my June piece for the Produced Water Society is live today: The Brine Is the Business. It looks at what Permian brine carries and separates the headline mineral value from the part markets can absorb today, with bromine, iodine and lithium as the bankable near term core. The Texas Produced Water Consortium's new report puts the test plainly: mineral recovery is a capital challenge, not an energy challenge.\nhttps://rajendraghimire.substack.com/p/the-brine-is-the-business\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/"
    }
@@ -440,6 +428,9 @@
    "Robert Ballantyne (Dec 8)",
    "John Saylor",
    "Robert Ballantyne (Dec 7)"
-  ]
+  ],
+  "note_url": "https://substack.com/@rajendraghimire/note/c-409085312",
+  "image2_comment": "posted 2026-12-10 ~7:50 AM CT by Chrome as Raj's first comment",
+  "person_tags_done": "all 9 added by Edit post in Chrome, confirmed after reload"
  }
 ]
