@@ -18,12 +18,14 @@ Every LinkedIn, Substack and brand task reads this file before drafting, and add
 - Ask, do not lecture: put ideas to the community as questions ("So I am asking", "I am all ears"). Invite disagreement.
 - Credit generously and tag the people and organizations involved; thank reporters and researchers, never mock or call out.
 - No hype words, no em or en dashes, no self-affiliation boasting on LinkedIn, no investment advice, politically neutral.
+- Layout: airy and natural. Blank line between paragraphs, around every list and between each question (Raj, Dec 10, 2026; see PUBLISHING.md).
 - Say "Untreated, it is." rather than defend: concede what is true, then show the rest.
 
 ## 3. What we are learning (add a dated line after each post's numbers come in)
 - Dec 9: Posts that look the same each day lose reach. Dec 2 (data centers plus Pecos permits, named companies) drew 1,593 impressions and 52 reactions; Dec 6 to 9 report-style posts drew 518 to 665. Lesson: change the angle, the format and the graphic; lead with a question or a tension people feel.
 - Dec 9: Deal-led and named-company posts drew 3 to 4 times the impressions of others on the brand pages (CLAUDE.md, Dec 7 numbers).
 - Dec 9: Raj prefers humor and cartoons (objects, no people) over dense charts for trust and culture topics, with the hard data moved to the Substack article.
+- Dec 10: Raj re-spaced the published post: blank lines around the numbered list and between each closing question. Spacing is part of the voice.
 - Dec 10 onward: see learnings.json for each post's numbers.
 
 ## 4. Ideas and graphics toolkit (rotate; never two days alike)
