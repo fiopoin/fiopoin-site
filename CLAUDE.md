@@ -124,3 +124,11 @@ Raj: "think forward what else could happen and plan ahead. have the task ready i
 
 ## Golden Rule of FIOPOIN (Raj, Dec 9, 2026)
 Every task or session working in this repo follows GOLDEN-RULE.md at the repo root: read the Lessons log first, preflight every dependency, never stop at a wall (backups, retries, then hand Raj the finished output), and log each wall with its root cause and a permanent fix.
+
+## Spacing in every social post (Raj, Dec 10, 2026)
+Raj: "while posting on social media, let's make sure there is spacing between paragraph, after questions, etc." and, of his own edit, "so it looks natural". Applies to every caption, post, article note and comment on every platform.
+- Put a blank line between every paragraph, after every question, before and after any list, after a line that introduces a list or question, and before the link line and the hashtags.
+- Keep paragraphs to one or two sentences. Never run two different thoughts together in one block.
+- List items and answer choices (1. 2. 3. or A: and B:) each get their own line, on consecutive lines. "A or B?" is its own paragraph.
+- Posting tasks keep these blank lines exactly as written in social/today.json; after posting, read the post back and confirm they survived.
+- build.py prints "WARNING spacing" when a caption breaks this. Fix the caption and rebuild before pushing.
