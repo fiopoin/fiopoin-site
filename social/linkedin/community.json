@@ -110,14 +110,15 @@
       "name": "Pei Xu",
       "headline": "Professor at New Mexico State University",
       "source": "researcher"
-    }
-  ],
-  "unresolved": [
+    },
     {
-      "name": "Jason Magdole",
-      "why": "no match in mention search on Dec 10; ask Raj for the spelling or profile link"
+      "name": "Jason Modglin",
+      "headline": "Advocate for domestic oil and gas (Austin, Texas)",
+      "profile": "https://www.linkedin.com/in/jason-modglin-90aa2a5/",
+      "source": "Raj's list (name corrected Dec 10)"
     }
   ],
+  "unresolved": [],
   "skip": [
     {
       "name": "Ryan Hall",
