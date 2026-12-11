@@ -122,6 +122,14 @@ On Dec 9 two sessions each published a post to Raj's personal LinkedIn 4 minutes
 ## Every scheduled task: plan ahead and have a backup (Raj, Dec 9, 2026)
 Raj: "think forward what else could happen and plan ahead. have the task ready if it hits a wall and have a backup plan to complete the task. make that part of every task, each time." For any scheduled or recurring task working in this repo: check prerequisites before the work is due (browsers reachable and signed in to the right accounts, connectors working, files deployed, no other task doing the same job), report anything Raj must fix while there is still time, and when a step hits a wall use the backup (other browser or route, scheduled retries, then hand Raj exactly what he needs to finish it himself). Never let the same failure repeat silently the next day. The LinkedIn series has its own list in social/linkedin/RUNBOOK.md.
 
+## LinkedIn tags on brand pages (Raj, Dec 11, 2026)
+Raj: "tag them by default. and related industry or companies, key people with lots of followers". Applies to every LinkedIn post on the FIOPO Intelligence page, including Reads and Watches (picks) posts.
+- Tag by default, up to 8 in all: the companies and institutions in the story; for picks, the publisher or studio, the streaming service, the festival or prize body that honored the work, and the organization each author, director or featured person leads or works for; related industry bodies or companies only when the caption names them or they are directly part of the story.
+- People: tag the key people named in the post (authors, directors, CEOs or leaders of the companies in the story), favoring those with large followings. Never tag people or influencers who are not in the story; untargeted tags read as spam, notify strangers and cut reach.
+- The LinkedIn API cannot look up a person by name. Use person URNs from social/linkedin/people.json (format @[Name](urn:li:person:ID)); for named people not in it, list them in the run report so Raj can tag them in the editor, and after he does, add their URNs from the post commentary to people.json.
+- Check current titles before writing who someone works for (Dec 11, 2026: a picks post called Ryan Roslansky LinkedIn's CEO; he left that role in April 2026). Verify each organization page with the vanityName lookup; never guess an id. Skip a tag that would read as pointed, such as a company in a story about deaths.
+- Edit an existing post through the browser editor when possible. Dec 11, 2026: an API commentary update kept person mentions in the returned text; confirm on the live post when you can.
+
 ## Golden Rule of FIOPOIN (Raj, Dec 9, 2026)
 Every task or session working in this repo follows GOLDEN-RULE.md at the repo root: read the Lessons log first, preflight every dependency, never stop at a wall (backups, retries, then hand Raj the finished output), and log each wall with its root cause and a permanent fix.
 

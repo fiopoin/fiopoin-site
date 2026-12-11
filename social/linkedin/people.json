@@ -1,0 +1,7 @@
+{
+  "about": "Confirmed LinkedIn person URNs for tagging on FIOPO and sister brand pages. The LinkedIn API cannot look up a person by name, so this registry grows from posts Raj tagged by hand. Add a person only when the URN came from a post Raj edited or approved, with the name exactly as LinkedIn showed it.",
+  "people": [
+    {"name": "Ryan Roslansky", "urn": "urn:li:person:T53QFzHuU9", "role": "Former LinkedIn CEO; Microsoft EVP (leaving Microsoft at end of 2026)", "source": "Raj's edit of FIOPO post urn:li:share:7537193277515747328", "added": "2026-12-11"},
+    {"name": "Aneesh Raman", "urn": "urn:li:person:POIpsj6NS4", "role": "Chief Economic Opportunity Officer, Microsoft", "source": "Raj's edit of FIOPO post urn:li:share:7537193277515747328", "added": "2026-12-11"}
+  ]
+}
