@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://fiopoin.com/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://fiopoin.com/archive/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://fiopoin.com/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://fiopoin.com/archive/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://fiopoin.com/archive/2026-12-11.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-10.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-09.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-08.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -27,6 +28,10 @@
 <url><loc>https://fiopoin.com/archive/2026-11-18.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-11-17.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-11-16.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-11/us-inflation-eases-to-3-7-percent-but-core-prices-rise-2-9-percent-and.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-11/gadi-eisenkot-becomes-israel-s-prime-minister-after-a-58-to-50-knesset.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-11/nscale-pauses-the-data-center-meant-for-anthropic-and-ai-shares-from.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-11/costco-s-quarterly-profit-rises-to-2-51-billion-as-sales-grow-12-7.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-10/the-fed-lifts-rates-to-4-25-percent-and-signals-two-or-three-more-hikes.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-10/a-houthi-missile-attack-damages-riyadh-s-kingdom-tower-and-injures-13.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-10/nvidia-files-its-late-report-warns-fines-could-be-material-and-cuts.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

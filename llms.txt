@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.](https://fiopoin.com/): Thursday, December 10, 2026. Nvidia cut CEO Jensen Huang's salary to $1 and told investors that export fines could be material. The company's delayed report, filed on December 9, says it is reviewing Taiwan deliveries to one customer. The SEC, Justice and Commerce departments are investigating.
-- [Rates and housing: The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.](https://fiopoin.com/news/2026-12-10/the-fed-lifts-rates-to-4-25-percent-and-signals-two-or-three-more-hikes.html)
-- [The Gulf and oil: A Houthi missile attack damages Riyadh's Kingdom Tower and injures 13, yet oil falls as US stockpiles grow.](https://fiopoin.com/news/2026-12-10/a-houthi-missile-attack-damages-riyadh-s-kingdom-tower-and-injures-13.html)
-- [AI chips: Nvidia files its late report, warns fines could be material, and cuts Jensen Huang's salary to $1.](https://fiopoin.com/news/2026-12-10/nvidia-files-its-late-report-warns-fines-could-be-material-and-cuts.html)
-- [Deals: Advent and Bain propose £8.8 billion for Melrose, the UK maker of jet engine and aircraft parts.](https://fiopoin.com/news/2026-12-10/advent-and-bain-propose-8-8-billion-for-melrose-the-uk-maker-of-jet.html)
+- [The S&P 500 falls 2.9% and Korea's Kospi 5.4% as AI funding worries meet a Fed that keeps hiking.](https://fiopoin.com/): Friday, December 11, 2026. The S&P 500 lost 2.91% Thursday and Korea's Kospi 5.36% Friday as AI funding worries met a Fed that keeps raising rates.
+- [Rates and stocks: US inflation eases to 3.7%, but core prices rise 2.9% and stocks fall 2.9% a day after the Fed's hike.](https://fiopoin.com/news/2026-12-11/us-inflation-eases-to-3-7-percent-but-core-prices-rise-2-9-percent-and.html)
+- [Israel: Gadi Eisenkot becomes Israel's prime minister after a 58 to 50 Knesset vote, ending Netanyahu's term.](https://fiopoin.com/news/2026-12-11/gadi-eisenkot-becomes-israel-s-prime-minister-after-a-58-to-50-knesset.html)
+- [AI funding: Nscale pauses the data center meant for Anthropic, and AI shares from Nvidia to SK hynix sell off.](https://fiopoin.com/news/2026-12-11/nscale-pauses-the-data-center-meant-for-anthropic-and-ai-shares-from.html)
+- [Retail earnings: Costco's quarterly profit rises to $2.51 billion as sales grow 12.7% and digital sales jump 19.6%.](https://fiopoin.com/news/2026-12-11/costco-s-quarterly-profit-rises-to-2-51-billion-as-sales-grow-12-7.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Friday, December 11, 2026: The S&P 500 falls 2.9% and Korea's Kospi 5.4% as AI funding worries meet a Fed that keeps hiking.](https://fiopoin.com/archive/2026-12-11.html)
 - [Thursday, December 10, 2026: The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.](https://fiopoin.com/archive/2026-12-10.html)
 - [Wednesday, December 9, 2026: The Fed is set to raise rates to 4.00% to 4.25% today, its second hike this year, with inflation at 3.3%.](https://fiopoin.com/archive/2026-12-09.html)
 - [Tuesday, December 8, 2026: Oil falls for a fourth day to under $90 as a supply surplus outweighs tanker attacks near Hormuz.](https://fiopoin.com/archive/2026-12-08.html)
