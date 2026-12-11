@@ -438,5 +438,22 @@
       "changes_from_substack": "removed the Substack affiliation and follow lines; added \"This essay first appeared on my Substack, Ghimire Wall\" with link",
       "intro": "Here is the full essay behind this morning's post, with the evidence and every source in one place. / Which of the five responses would you start with? / #ProducedWater #PublicTrust #WaterReuse"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Water start-ups in the oilfield: Aquafortus Series B congratulations; how traditional industry supports disruptive innovation",
+    "hook": "Congratulations to Aquafortus on its $17 million Series B",
+    "main_figure": "$17 million Series B (Dec 9, 2026)",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    ],
+    "post_urn": "urn:li:activity:7537146733135372288",
+    "image": "social/linkedin/drafts/aq_1211.png",
+    "posted": true,
+    "method": "LinkedIn native schedule (Chrome)",
+    "notes": "Raj approved; Geoff Deane asked to omit Peter Bauer and Mark Bilbe (removed before posting). 28 mentions incl. founders added Dec 11 (Sachin Nair, Arian Edalat, James Rosenblum, Reece Thompson III, Derek Pedersen, Zacariah Hildenbrand, Laura Capper). HAL Labs has no page (plain text).",
+    "pending": [
+      "community comment (needs names approved)"
+    ]
   }
 ]
