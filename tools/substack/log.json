@@ -366,7 +366,8 @@
       "https://www.instagram.com/p/DgyLVPWFiqk/",
       "https://www.instagram.com/p/Dg0Ny0NDJO4/",
       "https://www.instagram.com/p/Dg0wHlwjIAw/",
-      "https://www.instagram.com/p/Dg2ylNfjD2t/"
+      "https://www.instagram.com/p/Dg2ylNfjD2t/",
+      "https://www.instagram.com/p/Dg3U7uHjMtA/"
     ]
   },
   "ea_posts": {
@@ -403,6 +404,12 @@
         "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december-47c",
         "source": "https://www.instagram.com/p/Dg2ylNfjD2t/",
         "image": "https://evanaama.com/social/daily/2026-12-12.png",
+        "emailed": false
+      },
+      "timefixers": {
+        "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december-69e",
+        "source": "https://www.instagram.com/p/Dg3U7uHjMtA/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-12.png",
         "emailed": false
       }
     }
