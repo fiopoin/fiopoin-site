@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The S&P 500 falls 2.9% and Korea's Kospi 5.4% as AI funding worries meet a Fed that keeps hiking.](https://fiopoin.com/): Friday, December 11, 2026. The S&P 500 lost 2.91% Thursday and Korea's Kospi 5.36% Friday as AI funding worries met a Fed that keeps raising rates.
-- [Rates and stocks: US inflation eases to 3.7%, but core prices rise 2.9% and stocks fall 2.9% a day after the Fed's hike.](https://fiopoin.com/news/2026-12-11/us-inflation-eases-to-3-7-percent-but-core-prices-rise-2-9-percent-and.html)
-- [Israel: Gadi Eisenkot becomes Israel's prime minister after a 58 to 50 Knesset vote, ending Netanyahu's term.](https://fiopoin.com/news/2026-12-11/gadi-eisenkot-becomes-israel-s-prime-minister-after-a-58-to-50-knesset.html)
-- [AI funding: Nscale pauses the data center meant for Anthropic, and AI shares from Nvidia to SK hynix sell off.](https://fiopoin.com/news/2026-12-11/nscale-pauses-the-data-center-meant-for-anthropic-and-ai-shares-from.html)
-- [Retail earnings: Costco's quarterly profit rises to $2.51 billion as sales grow 12.7% and digital sales jump 19.6%.](https://fiopoin.com/news/2026-12-11/costco-s-quarterly-profit-rises-to-2-51-billion-as-sales-grow-12-7.html)
+- [Brent oil falls 6% to $84.77, its lowest since August, and US gas slips to $3.45 a gallon.](https://fiopoin.com/): Saturday, December 12, 2026. Brent crude fell 6% to $84.77 a barrel on Friday, its lowest since August, and US gasoline is down to $3.45 a gallon.
+- [Oil and fuel: Oil drops 6% in a day to its lowest since August on hopes of de-escalation with Iran.](https://fiopoin.com/news/2026-12-12/oil-drops-6-percent-in-a-day-to-its-lowest-since-august-on-hopes-of-de.html)
+- [US government: The Senate clears a stopgap hours before the deadline, funding most agencies through March 19.](https://fiopoin.com/news/2026-12-12/the-senate-clears-a-stopgap-hours-before-the-deadline-funding-most.html)
+- [Stocks: Chip stocks rebound 4.2% on Friday, but the S&P 500 still ends its week down 3.2%.](https://fiopoin.com/news/2026-12-12/chip-stocks-rebound-4-2-percent-on-friday-but-the-s-and-p-500-still.html)
+- [Media deals: Netflix outbids Amazon for US rights to the 2030 and 2034 men's World Cups, for a reported $3.8 billion.](https://fiopoin.com/news/2026-12-12/netflix-outbids-amazon-for-us-rights-to-the-2030-and-2034-men-s-world.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Saturday, December 12, 2026: Brent oil falls 6% to $84.77, its lowest since August, and US gas slips to $3.45 a gallon.](https://fiopoin.com/archive/2026-12-12.html)
 - [Friday, December 11, 2026: The S&P 500 falls 2.9% and Korea's Kospi 5.4% as AI funding worries meet a Fed that keeps hiking.](https://fiopoin.com/archive/2026-12-11.html)
 - [Thursday, December 10, 2026: The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.](https://fiopoin.com/archive/2026-12-10.html)
 - [Wednesday, December 9, 2026: The Fed is set to raise rates to 4.00% to 4.25% today, its second hike this year, with inflation at 3.3%.](https://fiopoin.com/archive/2026-12-09.html)
