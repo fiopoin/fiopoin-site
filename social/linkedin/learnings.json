@@ -8,6 +8,10 @@
   {
    "date": "2026-12-10",
    "linkedin": 7582
+  },
+  {
+   "date": "2026-12-12",
+   "linkedin": 7585
   }
  ],
  "posts": [
@@ -65,11 +69,11 @@
    "date": "2026-12-09",
    "topic": "NPC study findings",
    "format": "chart",
-   "impressions": 1118,
-   "reactions": 35,
+   "impressions": 1276,
+   "reactions": 38,
    "comments": 7,
    "reposts": 6,
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-12"
   },
   {
    "date": "2026-12-10",
@@ -90,6 +94,24 @@
    "comments": 5,
    "reposts": 0,
    "as_of": "2026-12-10 (about 7 hours in)"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Aquafortus Series B congratulations, how traditional industry supports start-ups",
+   "format": "photo card",
+   "impressions": 1145,
+   "reactions": 40,
+   "comments": 12,
+   "as_of": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "essay share: When the Headline Says Toxic (Substack link)",
+   "format": "article link",
+   "impressions": 670,
+   "reactions": 3,
+   "comments": 13,
+   "as_of": "2026-12-12"
   }
  ],
  "lessons": [
@@ -102,6 +124,11 @@
    "date": "2026-12-10",
    "lesson": "The Dec 9 NPC study post kept climbing to 1,118 impressions, the best since Dec 3. The Dec 10 trust post drew the deepest discussion of the series (11 outside comments across the post and the essay share, from Jonna D Smoot, Richard C. Balmer, Zacariah Hildenbrand, Stewardship 1st and Robert Ballantyne) at lower reach so far. Question-led posts earn comments; named reports and deals earn reach.",
    "experiment": "Dec 11 (Raj's Aquafortus Series B post): test whether a deal-led post with named investors lifts reach the way named-company posts did on the brand pages. Reply to every Dec 10 commenter within a day and see if replies pull the threads back into feeds."
+  },
+  {
+   "date": "2026-12-12",
+   "lesson": "The Dec 11 Aquafortus congratulations post reached 1,145 impressions and 40 reactions in a day, level with the Dec 9 NPC post (1,276), confirming that a named company and a deal draw reach. The essay link share drew 13 comments on only 670 impressions: the long-form audience is small but the most engaged. Followers 7,585 (+3 since Dec 10).",
+   "experiment": "Weekend pause (no posts Dec 12 to 13). Watch whether Monday's Ghost and the Watershed article, a philosophy essay rather than a data post, holds the comment depth of the Dec 10 essay."
   }
  ]
 }
