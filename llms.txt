@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Brent oil falls 6% to $84.77, its lowest since August, and US gas slips to $3.45 a gallon.](https://fiopoin.com/): Saturday, December 12, 2026. Brent crude fell 6% to $84.77 a barrel on Friday, its lowest since August, and US gasoline is down to $3.45 a gallon.
-- [Oil and fuel: Oil drops 6% in a day to its lowest since August on hopes of de-escalation with Iran.](https://fiopoin.com/news/2026-12-12/oil-drops-6-percent-in-a-day-to-its-lowest-since-august-on-hopes-of-de.html)
-- [US government: The Senate clears a stopgap hours before the deadline, funding most agencies through March 19.](https://fiopoin.com/news/2026-12-12/the-senate-clears-a-stopgap-hours-before-the-deadline-funding-most.html)
-- [Stocks: Chip stocks rebound 4.2% on Friday, but the S&P 500 still ends its week down 3.2%.](https://fiopoin.com/news/2026-12-12/chip-stocks-rebound-4-2-percent-on-friday-but-the-s-and-p-500-still.html)
-- [Media deals: Netflix outbids Amazon for US rights to the 2030 and 2034 men's World Cups, for a reported $3.8 billion.](https://fiopoin.com/news/2026-12-12/netflix-outbids-amazon-for-us-rights-to-the-2030-and-2034-men-s-world.html)
+- [After the Fed's hike, the ECB, Bank of England and Bank of Japan are expected to raise rates this week.](https://fiopoin.com/): Sunday, December 13, 2026. AI stocks head into a test week: Nscale paused its West Virginia data center, and Japan's Nikkei fell 3.76% on Friday.
+- [Interest rates: Three big central banks are expected to follow the Fed and raise rates this week, a test for borrowers worldwide.](https://fiopoin.com/news/2026-12-13/three-big-central-banks-are-expected-to-follow-the-fed-and-raise-rates.html)
+- [Russia and Ukraine: Russia and Ukraine back two holiday truces and a 3,404 prisoner swap, the largest of the war.](https://fiopoin.com/news/2026-12-13/russia-and-ukraine-back-two-holiday-truces-and-a-3-404-prisoner-swap.html)
+- [AI and stocks: A paused West Virginia data center rattles AI stocks before Oracle and Micron report this week.](https://fiopoin.com/news/2026-12-13/a-paused-west-virginia-data-center-rattles-ai-stocks-before-oracle-and.html)
+- [Energy deals: Reliance agrees to pay India's government Rs 16,371 crore to end a decade long gas dispute.](https://fiopoin.com/news/2026-12-13/reliance-agrees-to-pay-india-s-government-rs-16-371-crore-to-end-a.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Sunday, December 13, 2026: After the Fed's hike, the ECB, Bank of England and Bank of Japan are expected to raise rates this week.](https://fiopoin.com/archive/2026-12-13.html)
 - [Saturday, December 12, 2026: Brent oil falls 6% to $84.77, its lowest since August, and US gas slips to $3.45 a gallon.](https://fiopoin.com/archive/2026-12-12.html)
 - [Friday, December 11, 2026: The S&P 500 falls 2.9% and Korea's Kospi 5.4% as AI funding worries meet a Fed that keeps hiking.](https://fiopoin.com/archive/2026-12-11.html)
 - [Thursday, December 10, 2026: The Fed lifts rates to 4.25% and signals two or three more hikes as home sales hit their lowest since 2010.](https://fiopoin.com/archive/2026-12-10.html)
