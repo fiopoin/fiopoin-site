@@ -1,417 +1,475 @@
 {
-  "publications": {
-    "FIOPO Intelligence": {
-      "url": "https://fiopoin.substack.com",
-      "setup": "2026-12-07",
-      "follow_page": "https://fiopoin.substack.com/p/follow-us",
-      "nav_follow_us": true
-    },
-    "Carbon Energy Nexus": {
-      "url": "https://carbonenergynexus.substack.com",
-      "setup": "2026-12-07",
-      "follow_page": "https://carbonenergynexus.substack.com/p/follow-us",
-      "nav_follow_us": true
-    },
-    "Utica Midstream": {
-      "url": "https://uticamidstream.substack.com",
-      "setup": "2026-12-07",
-      "follow_page": "https://uticamidstream.substack.com/p/follow-us",
-      "nav_follow_us": true
-    },
-    "Water Capital Wire": {
-      "url": "https://watercapitalwire.substack.com",
-      "setup": "2026-12-07",
-      "follow_page": "https://watercapitalwire.substack.com/p/follow-us",
-      "nav_follow_us": true
-    },
-    "Evan & Aama": {
-      "url": "https://evanaama.substack.com",
-      "setup": "2026-12-07",
-      "follow_page": "https://evanaama.substack.com/p/follow-us",
-      "nav_follow_us": true
-    },
-    "Produced Water Society": {
-      "url": "https://producedwatersociety.substack.com",
-      "setup": "2026-12-07",
-      "follow_page": "https://producedwatersociety.substack.com/p/follow-us",
-      "nav_follow_us": true
-    }
+ "publications": {
+  "FIOPO Intelligence": {
+   "url": "https://fiopoin.substack.com",
+   "setup": "2026-12-07",
+   "follow_page": "https://fiopoin.substack.com/p/follow-us",
+   "nav_follow_us": true
   },
-  "runs": {
-    "2026-12-07": {
-      "FIOPO Intelligence": {
-        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-monday-december",
-        "note": true,
-        "note_url": "https://substack.com/@fiopoin/note/c-406447875",
-        "emailed": false,
-        "source": "social/today.json 2026-12-07",
-        "items": 3,
-        "cover_image": "landscape 1456x816, full graphic centered"
-      },
-      "Carbon Energy Nexus": {
-        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-monday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144146855",
-        "items": 3,
-        "cover_image": "landscape 1456x816, full graphic centered"
-      },
-      "Utica Midstream": {
-        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-monday-december-7",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144153050",
-        "items": 3,
-        "cover_image": "landscape 1456x816, full graphic centered"
-      },
-      "Water Capital Wire": {
-        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-monday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144158416",
-        "items": 3,
-        "cover_image": "landscape 1456x816, full graphic centered"
-      },
-      "Produced Water Society": {
-        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-monday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 15980345 daily 7:00 post",
-        "items": 1,
-        "cover_image": "landscape 1456x816, full graphic centered"
-      },
-      "Evan & Aama": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-monday-december-7-2026",
-        "note": false,
-        "emailed": false,
-        "source": "Instagram @evanandaama via Zapier (joke posted 2026-12-06 22:00 UTC)",
-        "image": "https://evanaama.com/social/daily/2026-12-06.png",
-        "items": 1,
-        "added": "after Raj asked, 13:30 CT",
-        "cover_image": "landscape 1456x816, full graphic centered"
-      }
-    },
-    "2026-12-08": {
-      "FIOPO Intelligence": {
-        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-tuesday-december",
-        "note": true,
-        "note_url": "https://substack.com/@fiopoin/note/c-407322013",
-        "emailed": false,
-        "source": "social/today.json 2026-12-08",
-        "items": 3,
-        "cover_image": true
-      },
-      "Carbon Energy Nexus": {
-        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-tuesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144146855",
-        "items": 3,
-        "cover_image": true
-      },
-      "Utica Midstream": {
-        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-tuesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144153050",
-        "items": 4,
-        "cover_image": true
-      },
-      "Water Capital Wire": {
-        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-tuesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144158416",
-        "items": 3,
-        "cover_image": true
-      },
-      "Produced Water Society": {
-        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-tuesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 15980345 daily 7:00 post",
-        "items": 1,
-        "cover_image": true
-      },
-      "Evan & Aama": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-tuesday-december-8",
-        "note": false,
-        "emailed": false,
-        "source": "Instagram @evanandaama via Zapier (joke posted 2026-12-07 22:00 UTC)",
-        "image": "https://evanaama.com/social/daily/2026-12-07.png",
-        "items": 1,
-        "cover_image": true
-      }
-    },
-    "2026-12-09": {
-      "FIOPO Intelligence": {
-        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-wednesday-december",
-        "note": true,
-        "note_url": "https://substack.com/@fiopoin/note/c-408318036",
-        "emailed": false,
-        "source": "social/today.json 2026-12-09",
-        "items": 3,
-        "cover_image": true
-      },
-      "Carbon Energy Nexus": {
-        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-wednesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144146855 via Zapier",
-        "items": 3,
-        "cover_image": true
-      },
-      "Utica Midstream": {
-        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-wednesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144153050 via Zapier",
-        "items": 4,
-        "cover_image": true
-      },
-      "Water Capital Wire": {
-        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-wednesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144158416 via Zapier",
-        "items": 5,
-        "cover_image": true
-      },
-      "Evan & Aama": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-wednesday-december",
-        "note": false,
-        "emailed": false,
-        "source": "Instagram @evanandaama via Zapier (joke posted 2026-12-08 22:00 UTC)",
-        "image": "https://evanaama.com/social/daily/2026-12-08.png",
-        "items": 1,
-        "cover_image": true
-      },
-      "Produced Water Society": {
-        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-wednesday",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 15980345 daily 7:00 post",
-        "items": 1,
-        "cover_image": true
-      },
-      "Evan & Aama (afternoon)": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-and-time-fixers",
-        "note": false,
-        "emailed": false,
-        "items": 2,
-        "cover_image": true,
-        "source": "Instagram @evanandaama: joke 2026-12-09 17:00 UTC, Time Fixers 2026-12-09 22:00 UTC",
-        "images": [
-          "https://evanaama.com/social/daily/2026-12-09.png",
-          "https://evanaama.com/social/timefixers/2026-12-09.png"
-        ]
-      }
-    },
-    "2026-12-10": {
-      "FIOPO Intelligence": {
-        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-thursday-december",
-        "note": true,
-        "note_url": "https://substack.com/@fiopoin/note/c-409090494",
-        "emailed": false,
-        "source": "social/today.json 2026-12-10",
-        "items": 3,
-        "cover_image": true
-      },
-      "Carbon Energy Nexus": {
-        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-thursday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144146855 via Zapier",
-        "items": 3,
-        "cover_image": true
-      },
-      "Utica Midstream": {
-        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-thursday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144153050 via Zapier (Boardwalk post of Dec 9 already in Dec 9 post)",
-        "items": 2,
-        "cover_image": true
-      },
-      "Water Capital Wire": {
-        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-thursday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144158416 via Zapier (Leader of the Week has no image, text only)",
-        "items": 3,
-        "cover_image": true
-      },
-      "Produced Water Society": {
-        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-thursday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 15980345 daily 7:00 post",
-        "items": 1,
-        "cover_image": true
-      }
-    },
-    "2026-12-11": {
-      "FIOPO Intelligence": {
-        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-friday-december",
-        "note": true,
-        "emailed": false,
-        "source": "social/today.json 2026-12-11",
-        "items": 3,
-        "cover_image": true,
-        "note_url": "https://substack.com/@fiopoin/note/c-410115484"
-      },
-      "Carbon Energy Nexus": {
-        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-friday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144146855 via Zapier (Innovation of the Week has no image, text only)",
-        "items": 4,
-        "cover_image": true
-      },
-      "Utica Midstream": {
-        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-friday-december-11",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144153050 via Zapier",
-        "items": 4,
-        "cover_image": true
-      },
-      "Water Capital Wire": {
-        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-friday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144158416 via Zapier",
-        "items": 4,
-        "cover_image": true
-      },
-      "Produced Water Society": {
-        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-friday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 15980345 daily 7:00 post",
-        "items": 1,
-        "cover_image": true
-      }
-    },
-    "2026-12-12": {
-      "FIOPO Intelligence": {
-        "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-saturday-december",
-        "note": true,
-        "emailed": false,
-        "source": "social/today.json 2026-12-12",
-        "items": 3,
-        "cover_image": true,
-        "note_url": "https://substack.com/@fiopoin/note/c-411006700"
-      },
-      "Carbon Energy Nexus": {
-        "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-saturday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144146855 via Zapier",
-        "items": 3,
-        "cover_image": true
-      },
-      "Utica Midstream": {
-        "post_url": "https://uticamidstream.substack.com/p/utica-midstream-saturday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144153050 via Zapier",
-        "items": 3,
-        "cover_image": true
-      },
-      "Water Capital Wire": {
-        "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-saturday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 144158416 via Zapier",
-        "items": 4,
-        "cover_image": true
-      },
-      "Produced Water Society": {
-        "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-saturday-december",
-        "note": false,
-        "emailed": false,
-        "source": "LinkedIn org 15980345 daily 7:00 post",
-        "items": 1,
-        "cover_image": true
-      }
-    }
+  "Carbon Energy Nexus": {
+   "url": "https://carbonenergynexus.substack.com",
+   "setup": "2026-12-07",
+   "follow_page": "https://carbonenergynexus.substack.com/p/follow-us",
+   "nav_follow_us": true
   },
-  "weeks": {},
-  "notes_policy": "Substack Notes post as the signed in user (FIOPO Intelligence); no option to post as a publication, so Notes are only posted for FIOPO Intelligence.",
-  "last_run_at": "2026-12-12T12:24:00-06:00",
-  "cover_policy": "Each post gets a 1456x816 cover with the lead graphic shown whole and centered, so the publication homepage does not crop it.",
-  "backfill": {
-    "Evan & Aama": {
-      "done": "2026-12-09",
-      "note": "Jokes from Nov 28 to Dec 5 published web only on Dec 9, post dates set to the morning after each joke",
-      "posts": {
-        "2026-11-28": "https://evanaama.substack.com/p/evan-and-aama-sunday-november-29",
-        "2026-11-29": "https://evanaama.substack.com/p/evan-and-aama-monday-november-30",
-        "2026-11-30": "https://evanaama.substack.com/p/evan-and-aama-tuesday-december-1",
-        "2026-12-01": "https://evanaama.substack.com/p/evan-and-aama-wednesday-december-de1",
-        "2026-12-02": "https://evanaama.substack.com/p/evan-and-aama-thursday-december-3",
-        "2026-12-03": "https://evanaama.substack.com/p/evan-and-aama-friday-december-4-2026",
-        "2026-12-04": "https://evanaama.substack.com/p/evan-and-aama-saturday-december-5",
-        "2026-12-05": "https://evanaama.substack.com/p/evan-and-aama-sunday-december-6-2026"
-      }
-    }
+  "Utica Midstream": {
+   "url": "https://uticamidstream.substack.com",
+   "setup": "2026-12-07",
+   "follow_page": "https://uticamidstream.substack.com/p/follow-us",
+   "nav_follow_us": true
   },
-  "posted_sources": {
-    "Evan & Aama": [
-      "https://www.instagram.com/p/DgtBwzCDCUu/",
-      "https://www.instagram.com/p/DgvEM2SlzTU/",
-      "https://www.instagram.com/p/Dgvmi5plzT4/",
-      "https://www.instagram.com/p/Dgxo_iTiZLC/",
-      "https://www.instagram.com/p/DgyLVPWFiqk/",
-      "https://www.instagram.com/p/Dg0Ny0NDJO4/",
-      "https://www.instagram.com/p/Dg0wHlwjIAw/",
-      "https://www.instagram.com/p/Dg2ylNfjD2t/",
-      "https://www.instagram.com/p/Dg3U7uHjMtA/"
-    ]
+  "Water Capital Wire": {
+   "url": "https://watercapitalwire.substack.com",
+   "setup": "2026-12-07",
+   "follow_page": "https://watercapitalwire.substack.com/p/follow-us",
+   "nav_follow_us": true
   },
-  "ea_posts": {
-    "2026-12-10": {
-      "joke": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december",
-        "source": "https://www.instagram.com/p/Dgxo_iTiZLC/",
-        "image": "https://evanaama.com/social/daily/2026-12-10.png",
-        "emailed": false
-      },
-      "timefixers": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december",
-        "source": "https://www.instagram.com/p/DgyLVPWFiqk/",
-        "image": "https://evanaama.com/social/timefixers/2026-12-10.png",
-        "emailed": false
-      }
-    },
-    "2026-12-11": {
-      "joke": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december-cf7",
-        "source": "https://www.instagram.com/p/Dg0Ny0NDJO4/",
-        "image": "https://evanaama.com/social/daily/2026-12-11.png",
-        "emailed": false
-      },
-      "timefixers": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december-491",
-        "source": "https://www.instagram.com/p/Dg0wHlwjIAw/",
-        "image": "https://evanaama.com/social/timefixers/2026-12-11.png",
-        "emailed": false
-      }
-    },
-    "2026-12-12": {
-      "joke": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december-47c",
-        "source": "https://www.instagram.com/p/Dg2ylNfjD2t/",
-        "image": "https://evanaama.com/social/daily/2026-12-12.png",
-        "emailed": false
-      },
-      "timefixers": {
-        "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december-69e",
-        "source": "https://www.instagram.com/p/Dg3U7uHjMtA/",
-        "image": "https://evanaama.com/social/timefixers/2026-12-12.png",
-        "emailed": false
-      }
-    }
+  "Evan & Aama": {
+   "url": "https://evanaama.substack.com",
+   "setup": "2026-12-07",
+   "follow_page": "https://evanaama.substack.com/p/follow-us",
+   "nav_follow_us": true
+  },
+  "Produced Water Society": {
+   "url": "https://producedwatersociety.substack.com",
+   "setup": "2026-12-07",
+   "follow_page": "https://producedwatersociety.substack.com/p/follow-us",
+   "nav_follow_us": true
   }
+ },
+ "runs": {
+  "2026-12-07": {
+   "FIOPO Intelligence": {
+    "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-monday-december",
+    "note": true,
+    "note_url": "https://substack.com/@fiopoin/note/c-406447875",
+    "emailed": false,
+    "source": "social/today.json 2026-12-07",
+    "items": 3,
+    "cover_image": "landscape 1456x816, full graphic centered"
+   },
+   "Carbon Energy Nexus": {
+    "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-monday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144146855",
+    "items": 3,
+    "cover_image": "landscape 1456x816, full graphic centered"
+   },
+   "Utica Midstream": {
+    "post_url": "https://uticamidstream.substack.com/p/utica-midstream-monday-december-7",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144153050",
+    "items": 3,
+    "cover_image": "landscape 1456x816, full graphic centered"
+   },
+   "Water Capital Wire": {
+    "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-monday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144158416",
+    "items": 3,
+    "cover_image": "landscape 1456x816, full graphic centered"
+   },
+   "Produced Water Society": {
+    "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-monday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 15980345 daily 7:00 post",
+    "items": 1,
+    "cover_image": "landscape 1456x816, full graphic centered"
+   },
+   "Evan & Aama": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-monday-december-7-2026",
+    "note": false,
+    "emailed": false,
+    "source": "Instagram @evanandaama via Zapier (joke posted 2026-12-06 22:00 UTC)",
+    "image": "https://evanaama.com/social/daily/2026-12-06.png",
+    "items": 1,
+    "added": "after Raj asked, 13:30 CT",
+    "cover_image": "landscape 1456x816, full graphic centered"
+   }
+  },
+  "2026-12-08": {
+   "FIOPO Intelligence": {
+    "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-tuesday-december",
+    "note": true,
+    "note_url": "https://substack.com/@fiopoin/note/c-407322013",
+    "emailed": false,
+    "source": "social/today.json 2026-12-08",
+    "items": 3,
+    "cover_image": true
+   },
+   "Carbon Energy Nexus": {
+    "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-tuesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144146855",
+    "items": 3,
+    "cover_image": true
+   },
+   "Utica Midstream": {
+    "post_url": "https://uticamidstream.substack.com/p/utica-midstream-tuesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144153050",
+    "items": 4,
+    "cover_image": true
+   },
+   "Water Capital Wire": {
+    "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-tuesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144158416",
+    "items": 3,
+    "cover_image": true
+   },
+   "Produced Water Society": {
+    "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-tuesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 15980345 daily 7:00 post",
+    "items": 1,
+    "cover_image": true
+   },
+   "Evan & Aama": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-tuesday-december-8",
+    "note": false,
+    "emailed": false,
+    "source": "Instagram @evanandaama via Zapier (joke posted 2026-12-07 22:00 UTC)",
+    "image": "https://evanaama.com/social/daily/2026-12-07.png",
+    "items": 1,
+    "cover_image": true
+   }
+  },
+  "2026-12-09": {
+   "FIOPO Intelligence": {
+    "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-wednesday-december",
+    "note": true,
+    "note_url": "https://substack.com/@fiopoin/note/c-408318036",
+    "emailed": false,
+    "source": "social/today.json 2026-12-09",
+    "items": 3,
+    "cover_image": true
+   },
+   "Carbon Energy Nexus": {
+    "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-wednesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144146855 via Zapier",
+    "items": 3,
+    "cover_image": true
+   },
+   "Utica Midstream": {
+    "post_url": "https://uticamidstream.substack.com/p/utica-midstream-wednesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144153050 via Zapier",
+    "items": 4,
+    "cover_image": true
+   },
+   "Water Capital Wire": {
+    "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-wednesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144158416 via Zapier",
+    "items": 5,
+    "cover_image": true
+   },
+   "Evan & Aama": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-wednesday-december",
+    "note": false,
+    "emailed": false,
+    "source": "Instagram @evanandaama via Zapier (joke posted 2026-12-08 22:00 UTC)",
+    "image": "https://evanaama.com/social/daily/2026-12-08.png",
+    "items": 1,
+    "cover_image": true
+   },
+   "Produced Water Society": {
+    "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-wednesday",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 15980345 daily 7:00 post",
+    "items": 1,
+    "cover_image": true
+   },
+   "Evan & Aama (afternoon)": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-and-time-fixers",
+    "note": false,
+    "emailed": false,
+    "items": 2,
+    "cover_image": true,
+    "source": "Instagram @evanandaama: joke 2026-12-09 17:00 UTC, Time Fixers 2026-12-09 22:00 UTC",
+    "images": [
+     "https://evanaama.com/social/daily/2026-12-09.png",
+     "https://evanaama.com/social/timefixers/2026-12-09.png"
+    ]
+   }
+  },
+  "2026-12-10": {
+   "FIOPO Intelligence": {
+    "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-thursday-december",
+    "note": true,
+    "note_url": "https://substack.com/@fiopoin/note/c-409090494",
+    "emailed": false,
+    "source": "social/today.json 2026-12-10",
+    "items": 3,
+    "cover_image": true
+   },
+   "Carbon Energy Nexus": {
+    "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-thursday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144146855 via Zapier",
+    "items": 3,
+    "cover_image": true
+   },
+   "Utica Midstream": {
+    "post_url": "https://uticamidstream.substack.com/p/utica-midstream-thursday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144153050 via Zapier (Boardwalk post of Dec 9 already in Dec 9 post)",
+    "items": 2,
+    "cover_image": true
+   },
+   "Water Capital Wire": {
+    "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-thursday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144158416 via Zapier (Leader of the Week has no image, text only)",
+    "items": 3,
+    "cover_image": true
+   },
+   "Produced Water Society": {
+    "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-thursday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 15980345 daily 7:00 post",
+    "items": 1,
+    "cover_image": true
+   }
+  },
+  "2026-12-11": {
+   "FIOPO Intelligence": {
+    "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-friday-december",
+    "note": true,
+    "emailed": false,
+    "source": "social/today.json 2026-12-11",
+    "items": 3,
+    "cover_image": true,
+    "note_url": "https://substack.com/@fiopoin/note/c-410115484"
+   },
+   "Carbon Energy Nexus": {
+    "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-friday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144146855 via Zapier (Innovation of the Week has no image, text only)",
+    "items": 4,
+    "cover_image": true
+   },
+   "Utica Midstream": {
+    "post_url": "https://uticamidstream.substack.com/p/utica-midstream-friday-december-11",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144153050 via Zapier",
+    "items": 4,
+    "cover_image": true
+   },
+   "Water Capital Wire": {
+    "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-friday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144158416 via Zapier",
+    "items": 4,
+    "cover_image": true
+   },
+   "Produced Water Society": {
+    "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-friday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 15980345 daily 7:00 post",
+    "items": 1,
+    "cover_image": true
+   }
+  },
+  "2026-12-12": {
+   "FIOPO Intelligence": {
+    "post_url": "https://fiopoin.substack.com/p/fiopo-intelligence-saturday-december",
+    "note": true,
+    "emailed": false,
+    "source": "social/today.json 2026-12-12",
+    "items": 3,
+    "cover_image": true,
+    "note_url": "https://substack.com/@fiopoin/note/c-411006700"
+   },
+   "Carbon Energy Nexus": {
+    "post_url": "https://carbonenergynexus.substack.com/p/carbon-energy-nexus-saturday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144146855 via Zapier",
+    "items": 3,
+    "cover_image": true
+   },
+   "Utica Midstream": {
+    "post_url": "https://uticamidstream.substack.com/p/utica-midstream-saturday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144153050 via Zapier",
+    "items": 3,
+    "cover_image": true
+   },
+   "Water Capital Wire": {
+    "post_url": "https://watercapitalwire.substack.com/p/water-capital-wire-saturday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 144158416 via Zapier",
+    "items": 4,
+    "cover_image": true
+   },
+   "Produced Water Society": {
+    "post_url": "https://producedwatersociety.substack.com/p/produced-water-society-saturday-december",
+    "note": false,
+    "emailed": false,
+    "source": "LinkedIn org 15980345 daily 7:00 post",
+    "items": 1,
+    "cover_image": true
+   }
+  },
+  "2026-12-13": {
+   "FIOPO Intelligence": {
+    "status": "draft_ready_not_published",
+    "draft_url": "https://fiopoin.substack.com/publish/post/229146059",
+    "draft_id": 229146059,
+    "items": 3,
+    "cover_image": true,
+    "note": false,
+    "emailed": false,
+    "blocked": "Substack asked for an email code and then 'sign out and sign back in' at Publish; nothing published"
+   },
+   "Carbon Energy Nexus": {
+    "status": "draft_ready_not_published",
+    "draft_url": "https://carbonenergynexus.substack.com/publish/post/229146486",
+    "draft_id": 229146486,
+    "items": 3,
+    "cover_image": true,
+    "note": false,
+    "emailed": false,
+    "blocked": "Substack asked for an email code and then 'sign out and sign back in' at Publish; nothing published"
+   },
+   "Utica Midstream": {
+    "status": "draft_ready_not_published",
+    "draft_url": "https://uticamidstream.substack.com/publish/post/229146565",
+    "draft_id": 229146565,
+    "items": 2,
+    "cover_image": true,
+    "note": false,
+    "emailed": false,
+    "blocked": "Substack asked for an email code and then 'sign out and sign back in' at Publish; nothing published"
+   },
+   "Water Capital Wire": {
+    "status": "draft_ready_not_published",
+    "draft_url": "https://watercapitalwire.substack.com/publish/post/229146623",
+    "draft_id": 229146623,
+    "items": 3,
+    "cover_image": true,
+    "note": false,
+    "emailed": false,
+    "blocked": "Substack asked for an email code and then 'sign out and sign back in' at Publish; nothing published"
+   },
+   "Produced Water Society": {
+    "status": "draft_ready_not_published",
+    "draft_url": "https://producedwatersociety.substack.com/publish/post/229146696",
+    "draft_id": 229146696,
+    "items": 1,
+    "cover_image": true,
+    "note": false,
+    "emailed": false,
+    "blocked": "Substack asked for an email code and then 'sign out and sign back in' at Publish; nothing published"
+   },
+   "_note": "last_run_at left unchanged so the next run reuses these drafts (check draft_id first; do not create new drafts)"
+  }
+ },
+ "weeks": {
+  "2026-12-13": {
+   "status": "not_sent",
+   "reason": "publishing blocked by Substack re-authentication"
+  }
+ },
+ "notes_policy": "Substack Notes post as the signed in user (FIOPO Intelligence); no option to post as a publication, so Notes are only posted for FIOPO Intelligence.",
+ "last_run_at": "2026-12-12T12:24:00-06:00",
+ "cover_policy": "Each post gets a 1456x816 cover with the lead graphic shown whole and centered, so the publication homepage does not crop it.",
+ "backfill": {
+  "Evan & Aama": {
+   "done": "2026-12-09",
+   "note": "Jokes from Nov 28 to Dec 5 published web only on Dec 9, post dates set to the morning after each joke",
+   "posts": {
+    "2026-11-28": "https://evanaama.substack.com/p/evan-and-aama-sunday-november-29",
+    "2026-11-29": "https://evanaama.substack.com/p/evan-and-aama-monday-november-30",
+    "2026-11-30": "https://evanaama.substack.com/p/evan-and-aama-tuesday-december-1",
+    "2026-12-01": "https://evanaama.substack.com/p/evan-and-aama-wednesday-december-de1",
+    "2026-12-02": "https://evanaama.substack.com/p/evan-and-aama-thursday-december-3",
+    "2026-12-03": "https://evanaama.substack.com/p/evan-and-aama-friday-december-4-2026",
+    "2026-12-04": "https://evanaama.substack.com/p/evan-and-aama-saturday-december-5",
+    "2026-12-05": "https://evanaama.substack.com/p/evan-and-aama-sunday-december-6-2026"
+   }
+  }
+ },
+ "posted_sources": {
+  "Evan & Aama": [
+   "https://www.instagram.com/p/DgtBwzCDCUu/",
+   "https://www.instagram.com/p/DgvEM2SlzTU/",
+   "https://www.instagram.com/p/Dgvmi5plzT4/",
+   "https://www.instagram.com/p/Dgxo_iTiZLC/",
+   "https://www.instagram.com/p/DgyLVPWFiqk/",
+   "https://www.instagram.com/p/Dg0Ny0NDJO4/",
+   "https://www.instagram.com/p/Dg0wHlwjIAw/",
+   "https://www.instagram.com/p/Dg2ylNfjD2t/",
+   "https://www.instagram.com/p/Dg3U7uHjMtA/"
+  ]
+ },
+ "ea_posts": {
+  "2026-12-10": {
+   "joke": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december",
+    "source": "https://www.instagram.com/p/Dgxo_iTiZLC/",
+    "image": "https://evanaama.com/social/daily/2026-12-10.png",
+    "emailed": false
+   },
+   "timefixers": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december",
+    "source": "https://www.instagram.com/p/DgyLVPWFiqk/",
+    "image": "https://evanaama.com/social/timefixers/2026-12-10.png",
+    "emailed": false
+   }
+  },
+  "2026-12-11": {
+   "joke": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december-cf7",
+    "source": "https://www.instagram.com/p/Dg0Ny0NDJO4/",
+    "image": "https://evanaama.com/social/daily/2026-12-11.png",
+    "emailed": false
+   },
+   "timefixers": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december-491",
+    "source": "https://www.instagram.com/p/Dg0wHlwjIAw/",
+    "image": "https://evanaama.com/social/timefixers/2026-12-11.png",
+    "emailed": false
+   }
+  },
+  "2026-12-12": {
+   "joke": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-joke-of-the-day-december-47c",
+    "source": "https://www.instagram.com/p/Dg2ylNfjD2t/",
+    "image": "https://evanaama.com/social/daily/2026-12-12.png",
+    "emailed": false
+   },
+   "timefixers": {
+    "post_url": "https://evanaama.substack.com/p/evan-and-aama-time-fixers-december-69e",
+    "source": "https://www.instagram.com/p/Dg3U7uHjMtA/",
+    "image": "https://evanaama.com/social/timefixers/2026-12-12.png",
+    "emailed": false
+   }
+  }
+ }
 }
