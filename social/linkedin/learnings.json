@@ -112,6 +112,35 @@
    "reactions": 3,
    "comments": 13,
    "as_of": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Aquafortus Series B congratulations",
+   "format": "photo card",
+   "impressions": 1306,
+   "reactions": 41,
+   "comments": 12,
+   "reposts": 1,
+   "as_of": "2026-12-14"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "public trust, toxic headlines",
+   "format": "question post plus cartoon",
+   "impressions": 592,
+   "reactions": 12,
+   "comments": 12,
+   "reposts": 3,
+   "as_of": "2026-12-14"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "essay share: When the Headline Says Toxic",
+   "format": "article link",
+   "impressions": 715,
+   "reactions": 3,
+   "comments": 13,
+   "as_of": "2026-12-14"
   }
  ],
  "lessons": [
@@ -129,6 +158,11 @@
    "date": "2026-12-12",
    "lesson": "The Dec 11 Aquafortus congratulations post reached 1,145 impressions and 40 reactions in a day, level with the Dec 9 NPC post (1,276), confirming that a named company and a deal draw reach. The essay link share drew 13 comments on only 670 impressions: the long-form audience is small but the most engaged. Followers 7,585 (+3 since Dec 10).",
    "experiment": "Weekend pause (no posts Dec 12 to 13). Watch whether Monday's Ghost and the Watershed article, a philosophy essay rather than a data post, holds the comment depth of the Dec 10 essay."
+  },
+  {
+   "date": "2026-12-13",
+   "lesson": "Over the weekend pause the Dec 11 Aquafortus post kept growing (1,306 impressions, 41 reactions) and its thread turned into a founders' debate (Michael Dyson, Richard C. Balmer, Maher Tleimat) on how a start-up finds its first pilot partner. Followers 7,587 (+2 since Dec 12). Threads stay alive two to three days, so late replies still land.",
+   "experiment": "Keep replying to every follow-up within a day while traveling. Candidate hook for a later post: how a start-up finds its first pilot partner, built from that thread (ask Raj first)."
   }
  ]
 }
