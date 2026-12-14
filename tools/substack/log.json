@@ -488,7 +488,7 @@
         "image": "https://evanaama.com/social/daily/2026-12-13.png",
         "emailed": false,
         "blocked": "Substack asked for an email code, then 'sign out and sign back in' at Publish; nothing published. Next run: reuse this draft, do not create a new one, and add the permalink to posted_sources only after it publishes.",
-        "last_publish_attempt": "2026-12-14 12:50 CT: publish web only (email unchecked) asked for an email code, then 'sign out and sign back in'; cancelled, still is_published false, email_sent_at null"
+        "last_publish_attempt": "2026-12-14 4:12 PM CT: publish web only (email unchecked) again asked for an email code, then 'sign out and sign back in'; cancelled, still is_published false, email_sent_at null"
       },
       "timefixers": {
         "status": "source_missing",
@@ -499,10 +499,15 @@
       "joke": {
         "status": "source_missing",
         "note": "No Dec 14 joke on Instagram at 12:52 PM CT (public profile in Chrome; newest is Dec 13 joke). Zapier Instagram read still fails 'user is not a confirmed user'; Facebook page needs sign in to read. Run fired 1 h 40 min late (12:45 PM CT). Publishing also blocked by Substack step up sign in, so no retry scheduled; the 4:05 PM run picks up anything missed."
+      },
+      "timefixers": {
+        "status": "source_missing",
+        "note": "No Dec 14 Time Fixers (or joke) on Instagram at 4:07 and 4:17 PM CT (public profile @evanandaama in Chrome; newest is still the Dec 13 joke). Zapier Instagram read still fails 'user is not a confirmed user'. Substack publishing still blocked by step up sign in, so no retry scheduled."
       }
     }
   },
   "ea_retry": {
-    "2026-12-14joke": false
+    "2026-12-14joke": false,
+    "2026-12-14timefixers": false
   }
 }
