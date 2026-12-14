@@ -470,6 +470,21 @@
     "image": "https://evanaama.com/social/timefixers/2026-12-12.png",
     "emailed": false
    }
+  },
+  "2026-12-13": {
+   "joke": {
+    "status": "draft_ready_not_published",
+    "draft_id": 229234755,
+    "draft_url": "https://evanaama.substack.com/publish/post/229234755",
+    "source": "https://www.instagram.com/p/Dg5XYsSjRNm/",
+    "image": "https://evanaama.com/social/daily/2026-12-13.png",
+    "emailed": false,
+    "blocked": "Substack asked for an email code, then 'sign out and sign back in' at Publish; nothing published. Next run: reuse this draft, do not create a new one, and add the permalink to posted_sources only after it publishes."
+   },
+   "timefixers": {
+    "status": "source_missing",
+    "note": "No Dec 13 Time Fixers post on Instagram (checked public profile 2026-12-14 00:20 CST). Zapier Instagram and Facebook reads fail: 'user is not a confirmed user' token error."
+   }
   }
  }
 }
