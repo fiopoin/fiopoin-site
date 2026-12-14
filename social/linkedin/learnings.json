@@ -12,6 +12,10 @@
   {
    "date": "2026-12-12",
    "linkedin": 7585
+  },
+  {
+   "date": "2026-12-14",
+   "count": 7593
   }
  ],
  "posts": [
@@ -141,6 +145,16 @@
    "reactions": 3,
    "comments": 13,
    "as_of": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "The Ghost and the Watershed (article plus intro)",
+   "format": "article link with intro",
+   "impressions": 381,
+   "reactions": 14,
+   "comments": 3,
+   "reposts": 3,
+   "as_of": "2026-12-14"
   }
  ],
  "lessons": [
@@ -163,6 +177,11 @@
    "date": "2026-12-13",
    "lesson": "Over the weekend pause the Dec 11 Aquafortus post kept growing (1,306 impressions, 41 reactions) and its thread turned into a founders' debate (Michael Dyson, Richard C. Balmer, Maher Tleimat) on how a start-up finds its first pilot partner. Followers 7,587 (+2 since Dec 12). Threads stay alive two to three days, so late replies still land.",
    "experiment": "Keep replying to every follow-up within a day while traveling. Candidate hook for a later post: how a start-up finds its first pilot partner, built from that thread (ask Raj first)."
+  },
+  {
+   "date": "2026-12-14",
+   "lesson": "The Ghost and the Watershed article reached 381 impressions, 14 reactions, 3 comments and 3 reposts in its first 9 hours, the most reposts of any post this month that early; comments turned to the concentrate (Robert Ballantyne), the Pecos permit comment periods (Stewardship 1st) and trust built one honest report at a time (Teddy S. Everidge). Followers 7,593 (+6 since Dec 13).",
+   "experiment": "Dec 15 draft returns to a data-led Tuesday post built on a fresh primary source (ERCOT's Dec 10 data center survey) with one simple three-bar chart, to compare reach against the essay format between the Monday and Wednesday series posts."
   }
  ]
 }
