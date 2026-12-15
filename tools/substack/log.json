@@ -396,6 +396,14 @@
       "handle": "fiopoin",
       "new_drafts": 0,
       "_note": "No new drafts made to avoid piling up duplicates; Dec 13 drafts stay ready. last_run_at left unchanged so the first run after Raj re-signs in covers Dec 13 and Dec 14."
+    },
+    "2026-12-15": {
+      "status": "blocked_no_publish",
+      "blocked": "Third day of the Substack step up: Publish now (web only, email unchecked) on FIOPO draft 229146059 showed 'Confirm it's you', an emailed code box, then alert 'For your security, please sign out and sign back in to do this.' Code prompt cancelled; draft still unpublished, email_sent_at null.",
+      "checked_at": "2026-12-15T07:50:00-06:00",
+      "handle": "fiopoin",
+      "new_drafts": 0,
+      "_note": "No new drafts made; Dec 13 drafts stay ready. last_run_at left unchanged so the first run after Raj re-signs in covers Dec 13 to Dec 15."
     }
   },
   "weeks": {
