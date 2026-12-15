@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Oil hit a four month low last week, and US pump prices are 52 cents below where they were a month ago.](https://fiopoin.com/): Monday, December 14, 2026. G20 leaders meet in Miami today and Tuesday with the US-China trade truce, set to expire January 10, on the table.
-- [Oil and fuel: Oil fell to a four month low as a supply glut and peace signals drained the war premium, and pump prices followed.](https://fiopoin.com/news/2026-12-14/oil-fell-to-a-four-month-low-as-a-supply-glut-and-peace-signals-drained.html)
-- [G20 and trade: G20 leaders meet in Miami as Trump says the US-China trade truce that ends January 10 will be extended.](https://fiopoin.com/news/2026-12-14/g20-leaders-meet-in-miami-as-trump-says-the-us-china-trade-truce-that.html)
-- [AI and rates: Oracle reports tonight after a 42% slide, opening a week when three central banks are expected to raise rates.](https://fiopoin.com/news/2026-12-14/oracle-reports-tonight-after-a-42-percent-slide-opening-a-week-when.html)
-- [Broadband deals: Britain's competition regulator blocked a £2 billion broadband takeover over the risk of higher prices.](https://fiopoin.com/news/2026-12-14/britain-s-competition-regulator-blocked-a-2-billion-broadband-takeover.html)
+- [The US signed trade deals with India and Vietnam at the G20, and Trump meets Xi tonight on the China truce.](https://fiopoin.com/): Tuesday, December 15, 2026. Oracle's cloud revenue jumped 80% to $14.3 billion last quarter, while the S&P 500 fell 1.2% as AI chip stocks slid.
+- [AI and markets: Oracle's cloud revenue jumped 80% as AI stocks slid and Nvidia closed at its lowest since May 2025.](https://fiopoin.com/news/2026-12-15/oracle-s-cloud-revenue-jumped-80-percent-as-ai-stocks-slid-and-nvidia.html)
+- [Trade deals: India and Vietnam signed trade deals with the US at the G20 as Trump prepares to meet Xi on the China truce.](https://fiopoin.com/news/2026-12-15/india-and-vietnam-signed-trade-deals-with-the-us-at-the-g20-as-trump.html)
+- [China's economy: China's retail sales rose just 0.5% in November and factory growth slowed, pulling Asian shares lower.](https://fiopoin.com/news/2026-12-15/china-s-retail-sales-rose-just-0-5-percent-in-november-and-factory.html)
+- [Aircraft: Boeing fell 5.4% after GE's fix for a 777X engine seal failed testing, raising delay worries.](https://fiopoin.com/news/2026-12-15/boeing-fell-5-4-percent-after-ge-s-fix-for-a-777x-engine-seal-failed.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Tuesday, December 15, 2026: The US signed trade deals with India and Vietnam at the G20, and Trump meets Xi tonight on the China truce.](https://fiopoin.com/archive/2026-12-15.html)
 - [Monday, December 14, 2026: Oil hit a four month low last week, and US pump prices are 52 cents below where they were a month ago.](https://fiopoin.com/archive/2026-12-14.html)
 - [Sunday, December 13, 2026: After the Fed's hike, the ECB, Bank of England and Bank of Japan are expected to raise rates this week.](https://fiopoin.com/archive/2026-12-13.html)
 - [Saturday, December 12, 2026: Brent oil falls 6% to $84.77, its lowest since August, and US gas slips to $3.45 a gallon.](https://fiopoin.com/archive/2026-12-12.html)
