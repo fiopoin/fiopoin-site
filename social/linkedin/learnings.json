@@ -16,6 +16,10 @@
   {
    "date": "2026-12-14",
    "count": 7593
+  },
+  {
+   "date": "2026-12-15",
+   "count": 7599
   }
  ],
  "posts": [
@@ -103,10 +107,10 @@
    "date": "2026-12-11",
    "topic": "Aquafortus Series B congratulations, how traditional industry supports start-ups",
    "format": "photo card",
-   "impressions": 1145,
-   "reactions": 40,
+   "impressions": 1485,
+   "reactions": 44,
    "comments": 12,
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-15"
   },
   {
    "date": "2026-12-10",
@@ -121,11 +125,11 @@
    "date": "2026-12-11",
    "topic": "Aquafortus Series B congratulations",
    "format": "photo card",
-   "impressions": 1306,
-   "reactions": 41,
+   "impressions": 1485,
+   "reactions": 44,
    "comments": 12,
    "reposts": 1,
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-15"
   },
   {
    "date": "2026-12-10",
@@ -150,11 +154,11 @@
    "date": "2026-12-14",
    "topic": "The Ghost and the Watershed (article plus intro)",
    "format": "article link with intro",
-   "impressions": 381,
-   "reactions": 14,
-   "comments": 3,
+   "impressions": 551,
+   "reactions": 18,
+   "comments": 4,
    "reposts": 3,
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-15"
   }
  ],
  "lessons": [
@@ -182,6 +186,11 @@
    "date": "2026-12-14",
    "lesson": "The Ghost and the Watershed article reached 381 impressions, 14 reactions, 3 comments and 3 reposts in its first 9 hours, the most reposts of any post this month that early; comments turned to the concentrate (Robert Ballantyne), the Pecos permit comment periods (Stewardship 1st) and trust built one honest report at a time (Teddy S. Everidge). Followers 7,593 (+6 since Dec 13).",
    "experiment": "Dec 15 draft returns to a data-led Tuesday post built on a fresh primary source (ERCOT's Dec 10 data center survey) with one simple three-bar chart, to compare reach against the essay format between the Monday and Wednesday series posts."
+  },
+  {
+   "date": "2026-12-15",
+   "lesson": "The Ghost and the Watershed article reached 551 impressions, 18 reactions, 4 comments and 3 reposts in about 36 hours, while the Dec 11 Aquafortus post kept climbing to 1,485. The Dec 15 data post never ran (no approval while Raj traveled), so a two-day gap opened after Monday. Followers 7,599 (+6 since Dec 14). Comments on the essay asked for two things: the concentrate ledger (Robert Ballantyne) and stories of communities that already live on desalinated water (Joy Rosen-Mioduchowski).",
+   "experiment": "Dec 17 draft answers both commenters by name with a Saudi versus Permian comparison (one cheap number as the hook, a two-bar salinity chart), tied to Raj's own IDWS panel. Test whether crediting commenters in the post pulls them and their networks back in (watch comments from new names, not only reach)."
   }
  ]
 }

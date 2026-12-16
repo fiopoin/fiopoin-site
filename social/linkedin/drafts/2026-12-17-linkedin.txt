@@ -1,0 +1,33 @@
+Saudi Arabia buys a cubic meter of fresh water from one of its newest plants for less than a Permian operator pays to dispose of a single barrel.
+
+Yesterday I moderated a session at IDWS 2026, hosted by the @Saudi Water Authority, on how a country organizes its water sector. On Monday Joy Rosen-Mioduchowski suggested we talk about communities that already live on desalinated water. Saudi Arabia is the largest of them.
+
+The numbers:
+
+Saudi desalination capacity passed 16 million cubic meters a day at the end of 2025, about 4,200 million gallons a day, per the National Transformation Program's 2025 report.
+
+Rabigh 4 on the Red Sea, a 600,000 cubic meter a day reverse osmosis plant led by ACWA Power, bid a tariff of SAR 1.7162 per cubic meter, about $0.46. That is roughly 7 cents a barrel. It reached full capacity this year.
+
+The Permian lifted about 1,063 million gallons a day of produced water in 2025, a quarter of Saudi capacity, and sent 722 million to disposal, per the @Texas Produced Water Consortium. Disposal costs $0.75 to $1.25 a barrel.
+
+So why not just build Rabighs in West Texas? Three reasons, and the first is salt.
+
+Ocean water holds about 35,000 parts per million of salt, per the @U.S. Geological Survey (USGS). The median of 46 Permian produced water samples tested by @New Mexico State University was about 122,000 mg/L, three and a half times saltier. The membrane that makes Saudi water cheap meets the salinity wall before it starts.
+
+Second, the brine needs a home. A coastal plant can return its brine to the sea. The Permian has no sea, so the concentrate goes back down a disposal well unless someone pays for a solid salt route. Robert Ballantyne made the point on Monday that few publish what is in that concentrate or where it ends up.
+
+Third, the buyer. Rabigh 4 sells to one offtaker on a 25-year contract, and developers compete on price. Produced water has many sellers and no single buyer of treated water.
+
+That was the heart of our panel: what should be planned centrally, and where should players compete? Thank you to Mohammed Aldawsari and Francisco Ruiz of @Metyis for the discussion, to Hani Khalifa, Ammar Alnumani, CAITL, CInP, Bandar Alyami, Elena Athwal and Steve Coffee, and to the @IDWS Conference team.
+
+Three questions for the @Produced Water Society community and anyone who works on desalination:
+
+Does treated produced water need an anchor buyer before it can scale?
+
+Who should own the concentrate: the producer, the water midstream company or the state?
+
+What should the Permian borrow from Saudi desalination, and what not?
+
+Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
+
+#ProducedWater #Desalination #WaterReuse #SaudiArabia #PermianBasin #IDWS2026
