@@ -15,7 +15,7 @@ os.chdir(ROOT)
 env = Environment(loader=FileSystemLoader("templates"), autoescape=True)
 page = env.get_template("page.html.j2")
 
-editions = sorted(glob.glob("content/*.json"))
+editions = sorted(glob.glob("content/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"))  # editions only; scorecard.json is not one
 if not editions:
     raise SystemExit("no content files")
 data = [json.load(open(p)) for p in editions]

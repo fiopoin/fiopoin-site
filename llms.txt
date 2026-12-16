@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The US signed trade deals with India and Vietnam at the G20, and Trump meets Xi tonight on the China truce.](https://fiopoin.com/): Tuesday, December 15, 2026. Oracle's cloud revenue jumped 80% to $14.3 billion last quarter, while the S&P 500 fell 1.2% as AI chip stocks slid.
-- [AI and markets: Oracle's cloud revenue jumped 80% as AI stocks slid and Nvidia closed at its lowest since May 2025.](https://fiopoin.com/news/2026-12-15/oracle-s-cloud-revenue-jumped-80-percent-as-ai-stocks-slid-and-nvidia.html)
-- [Trade deals: India and Vietnam signed trade deals with the US at the G20 as Trump prepares to meet Xi on the China truce.](https://fiopoin.com/news/2026-12-15/india-and-vietnam-signed-trade-deals-with-the-us-at-the-g20-as-trump.html)
-- [China's economy: China's retail sales rose just 0.5% in November and factory growth slowed, pulling Asian shares lower.](https://fiopoin.com/news/2026-12-15/china-s-retail-sales-rose-just-0-5-percent-in-november-and-factory.html)
-- [Aircraft: Boeing fell 5.4% after GE's fix for a 777X engine seal failed testing, raising delay worries.](https://fiopoin.com/news/2026-12-15/boeing-fell-5-4-percent-after-ge-s-fix-for-a-777x-engine-seal-failed.html)
+- [Europe, Britain and Japan are expected to raise interest rates this week, after the Fed's December 9 hike.](https://fiopoin.com/): Wednesday, December 16, 2026. Nvidia and other US chipmakers may get room to sell more to China after Trump's dinner with Xi, Beijing's readout says.
+- [Markets: The Dow erased its 2026 gain as Nvidia fell 3.6% and core US wholesale prices beat forecasts.](https://fiopoin.com/news/2026-12-16/the-dow-erased-its-2026-gain-as-nvidia-fell-3-6-percent-and-core-us.html)
+- [US and China: Trump told Xi the US is willing to export more chips to China, Beijing says, but no truce extension was announced.](https://fiopoin.com/news/2026-12-16/trump-told-xi-the-us-is-willing-to-export-more-chips-to-china-beijing.html)
+- [Central banks: UK inflation held at 3.6% as the ECB, the Bank of England and the Bank of Japan head for rate hikes this week.](https://fiopoin.com/news/2026-12-16/uk-inflation-held-at-3-6-percent-as-the-ecb-the-bank-of-england-and-the.html)
+- [Deals: AstraZeneca agreed to buy rare obesity drugmaker Rhythm for up to $11.2 billion, and Cloudflare landed an $8.6 billion AI deal.](https://fiopoin.com/news/2026-12-16/astrazeneca-agreed-to-buy-rare-obesity-drugmaker-rhythm-for-up-to-11-2.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Wednesday, December 16, 2026: Europe, Britain and Japan are expected to raise interest rates this week, after the Fed's December 9 hike.](https://fiopoin.com/archive/2026-12-16.html)
 - [Tuesday, December 15, 2026: The US signed trade deals with India and Vietnam at the G20, and Trump meets Xi tonight on the China truce.](https://fiopoin.com/archive/2026-12-15.html)
 - [Monday, December 14, 2026: Oil hit a four month low last week, and US pump prices are 52 cents below where they were a month ago.](https://fiopoin.com/archive/2026-12-14.html)
 - [Sunday, December 13, 2026: After the Fed's hike, the ECB, Bank of England and Bank of Japan are expected to raise rates this week.](https://fiopoin.com/archive/2026-12-13.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Thursday, November 19, 2026: Anthropic's record $81 billion IPO trades today. Here is how it reaches your wallet.](https://fiopoin.com/archive/2026-11-19.html)
 - [Wednesday, November 18, 2026: Nvidia beat and raised its forecast. Here is how that reaches your 401(k).](https://fiopoin.com/archive/2026-11-18.html)
 - [Tuesday, November 17, 2026: Oil just fell to its lowest since August. Your gas tank is next.](https://fiopoin.com/archive/2026-11-17.html)
-- [Monday, November 16, 2026: A war 7,000 miles away is still in your gas tank.](https://fiopoin.com/archive/2026-11-16.html)
