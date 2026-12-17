@@ -550,6 +550,8 @@
   "pending": [
    "joy_reply",
    "substack_note"
-  ]
+  ],
+  "catchup_notified": "2026-12-17",
+  "catchup_2026-12-17T14": "Built-in browser reachable but signed out of Substack (401); Note left pending. joy_reply has no approved reply text stored on the entry; left pending for Raj."
  }
 ]
