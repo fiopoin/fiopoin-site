@@ -1,0 +1,31 @@
+Saudi Arabia has about 83.8 cubic meters of renewable water per person a year. The Permian Basin lifts more than a billion gallons of water a day that few people count as supply.
+
+This week I was in Jeddah for IDWS 2026. On Wednesday I moderated Session 5 of The Road to IDWS at the Water Innovation Oasis in Rabigh, with Mohammed Aldawsari of the @[Saudi Water Authority](urn:li:organization:102268358) and Francisco Ruiz of @[Metyis](urn:li:organization:71623953), as we launched the report Centralize for Resilience, Compete for Efficiency.
+
+Water security. The Kingdom has no permanent rivers, and its desalination capacity passed 16 million cubic meters a day at the end of 2025.
+
+Resilience. The report's answer is neither full centralization nor full competition: plan the backbone centrally and compete where it lowers cost.
+
+Energy expansion. Mohammed noted that desalination energy has fallen from more than 16 to about 2.3 kWh per cubic meter over 50 years.
+
+Circularity. In the Permian, per the @[Texas Produced Water Consortium](urn:li:organization:112149139), 218 million gallons a day were recycled for fracking in 2025 and 122 million went to enhanced oil recovery. 722 million still went to disposal.
+
+Here is the argument I brought home. Produced water is water the energy industry already lifts, from formations no town or farm draws on. Every barrel we treat and reuse is a barrel of fresh water no one has to pump. I believe that makes alternative sources such as produced water the only industry that can be truly water positive: returning more usable water than it takes from rivers and aquifers.
+
+It only holds if we manage the salt. A coastal plant can return its brine to the sea. The Permian cannot. Water positive starts with a plan for the concentrate.
+
+Joy Rosen-Mioduchowski asked about communities that live on desalinated water. Rabigh was a good place to listen.
+
+Thank you to Mohammed Aldawsari and Francisco Ruiz, to Hani Khalifa, who moderated Session 1, to Ammar Alnumani, CAITL, CInP, Bandar Alyami, Elena Athwal, Steve Coffee and the @[IDWS Conference](urn:li:organization:99837448) team, and to Hamid Samouei of @[Texas A&M University](urn:li:organization:4556) and Malek Youssef for the conversations in Rabigh. Graphics: IDWS Conference.
+
+Congratulations to Mahdi Malmali and Team TechDesal at @[Texas Tech University](urn:li:organization:166340) and the @[Texas Produced Water Consortium](urn:li:organization:112149139), finalists for the Global Prize for Innovation in Water 2026 for pulling lithium from produced water.
+
+Questions for the @[Produced Water Society](urn:li:organization:15980345) community, @[Badwater Alchemy](urn:li:organization:103759455) and the @[Water Positive](urn:li:organization:101508357) think tank:
+
+Can treated produced water count as new supply in a water balance, or only as avoided disposal?
+
+In a basin, what should be planned centrally, and where should players compete?
+
+Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
+
+{hashtag|\#|ProducedWater} {hashtag|\#|WaterPositive} {hashtag|\#|WaterSecurity} {hashtag|\#|CircularEconomy} {hashtag|\#|IDWS2026} {hashtag|\#|SaudiArabia}
