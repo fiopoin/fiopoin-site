@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Europe, Britain and Japan are expected to raise interest rates this week, after the Fed's December 9 hike.](https://fiopoin.com/): Wednesday, December 16, 2026. Nvidia and other US chipmakers may get room to sell more to China after Trump's dinner with Xi, Beijing's readout says.
-- [Markets: The Dow erased its 2026 gain as Nvidia fell 3.6% and core US wholesale prices beat forecasts.](https://fiopoin.com/news/2026-12-16/the-dow-erased-its-2026-gain-as-nvidia-fell-3-6-percent-and-core-us.html)
-- [US and China: Trump told Xi the US is willing to export more chips to China, Beijing says, but no truce extension was announced.](https://fiopoin.com/news/2026-12-16/trump-told-xi-the-us-is-willing-to-export-more-chips-to-china-beijing.html)
-- [Central banks: UK inflation held at 3.6% as the ECB, the Bank of England and the Bank of Japan head for rate hikes this week.](https://fiopoin.com/news/2026-12-16/uk-inflation-held-at-3-6-percent-as-the-ecb-the-bank-of-england-and-the.html)
-- [Deals: AstraZeneca agreed to buy rare obesity drugmaker Rhythm for up to $11.2 billion, and Cloudflare landed an $8.6 billion AI deal.](https://fiopoin.com/news/2026-12-16/astrazeneca-agreed-to-buy-rare-obesity-drugmaker-rhythm-for-up-to-11-2.html)
+- [Iran says four tankers are burning near Hormuz, and Brent crude jumped back toward $88 a barrel.](https://fiopoin.com/): Thursday, December 17, 2026. Fuel buyers face higher costs again: Brent crude rose $1.57 to $87.75 a barrel early Thursday, after about 3% on Wednesday.
+- [Markets: Chipmakers gave the S&P 500 its best day since late November, and Micron reports after Thursday's close.](https://fiopoin.com/news/2026-12-17/chipmakers-gave-the-s-and-p-500-its-best-day-since-late-november-and.html)
+- [Energy and security: Iran says four tankers are burning in the Strait of Hormuz as drones hit tankers near Iraq's Basra port.](https://fiopoin.com/news/2026-12-17/iran-says-four-tankers-are-burning-in-the-strait-of-hormuz-as-drones.html)
+- [Central banks: The ECB and the Bank of England decide on rates today, with the Bank of Japan to follow on Friday.](https://fiopoin.com/news/2026-12-17/the-ecb-and-the-bank-of-england-decide-on-rates-today-with-the-bank-of.html)
+- [Deals: Imperial Brands rejected a third, £28.8 billion cash bid from Altria and Japan Tobacco.](https://fiopoin.com/news/2026-12-17/imperial-brands-rejected-a-third-28-8-billion-cash-bid-from-altria-and.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Thursday, December 17, 2026: Iran says four tankers are burning near Hormuz, and Brent crude jumped back toward $88 a barrel.](https://fiopoin.com/archive/2026-12-17.html)
 - [Wednesday, December 16, 2026: Europe, Britain and Japan are expected to raise interest rates this week, after the Fed's December 9 hike.](https://fiopoin.com/archive/2026-12-16.html)
 - [Tuesday, December 15, 2026: The US signed trade deals with India and Vietnam at the G20, and Trump meets Xi tonight on the China truce.](https://fiopoin.com/archive/2026-12-15.html)
 - [Monday, December 14, 2026: Oil hit a four month low last week, and US pump prices are 52 cents below where they were a month ago.](https://fiopoin.com/archive/2026-12-14.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Friday, November 20, 2026: Stocks fell 2% for a sixth straight day. Here is how the slide reaches your 401(k).](https://fiopoin.com/archive/2026-11-20.html)
 - [Thursday, November 19, 2026: Anthropic's record $81 billion IPO trades today. Here is how it reaches your wallet.](https://fiopoin.com/archive/2026-11-19.html)
 - [Wednesday, November 18, 2026: Nvidia beat and raised its forecast. Here is how that reaches your 401(k).](https://fiopoin.com/archive/2026-11-18.html)
-- [Tuesday, November 17, 2026: Oil just fell to its lowest since August. Your gas tank is next.](https://fiopoin.com/archive/2026-11-17.html)
