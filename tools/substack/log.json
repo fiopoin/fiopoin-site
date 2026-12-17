@@ -518,11 +518,18 @@
         "status": "source_missing",
         "note": "4:05 PM run fired 5 h 10 min late (9:15 PM CT). No Dec 14 or Dec 15 joke or Time Fixers on Instagram (public profile @evanandaama in Chrome; newest is still the Dec 13 joke). Zapier Instagram and Facebook reads still fail 'user is not a confirmed user'. Substack publishing still blocked by step up sign in, so no retry scheduled."
       }
+    },
+    "2026-12-16": {
+      "timefixers": {
+        "status": "source_missing",
+        "note": "4:05 PM run fired 4 h 17 min late (8:22 PM CT). Zapier Instagram and Facebook reads work again (token error cleared), but the newest Evan & Aama post on both is still the Dec 13 joke: no Dec 14, 15 or 16 joke or Time Fixers. Chrome signed in to Substack as fiopoin; Dec 13 joke draft 229234755 still unpublished (is_published false, email_sent_at null); publish not retried because the step up sign in wall is unresolved. No retry scheduled: post is 4 h overdue and the Instagram pipeline has been silent 3 days."
+      }
     }
   },
   "ea_retry": {
     "2026-12-14joke": false,
     "2026-12-14timefixers": false,
-    "2026-12-15timefixers": false
+    "2026-12-15timefixers": false,
+    "2026-12-16timefixers": false
   }
 }
