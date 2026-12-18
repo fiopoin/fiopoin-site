@@ -58,7 +58,6 @@
 <section class="hero" id="top">
   <div class="wrap">
     <h1>{{ d.hero.headline }}</h1>
-    <p class="dek">{{ d.hero.dek }}</p>
     {% if d.stories and d.stories[0].permalink %}
     <nav class="toprail" aria-label="Today's top stories">
       {% for s in d.stories %}<a class="tcard" href="{{ root }}{{ s.permalink }}">
