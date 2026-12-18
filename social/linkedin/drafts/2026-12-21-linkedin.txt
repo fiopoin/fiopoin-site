@@ -1,0 +1,41 @@
+A $4 bottle of water at the airport works out to about $9.9 million an acre-foot.
+
+The same water at the grocery store, at $1, is about $2.5 million.
+
+Same water. The price depends on where we are and how much we need it right then.
+
+@Robert Ballantyne asked a fair question on my IDWS post: treated produced water costs about $23,000 an acre-foot, so who pays that? I answered with this bottle scenario in the comments. Here is the full math.
+
+I ran the numbers from the @Texas Produced Water Consortium 2026 report to the Legislature.
+
+Gross: about $2.75 a barrel of product water, or about $21,300 an acre-foot. Robert's number holds.
+
+Net: each barrel of product avoids about 2 barrels of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,800 to $9,600 an acre-foot.
+
+Then I asked who can pay:
+
+1. AI compute earns about $0.5 million to $8.5 million per acre-foot of cooling water. Water is under 1% of revenue at CoreWeave's new contract prices, and under 5% at the Oracle and OpenAI rate.
+2. A gas plant in ERCOT West sells about $67,000 of power per acre-foot. It can pay net. Gross is a stretch.
+3. Direct air capture can pay gross only in mild climates. In hot, dry Permian conditions, only net works.
+4. Green hydrogen: water is cents per kilogram next to the 45V credit.
+5. Cities (about $3,300) and farms ($227 to $347) cannot pay these prices.
+
+For AI, the constraint is not the price of water. It is firm water, on the right day, for 20 years.
+
+The full deep dive, with every source and the math for power, carbon capture, hydrogen and minerals, is on Ghimire Wall.
+
+A question for the @Produced Water Society community:
+
+Should treated produced water be priced gross, or net of the disposal it replaces?
+
+A: Gross
+
+B: Net of disposal
+
+C: Something else
+
+A, B or C?
+
+#ProducedWater #WaterSecurity #DataCenters #Permian #EnergyExpansion
+
+Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
