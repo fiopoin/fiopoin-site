@@ -540,6 +540,22 @@
         "status": "source_missing",
         "note": "4:05 PM run fired 4 h 17 min late (8:22 PM CT). Zapier Instagram and Facebook reads work again (token error cleared), but the newest Evan & Aama post on both is still the Dec 13 joke: no Dec 14, 15 or 16 joke or Time Fixers. Chrome signed in to Substack as fiopoin; Dec 13 joke draft 229234755 still unpublished (is_published false, email_sent_at null); publish not retried because the step up sign in wall is unresolved. No retry scheduled: post is 4 h overdue and the Instagram pipeline has been silent 3 days."
       }
+    },
+    "2026-12-17": {
+      "joke": {
+        "status": "blocked_account_suspended",
+        "source": "https://www.instagram.com/p/DhDqkwRHvYa/",
+        "image": "https://evanaama.com/social/daily/2026-12-17.png",
+        "emailed": false,
+        "note": "Instagram posts resumed (Dec 17 joke 11:00 AM CT found by the 4:05 PM run at 6:31 PM CT). Account suspended. Evan & Aama dashboard (Chrome, handle fiopoin) says: account suspended, publication removed from public view for a violation of Substack's Spam & Phishing policy; Appeals Center offered. Nothing drafted or published; Dec 13 joke draft 229234755 still is_published false, email_sent_at null."
+      },
+      "timefixers": {
+        "status": "blocked_account_suspended",
+        "source": "https://www.instagram.com/p/DhEM7JBG-LN/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-17.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 2 h 26 min late (6:31 PM CT). Account suspended. Evan & Aama dashboard (Chrome, handle fiopoin) says: account suspended, publication removed from public view for a violation of Substack's Spam & Phishing policy; Appeals Center offered. Nothing drafted or published; Dec 13 joke draft 229234755 still is_published false, email_sent_at null. Not added to posted_sources; the first run after Substack restores the account should cross post the Dec 17 joke and Time Fixers (and the Dec 13 joke draft)."
+      }
     }
   },
   "ea_retry": {
