@@ -1,0 +1,43 @@
+How much water does a geothermal reservoir lose underground? Measured results run up to 30%. Cape Station's permits require less than 1%.
+
+On my geothermal post, Robert Ballantyne made a point I agreed with: a geothermal doublet returns most of what it produces, while disposal is all net. So this week I looked for how much "most" is.
+
+The range is wider than I expected.
+
+Fervo Energy's permits for Cape Station in Utah require reservoir water losses below 1% to stay within the available supply, according to Enverus Intelligence Research.
+
+At Fervo's Project Red in Nevada, Enverus reports measured losses of 30%. ThinkGeoEnergy, covering 614 operating days, put steady recapture at around 70%.
+
+Fenton Hill, the early test in New Mexico, lost 7%, per Enverus.
+
+Sage Geosystems says its 3 megawatt site in Christine, Texas lost less than 10% over multiple cycles.
+
+At Utah FORGE, more than 90% of the water came back in the 2024 circulation test, per Clean Air Task Force.
+
+Enverus says no commercial enhanced geothermal system has yet shown losses below 1%.
+
+To be fair, these sites differ in rock, depth and design, and Cape Station may well do better. But the gap between 30% and 1% is the water story inside this week's $4.3 billion loan commitment.
+
+Every point of loss is makeup water someone has to supply, in dry country, for decades.
+
+That is where our industry can help. Clean Air Task Force, citing DOE's GeoVision study, says about 90% of next generation geothermal could run on water that is not fresh. Brackish and produced water are exactly that.
+
+And the salt follows the water. Makeup water has to match the reservoir, or it scales the wells we just paid to drill.
+
+Oil and gas learned to count every barrel in and out. Geothermal needs the same ledger from the first well.
+
+Thank you to Robert Ballantyne and John Pantano for the thread that started this, and to Tim Latimer and Jack Norbeck of Fervo, Cindy Taff and Lev Ring of Sage Geosystems, Adam Robinson of Enverus and Carlo Cariaga of ThinkGeoEnergy for the work behind these numbers.
+
+So I am asking the Produced Water Society community and the geothermal builders:
+
+Where should makeup water for enhanced geothermal come from?
+
+A: Brackish groundwater
+
+B: Treated produced water
+
+C: Something else. Tell us in the comments.
+
+A, B or C?
+
+Follow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/
