@@ -1,612 +1,614 @@
 [
- {
-  "date": "2026-12-01",
-  "post_id": "urn:li:share:7533522077102882816",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-01.png",
-  "tags": [
-   "Berkeley Lab (164691)",
-   "Bureau of Economic Geology (5916924)"
-  ]
- },
- {
-  "date": "2026-12-02",
-  "theme": "Wednesday: beneficial reuse, regulation, permits",
-  "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
-  "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
-  "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nBasin-wide disposal capacity is not the gap; the basin handles 722 today. The squeeze is local: pressure and seismicity limits are closing pore space in parts of the basin, which is what I meant Monday by filling up. The gap is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the @Society of Petroleum Engineers (SPE) Water Life Cycle and Strategy Technical Section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
-  "figures": {
-   "units": "million gallons per day",
-   "produced_2025": 1063,
-   "disposal_2025": 722,
-   "frac_reuse": 218,
-   "eor": 122,
-   "pecos_permits_final": {
-    "NGL WQ0005445000": 16.9,
-    "Solaris WQ0005471000": 10,
-    "Solaris WQ0005474000": 10,
-    "Select WQ0005495000": 4.2,
-    "Texas Pacific WQ0005454000": 2.73,
-    "total": 43.83
-   },
-   "pecos_2030_doubling": 21.29,
-   "pecos_2030_tripling": 48.33,
-   "harc_texas_dc_today": 68,
-   "harc_texas_dc_2030": [
-    79,
-    441
-   ],
-   "halving_case": {
-    "recovery": 0.5,
-    "feed": 722,
-    "clean": 361,
-    "concentrate": 361,
-    "clean_share_of_harc_high": 0.82,
-    "multiple_of_five_permits": 8.2
-   }
+  {
+    "date": "2026-12-01",
+    "post_id": "urn:li:share:7533522077102882816",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-01.png",
+    "tags": [
+      "Berkeley Lab (164691)",
+      "Bureau of Economic Geology (5916924)"
+    ]
   },
-  "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
-  "sources": [
-   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
-   "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
-   "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
-   "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
-   "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
-   "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
-  ],
-  "tags": [
-   "NGL Energy Partners LP (5023318)",
-   "Western Midstream (46264341)",
-   "Select Water Solutions (744442)",
-   "Texas Pacific Land Corporation (TPL) (8278656)",
-   "Texas Commission on Environmental Quality (2955)",
-   "HARC | Houston Advanced Research Center (38891)",
-   "Bureau of Economic Geology (5916924)",
-   "U.S. Department of Energy (DOE) (5556)",
-   "US Environmental Protection Agency (EPA) (4495)",
-   "Railroad Commission of Texas (1395385)",
-   "New Mexico Environment Department (66766192)",
-   "New Mexico Produced Water Research Consortium (97470421)",
-   "Society of Petroleum Engineers International (23356)"
-  ],
-  "post_urn": "urn:li:share:7533914989909393408",
-  "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
-  "posted": true,
-  "edited_note": "Text updated Dec 3 to match the live edited post (pore-space wording)."
- },
- {
-  "date": "2026-12-03",
-  "theme": "Thursday: energy innovation (minerals from brine, salt as a managed solid)",
-  "hook": "mountain of salt or mountain of dollars in disguise; a ton of salt as a solid saves $39 to $64 of disposal vs $54 rock salt",
-  "main_figure": "$39 to $64 avoided disposal per ton of salt; 100,000 bbl/d project: 710,000 t salt, $27 to $46M a year",
-  "text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from @New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the @Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The @U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what @Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. @Select Water Solutions hosts @LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from @U.S. Department of Energy (DOE), @Railroad Commission of Texas, @Bureau of Economic Geology and @New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com\n\n#ProducedWater #PermianBasin #Lithium #CriticalMinerals #SaltManagement",
-  "note_text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. Select Water Solutions hosts LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from U.S. Department of Energy (DOE), Railroad Commission of Texas, Bureau of Economic Geology and New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com",
-  "figures": {
-   "salt_kg_per_bbl": 19.44,
-   "bbl_per_t_salt": 51.4,
-   "avoided_disposal_usd_per_t": [
-    38.58,
-    64.3
-   ],
-   "rock_salt_usd_per_t": 54,
-   "salt_in_brine_usd_per_t": 11,
-   "solar_salt_usd_per_t": 150,
-   "vacuum_pan_salt_usd_per_t": 260,
-   "basin_salt_Mt_yr": 122.0,
-   "basin_disposal_spend_usd_bn": [
-    4.71,
-    7.85
-   ],
-   "basin_LCE_t_yr": 159373,
-   "basin_LCE_usd_bn": [
-    1.59,
-    3.98
-   ],
-   "project_100k_salt_t_yr": 709518,
-   "project_100k_avoided_usd_m": [
-    27.4,
-    45.6
-   ],
-   "project_100k_LCE_t_yr": 927,
-   "project_100k_LCE_usd_m": [
-    9.3,
-    23.2
-   ],
-   "dune_express_2025_Mt": 5.9,
-   "share_of_dune_2025": 0.12,
-   "na_cl_share_of_tds": 0.943,
-   "iodine_target_t_yr_2030": 3000,
-   "iodine_value_usd_m": 204
+  {
+    "date": "2026-12-02",
+    "theme": "Wednesday: beneficial reuse, regulation, permits",
+    "hook": "Permian injects about 722 million gallons a day; five pending Pecos discharge permits total 43.8 MGD; halving disposal means desalinating all 722",
+    "main_figure": "361 MGD clean water + 361 MGD concentrate = 50% disposal cut at ~50% recovery",
+    "text": "On Monday I wrote that the Permian injects about 722 million gallons of produced water every day. Of 1,063 million gallons a day generated in 2025, 218 million were recycled for fracking and 122 million went to enhanced oil recovery, per the Texas Produced Water Consortium.\n\nI picked five pending projects from public TCEQ records to discharge treated produced water into the Pecos system. Final phase, million gallons a day:\n\nNGL Water Solutions Permian (@NGL Energy Partners LP), Red Bluff, Reeves County: 16.9\nSolaris Water Midstream (Aris, now part of @Western Midstream), Red Bluff, Reeves County: 10\nSolaris, Red Bluff No. 2, Culberson County: 10\n@Select Water Solutions, Orla, Reeves County: 4.2\nTexas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Reeves County: 2.73\n\nTotal: 43.8 million gallons a day. There may be more; volumes will change as permits evolve. On November 10, NGL said it accepted the terms of a @Texas Commission on Environmental Quality draft permit. The others are in technical review.\n\nA what-if on 2025 volumes, fracking and EOR unchanged:\n\nDemand: @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and 79 to 441 million by 2030, including the water used to make their power.\n\nSupply: if each Pecos project starts at its first filed phase in mid 2027, new entrants join in 2028, and treatment triples every year, the river queue reaches about 48 million gallons a day by 2030.\n\nMy goal is to cut disposal in half. Desalination leaves concentrate that goes back down the well. At the roughly 50% recovery the @Bureau of Economic Geology cites, halving disposal means desalinating all 722 million gallons a day: 361 million of clean water, 361 million of concentrate. That clean water is 82% of HARC's high case and about 8 times the five permits at full build. It may take longer than 2030.\n\nBasin-wide disposal capacity is not the gap; the basin handles 722 today. The squeeze is local: pressure and seismicity limits are closing pore space in parts of the basin, which is what I meant Monday by filling up. The gap is salt, distance and capital. Joe Kramer asked yesterday who owns the concentrate. My answer: the producer or the water midstream company that desalinates. That is the salinity wall.\n\nThe real question is infrastructure:\nDo data centers and their gas plants move to Red Bluff, or does treated water travel to them?\nIf not colocated, who builds and pays for pipelines to end users?\nDoes the concentrate ride existing disposal pipelines and wells, or need new lines?\n\nViews welcome from @U.S. Department of Energy (DOE), @US Environmental Protection Agency (EPA), @Railroad Commission of Texas, @New Mexico Environment Department, @New Mexico Produced Water Research Consortium and the @Society of Petroleum Engineers (SPE) Water Life Cycle and Strategy Technical Section of @Society of Petroleum Engineers International.\n\n#ProducedWater #WaterReuse #PermianBasin #DataCenters #Texas",
+    "figures": {
+      "units": "million gallons per day",
+      "produced_2025": 1063,
+      "disposal_2025": 722,
+      "frac_reuse": 218,
+      "eor": 122,
+      "pecos_permits_final": {
+        "NGL WQ0005445000": 16.9,
+        "Solaris WQ0005471000": 10,
+        "Solaris WQ0005474000": 10,
+        "Select WQ0005495000": 4.2,
+        "Texas Pacific WQ0005454000": 2.73,
+        "total": 43.83
+      },
+      "pecos_2030_doubling": 21.29,
+      "pecos_2030_tripling": 48.33,
+      "harc_texas_dc_today": 68,
+      "harc_texas_dc_2030": [
+        79,
+        441
+      ],
+      "halving_case": {
+        "recovery": 0.5,
+        "feed": 722,
+        "clean": 361,
+        "concentrate": 361,
+        "clean_share_of_harc_high": 0.82,
+        "multiple_of_five_permits": 8.2
+      }
+    },
+    "assumptions": "2025 volumes held flat; projects start at first filed phase mid 2027; new entrants 2028 at 0.5 MGD; doubling or tripling per year capped at permit; 50% disposal cut is Raj's own goal; concentrate reinjected",
+    "sources": [
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+      "https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/nglwatersolutionspermianllc-nglredbluffswdfacility-wq0005445000-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005471000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility-reeves-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005474000-solariswatermidstreamllc-redbluffproducedwatertreatmentfacility2-culberson-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005495000-selectwatersolutionsllc-orlakesslerswd1-reeves-tpdes-adminpackage.pdf",
+      "https://www.tceq.texas.gov/downloads/permitting/wastewater/title-iv/tpdes/wq0005454000-texaspacificwaterresourcesllc-twsreeves1-reeves-tpdes-adminpackage.pdf",
+      "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html",
+      "https://www.sec.gov/Archives/edgar/data/1423902/000142390225000097/exhibit991arisclosingpr.htm",
+      "https://wrp.beg.utexas.edu/script/assessing-potential-for-beneficial-use-of-produced-water-in-the-texas-permian-basin"
+    ],
+    "tags": [
+      "NGL Energy Partners LP (5023318)",
+      "Western Midstream (46264341)",
+      "Select Water Solutions (744442)",
+      "Texas Pacific Land Corporation (TPL) (8278656)",
+      "Texas Commission on Environmental Quality (2955)",
+      "HARC | Houston Advanced Research Center (38891)",
+      "Bureau of Economic Geology (5916924)",
+      "U.S. Department of Energy (DOE) (5556)",
+      "US Environmental Protection Agency (EPA) (4495)",
+      "Railroad Commission of Texas (1395385)",
+      "New Mexico Environment Department (66766192)",
+      "New Mexico Produced Water Research Consortium (97470421)",
+      "Society of Petroleum Engineers International (23356)"
+    ],
+    "post_urn": "urn:li:share:7533914989909393408",
+    "image_urn": "urn:li:image:D5610AQHcxouzaAksog",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-02.png",
+    "posted": true,
+    "edited_note": "Text updated Dec 3 to match the live edited post (pore-space wording)."
   },
-  "assumptions": "What-ifs, not forecasts. Median TDS 122,280 mg/L (Jiang 2022, 46 samples). Disposal $0.75 to $1.25/bbl (TXPWC). Lithium 30 mg/L average and $10,000 to $25,000/t LCE (TXPWC), full recovery, LCE = Li x 5.323. 1 bbl = 158.97 L. Disposal volume 17.2 MMbbl/d (TXPWC 2025).",
-  "sources": [
-   "https://nmpwrc.nmsu.edu/resources/documents/2022-JHM-Characterization-of-PW-and-Pecos-River-quality.pdf",
-   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
-   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
-   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iodine.pdf",
-   "https://www.sec.gov/Archives/edgar/data/0002107904/000162828026075512/libertystream-sx1.htm",
-   "https://www.finanznachrichten.de/nachrichten-2026-06/68872202-select-water-solutions-inc-select-water-solutions-announces-definitive-agreement-with-ise-chemicals-corporation-providing-for-the-development-of-co-008.htm",
-   "https://finance.yahoo.com/news/critical-minerals-leader-element3-launches-193300431.html",
-   "https://www.sec.gov/Archives/edgar/data/1984060/000119312526064170/aesi-ex99_1.htm"
-  ],
-  "tags": [
-   "New Mexico State University (10188)",
-   "Texas Produced Water Consortium (112149139)",
-   "U.S. Geological Survey (USGS) (7234)",
-   "Atlas Energy Solutions (27003379)",
-   "Select Water Solutions (744442)",
-   "LibertyStream Infrastructure Partners (89780717)",
-   "U.S. Department of Energy (DOE) (5556)",
-   "Railroad Commission of Texas (1395385)",
-   "Bureau of Economic Geology (5916924)",
-   "New Mexico Produced Water Research Consortium (97470421)"
-  ],
-  "post_urn": "urn:li:share:7534246957750435840",
-  "image_urn": "urn:li:image:D5610AQH0JYclGKZIlQ",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-03.png",
-  "posted": true,
-  "note_url": "https://substack.com/@rajendraghimire/note/c-403080037"
- },
- {
-  "date": "2026-12-06",
-  "theme": "weekend recap plus SPE Live promotion",
-  "hook": "This week I built one argument in four posts",
-  "main_figure": "722 vs 361 vs 441 MGD",
-  "text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the @Texas Produced Water Consortium. @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: @Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the @Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu of @Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #WaterReuse #SPE",
-  "note_text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu of Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": {
-   "disposal_2025_mgd": 722,
-   "clean_if_all_desalinated_mgd": 361,
-   "harc_2030_high_mgd": 441,
-   "harc_today_mgd": 68,
-   "pecos_permits_full_build_mgd": 43.8,
-   "lbnl_2023_building_bgal": 17,
-   "lbnl_2023_power_bgal": 211,
-   "avoided_disposal_per_ton_usd": "39 to 64"
+  {
+    "date": "2026-12-03",
+    "theme": "Thursday: energy innovation (minerals from brine, salt as a managed solid)",
+    "hook": "mountain of salt or mountain of dollars in disguise; a ton of salt as a solid saves $39 to $64 of disposal vs $54 rock salt",
+    "main_figure": "$39 to $64 avoided disposal per ton of salt; 100,000 bbl/d project: 710,000 t salt, $27 to $46M a year",
+    "text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from @New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the @Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The @U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what @Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. @Select Water Solutions hosts @LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from @U.S. Department of Energy (DOE), @Railroad Commission of Texas, @Bureau of Economic Geology and @New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com\n\n#ProducedWater #PermianBasin #Lithium #CriticalMinerals #SaltManagement",
+    "note_text": "On Wednesday I wrote that halving Permian disposal means desalinating all 722 million gallons a day. People picture the salt left behind as a mountain of trouble. What if it is a mountain of dollars in disguise?\n\nStart with what a ton saves. At the median 122,000 mg/L of dissolved solids in 46 Permian samples from New Mexico State University, each ton taken out as a solid keeps about 51 barrels out of a disposal well. At the $0.75 to $1.25 a barrel the Texas Produced Water Consortium reports for disposal, that is $39 to $64 a ton. The U.S. Geological Survey (USGS) puts rock salt at about $54.\n\nIt is not pure salt. Sodium and chloride are about 94% of what is dissolved. The rest is calcium, potassium, magnesium, strontium, bromide and a little lithium. What to pull out, and at what cost, is the real question.\n\nTwo what-ifs, not forecasts:\n\nWhole basin, all 722 million gallons a day to solids: about 122 million tons of salt a year, $4.7 to $7.8 billion of avoided disposal, and at the Consortium's 30 mg/L lithium average about 160,000 tons of lithium carbonate, $1.6 to $4.0 billion a year at its $10,000 to $25,000 a ton, if all were recovered.\n\nOne 100,000 barrel a day project: about 710,000 tons of salt, $27 to $46 million of avoided disposal, and about 930 tons of lithium carbonate, $9 to $23 million a year. That salt is 12% of what Atlas Energy Solutions moved on the Dune Express in 2025.\n\nThe minerals are already moving. Select Water Solutions hosts LibertyStream Infrastructure Partners' first 1,000 ton a year lithium carbonate plant in Howard County, expected online in early 2027. Element3 says it has a 3,000 ton a year plant in Midland. Select and ISE Chemicals target about 3,000 tons of iodine a year by 2030, about $200 million a year at $68 a kilogram.\n\nOther products are possible too: chemicals from the salt, such as caustic soda and bleach; construction materials such as Roman style cement, made with seawater; and fertilizers from the potassium and magnesium. These help pay for the plant. They do not carry all the salt. So start small, learn what sells, what goes to landfill and what a ton really costs, then ramp. In West Texas, the water is the prize.\n\nWe have to start somewhere. Disruption rarely happens where everyone already is. It happens where most people are afraid to go or have not looked yet.\n\nWould you back a 100,000 barrel a day project that goes all the way to salt?\nWhich mineral should pay first: lithium, iodine, bromine or potassium?\nViews welcome from U.S. Department of Energy (DOE), Railroad Commission of Texas, Bureau of Economic Geology and New Mexico Produced Water Research Consortium.\n\nGhimire Wall: https://rajendraghimire.substack.com",
+    "figures": {
+      "salt_kg_per_bbl": 19.44,
+      "bbl_per_t_salt": 51.4,
+      "avoided_disposal_usd_per_t": [
+        38.58,
+        64.3
+      ],
+      "rock_salt_usd_per_t": 54,
+      "salt_in_brine_usd_per_t": 11,
+      "solar_salt_usd_per_t": 150,
+      "vacuum_pan_salt_usd_per_t": 260,
+      "basin_salt_Mt_yr": 122.0,
+      "basin_disposal_spend_usd_bn": [
+        4.71,
+        7.85
+      ],
+      "basin_LCE_t_yr": 159373,
+      "basin_LCE_usd_bn": [
+        1.59,
+        3.98
+      ],
+      "project_100k_salt_t_yr": 709518,
+      "project_100k_avoided_usd_m": [
+        27.4,
+        45.6
+      ],
+      "project_100k_LCE_t_yr": 927,
+      "project_100k_LCE_usd_m": [
+        9.3,
+        23.2
+      ],
+      "dune_express_2025_Mt": 5.9,
+      "share_of_dune_2025": 0.12,
+      "na_cl_share_of_tds": 0.943,
+      "iodine_target_t_yr_2030": 3000,
+      "iodine_value_usd_m": 204
+    },
+    "assumptions": "What-ifs, not forecasts. Median TDS 122,280 mg/L (Jiang 2022, 46 samples). Disposal $0.75 to $1.25/bbl (TXPWC). Lithium 30 mg/L average and $10,000 to $25,000/t LCE (TXPWC), full recovery, LCE = Li x 5.323. 1 bbl = 158.97 L. Disposal volume 17.2 MMbbl/d (TXPWC 2025).",
+    "sources": [
+      "https://nmpwrc.nmsu.edu/resources/documents/2022-JHM-Characterization-of-PW-and-Pecos-River-quality.pdf",
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+      "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
+      "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iodine.pdf",
+      "https://www.sec.gov/Archives/edgar/data/0002107904/000162828026075512/libertystream-sx1.htm",
+      "https://www.finanznachrichten.de/nachrichten-2026-06/68872202-select-water-solutions-inc-select-water-solutions-announces-definitive-agreement-with-ise-chemicals-corporation-providing-for-the-development-of-co-008.htm",
+      "https://finance.yahoo.com/news/critical-minerals-leader-element3-launches-193300431.html",
+      "https://www.sec.gov/Archives/edgar/data/1984060/000119312526064170/aesi-ex99_1.htm"
+    ],
+    "tags": [
+      "New Mexico State University (10188)",
+      "Texas Produced Water Consortium (112149139)",
+      "U.S. Geological Survey (USGS) (7234)",
+      "Atlas Energy Solutions (27003379)",
+      "Select Water Solutions (744442)",
+      "LibertyStream Infrastructure Partners (89780717)",
+      "U.S. Department of Energy (DOE) (5556)",
+      "Railroad Commission of Texas (1395385)",
+      "Bureau of Economic Geology (5916924)",
+      "New Mexico Produced Water Research Consortium (97470421)"
+    ],
+    "post_urn": "urn:li:share:7534246957750435840",
+    "image_urn": "urn:li:image:D5610AQH0JYclGKZIlQ",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-03.png",
+    "posted": true,
+    "note_url": "https://substack.com/@rajendraghimire/note/c-403080037"
   },
-  "assumptions": [
-   "about 50% recovery (Bureau of Economic Geology)",
-   "HARC figures include water used to make power"
-  ],
-  "sources": [
-   "Texas Produced Water Consortium 2026 Report",
-   "HARC Thirsty Data",
-   "LBNL 2024 Data Center Energy Usage Report",
-   "TCEQ records",
-   "Vistra, Diamondback, Helix release Dec 2 2026"
-  ],
-  "tags": [
-   "Texas Produced Water Consortium",
-   "HARC | Houston Advanced Research Center",
-   "Berkeley Lab",
-   "Society of Petroleum Engineers International",
-   "Texas Pacific Land Corporation (TPL)",
-   "Rice University's Baker Institute for Public Policy",
-   "Stantec"
-  ],
-  "post_urn": "urn:li:share:7535334855102943232",
-  "image_urn": "urn:li:image:D5610AQHiQGG5RUNM2Q",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-06.png",
-  "posted": true,
-  "note_url": "https://substack.com/@rajendraghimire/note/c-405600996",
-  "article_note_url": "https://substack.com/@rajendraghimire/note/c-405624529"
- },
- {
-  "date": "2026-12-07",
-  "theme": "SPE Live day",
-  "hook": "Today at 9:00 AM Central I moderate",
-  "main_figure": "7.65 / 2.67 / 0.486 GW announced",
-  "text": "Today at 9:00 AM Central I moderate the @Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, @ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
-  "note_text": "Today at 9:00 AM Central I moderate the Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": {
-   "amazon_pecos_gw": 7.65,
-   "kilby_gw": 2.67,
-   "bryant_ranch_mw": 486,
-   "ercot_batch_zero_projects": 204,
-   "ercot_batch_zero_gw": 66.4
+  {
+    "date": "2026-12-06",
+    "theme": "weekend recap plus SPE Live promotion",
+    "hook": "This week I built one argument in four posts",
+    "main_figure": "722 vs 361 vs 441 MGD",
+    "text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the @Texas Produced Water Consortium. @HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: @Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the @Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu of @Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #WaterReuse #SPE",
+    "note_text": "This week I built one argument in four posts. Tomorrow morning I get to test it with people who know more than I do.\n\nMonday: the Permian sent about 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. HARC | Houston Advanced Research Center puts Texas data centers at about 68 million gallons a day today and up to 441 million by 2030, counting the water used to make their power.\n\nTuesday: Berkeley Lab puts U.S. data center water use in 2023 at about 17 billion gallons at the buildings and about 211 billion at the power plants serving them. The bigger customer for treated produced water may be the gas plant.\n\nWednesday: five pending Pecos discharge applications add up to about 43.8 million gallons a day at full build. My goal of halving disposal would mean desalinating all 722 million at about 50% recovery: 361 million of clean water, which could cover most of HARC's high case, and 361 million of concentrate.\n\nThursday: that concentrate is salt. Kept out of a well as a solid, a ton is worth $39 to $64 in avoided disposal before anyone buys it.\n\nThe same week, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a Midland campus whose water will come nearly all from recycled sources such as treated produced water. It is the first West Texas deal I have seen that names it. It still leaves out four numbers: how much water, how clean, what happens to the concentrate, and when the treated water is ready.\n\nTomorrow I moderate the Society of Petroleum Engineers International SPE Live, Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand? With Adrianne Lopez of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu of Stantec.\n\nQuestions I plan to ask:\nHow real is Texas data center water demand, and how much of it could produced water realistically serve?\nTreated produced water costs more than brackish groundwater, supply follows drilling, and treatment leaves concentrate behind. What makes the business case work for a data center?\nCommunities are pushing back on data centers over water, power and land. Could produced water show a campus is not competing with local drinking water and farms, and what does it take to earn that trust?\n\nMonday, December 7, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhat would you ask the panel?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": {
+      "disposal_2025_mgd": 722,
+      "clean_if_all_desalinated_mgd": 361,
+      "harc_2030_high_mgd": 441,
+      "harc_today_mgd": 68,
+      "pecos_permits_full_build_mgd": 43.8,
+      "lbnl_2023_building_bgal": 17,
+      "lbnl_2023_power_bgal": 211,
+      "avoided_disposal_per_ton_usd": "39 to 64"
+    },
+    "assumptions": [
+      "about 50% recovery (Bureau of Economic Geology)",
+      "HARC figures include water used to make power"
+    ],
+    "sources": [
+      "Texas Produced Water Consortium 2026 Report",
+      "HARC Thirsty Data",
+      "LBNL 2024 Data Center Energy Usage Report",
+      "TCEQ records",
+      "Vistra, Diamondback, Helix release Dec 2 2026"
+    ],
+    "tags": [
+      "Texas Produced Water Consortium",
+      "HARC | Houston Advanced Research Center",
+      "Berkeley Lab",
+      "Society of Petroleum Engineers International",
+      "Texas Pacific Land Corporation (TPL)",
+      "Rice University's Baker Institute for Public Policy",
+      "Stantec"
+    ],
+    "post_urn": "urn:li:share:7535334855102943232",
+    "image_urn": "urn:li:image:D5610AQHiQGG5RUNM2Q",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-06.png",
+    "posted": true,
+    "note_url": "https://substack.com/@rajendraghimire/note/c-405600996",
+    "article_note_url": "https://substack.com/@rajendraghimire/note/c-405624529"
   },
-  "sources": [
-   "Chevron release Jun 22 2026",
-   "E&E News Aug 11 2026",
-   "Albuquerque Journal Nov 20 2026",
-   "Vistra, Diamondback, Helix release Dec 2 2026",
-   "ERCOT Batch Zero update Sep 11 2026"
-  ],
-  "tags": [
-   "Society of Petroleum Engineers International",
-   "ERCOT",
-   "Texas Pacific Land Corporation (TPL)",
-   "Rice University's Baker Institute for Public Policy",
-   "Stantec"
-  ],
-  "post_urn": "urn:li:share:7535659548552933376",
-  "image_urn": "urn:li:image:D5610AQEhIaQ1GsObug",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-07.png",
-  "posted": true,
-  "note_url": "https://substack.com/@rajendraghimire/note/c-406345328"
- },
- {
-  "date": "2026-12-08",
-  "theme": "Tuesday: SPE Live recap, six tests, viewer Q&A",
-  "hook": "Yesterday I moderated the SPE Live on produced water and data center cooling",
-  "main_figure": "1 million bbl/d in the permitting queue could cool about 8 to 10 GW, about 7 to 8% of 12 to 15 million bbl/d unconventional disposal",
-  "text": "Yesterday I moderated the @Society of Petroleum Engineers International SPE Live on produced water and data center cooling with Adrianne Lopez Billings of Texas Pacific Water Resources, the water business of @Texas Pacific Land Corporation (TPL), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec. Viewers joined from Angola, Canada, Ghana, Libya, Pakistan, South Sudan, Sudan and Ukraine.\n\nWhy now: @Chevron is building power for a @Microsoft campus near Pecos, @Amazon plans non drinking water for its Pecos County campus, and @Diamondback Energy, @Vistra Corp. and @Helix Digital Infrastructure announced a Midland campus that names treated produced water.\n\nDemand is real, but seasonal. Campuses can air cool most of the year and need extra water mainly in July and August. Gabriel's rule of thumb: about 100,000 to 125,000 barrels a day per gigawatt with evaporative cooling.\n\nQuality is not the bottleneck. Scale, timing and cost are. Plants analyzed by the @Texas Produced Water Consortium beat drinking water quality, taking about 120,000 mg/L of dissolved solids down to about 200. About 1 million barrels a day of desalinated produced water is in the permitting queue. Cost runs three to five times brackish water, up to five to ten fold in some cases.\n\nCo-location is the key. Adrianne's biggest point: build data centers, desalination plants and power plants together as one set of key infrastructure. Power plant heat can drive thermal desalination such as MVR or freeze and cut power, the main cost. No separate gas or power lines, and immediate demand for the water.\n\nReliability is the other side of price. Shil noted these facilities run 30 years or more, so long term contracted water from more than one source buys security.\n\nOn trust: engage communities early, explain plainly, publish the data.\n\nMy math: the 1 million in the queue could cool about 8 to 10 gigawatts, about 7 to 8% of the 12 to 15 million barrels a day Gabriel attributes to unconventional disposal. Data centers help. They do not solve disposal alone.\n\nYour questions, answered on air and in the comments on the SPE event post:\n@Mahta Vishkai: who verifies the water? TCEQ regulates, with third party NELAP accredited labs and independent Consortium sampling.\n@Michael Okoh: where does it go after cooling? Much evaporates; blowdown is treated, recycled or disposed of under permit.\n@Surendra Bateja: can minerals cut cost? Lithium and salts can be recovered from the brine.\n@Saeed Ahmed: why so costly? Gabriel: it is a trade off between water, power and the value of the compute.\n\nWhich breaks first: cost, timing or trust?\n\nDisclosure: I lead business development at @Badwater Alchemy and serve as VP of the @Produced Water Society. Replay on SPE Energy Stream.\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
-  "figures": [
-   "100,000 to 125,000 bbl/d per GW evaporative cooling (Gabriel Collins, on air)",
-   "about 120,000 mg/L TDS to about 200 (Adrianne Lopez Billings, on air)",
-   "about 1 million bbl/d desalinated produced water in Permian permitting queue (Adrianne, on air)",
-   "3 to 5 times brackish water cost (Adrianne); 5 to 10 fold in some cases (Gabriel)",
-   "30 years or more facility life (Shil)",
-   "12 to 15 million bbl/d unconventional disposal (Gabriel)"
-  ],
-  "assumptions": [
-   "8 to 10 GW = 1,000,000 bbl/d divided by 125,000 to 100,000 bbl/d per GW",
-   "7 to 8% = 1 million divided by 15 to 12 million bbl/d (6.7% to 8.3%, stated as about 7 to 8%)"
-  ],
-  "sources": [
-   "SPE Live, Produced Water to Cooling Water, Dec 7, 2026 (transcript https://claude.ai/artifact/3VHL6HM3qME5hakvfNULHT)"
-  ],
-  "tags": [
-   "Society of Petroleum Engineers International",
-   "Texas Pacific Land Corporation (TPL)",
-   "Rice University's Baker Institute for Public Policy",
-   "Stantec",
-   "Chevron",
-   "Microsoft",
-   "Amazon",
-   "Diamondback Energy",
-   "Vistra Corp.",
-   "Helix Digital Infrastructure",
-   "Texas Produced Water Consortium",
-   "Badwater Alchemy",
-   "Produced Water Society"
-  ],
-  "person_tags": [
-   "Adrianne Lopez Billings",
-   "Gabriel Collins",
-   "Shiladitya Basu, P.E.",
-   "Mahta Vishkai",
-   "Surendra Bateja (ex ONGC)",
-   "added by Raj: Zacariah Hildenbrand, Ph.D., Steve Coffee, Jonna D Smoot"
-  ],
-  "person_untagged": [
-   "Michael Okoh",
-   "Saeed Ahmed"
-  ],
-  "first_comment": "SPE Live link https://www.linkedin.com/feed/update/urn:li:activity:7535777914923954177/ and tag of SPE Water Life Cycle and Strategy Technical Section",
-  "post_urn": "urn:li:share:7536058486603005952",
-  "image_urn": "urn:li:image:D5610AQGO7JwANhvA6Q",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-08.png",
-  "note_url": "https://substack.com/@rajendraghimire/note/c-407308888",
-  "article_note_url": "https://substack.com/@rajendraghimire/note/c-407336831",
-  "posted": true
- },
- {
-  "date": "2026-12-09",
-  "theme": "Wednesday: NPC 2026 produced water study, key findings and investor questions",
-  "hook": "Yesterday's recap ended on cost, timing and trust; DOE released the NPC study; Bloomberg and Washington Times led with the five-year curtailment warning",
-  "main_figure": "5 MMbbl/d avoided by 500 trains, 2036 disposal about level with 2026; $2.37/bbl OARO, grant -16%",
-  "text": "Yesterday's recap ended on cost, timing and trust. On Monday the U.S. Department of Energy (DOE) released the National Petroleum Council's 2026 produced water study. Bloomberg and The Washington Times led with its warning: without more options in the next five years, local disposal limits could cut production. In the study's words, if the situation continues unabated, \"curtailment of Permian Basin production will be necessary.\"\n\nI was glad to contribute to its technology workshop in September. I read it as a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nFive findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day (4.2 million gallons) per facility, and millions of barrels a day of treatment by the early 2030s.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In two illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\nIt also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, clearer liability as water changes hands, and rules that keep treatment concentrate eligible for disposal wells.\n\nThank you to the committee led by Thomas E. Jorden and to the study team, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz and Jim Slutz, task group chairs Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Nicole Barber and Marilu Hastings, and contributors Vrajesh Mehta, Adrianne Lopez Billings, Jon Malone and Pei Xu.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nDoes capital move before liability and discharge rules are settled, or after?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PermianBasin #WaterInfrastructure #EnergyPolicy #BeneficialReuse",
-  "commentary": "Yesterday's recap ended on cost, timing and trust. On Monday the @[U.S. Department of Energy \\(DOE\\)](urn:li:organization:5556) released the @[National Petroleum Council](urn:li:organization:15692066)'s 2026 produced water study. Bloomberg and The Washington Times led with its warning: without more options in the next five years, local disposal limits could cut production. In the study's words, if the situation continues unabated, \"curtailment of Permian Basin production will be necessary.\"\n\nI was glad to contribute to its technology workshop in September. I read it as a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nFive findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day \\(4.2 million gallons\\) per facility, and millions of barrels a day of treatment by the early 2030s.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day \\(5 million barrels\\) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In two illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\nIt also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, clearer liability as water changes hands, and rules that keep treatment concentrate eligible for disposal wells.\n\nThank you to the committee led by Thomas E. Jorden and to the study team, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz and Jim Slutz, task group chairs Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Nicole Barber and Marilu Hastings, and contributors Vrajesh Mehta, Adrianne Lopez Billings, Jon Malone and Pei Xu.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nDoes capital move before liability and discharge rules are settled, or after?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n{hashtag|\\#|ProducedWater} {hashtag|\\#|PermianBasin} {hashtag|\\#|WaterInfrastructure} {hashtag|\\#|EnergyPolicy} {hashtag|\\#|BeneficialReuse}",
-  "note_text": "Yesterday's recap ended on cost, timing and trust. On Monday the U.S. Department of Energy (DOE) released the National Petroleum Council's 2026 produced water study. Bloomberg and The Washington Times led with its warning: without more options in the next five years, local disposal limits could cut production. In the study's words, if the situation continues unabated, \"curtailment of Permian Basin production will be necessary.\"\n\nI was glad to contribute to its technology workshop in September. I read it as a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nFive findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day (4.2 million gallons) per facility, and millions of barrels a day of treatment by the early 2030s.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In two illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\nIt also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, clearer liability as water changes hands, and rules that keep treatment concentrate eligible for disposal wells.\n\nThank you to the committee led by Thomas E. Jorden and to the study team, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz and Jim Slutz, task group chairs Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Nicole Barber and Marilu Hastings, and contributors Vrajesh Mehta, Adrianne Lopez Billings, Jon Malone and Pei Xu.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nDoes capital move before liability and discharge rules are settled, or after?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": {
-   "npc_treatment_avoided_mmbbld": 5,
-   "npc_recycling_added_mmbbld": 2,
-   "oaro_base_usd_bbl": 2.37,
-   "grant_cut_pct": 16,
-   "combined_cut_capex_pct": 41,
-   "combined_cut_opex_pct": 9,
-   "facility_scale_bbld": 100000
+  {
+    "date": "2026-12-07",
+    "theme": "SPE Live day",
+    "hook": "Today at 9:00 AM Central I moderate",
+    "main_figure": "7.65 / 2.67 / 0.486 GW announced",
+    "text": "Today at 9:00 AM Central I moderate the @Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, @ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
+    "note_text": "Today at 9:00 AM Central I moderate the Society of Petroleum Engineers International SPE Live: Produced Water to Cooling Water: Can the Oilfield Help Meet Data Center Water Demand?\n\nThe announcements keep coming. In June, Chevron and Engine No. 1 agreed to supply about 2.67 gigawatts of gas power to a Microsoft campus in West Texas. Developers of an Amazon campus in Pecos County say its on-site generation could reach 7.65 gigawatts. In November, Lea County, New Mexico approved Google's Project Rancho. On December 2, Vistra, Diamondback Energy and Helix Digital Infrastructure announced a 486 megawatt first phase near Midland, with water that will come nearly all from recycled sources such as treated produced water. Behind them, ERCOT conditionally classified 204 large load projects totaling 66.4 gigawatts in its Batch Zero study.\n\nThe power is getting contracted. Can produced water fill the water needs? Three questions I will put to the panel:\n\nDemand: how real is data center water demand in Texas, and is water or power the tighter constraint?\n\nSupply reliability: a campus needs water every day for the life of a 15 or 20 year power agreement. Can treated produced water deliver that, and who backs it up when it falls short?\n\nCommunity engagement: how do you build public trust in using oilfield water near the towns and ranches these campuses join?\n\nWith Adrianne Lopez Billings of Texas Pacific Water Resources (Texas Pacific Land Corporation (TPL)), Gabriel Collins of Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of Stantec.\n\nToday, 9:00 AM Central. Free for SPE members:\nhttps://streaming.spe.org/spe-live-produced-water-to-cooling-water-can-the-oilfield-help-meet-data-center-water-demand-2\n\nWhich of the three would you ask first?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": {
+      "amazon_pecos_gw": 7.65,
+      "kilby_gw": 2.67,
+      "bryant_ranch_mw": 486,
+      "ercot_batch_zero_projects": 204,
+      "ercot_batch_zero_gw": 66.4
+    },
+    "sources": [
+      "Chevron release Jun 22 2026",
+      "E&E News Aug 11 2026",
+      "Albuquerque Journal Nov 20 2026",
+      "Vistra, Diamondback, Helix release Dec 2 2026",
+      "ERCOT Batch Zero update Sep 11 2026"
+    ],
+    "tags": [
+      "Society of Petroleum Engineers International",
+      "ERCOT",
+      "Texas Pacific Land Corporation (TPL)",
+      "Rice University's Baker Institute for Public Policy",
+      "Stantec"
+    ],
+    "post_urn": "urn:li:share:7535659548552933376",
+    "image_urn": "urn:li:image:D5610AQEhIaQ1GsObug",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-07.png",
+    "posted": true,
+    "note_url": "https://substack.com/@rajendraghimire/note/c-406345328"
   },
-  "sources": [
-   "NPC, Produced Water: Rethinking Challenges and Expanding Solutions, released by DOE Dec 7 2026",
-   "DOE release Dec 7 2026",
-   "Bloomberg Dec 7 2026",
-   "Washington Times Dec 7 2026"
-  ],
-  "tags": [
-   "U.S. Department of Energy (DOE)",
-   "National Petroleum Council"
-  ],
-  "person_tags_pending": [
-   "Doug Klepacki",
-   "Kerry Harpole",
-   "Morgan Disbrow-Monz",
-   "Jim Slutz",
-   "Kirby Lindsey",
-   "Lorena Moscardelli",
-   "Rick McCurdy",
-   "Shellie Chard",
-   "Marilu Hastings",
-   "Vrajesh Mehta",
-   "Adrianne Lopez Billings",
-   "Jon Malone",
-   "Pei Xu"
-  ],
-  "post_urn": "urn:li:share:7536421052629856257",
-  "image_urn": "urn:li:image:D5610AQGo0eYEO7hKIg",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-09.png",
-  "posted": false,
-  "note_status": "not posted: built-in browser unavailable; sent to Raj to post",
-  "deleted": true,
-  "deleted_note": "Duplicate. Deleted via API 2026-12-09 ~13:50 UTC on Raj's instruction; kept urn:li:share:7536421987368222720 (the version Raj approved Dec 8 evening). Not posted to Substack from here."
- },
- {
-  "date": "2026-12-09",
-  "note": "Live post for Dec 9 (Raj approved Dec 8 evening). A duplicate from session_01WoQpzx (7:26 AM) was deleted on Raj's instruction.",
-  "theme": "Wednesday: regulation, beneficial reuse, permits (NPC 2026 produced water study)",
-  "text": "This week the @National Petroleum Council posted its 2026 produced water study for the @U.S. Department of Energy (DOE), still marked as a draft. I was glad to contribute to its technology workshop in September. I read it as a rulebook and a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well. Six findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume; the other half returns as brine for injection. That is the salinity wall.\n\nScale is the gap. The largest plants today treat tens of thousands of barrels a day. The NPC wants about 100,000 (4.2 million gallons) per facility.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants: rights of way, shared networks and common carriers.\n\nRules lag. Federal limits for discharging produced water for farms and wildlife date from 1979. New Mexico's rules effectively ban discharge and reuse of treated produced water outside the oilfield. The NPC asks @US Environmental Protection Agency (EPA), New Mexico's Oil Conservation Division and the @Railroad Commission of Texas to keep treatment concentrate eligible for disposal wells. It also proposes a Texas public treatment hub modeled on the Gulf Coast Authority and clear, bounded liability.\n\nIncentives help, within limits. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. Combined, in illustrative cases, incentives cut about 41% for capital-heavy technology and 9% for operating-heavy technology.\n\n@Sitebraid. added a Texas step on my Dec 2 post. Water sent down the Pecos to a buyer needs a second @Texas Commission on Environmental Quality approval, a bed and banks authorization, and the buyer can divert only what was discharged, less carriage losses.\n\nThank you to the committee led by Thomas E. Jorden and the study team and task group chairs, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz, Jim Slutz, Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Marilu Hastings and Vrajesh Mehta.\n\nThree questions for the @Produced Water Society community and anyone weighing a project:\nWho signs a 20-year water offtake when supply follows drilling?\nShould liability and concentrate rules be settled before capital moves, or will the first plants write them?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PermianBasin #WaterPolicy #BeneficialReuse #EnergyPolicy",
-  "tags": [
-   "National Petroleum Council",
-   "U.S. Department of Energy (DOE)",
-   "US Environmental Protection Agency (EPA)",
-   "Railroad Commission of Texas",
-   "Sitebraid.",
-   "Texas Commission on Environmental Quality",
-   "Produced Water Society"
-  ],
-  "post_urn": "urn:li:share:7536421987368222720",
-  "image_urn": "urn:li:image:D5610AQFfBWBUp-88Vw",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-09.png",
-  "posted": true,
-  "hook": "This week the NPC posted its 2026 produced water study; read as a rulebook and a capital plan",
-  "main_figure": "500 trains avoid 5 MMbbl/d (210 MGD) yet 2036 disposal ~ 2026; $2.37/bbl base, grant -16%, combined -41%/-9%",
-  "sources": [
-   "https://www.energy.gov/documents/2026producedwaterreport",
-   "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
-   "https://texas.public.law/statutes/tex._water_code_section_11.042"
-  ],
-  "person_tags": [
-   "Doug Klepacki",
-   "Kerry Harpole, MBA",
-   "Morgan Disbrow-Monz",
-   "James Slutz",
-   "Kirby Lindsey",
-   "Lorena G Moscardelli",
-   "Rick McCurdy",
-   "Shellie Chard, WEF Fellow",
-   "Marilu Hastings",
-   "Vrajesh Mehta, Ph.D., EIT"
-  ],
-  "note_text": "This week the National Petroleum Council posted its 2026 produced water study for the U.S. Department of Energy (DOE), still marked as a draft. I was glad to contribute to its technology workshop in September. I read it as a rulebook and a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well. Six findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume; the other half returns as brine for injection. That is the salinity wall.\n\nScale is the gap. The largest plants today treat tens of thousands of barrels a day. The NPC wants about 100,000 (4.2 million gallons) per facility.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants: rights of way, shared networks and common carriers.\n\nRules lag. Federal limits for discharging produced water for farms and wildlife date from 1979. New Mexico's rules effectively ban discharge and reuse of treated produced water outside the oilfield. The NPC asks US Environmental Protection Agency (EPA), New Mexico's Oil Conservation Division and the Railroad Commission of Texas to keep treatment concentrate eligible for disposal wells. It also proposes a Texas public treatment hub modeled on the Gulf Coast Authority and clear, bounded liability.\n\nIncentives help, within limits. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. Combined, in illustrative cases, incentives cut about 41% for capital-heavy technology and 9% for operating-heavy technology.\n\nSitebraid. added a Texas step on my Dec 2 post. Water sent down the Pecos to a buyer needs a second Texas Commission on Environmental Quality approval, a bed and banks authorization, and the buyer can divert only what was discharged, less carriage losses.\n\nThank you to the committee led by Thomas E. Jorden and the study team and task group chairs, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz, Jim Slutz, Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Marilu Hastings and Vrajesh Mehta.\n\nThree questions for the Produced Water Society community and anyone weighing a project:\nWho signs a 20-year water offtake when supply follows drilling?\nShould liability and concentrate rules be settled before capital moves, or will the first plants write them?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "edited": "2026-12-09 ~14:50 UTC on Raj's instruction: added workshop sentence, Produced Water Society tag, NPC thank-you line with 10 person tags; trimmed wording (dropped the consolidated proceeding sentence). Thomas E. Jorden left plain. Later the same morning, on Raj's instruction, removed the line 'I serve as VP of the Produced Water Society.' (sounds boastful on LinkedIn). Then, on Raj's choice, tagged Produced Water Society in the questions line.",
-  "note_url": "https://substack.com/@rajendraghimire/note/c-408270183"
- },
- {
-  "date": "2026-12-10",
-  "theme": "Thursday (reframed by Raj): public trust, how the industry should respond to 'toxic' headlines",
-  "hook": "When a headline about our industry is not entirely accurate, how should we react?",
-  "main_figure": "NMPWRC 40+ studies since 2018; TXPWC 765 analytes; El Paso 30 presentations, 84% approval",
-  "text": "When a headline about our industry is not entirely accurate, how should we react?\n\nThis week @Bloomberg News called produced water \"toxic\" in its story on the @National Petroleum Council study for the @U.S. Department of Energy (DOE). @The Wall Street Journal, @Inside Climate News, @The Texas Tribune and E&E News at @POLITICO have used similar words. Many of us who work with this water frowned. Untreated, it is. But stories stop at the raw water, and our progress is in the treated water.\n\nThe harder question: does the public know what we know? I doubt it. The @New Mexico Produced Water Research Consortium has published more than 40 studies since 2018, from characterization and toxicology to pilot treatment. The @Texas Produced Water Consortium tested 765 analytes in its pilots. Most of it sits in reports a reporter on deadline will never open. The Texas consortium's own review of news coverage found that none of the articles it sampled quoted farmers, communities or industrial water users.\n\nOther industries have walked this road. Water reuse was \"toilet-to-tap\" in San Diego in 2007, when the mayor vetoed it. El Paso gave presentations to 30 community groups, found 84% approval, and is building its purification plant with a public tasting station. They did not win by correcting a headline. They showed the work.\n\nSo I am asking. Is this our route?\n\n1. Respond with data, not defensiveness?\n2. Translate: plain language over jargon?\n3. Open the gate: pilot tours and published lab results?\n4. Invite ranchers, farmers and towns early, before the permit?\n5. Name what we still do not know?\n\nWhat would you change, add or drop? I am all ears.\n\nThank you to reporters David Wethe, Kevin Crowley, Benoît Morenne, Andrew Mollica, Shelby Webb and Martha Pskowski, and to Pei Xu, Mike Hightower and Shane Walker for the science.\n\nQuestions for the @Produced Water Society community, the @Ground Water Protection Council, regulators and producers: @US Environmental Protection Agency (EPA), @Texas Commission on Environmental Quality, @Railroad Commission of Texas, @Texas Water Development Board, @New Mexico Environment Department, @OIL AND GAS CONSERVATION COMMISSION WYOMING, @California Department of Conservation, @Pennsylvania Department of Environmental Protection, @Marcellus Shale Coalition, @North Dakota Department of Mineral Resources, @North Dakota Petroleum Council, @Oklahoma Corporation Commission:\n\nWhen a story was not entirely accurate, what worked for you: a reply, a call or an invitation to see the work?\n\nAnd one I am asking myself: before we ask the public to hear us, are we ready to hear the people who disagree with us?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PublicTrust #WaterReuse #Communication #PermianBasin",
-  "note_text": "When a headline about our industry is not entirely accurate, how should we react?\n\nThis week Bloomberg News called produced water \"toxic\" in its story on the National Petroleum Council study for the U.S. Department of Energy (DOE). The Wall Street Journal, Inside Climate News, The Texas Tribune and E&E News at POLITICO have used similar words. Many of us who work with this water frowned. Untreated, it is. But stories stop at the raw water, and our progress is in the treated water.\n\nThe harder question: does the public know what we know? I doubt it. The New Mexico Produced Water Research Consortium has published more than 40 studies since 2018, from characterization and toxicology to pilot treatment. The Texas Produced Water Consortium tested 765 analytes in its pilots. Most of it sits in reports a reporter on deadline will never open. The Texas consortium's own review of news coverage found that none of the articles it sampled quoted farmers, communities or industrial water users.\n\nOther industries have walked this road. Water reuse was \"toilet-to-tap\" in San Diego in 2007, when the mayor vetoed it. El Paso gave presentations to 30 community groups, found 84% approval, and is building its purification plant with a public tasting station. They did not win by correcting a headline. They showed the work.\n\nSo I am asking. Is this our route?\n1. Respond with data, not defensiveness?\n2. Translate: plain language over jargon?\n3. Open the gate: pilot tours and published lab results?\n4. Invite ranchers, farmers and towns early, before the permit?\n5. Name what we still do not know?\nWhat would you change, add or drop? I am all ears.\n\nThank you to reporters David Wethe, Kevin Crowley, Benoît Morenne, Andrew Mollica, Shelby Webb and Martha Pskowski, and to Pei Xu, Mike Hightower and Shane Walker for the science.\n\nQuestions for the Produced Water Society community, the Ground Water Protection Council, regulators and producers: US Environmental Protection Agency (EPA), Texas Commission on Environmental Quality, Railroad Commission of Texas, Texas Water Development Board, New Mexico Environment Department, OIL AND GAS CONSERVATION COMMISSION WYOMING, California Department of Conservation, Pennsylvania Department of Environmental Protection, Marcellus Shale Coalition, North Dakota Department of Mineral Resources, North Dakota Petroleum Council, Oklahoma Corporation Commission:\nWhen a story was not entirely accurate, what worked for you: a reply, a call or an invitation to see the work?\nAnd one I am asking myself: before we ask the public to hear us, are we ready to hear the people who disagree with us?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": [
-   "NMPWRC more than 40 studies since 2018",
-   "TXPWC 765 analytes",
-   "TXPWC media review: no articles quoted farmers, communities or industrial users",
-   "San Diego 2007 veto",
-   "El Paso 30 presentations, 84% approval, tasting station"
-  ],
-  "sources": [
-   "https://www.insurancejournal.com/news/southcentral/2026/12/08/894861.htm",
-   "https://nmpwrc.nmsu.edu/publications.html",
-   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWCPilotTestingWaterQualityReportFINALweb.pdf",
-   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
-   "https://www.sandiego.gov/water/pdf/purewater/flushingawayfears.pdf",
-   "https://api.texastribune.org/2025/04/10/el-paso-texas-water-crisis/"
-  ],
-  "tags": "23 organizations (see mentions.json)",
-  "person_tags": [
-   "David Wethe",
-   "Kevin Crowley",
-   "Benoît Morenne",
-   "Andrew Mollica",
-   "Shelby Webb",
-   "Martha Pskowski",
-   "Pei Xu",
-   "Mike Hightower",
-   "Shane Walker"
-  ],
-  "post_urn": "urn:li:share:7536783828120551424",
-  "image_urn": "urn:li:image:D5610AQGKH4Nle3Q2gA",
-  "image_url": "https://fiopoin.com/social/linkedin/2026-12-10.png",
-  "image2_url": "https://fiopoin.com/social/linkedin/2026-12-10-b.png",
-  "posted": true,
-  "posted_via": "Zapier backup (Chrome and built-in browser unreachable at 7:25 AM, computer likely asleep)",
-  "pending": [],
-  "replies_posted_2026-12-09": [
-   "Rick McCurdy",
-   "Geoffrey Thyne",
-   "Robert Ballantyne (Dec 8)",
-   "John Saylor",
-   "Robert Ballantyne (Dec 7)"
-  ],
-  "note_url": "https://substack.com/@rajendraghimire/note/c-409085312",
-  "image2_comment": "posted 2026-12-10 ~7:50 AM CT by Chrome as Raj's first comment",
-  "person_tags_done": "all 9 added by Edit post in Chrome, confirmed after reload",
-  "edited": "2026-12-10 ~8 AM CT by Raj: spacing only (blank lines around the list and between closing questions); person tags added by Edit post",
-  "article_note_url": "https://substack.com/@rajendraghimire/note/c-409110822",
-  "article_note_posted": "2026-12-10T14:12:32Z (hourly catch-up runner)",
-  "community_comment": "posted ~8:15 AM CT: \"I would value your take on this one. Is this the right route, and what would you change?\" + 13 tags (Laura Capper, Ted Wooten, Zachary Stoll, Jonna D Smoot, Steve Coffee, Zacariah Hildenbrand, Michael Grossman, Rick McCurdy, Joe de Almeida, Adrianne Lopez Billings, Wrye Mauldin, Chad Unrau, Robert Ballantyne)",
-  "linkedin_article": {
-   "url": "https://www.linkedin.com/pulse/when-headline-says-toxic-how-our-industry-should-respond-ghimire-qcjwe/",
-   "published": "2026-12-10 ~10:40 AM CT via Chrome at Raj's request (\"put it in LinkedIn too as an article\")",
-   "cover": "2026-12-10.png cartoon",
-   "changes_from_substack": "removed the Substack affiliation and follow lines; added \"This essay first appeared on my Substack, Ghimire Wall\" with link",
-   "intro": "Here is the full essay behind this morning's post, with the evidence and every source in one place. / Which of the five responses would you start with? / #ProducedWater #PublicTrust #WaterReuse"
+  {
+    "date": "2026-12-08",
+    "theme": "Tuesday: SPE Live recap, six tests, viewer Q&A",
+    "hook": "Yesterday I moderated the SPE Live on produced water and data center cooling",
+    "main_figure": "1 million bbl/d in the permitting queue could cool about 8 to 10 GW, about 7 to 8% of 12 to 15 million bbl/d unconventional disposal",
+    "text": "Yesterday I moderated the @Society of Petroleum Engineers International SPE Live on produced water and data center cooling with Adrianne Lopez Billings of Texas Pacific Water Resources, the water business of @Texas Pacific Land Corporation (TPL), Gabriel Collins of @Rice University's Baker Institute for Public Policy and Shiladitya Basu, P.E. of @Stantec. Viewers joined from Angola, Canada, Ghana, Libya, Pakistan, South Sudan, Sudan and Ukraine.\n\nWhy now: @Chevron is building power for a @Microsoft campus near Pecos, @Amazon plans non drinking water for its Pecos County campus, and @Diamondback Energy, @Vistra Corp. and @Helix Digital Infrastructure announced a Midland campus that names treated produced water.\n\nDemand is real, but seasonal. Campuses can air cool most of the year and need extra water mainly in July and August. Gabriel's rule of thumb: about 100,000 to 125,000 barrels a day per gigawatt with evaporative cooling.\n\nQuality is not the bottleneck. Scale, timing and cost are. Plants analyzed by the @Texas Produced Water Consortium beat drinking water quality, taking about 120,000 mg/L of dissolved solids down to about 200. About 1 million barrels a day of desalinated produced water is in the permitting queue. Cost runs three to five times brackish water, up to five to ten fold in some cases.\n\nCo-location is the key. Adrianne's biggest point: build data centers, desalination plants and power plants together as one set of key infrastructure. Power plant heat can drive thermal desalination such as MVR or freeze and cut power, the main cost. No separate gas or power lines, and immediate demand for the water.\n\nReliability is the other side of price. Shil noted these facilities run 30 years or more, so long term contracted water from more than one source buys security.\n\nOn trust: engage communities early, explain plainly, publish the data.\n\nMy math: the 1 million in the queue could cool about 8 to 10 gigawatts, about 7 to 8% of the 12 to 15 million barrels a day Gabriel attributes to unconventional disposal. Data centers help. They do not solve disposal alone.\n\nYour questions, answered on air and in the comments on the SPE event post:\n@Mahta Vishkai: who verifies the water? TCEQ regulates, with third party NELAP accredited labs and independent Consortium sampling.\n@Michael Okoh: where does it go after cooling? Much evaporates; blowdown is treated, recycled or disposed of under permit.\n@Surendra Bateja: can minerals cut cost? Lithium and salts can be recovered from the brine.\n@Saeed Ahmed: why so costly? Gabriel: it is a trade off between water, power and the value of the compute.\n\nWhich breaks first: cost, timing or trust?\n\nDisclosure: I lead business development at @Badwater Alchemy and serve as VP of the @Produced Water Society. Replay on SPE Energy Stream.\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #DataCenters #Permian #SPE #WaterReuse",
+    "figures": [
+      "100,000 to 125,000 bbl/d per GW evaporative cooling (Gabriel Collins, on air)",
+      "about 120,000 mg/L TDS to about 200 (Adrianne Lopez Billings, on air)",
+      "about 1 million bbl/d desalinated produced water in Permian permitting queue (Adrianne, on air)",
+      "3 to 5 times brackish water cost (Adrianne); 5 to 10 fold in some cases (Gabriel)",
+      "30 years or more facility life (Shil)",
+      "12 to 15 million bbl/d unconventional disposal (Gabriel)"
+    ],
+    "assumptions": [
+      "8 to 10 GW = 1,000,000 bbl/d divided by 125,000 to 100,000 bbl/d per GW",
+      "7 to 8% = 1 million divided by 15 to 12 million bbl/d (6.7% to 8.3%, stated as about 7 to 8%)"
+    ],
+    "sources": [
+      "SPE Live, Produced Water to Cooling Water, Dec 7, 2026 (transcript https://claude.ai/artifact/3VHL6HM3qME5hakvfNULHT)"
+    ],
+    "tags": [
+      "Society of Petroleum Engineers International",
+      "Texas Pacific Land Corporation (TPL)",
+      "Rice University's Baker Institute for Public Policy",
+      "Stantec",
+      "Chevron",
+      "Microsoft",
+      "Amazon",
+      "Diamondback Energy",
+      "Vistra Corp.",
+      "Helix Digital Infrastructure",
+      "Texas Produced Water Consortium",
+      "Badwater Alchemy",
+      "Produced Water Society"
+    ],
+    "person_tags": [
+      "Adrianne Lopez Billings",
+      "Gabriel Collins",
+      "Shiladitya Basu, P.E.",
+      "Mahta Vishkai",
+      "Surendra Bateja (ex ONGC)",
+      "added by Raj: Zacariah Hildenbrand, Ph.D., Steve Coffee, Jonna D Smoot"
+    ],
+    "person_untagged": [
+      "Michael Okoh",
+      "Saeed Ahmed"
+    ],
+    "first_comment": "SPE Live link https://www.linkedin.com/feed/update/urn:li:activity:7535777914923954177/ and tag of SPE Water Life Cycle and Strategy Technical Section",
+    "post_urn": "urn:li:share:7536058486603005952",
+    "image_urn": "urn:li:image:D5610AQGO7JwANhvA6Q",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-08.png",
+    "note_url": "https://substack.com/@rajendraghimire/note/c-407308888",
+    "article_note_url": "https://substack.com/@rajendraghimire/note/c-407336831",
+    "posted": true
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Wednesday: NPC 2026 produced water study, key findings and investor questions",
+    "hook": "Yesterday's recap ended on cost, timing and trust; DOE released the NPC study; Bloomberg and Washington Times led with the five-year curtailment warning",
+    "main_figure": "5 MMbbl/d avoided by 500 trains, 2036 disposal about level with 2026; $2.37/bbl OARO, grant -16%",
+    "text": "Yesterday's recap ended on cost, timing and trust. On Monday the U.S. Department of Energy (DOE) released the National Petroleum Council's 2026 produced water study. Bloomberg and The Washington Times led with its warning: without more options in the next five years, local disposal limits could cut production. In the study's words, if the situation continues unabated, \"curtailment of Permian Basin production will be necessary.\"\n\nI was glad to contribute to its technology workshop in September. I read it as a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nFive findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day (4.2 million gallons) per facility, and millions of barrels a day of treatment by the early 2030s.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In two illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\nIt also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, clearer liability as water changes hands, and rules that keep treatment concentrate eligible for disposal wells.\n\nThank you to the committee led by Thomas E. Jorden and to the study team, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz and Jim Slutz, task group chairs Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Nicole Barber and Marilu Hastings, and contributors Vrajesh Mehta, Adrianne Lopez Billings, Jon Malone and Pei Xu.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nDoes capital move before liability and discharge rules are settled, or after?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PermianBasin #WaterInfrastructure #EnergyPolicy #BeneficialReuse",
+    "commentary": "Yesterday's recap ended on cost, timing and trust. On Monday the @[U.S. Department of Energy \\(DOE\\)](urn:li:organization:5556) released the @[National Petroleum Council](urn:li:organization:15692066)'s 2026 produced water study. Bloomberg and The Washington Times led with its warning: without more options in the next five years, local disposal limits could cut production. In the study's words, if the situation continues unabated, \"curtailment of Permian Basin production will be necessary.\"\n\nI was glad to contribute to its technology workshop in September. I read it as a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nFive findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day \\(4.2 million gallons\\) per facility, and millions of barrels a day of treatment by the early 2030s.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day \\(5 million barrels\\) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In two illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\nIt also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, clearer liability as water changes hands, and rules that keep treatment concentrate eligible for disposal wells.\n\nThank you to the committee led by Thomas E. Jorden and to the study team, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz and Jim Slutz, task group chairs Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Nicole Barber and Marilu Hastings, and contributors Vrajesh Mehta, Adrianne Lopez Billings, Jon Malone and Pei Xu.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nDoes capital move before liability and discharge rules are settled, or after?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n{hashtag|\\#|ProducedWater} {hashtag|\\#|PermianBasin} {hashtag|\\#|WaterInfrastructure} {hashtag|\\#|EnergyPolicy} {hashtag|\\#|BeneficialReuse}",
+    "note_text": "Yesterday's recap ended on cost, timing and trust. On Monday the U.S. Department of Energy (DOE) released the National Petroleum Council's 2026 produced water study. Bloomberg and The Washington Times led with its warning: without more options in the next five years, local disposal limits could cut production. In the study's words, if the situation continues unabated, \"curtailment of Permian Basin production will be necessary.\"\n\nI was glad to contribute to its technology workshop in September. I read it as a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well.\n\nFive findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume. The other half returns as brine that must be injected. That is the salinity wall.\n\nScale is the gap. Today's largest treatment plants handle tens of thousands of barrels a day. The NPC wants about 100,000 a day (4.2 million gallons) per facility, and millions of barrels a day of treatment by the early 2030s.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants. The NPC calls this an infrastructure problem: rights of way, shared networks and common carriers.\n\nIncentives help, but only so much. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. In two illustrative cases, combined incentives cut about 41% for capital-heavy technology and about 9% for technology that is mostly operating cost.\n\nIt also proposes a Texas public treatment hub modeled on the Gulf Coast Authority, clearer liability as water changes hands, and rules that keep treatment concentrate eligible for disposal wells.\n\nThank you to the committee led by Thomas E. Jorden and to the study team, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz and Jim Slutz, task group chairs Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Nicole Barber and Marilu Hastings, and contributors Vrajesh Mehta, Adrianne Lopez Billings, Jon Malone and Pei Xu.\n\nFor anyone weighing a large project, three questions:\nWho signs a 20-year water offtake when supply follows drilling?\nDoes capital move before liability and discharge rules are settled, or after?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": {
+      "npc_treatment_avoided_mmbbld": 5,
+      "npc_recycling_added_mmbbld": 2,
+      "oaro_base_usd_bbl": 2.37,
+      "grant_cut_pct": 16,
+      "combined_cut_capex_pct": 41,
+      "combined_cut_opex_pct": 9,
+      "facility_scale_bbld": 100000
+    },
+    "sources": [
+      "NPC, Produced Water: Rethinking Challenges and Expanding Solutions, released by DOE Dec 7 2026",
+      "DOE release Dec 7 2026",
+      "Bloomberg Dec 7 2026",
+      "Washington Times Dec 7 2026"
+    ],
+    "tags": [
+      "U.S. Department of Energy (DOE)",
+      "National Petroleum Council"
+    ],
+    "person_tags_pending": [
+      "Doug Klepacki",
+      "Kerry Harpole",
+      "Morgan Disbrow-Monz",
+      "Jim Slutz",
+      "Kirby Lindsey",
+      "Lorena Moscardelli",
+      "Rick McCurdy",
+      "Shellie Chard",
+      "Marilu Hastings",
+      "Vrajesh Mehta",
+      "Adrianne Lopez Billings",
+      "Jon Malone",
+      "Pei Xu"
+    ],
+    "post_urn": "urn:li:share:7536421052629856257",
+    "image_urn": "urn:li:image:D5610AQGo0eYEO7hKIg",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-09.png",
+    "posted": false,
+    "note_status": "not posted: built-in browser unavailable; sent to Raj to post",
+    "deleted": true,
+    "deleted_note": "Duplicate. Deleted via API 2026-12-09 ~13:50 UTC on Raj's instruction; kept urn:li:share:7536421987368222720 (the version Raj approved Dec 8 evening). Not posted to Substack from here."
+  },
+  {
+    "date": "2026-12-09",
+    "note": "Live post for Dec 9 (Raj approved Dec 8 evening). A duplicate from session_01WoQpzx (7:26 AM) was deleted on Raj's instruction.",
+    "theme": "Wednesday: regulation, beneficial reuse, permits (NPC 2026 produced water study)",
+    "text": "This week the @National Petroleum Council posted its 2026 produced water study for the @U.S. Department of Energy (DOE), still marked as a draft. I was glad to contribute to its technology workshop in September. I read it as a rulebook and a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well. Six findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume; the other half returns as brine for injection. That is the salinity wall.\n\nScale is the gap. The largest plants today treat tens of thousands of barrels a day. The NPC wants about 100,000 (4.2 million gallons) per facility.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants: rights of way, shared networks and common carriers.\n\nRules lag. Federal limits for discharging produced water for farms and wildlife date from 1979. New Mexico's rules effectively ban discharge and reuse of treated produced water outside the oilfield. The NPC asks @US Environmental Protection Agency (EPA), New Mexico's Oil Conservation Division and the @Railroad Commission of Texas to keep treatment concentrate eligible for disposal wells. It also proposes a Texas public treatment hub modeled on the Gulf Coast Authority and clear, bounded liability.\n\nIncentives help, within limits. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. Combined, in illustrative cases, incentives cut about 41% for capital-heavy technology and 9% for operating-heavy technology.\n\n@Sitebraid. added a Texas step on my Dec 2 post. Water sent down the Pecos to a buyer needs a second @Texas Commission on Environmental Quality approval, a bed and banks authorization, and the buyer can divert only what was discharged, less carriage losses.\n\nThank you to the committee led by Thomas E. Jorden and the study team and task group chairs, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz, Jim Slutz, Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Marilu Hastings and Vrajesh Mehta.\n\nThree questions for the @Produced Water Society community and anyone weighing a project:\nWho signs a 20-year water offtake when supply follows drilling?\nShould liability and concentrate rules be settled before capital moves, or will the first plants write them?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PermianBasin #WaterPolicy #BeneficialReuse #EnergyPolicy",
+    "tags": [
+      "National Petroleum Council",
+      "U.S. Department of Energy (DOE)",
+      "US Environmental Protection Agency (EPA)",
+      "Railroad Commission of Texas",
+      "Sitebraid.",
+      "Texas Commission on Environmental Quality",
+      "Produced Water Society"
+    ],
+    "post_urn": "urn:li:share:7536421987368222720",
+    "image_urn": "urn:li:image:D5610AQFfBWBUp-88Vw",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-09.png",
+    "posted": true,
+    "hook": "This week the NPC posted its 2026 produced water study; read as a rulebook and a capital plan",
+    "main_figure": "500 trains avoid 5 MMbbl/d (210 MGD) yet 2036 disposal ~ 2026; $2.37/bbl base, grant -16%, combined -41%/-9%",
+    "sources": [
+      "https://www.energy.gov/documents/2026producedwaterreport",
+      "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+      "https://texas.public.law/statutes/tex._water_code_section_11.042"
+    ],
+    "person_tags": [
+      "Doug Klepacki",
+      "Kerry Harpole, MBA",
+      "Morgan Disbrow-Monz",
+      "James Slutz",
+      "Kirby Lindsey",
+      "Lorena G Moscardelli",
+      "Rick McCurdy",
+      "Shellie Chard, WEF Fellow",
+      "Marilu Hastings",
+      "Vrajesh Mehta, Ph.D., EIT"
+    ],
+    "note_text": "This week the National Petroleum Council posted its 2026 produced water study for the U.S. Department of Energy (DOE), still marked as a draft. I was glad to contribute to its technology workshop in September. I read it as a rulebook and a capital plan.\n\nIts central finding: manage produced water as one basin-scale system, not well by well. Six findings stand out to me.\n\nDisposal stays. In most near-term cases, desalination removes about half the volume; the other half returns as brine for injection. That is the salinity wall.\n\nScale is the gap. The largest plants today treat tens of thousands of barrels a day. The NPC wants about 100,000 (4.2 million gallons) per facility.\n\nTreatment alone will not shrink disposal. In the NPC's what-if, 500 treatment trains keep about 210 million gallons a day (5 million barrels) out of disposal, on top of 2 million barrels a day more recycling. Growth still keeps 2036 disposal about level with 2026.\n\nPipes come before plants: rights of way, shared networks and common carriers.\n\nRules lag. Federal limits for discharging produced water for farms and wildlife date from 1979. New Mexico's rules effectively ban discharge and reuse of treated produced water outside the oilfield. The NPC asks US Environmental Protection Agency (EPA), New Mexico's Oil Conservation Division and the Railroad Commission of Texas to keep treatment concentrate eligible for disposal wells. It also proposes a Texas public treatment hub modeled on the Gulf Coast Authority and clear, bounded liability.\n\nIncentives help, within limits. Against a modeled treatment cost of $2.37 a barrel, a 25% federal grant cuts about 16%. Combined, in illustrative cases, incentives cut about 41% for capital-heavy technology and 9% for operating-heavy technology.\n\nSitebraid. added a Texas step on my Dec 2 post. Water sent down the Pecos to a buyer needs a second Texas Commission on Environmental Quality approval, a bed and banks authorization, and the buyer can divert only what was discharged, less carriage losses.\n\nThank you to the committee led by Thomas E. Jorden and the study team and task group chairs, including Doug Klepacki, Kerry Harpole, Morgan Disbrow-Monz, Jim Slutz, Kirby Lindsey, Lorena Moscardelli, Rick McCurdy, Shellie Chard, Marilu Hastings and Vrajesh Mehta.\n\nThree questions for the Produced Water Society community and anyone weighing a project:\nWho signs a 20-year water offtake when supply follows drilling?\nShould liability and concentrate rules be settled before capital moves, or will the first plants write them?\nShould the first commercial-scale plant be a public hub or a private midstream bet?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "edited": "2026-12-09 ~14:50 UTC on Raj's instruction: added workshop sentence, Produced Water Society tag, NPC thank-you line with 10 person tags; trimmed wording (dropped the consolidated proceeding sentence). Thomas E. Jorden left plain. Later the same morning, on Raj's instruction, removed the line 'I serve as VP of the Produced Water Society.' (sounds boastful on LinkedIn). Then, on Raj's choice, tagged Produced Water Society in the questions line.",
+    "note_url": "https://substack.com/@rajendraghimire/note/c-408270183"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "Thursday (reframed by Raj): public trust, how the industry should respond to 'toxic' headlines",
+    "hook": "When a headline about our industry is not entirely accurate, how should we react?",
+    "main_figure": "NMPWRC 40+ studies since 2018; TXPWC 765 analytes; El Paso 30 presentations, 84% approval",
+    "text": "When a headline about our industry is not entirely accurate, how should we react?\n\nThis week @Bloomberg News called produced water \"toxic\" in its story on the @National Petroleum Council study for the @U.S. Department of Energy (DOE). @The Wall Street Journal, @Inside Climate News, @The Texas Tribune and E&E News at @POLITICO have used similar words. Many of us who work with this water frowned. Untreated, it is. But stories stop at the raw water, and our progress is in the treated water.\n\nThe harder question: does the public know what we know? I doubt it. The @New Mexico Produced Water Research Consortium has published more than 40 studies since 2018, from characterization and toxicology to pilot treatment. The @Texas Produced Water Consortium tested 765 analytes in its pilots. Most of it sits in reports a reporter on deadline will never open. The Texas consortium's own review of news coverage found that none of the articles it sampled quoted farmers, communities or industrial water users.\n\nOther industries have walked this road. Water reuse was \"toilet-to-tap\" in San Diego in 2007, when the mayor vetoed it. El Paso gave presentations to 30 community groups, found 84% approval, and is building its purification plant with a public tasting station. They did not win by correcting a headline. They showed the work.\n\nSo I am asking. Is this our route?\n\n1. Respond with data, not defensiveness?\n2. Translate: plain language over jargon?\n3. Open the gate: pilot tours and published lab results?\n4. Invite ranchers, farmers and towns early, before the permit?\n5. Name what we still do not know?\n\nWhat would you change, add or drop? I am all ears.\n\nThank you to reporters David Wethe, Kevin Crowley, Benoît Morenne, Andrew Mollica, Shelby Webb and Martha Pskowski, and to Pei Xu, Mike Hightower and Shane Walker for the science.\n\nQuestions for the @Produced Water Society community, the @Ground Water Protection Council, regulators and producers: @US Environmental Protection Agency (EPA), @Texas Commission on Environmental Quality, @Railroad Commission of Texas, @Texas Water Development Board, @New Mexico Environment Department, @OIL AND GAS CONSERVATION COMMISSION WYOMING, @California Department of Conservation, @Pennsylvania Department of Environmental Protection, @Marcellus Shale Coalition, @North Dakota Department of Mineral Resources, @North Dakota Petroleum Council, @Oklahoma Corporation Commission:\n\nWhen a story was not entirely accurate, what worked for you: a reply, a call or an invitation to see the work?\n\nAnd one I am asking myself: before we ask the public to hear us, are we ready to hear the people who disagree with us?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #PublicTrust #WaterReuse #Communication #PermianBasin",
+    "note_text": "When a headline about our industry is not entirely accurate, how should we react?\n\nThis week Bloomberg News called produced water \"toxic\" in its story on the National Petroleum Council study for the U.S. Department of Energy (DOE). The Wall Street Journal, Inside Climate News, The Texas Tribune and E&E News at POLITICO have used similar words. Many of us who work with this water frowned. Untreated, it is. But stories stop at the raw water, and our progress is in the treated water.\n\nThe harder question: does the public know what we know? I doubt it. The New Mexico Produced Water Research Consortium has published more than 40 studies since 2018, from characterization and toxicology to pilot treatment. The Texas Produced Water Consortium tested 765 analytes in its pilots. Most of it sits in reports a reporter on deadline will never open. The Texas consortium's own review of news coverage found that none of the articles it sampled quoted farmers, communities or industrial water users.\n\nOther industries have walked this road. Water reuse was \"toilet-to-tap\" in San Diego in 2007, when the mayor vetoed it. El Paso gave presentations to 30 community groups, found 84% approval, and is building its purification plant with a public tasting station. They did not win by correcting a headline. They showed the work.\n\nSo I am asking. Is this our route?\n1. Respond with data, not defensiveness?\n2. Translate: plain language over jargon?\n3. Open the gate: pilot tours and published lab results?\n4. Invite ranchers, farmers and towns early, before the permit?\n5. Name what we still do not know?\nWhat would you change, add or drop? I am all ears.\n\nThank you to reporters David Wethe, Kevin Crowley, Benoît Morenne, Andrew Mollica, Shelby Webb and Martha Pskowski, and to Pei Xu, Mike Hightower and Shane Walker for the science.\n\nQuestions for the Produced Water Society community, the Ground Water Protection Council, regulators and producers: US Environmental Protection Agency (EPA), Texas Commission on Environmental Quality, Railroad Commission of Texas, Texas Water Development Board, New Mexico Environment Department, OIL AND GAS CONSERVATION COMMISSION WYOMING, California Department of Conservation, Pennsylvania Department of Environmental Protection, Marcellus Shale Coalition, North Dakota Department of Mineral Resources, North Dakota Petroleum Council, Oklahoma Corporation Commission:\nWhen a story was not entirely accurate, what worked for you: a reply, a call or an invitation to see the work?\nAnd one I am asking myself: before we ask the public to hear us, are we ready to hear the people who disagree with us?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": [
+      "NMPWRC more than 40 studies since 2018",
+      "TXPWC 765 analytes",
+      "TXPWC media review: no articles quoted farmers, communities or industrial users",
+      "San Diego 2007 veto",
+      "El Paso 30 presentations, 84% approval, tasting station"
+    ],
+    "sources": [
+      "https://www.insurancejournal.com/news/southcentral/2026/12/08/894861.htm",
+      "https://nmpwrc.nmsu.edu/publications.html",
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWCPilotTestingWaterQualityReportFINALweb.pdf",
+      "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+      "https://www.sandiego.gov/water/pdf/purewater/flushingawayfears.pdf",
+      "https://api.texastribune.org/2025/04/10/el-paso-texas-water-crisis/"
+    ],
+    "tags": "23 organizations (see mentions.json)",
+    "person_tags": [
+      "David Wethe",
+      "Kevin Crowley",
+      "Benoît Morenne",
+      "Andrew Mollica",
+      "Shelby Webb",
+      "Martha Pskowski",
+      "Pei Xu",
+      "Mike Hightower",
+      "Shane Walker"
+    ],
+    "post_urn": "urn:li:share:7536783828120551424",
+    "image_urn": "urn:li:image:D5610AQGKH4Nle3Q2gA",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-10.png",
+    "image2_url": "https://fiopoin.com/social/linkedin/2026-12-10-b.png",
+    "posted": true,
+    "posted_via": "Zapier backup (Chrome and built-in browser unreachable at 7:25 AM, computer likely asleep)",
+    "pending": [],
+    "replies_posted_2026-12-09": [
+      "Rick McCurdy",
+      "Geoffrey Thyne",
+      "Robert Ballantyne (Dec 8)",
+      "John Saylor",
+      "Robert Ballantyne (Dec 7)"
+    ],
+    "note_url": "https://substack.com/@rajendraghimire/note/c-409085312",
+    "image2_comment": "posted 2026-12-10 ~7:50 AM CT by Chrome as Raj's first comment",
+    "person_tags_done": "all 9 added by Edit post in Chrome, confirmed after reload",
+    "edited": "2026-12-10 ~8 AM CT by Raj: spacing only (blank lines around the list and between closing questions); person tags added by Edit post",
+    "article_note_url": "https://substack.com/@rajendraghimire/note/c-409110822",
+    "article_note_posted": "2026-12-10T14:12:32Z (hourly catch-up runner)",
+    "community_comment": "posted ~8:15 AM CT: \"I would value your take on this one. Is this the right route, and what would you change?\" + 13 tags (Laura Capper, Ted Wooten, Zachary Stoll, Jonna D Smoot, Steve Coffee, Zacariah Hildenbrand, Michael Grossman, Rick McCurdy, Joe de Almeida, Adrianne Lopez Billings, Wrye Mauldin, Chad Unrau, Robert Ballantyne)",
+    "linkedin_article": {
+      "url": "https://www.linkedin.com/pulse/when-headline-says-toxic-how-our-industry-should-respond-ghimire-qcjwe/",
+      "published": "2026-12-10 ~10:40 AM CT via Chrome at Raj's request (\"put it in LinkedIn too as an article\")",
+      "cover": "2026-12-10.png cartoon",
+      "changes_from_substack": "removed the Substack affiliation and follow lines; added \"This essay first appeared on my Substack, Ghimire Wall\" with link",
+      "intro": "Here is the full essay behind this morning's post, with the evidence and every source in one place. / Which of the five responses would you start with? / #ProducedWater #PublicTrust #WaterReuse"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Water start-ups in the oilfield: Aquafortus Series B congratulations; how traditional industry supports disruptive innovation",
+    "hook": "Congratulations to Aquafortus on its $17 million Series B",
+    "main_figure": "$17 million Series B (Dec 9, 2026)",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    ],
+    "post_urn": "urn:li:activity:7537146733135372288",
+    "image": "social/linkedin/drafts/aq_1211.png",
+    "posted": true,
+    "method": "LinkedIn native schedule (Chrome)",
+    "notes": "Raj approved; Geoff Deane asked to omit Peter Bauer and Mark Bilbe (removed before posting). 28 mentions incl. founders added Dec 11 (Sachin Nair, Arian Edalat, James Rosenblum, Reece Thompson III, Derek Pedersen, Zacariah Hildenbrand, Laura Capper). HAL Labs has no page (plain text).",
+    "pending": [
+      "Substack Note not found for Dec 11 (asked Raj)"
+    ],
+    "catchup_notified": "2026-12-14",
+    "evening_run_2026-12-11": "No post drafted for Dec 12 to 14 (briefs: no weekend posts; Dec 14 scheduled natively). 11 LinkedIn reply drafts sent for approval. Built-in browser signed out of LinkedIn and Substack; Raj told the fix.",
+    "idws_comments_2026-12-12": "Raj approved; posted 2 comments on the IDWS Conference session posts (Integration or competition; Meet Our Moderator), tagging Mohammed Aldawsari, Saudi Water Authority, Francisco Ruiz, Metyis, IDWS Conference",
+    "community_comment": "posted Dec 12 (Chrome): Aquafortus 20,000 bbl/d vs NPC ~100,000; ExxonMobil per industry sources (Raj) + WSJ Apr 2025; 13 tags (Rick McCurdy, Chad Unrau, Adrianne Lopez Billings, Ted Wooten, Joe de Almeida, Jonna D Smoot, Steve Coffee, Shane Walker, Mike Hightower, Zachary Stoll, Wrye Mauldin, Gabriel Collins, Richard C. Balmer)",
+    "replies_posted_2026-12-12": [
+      "Michael Dyson thread (tags Richard C. Balmer, Maher Tleimat, Shane Walker)",
+      "Zacariah Hildenbrand",
+      "Grady Williamson (Dec 10, tag Shane Walker)",
+      "Robert Ballantyne (Dec 10, tag Shane Walker)",
+      "Jonna D Smoot (Dec 10 post)",
+      "Joy Rosen-Mioduchowski (Dec 10 essay; told her about upcoming article and post)",
+      "Richard C. Balmer (Dec 10 essay, tag Jonna D Smoot)",
+      "Jonna D Smoot (Dec 10 essay)",
+      "John Saylor (Dec 8)"
+    ],
+    "replies_skipped": "Robert Ballantyne follow-ups on Dec 7 and Dec 8 posts (covered by the Dec 10 reply)",
+    "engagement_2026-12-12": [
+      "PWS page post on Road to IDWS (urn:li:ugcPost:7537592919420047360), edited to add swa.gov.sa; celebrated as Raj, Badwater Alchemy, Water Capital Wire, FIOPO Intelligence, UticaMidstream, CarbonEnergyNexus",
+      "IDWS panel comments (2) on IDWS session posts",
+      "Comments as Raj: Francisco Ruiz panel post; IDWS Mohammed Aldawsari speaker card; IDWS pilot-to-scale post; Stauper Indonesia CFU post",
+      "Likes as Raj: IDWS pilot-to-scale, Raid Bukhamseen OAPEC, Stauper"
+    ],
+    "evening_run_2026-12-12": "No post drafted for Dec 13 (brief: no weekend posts); Dec 14 owned by session_01WoQq126ZC8kQCgSGE8hzyQ (native LinkedIn schedule, lock held). 3 new LinkedIn reply drafts (Vikram Khanna, Jonna D Smoot, Joy Rosen-Mioduchowski) and 1 optional Substack reply (Next Market) sent for approval. Built-in browser still signed out of LinkedIn and Substack; Dec 11 Note still missing; Raj told again.",
+    "catchup_2026-12-13": "Computer reachable at 15:11 UTC; Substack feed still shows no Dec 11 Note (newest Dec 10). No approved note_text on the entry, so not posted; waiting on Raj.",
+    "evening_run_2026-12-13": "Run fired late (06:02 UTC Dec 14 instead of 22:41 UTC Dec 13). No post drafted: Dec 14 owned by session_01WoQq126ZC8kQCgSGE8hzyQ (native LinkedIn schedule, lock held); Dec 15 belongs to the next run. Comments read in Chrome on the Dec 10 post, Dec 10 essay share and Dec 11 post; 4 reply drafts sent for approval (Vikram Khanna, Jonna D Smoot, Joy Rosen-Mioduchowski, Robert Ballantyne on the essay share). Built-in browser still signed out of LinkedIn and Substack (Substack comments not read). Dec 11 Note still pending with Raj.",
+    "evening_run_2026-12-14": "Run on time (22:41 UTC). Dec 15 (Tuesday, data centers and water) drafted from ERCOT's Dec 10 Data Center State and Community Impact Report and sent for approval; nothing scheduled. Guard check OK for 2026-12-15; no other publish task for the date. Dec 14 article intro live (urn:li:activity:7538233876364816384; lock post_urn still null, owned by session_01WoQq126ZC8kQCgSGE8hzyQ). 3 reply drafts for the Dec 14 post (Robert Ballantyne, Stewardship 1st, Teddy S. Everidge). Built-in browser still signed out of LinkedIn and Substack (fourth evening); Substack comments and scheduled articles not read. Dec 11 Note still pending with Raj.",
+    "catchup_check_2026-12-14": "Computer online (built-in browser). Substack feed for rajendraghimire has no Note dated Dec 11 to 14 (newest Dec 10). No approved note_text stored, so nothing posted; still waiting on Raj.",
+    "evening_run_2026-12-15": "Run fired late (03:15 UTC Dec 16). Dec 15 draft (ERCOT data centers) lapsed: no approval, nothing posted (live check in Chrome). Dec 16 and Dec 18 held by session_01WoQq126ZC8kQCgSGE8hzyQ (native LinkedIn schedule, locks held). Dec 17 (Thursday, desalination) drafted: social/linkedin/drafts/2026-12-17-linkedin.txt, -note.txt, thu_1217.png; sent for approval, nothing scheduled. Dec 19 not drafted (asked Raj whether to post on Saturday). 4 reply drafts for the Dec 14 post (Robert Ballantyne, Joy Rosen-Mioduchowski, Stewardship 1st, Teddy S. Everidge). Built-in browser signed out of LinkedIn and Substack (fifth evening); Chrome signed in to LinkedIn. Dec 11 Note still pending with Raj.",
+    "evening_run_2026-12-16": "Run fired 3.7 hours late (02:22 UTC Dec 17). Dec 16 Neuquen post is live (natively scheduled by session_01WoQq126ZC8kQCgSGE8hzyQ; 743 impressions, 3 comments at 12h); no Substack Note for it (built-in browser signed out, sixth evening). Dec 17 draft from the Dec 15 run still unapproved and no publish scheduled; guard OK for 2026-12-17; re-sent the same draft for approval (Saudi figures re-verified: Arab News Jun 14 2026, Zawya, MEES May 15 2026) rather than drafting a competing post. 7 reply drafts: Dec 16 post (Robert Ballantyne, Martin Gonzalo Herrera, Matt Walls) and Dec 14 post (Joy Rosen-Mioduchowski, Robert Ballantyne, Stewardship 1st, Teddy S. Everidge). Dec 18 held by native schedule; Dec 19 still waiting on Raj.",
+    "replies_posted_2026-12-16": "Approved by Raj Dec 16 evening, posted once each in Chrome: Dec 16 post (Robert Ballantyne, Martin Gonzalo Herrera, Matt Walls); Dec 14 post (Robert Ballantyne, Stewardship 1st, Teddy S. Everidge); comment on Laura Capper's article 'Actual Reports on Data Center Water Usage, 2025-2026' (Berkeley Lab 17 vs 211 billion gallons; common reporting line; who should own it: PUC, TCEQ or TWDB). Joy Rosen-Mioduchowski reply pending until the Dec 17 post is live. Raj asked to see every reply to Robert Ballantyne before it goes up.",
+    "dec17_status": "Raj approved v3 text ('post'), scheduled 7:25 AM CT Dec 17 via send_later trig_013g4UPxtKQTJh6RXNLfQF4Z (Chrome, 6 images; Zapier backup)."
+  },
+  {
+    "date": "2026-12-17",
+    "theme": "Thursday: IDWS 2026 Jeddah and Rabigh, water security, resilience, circularity, energy expansion, water positive",
+    "hook": "Saudi Arabia has about 83.8 cubic meters of renewable water per person a year.",
+    "main_figure": "83.8 m3 per person; 1,063 / 218 / 122 / 722 MGD",
+    "text": "Saudi Arabia has about 83.8 cubic meters of renewable water per person a year. The Permian Basin lifts more than a billion gallons of water a day that few people count as supply.\n\nThis week I was in Jeddah for IDWS 2026. On Wednesday I moderated Session 5 of The Road to IDWS at the Water Innovation Oasis in Rabigh, with Mohammed Aldawsari of the @Saudi Water Authority and Francisco Ruiz of @Metyis, as we launched the report Centralize for Resilience, Compete for Efficiency.\n\nWater security. The Kingdom has no permanent rivers, and its desalination capacity passed 16 million cubic meters a day at the end of 2025.\n\nResilience. The report's answer is neither full centralization nor full competition: plan the backbone centrally and compete where it lowers cost.\n\nEnergy expansion. Mohammed noted that desalination energy has fallen from more than 16 to about 2.3 kWh per cubic meter over 50 years.\n\nCircularity. In the Permian, per the @Texas Produced Water Consortium, 218 million gallons a day were recycled for fracking in 2025 and 122 million went to enhanced oil recovery. 722 million still went to disposal.\n\nHere is the argument I brought home. Produced water is water the energy industry already lifts, from formations no town or farm draws on. Every barrel we treat and reuse is a barrel of fresh water no one has to pump. I believe that makes alternative sources such as produced water the only industry that can be truly water positive: returning more usable water than it takes from rivers and aquifers.\n\nIt only holds if we manage the salt. A coastal plant can return its brine to the sea. The Permian cannot. Water positive starts with a plan for the concentrate.\n\nJoy Rosen-Mioduchowski asked about communities that live on desalinated water. Rabigh was a good place to listen.\n\nThank you to Mohammed Aldawsari and Francisco Ruiz, to Hani Khalifa, who moderated Session 1, to Ammar Alnumani, CAITL, CInP, Bandar Alyami, Elena Athwal, Steve Coffee and the @IDWS Conference team, and to Hamid Samouei of @Texas A&M University and Malek Youssef for the conversations in Rabigh. Graphics: IDWS Conference.\n\nCongratulations to Mahdi Malmali and Team TechDesal at @Texas Tech University and the @Texas Produced Water Consortium, finalists for the Global Prize for Innovation in Water 2026 for pulling lithium from produced water.\n\nQuestions for the @Produced Water Society community, @Badwater Alchemy and the @Water Positive think tank:\n\nCan treated produced water count as new supply in a water balance, or only as avoided disposal?\n\nIn a basin, what should be planned centrally, and where should players compete?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #WaterPositive #WaterSecurity #CircularEconomy #IDWS2026 #SaudiArabia",
+    "note_text": "Saudi Arabia has about 83.8 cubic meters of renewable water per person a year. The Permian Basin lifts more than a billion gallons of water a day that few people count as supply.\n\nThis week I was in Jeddah for IDWS 2026. On Wednesday I moderated Session 5 of The Road to IDWS at the Water Innovation Oasis in Rabigh, with Mohammed Aldawsari of the Saudi Water Authority and Francisco Ruiz of Metyis, as we launched the report Centralize for Resilience, Compete for Efficiency.\n\nWater security. The Kingdom has no permanent rivers, and its desalination capacity passed 16 million cubic meters a day at the end of 2025.\n\nResilience. The report's answer is neither full centralization nor full competition: plan the backbone centrally and compete where it lowers cost.\n\nEnergy expansion. Mohammed noted that desalination energy has fallen from more than 16 to about 2.3 kWh per cubic meter over 50 years.\n\nCircularity. In the Permian, per the Texas Produced Water Consortium, 218 million gallons a day were recycled for fracking in 2025 and 122 million went to enhanced oil recovery. 722 million still went to disposal.\n\nHere is the argument I brought home. Produced water is water the energy industry already lifts, from formations no town or farm draws on. Every barrel we treat and reuse is a barrel of fresh water no one has to pump. I believe that makes alternative sources such as produced water the only industry that can be truly water positive: returning more usable water than it takes from rivers and aquifers.\n\nIt only holds if we manage the salt. A coastal plant can return its brine to the sea. The Permian cannot. Water positive starts with a plan for the concentrate.\n\nJoy Rosen-Mioduchowski asked about communities that live on desalinated water. Rabigh was a good place to listen.\n\nThank you to Mohammed Aldawsari and Francisco Ruiz, to Hani Khalifa, who moderated Session 1, to Ammar Alnumani, CAITL, CInP, Bandar Alyami, Elena Athwal, Steve Coffee and the IDWS Conference team, and to Hamid Samouei of Texas A&M University and Malek Youssef for the conversations in Rabigh. Graphics: IDWS Conference.\n\nCongratulations to Mahdi Malmali and Team TechDesal at Texas Tech University and the Texas Produced Water Consortium, finalists for the Global Prize for Innovation in Water 2026 for pulling lithium from produced water.\n\nQuestions for the Produced Water Society community, Badwater Alchemy and the Water Positive think tank:\n\nCan treated produced water count as new supply in a water balance, or only as avoided disposal?\n\nIn a basin, what should be planned centrally, and where should players compete?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "figures": {
+      "saudi_renewable_m3_per_person_2023": 83.8,
+      "saudi_desal_capacity_m3d_end2025": "16 million+",
+      "desal_energy_kwh_m3": "16+ to about 2.3 over 50 years (Aldawsari, IDWS)",
+      "permian_2025_mgd": {
+        "produced": 1063,
+        "frac_recycle": 218,
+        "eor": 122,
+        "disposal": 722
+      }
+    },
+    "sources": [
+      "SWA and Metyis report via IDWS Session 5 post (83.8 m3)",
+      "IDWS quote card, Mohammed Aldawsari (2.3 kWh)",
+      "Arab News Jun 14 2026 (16 million m3/d)",
+      "TXPWC 2026 Report to the Texas Legislature",
+      "PWS Day 1 post: Global Prize for Innovation in Water 2026 finalist, Team TechDesal"
+    ],
+    "tags": [
+      "Saudi Water Authority",
+      "Metyis",
+      "Texas Produced Water Consortium",
+      "IDWS Conference",
+      "Texas A&M University",
+      "Texas Tech University",
+      "Produced Water Society",
+      "Badwater Alchemy",
+      "Water Positive"
+    ],
+    "person_tags": [
+      "Mohammed Aldawsari",
+      "Francisco Ruiz",
+      "Joy Rosen-Mioduchowski",
+      "Hani Khalifa",
+      "Ammar Alnumani, CAITL, CInP",
+      "Bandar Alyami",
+      "Elena Athwal",
+      "Steve Coffee",
+      "Hamid Samouei",
+      "Malek Youssef",
+      "Mahdi Malmali"
+    ],
+    "post_urn": "urn:li:ugcPost:7539321583501295616",
+    "posted_via": "Claude in Chrome composer (6 images, all mentions in composer)",
+    "image_urls": [
+      "https://fiopoin.com/social/linkedin/2026-12-17-1.jpg",
+      "https://fiopoin.com/social/linkedin/2026-12-17-2.jpg",
+      "https://fiopoin.com/social/linkedin/2026-12-17-3.jpg",
+      "https://fiopoin.com/social/linkedin/2026-12-17-4.jpg",
+      "https://fiopoin.com/social/linkedin/2026-12-17-5.png",
+      "https://fiopoin.com/social/linkedin/2026-12-17-6.png"
+    ],
+    "posted": true,
+    "pending": [
+      "substack_note: handed to Raj 7:40 AM CT (text and 6 images in chat); 11:30 AM CT retry could not reach the built-in browser (tools unavailable, computer likely offline); not confirmed whether Raj posted it"
+    ],
+    "catchup_notified": "2026-12-18",
+    "catchup_2026-12-17T14": "Built-in browser reachable but signed out of Substack (401); Note left pending. joy_reply has no approved reply text stored on the entry; left pending for Raj.",
+    "catchup_2026-12-17T15": "Built-in browser reachable, still signed out of Substack (401); Note pending. joy_reply still has no approved text.",
+    "catchup_2026-12-18T00": "Built-in browser reachable, still signed out of Substack (401); profile feed shows no Dec 17 Note yet. Note pending. Already notified Raj on Dec 17 (Central), so no new notification.",
+    "evening_run_2026-12-17": "Run fired 00:30 UTC Dec 18 (1.8 h late). Dec 18 held by native LinkedIn schedule (lock session_01WoQq126ZC8kQCgSGE8hzyQ, geothermal 'heat' post, brief 2026-12-18.md); not drafted, no competing post. Dec 14 and Dec 16 native posts went live. Built-in browser reachable but signed out of LinkedIn and Substack (seventh evening); Chrome signed in to LinkedIn. Ghimire Wall Notes: none since Dec 10 (Dec 11, 14, 16, 17 Notes not posted). No new Substack article comments. 5 reply drafts sent for approval: Dec 17 post (Robert Ballantyne, Robert Weber), Dec 16 post (Martin Gonzalo Herrera), Dec 14 post (Robert Ballantyne SB 338 follow-up, Joy Rosen-Mioduchowski). Dec 19 (Saturday) still awaiting Raj's answer from Dec 15.",
+    "reply_drafts_2026-12-17": [
+      {
+        "who": "Robert Ballantyne (SVP, RWI Enhanced Evaporation)",
+        "post": "Dec 17 IDWS post",
+        "their": "A source counts as supply when the water pays for the plant; by TxPWC 2026 cost figures, produced water to drinking water needs a buyer at about $23,000 an acre-foot. Who is that buyer?",
+        "text": "Thank you, Robert. That is the right test, and you put real numbers on it. I agree a town buying drinking water is not the first buyer for treated produced water in the Permian, and I did not mean to suggest it is. The nearer buyers already pay for water and disposal today: frac crews first, then possibly power plants and industrial cooling. Even for them, the plant only works if the concentrate has a permanent home, which is the salt point we both keep coming back to. I will go through the TxPWC cost figures you cite. Where would you place the first paying buyer: frac, power or industry?"
+      },
+      {
+        "who": "Robert Weber (Shalestone Area Manager; frac water in the Permian)",
+        "post": "Dec 17 IDWS post",
+        "their": "722 million gallons a day to disposal shows how far there is to go; the salt decides everything; good to see TechDesal as a finalist.",
+        "text": "Thank you, Robert. Coming from someone who moves and treats frac water every day, that means a lot. The 722 million gallons a day is the number I keep returning to as well. From your side of the operation, what slows reuse most today: water quality, storage, or the timing between completions?"
+      },
+      {
+        "who": "Martin Gonzalo Herrera (Lean Black Belt, process consultant)",
+        "post": "Dec 16 Neuquen post (reply to Raj)",
+        "their": "Give water its own delay code on the daily frac report, multiply waiting minutes by spread cost; offers to compare notes and connect.",
+        "text": "Thank you, Martin. A water delay code on the daily frac report is a practical idea: it puts a number on time lost waiting for water, a cost that never shows up on an invoice. I appreciate you sharing it here where others can use it. My priorities are focused on current commitments right now, so I am not taking on outside work, but I am glad to stay connected."
+      },
+      {
+        "who": "Robert Ballantyne (SVP, RWI Enhanced Evaporation)",
+        "post": "Dec 14 Ghost and the Watershed post (follow-up in his thread)",
+        "their": "Texas bills SB 338 (PUC cooling water reporting shared with TWDB), HB 529 (TCEQ report), SB 35 (ERCOT load data to TWDB); the Railroad Commission is in none of them; where should the line sit between confidential site data and public county totals?",
+        "text": "Thank you, Robert. This is a useful map of where data center water reporting could land. Your point about the Railroad Commission stands out to me: produced water coming in and concentrate going back down a disposal well are RRC volumes, and none of these bills asks for them. I will read SB 338, HB 529 and SB 35 closely before saying more. On your question, keeping site data confidential while publishing county totals by source seems a reasonable place to start the conversation."
+      },
+      {
+        "who": "Joy Rosen-Mioduchowski",
+        "post": "Dec 14 Ghost and the Watershed post (reply to Raj)",
+        "their": "Thanks, thinking about it while wrapping up grades.",
+        "text": "Thank you, Joy. Good luck wrapping up grades, and no rush at all. I look forward to your thoughts."
+      }
+    ],
+    "spe_qa_replies_2026-12-18": "Raj approved ('post'). Posted once each from Raj's account under SPE WLCS's four viewer questions on its SPE Live recap (urn:li:ugcPost:7538959505401733136): Q1 and Q2 Mahta Vishkai (tagged; Adrianne Lopez Billings, TCEQ and Texas Produced Water Consortium tagged), Q3 Surendra Bateja (tagged; TXPWC tagged), Q4 Michael Okoh (plain name, several same-name profiles; Gabriel Collins tagged). Answers consistent with the Dec 8 recap post.",
+    "catchup_2026-12-18T10": "Computer reachable. Built-in browser signed out of Substack (profile/self 401). Note not in rajendraghimire's public Notes feed (latest Note Dec 10). Left pending; Raj notified.",
+    "catchup_2026-12-18T11": "Computer reachable. Built-in browser still signed out of Substack (profile/self 401). Latest Note in rajendraghimire's feed is still Dec 10. Left pending; already notified today, so no new notification.",
+    "catchup_2026-12-18T17": "Substack now signed in, but chart upload not possible (scripts blocked, no file upload); Note still not in feed. Left pending.",
+    "catchup_2026-12-18T18": "Computer reachable, Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Scripts still blocked on substack.com and no file upload, so chart cannot be attached. Left pending; already notified today."
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Friday: capital and deals, DOE conditional loan to Fervo, geothermal as the next watershed",
+    "hook": "Our industry's next chapter may well be heat.",
+    "text": "Our industry's next chapter may well be heat.\n\nOn Monday, in The Ghost and the Watershed, I called geothermal our next watershed. Two days later, Washington put billions behind it.\n\nOn December 16, the @U.S. Department of Energy (DOE) announced a conditional commitment for a loan of up to $4.3 billion to @Fervo Energy to expand Cape Station in Utah toward one gigawatt. It is not a closed loan yet. @Google has contracted about 400 megawatts of the output.\n\nCape Station began commercial power on September 30. Its first unit delivers 33 megawatts.\n\nIt was built with tools from our playbook: horizontal wells, multistage fracturing and proppant.\n\nTexas is moving too. The Railroad Commission issued its first deep geothermal permit in February 2025 and its second in July 2026.\n\nGeothermal brings water questions we already know:\n\n1. Brine: hot, salty water that scales pipes and can hold lithium.\n2. Pressure: reinjection that has to be watched for seismicity.\n3. Supply: water to build reservoirs where water is already short. Fervo says Cape Station uses dry cooling and deeper brackish water to limit freshwater use.\n\nThe money is now following the drill bit. The water plan has to follow it too.\n\nIf we manage produced water as a watershed now, we carry that discipline into geothermal from the first well.\n\nThe Ghost and the Watershed, in full:\nLinkedIn: https://www.linkedin.com/pulse/ghost-watershed-rajendra-ghimire-gw6lc/\nSubstack: https://rajendraghimire.substack.com/p/the-ghost-and-the-watershed\n\nThank you to Under Secretary Kyle Haustveit and Greg Beard of DOE's Energy Dominance Financing office, to Tim Latimer and Jack Norbeck of Fervo, and to Steve Coffee, Zacariah Hildenbrand and Laura Capper for the conversations that shaped this series.\n\nSo I am asking the @Produced Water Society community:\n\nWhat is the most important water lesson oil and gas can hand to geothermal?\n\nA: Treat and reuse brine from day one\n\nB: Monitor pressure and seismicity from the first well\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#Geothermal #ProducedWater #WaterReuse #EnergyExpansion #Lithium",
+    "note_text": "Our industry's next chapter may well be heat.\n\nOn Monday, in The Ghost and the Watershed, I called geothermal our next watershed. Two days later, Washington put billions behind it.\n\nOn December 16, the U.S. Department of Energy (DOE) announced a conditional commitment for a loan of up to $4.3 billion to Fervo Energy to expand Cape Station in Utah toward one gigawatt. It is not a closed loan yet. Google has contracted about 400 megawatts of the output.\n\nCape Station began commercial power on September 30. Its first unit delivers 33 megawatts.\n\nIt was built with tools from our playbook: horizontal wells, multistage fracturing and proppant.\n\nTexas is moving too. The Railroad Commission issued its first deep geothermal permit in February 2025 and its second in July 2026.\n\nGeothermal brings water questions we already know:\n\n1. Brine: hot, salty water that scales pipes and can hold lithium.\n2. Pressure: reinjection that has to be watched for seismicity.\n3. Supply: water to build reservoirs where water is already short. Fervo says Cape Station uses dry cooling and deeper brackish water to limit freshwater use.\n\nThe money is now following the drill bit. The water plan has to follow it too.\n\nIf we manage produced water as a watershed now, we carry that discipline into geothermal from the first well.\n\nThe Ghost and the Watershed, in full:\nLinkedIn: https://www.linkedin.com/pulse/ghost-watershed-rajendra-ghimire-gw6lc/\nSubstack: https://rajendraghimire.substack.com/p/the-ghost-and-the-watershed\n\nThank you to Under Secretary Kyle Haustveit and Greg Beard of DOE's Energy Dominance Financing office, to Tim Latimer and Jack Norbeck of Fervo, and to Steve Coffee, Zacariah Hildenbrand and Laura Capper for the conversations that shaped this series.\n\nSo I am asking the Produced Water Society community:\n\nWhat is the most important water lesson oil and gas can hand to geothermal?\n\nA: Treat and reuse brine from day one\n\nB: Monitor pressure and seismicity from the first well\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+    "image": "social/linkedin/drafts/fri_1218.png",
+    "posted_via": "LinkedIn native schedule (text updated Dec 17 with Raj's approval)",
+    "post_urn": "urn:li:activity:7539683416989122561",
+    "posted": true,
+    "pending": [
+      "substack_note: handed to Raj 7:40 AM CT"
+    ],
+    "post_url": "https://www.linkedin.com/posts/rajendraghimire_geothermal-producedwater-waterreuse-activity-7539683416989122561-OzIL",
+    "catchup_2026-12-18T17": "Computer reachable. Post confirmed live (native schedule, activity 7539683416989122561), guard done. Built-in browser now signed in to Substack as rajendraghimire, but page scripts are blocked on substack.com after a fresh sign-in and the pane has no file upload, so the chart cannot be attached; Note not posted (latest Note still Dec 10). Left pending; Raj notified.",
+    "catchup_notified": "2026-12-18",
+    "catchup_2026-12-18T18": "Computer reachable, Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Scripts still blocked on substack.com and no file upload, so chart cannot be attached. Left pending; already notified today."
   }
- },
- {
-  "date": "2026-12-11",
-  "theme": "Water start-ups in the oilfield: Aquafortus Series B congratulations; how traditional industry supports disruptive innovation",
-  "hook": "Congratulations to Aquafortus on its $17 million Series B",
-  "main_figure": "$17 million Series B (Dec 9, 2026)",
-  "sources": [
-   "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
-  ],
-  "post_urn": "urn:li:activity:7537146733135372288",
-  "image": "social/linkedin/drafts/aq_1211.png",
-  "posted": true,
-  "method": "LinkedIn native schedule (Chrome)",
-  "notes": "Raj approved; Geoff Deane asked to omit Peter Bauer and Mark Bilbe (removed before posting). 28 mentions incl. founders added Dec 11 (Sachin Nair, Arian Edalat, James Rosenblum, Reece Thompson III, Derek Pedersen, Zacariah Hildenbrand, Laura Capper). HAL Labs has no page (plain text).",
-  "pending": [
-   "Substack Note not found for Dec 11 (asked Raj)"
-  ],
-  "catchup_notified": "2026-12-14",
-  "evening_run_2026-12-11": "No post drafted for Dec 12 to 14 (briefs: no weekend posts; Dec 14 scheduled natively). 11 LinkedIn reply drafts sent for approval. Built-in browser signed out of LinkedIn and Substack; Raj told the fix.",
-  "idws_comments_2026-12-12": "Raj approved; posted 2 comments on the IDWS Conference session posts (Integration or competition; Meet Our Moderator), tagging Mohammed Aldawsari, Saudi Water Authority, Francisco Ruiz, Metyis, IDWS Conference",
-  "community_comment": "posted Dec 12 (Chrome): Aquafortus 20,000 bbl/d vs NPC ~100,000; ExxonMobil per industry sources (Raj) + WSJ Apr 2025; 13 tags (Rick McCurdy, Chad Unrau, Adrianne Lopez Billings, Ted Wooten, Joe de Almeida, Jonna D Smoot, Steve Coffee, Shane Walker, Mike Hightower, Zachary Stoll, Wrye Mauldin, Gabriel Collins, Richard C. Balmer)",
-  "replies_posted_2026-12-12": [
-   "Michael Dyson thread (tags Richard C. Balmer, Maher Tleimat, Shane Walker)",
-   "Zacariah Hildenbrand",
-   "Grady Williamson (Dec 10, tag Shane Walker)",
-   "Robert Ballantyne (Dec 10, tag Shane Walker)",
-   "Jonna D Smoot (Dec 10 post)",
-   "Joy Rosen-Mioduchowski (Dec 10 essay; told her about upcoming article and post)",
-   "Richard C. Balmer (Dec 10 essay, tag Jonna D Smoot)",
-   "Jonna D Smoot (Dec 10 essay)",
-   "John Saylor (Dec 8)"
-  ],
-  "replies_skipped": "Robert Ballantyne follow-ups on Dec 7 and Dec 8 posts (covered by the Dec 10 reply)",
-  "engagement_2026-12-12": [
-   "PWS page post on Road to IDWS (urn:li:ugcPost:7537592919420047360), edited to add swa.gov.sa; celebrated as Raj, Badwater Alchemy, Water Capital Wire, FIOPO Intelligence, UticaMidstream, CarbonEnergyNexus",
-   "IDWS panel comments (2) on IDWS session posts",
-   "Comments as Raj: Francisco Ruiz panel post; IDWS Mohammed Aldawsari speaker card; IDWS pilot-to-scale post; Stauper Indonesia CFU post",
-   "Likes as Raj: IDWS pilot-to-scale, Raid Bukhamseen OAPEC, Stauper"
-  ],
-  "evening_run_2026-12-12": "No post drafted for Dec 13 (brief: no weekend posts); Dec 14 owned by session_01WoQq126ZC8kQCgSGE8hzyQ (native LinkedIn schedule, lock held). 3 new LinkedIn reply drafts (Vikram Khanna, Jonna D Smoot, Joy Rosen-Mioduchowski) and 1 optional Substack reply (Next Market) sent for approval. Built-in browser still signed out of LinkedIn and Substack; Dec 11 Note still missing; Raj told again.",
-  "catchup_2026-12-13": "Computer reachable at 15:11 UTC; Substack feed still shows no Dec 11 Note (newest Dec 10). No approved note_text on the entry, so not posted; waiting on Raj.",
-  "evening_run_2026-12-13": "Run fired late (06:02 UTC Dec 14 instead of 22:41 UTC Dec 13). No post drafted: Dec 14 owned by session_01WoQq126ZC8kQCgSGE8hzyQ (native LinkedIn schedule, lock held); Dec 15 belongs to the next run. Comments read in Chrome on the Dec 10 post, Dec 10 essay share and Dec 11 post; 4 reply drafts sent for approval (Vikram Khanna, Jonna D Smoot, Joy Rosen-Mioduchowski, Robert Ballantyne on the essay share). Built-in browser still signed out of LinkedIn and Substack (Substack comments not read). Dec 11 Note still pending with Raj.",
-  "evening_run_2026-12-14": "Run on time (22:41 UTC). Dec 15 (Tuesday, data centers and water) drafted from ERCOT's Dec 10 Data Center State and Community Impact Report and sent for approval; nothing scheduled. Guard check OK for 2026-12-15; no other publish task for the date. Dec 14 article intro live (urn:li:activity:7538233876364816384; lock post_urn still null, owned by session_01WoQq126ZC8kQCgSGE8hzyQ). 3 reply drafts for the Dec 14 post (Robert Ballantyne, Stewardship 1st, Teddy S. Everidge). Built-in browser still signed out of LinkedIn and Substack (fourth evening); Substack comments and scheduled articles not read. Dec 11 Note still pending with Raj.",
-  "catchup_check_2026-12-14": "Computer online (built-in browser). Substack feed for rajendraghimire has no Note dated Dec 11 to 14 (newest Dec 10). No approved note_text stored, so nothing posted; still waiting on Raj.",
-  "evening_run_2026-12-15": "Run fired late (03:15 UTC Dec 16). Dec 15 draft (ERCOT data centers) lapsed: no approval, nothing posted (live check in Chrome). Dec 16 and Dec 18 held by session_01WoQq126ZC8kQCgSGE8hzyQ (native LinkedIn schedule, locks held). Dec 17 (Thursday, desalination) drafted: social/linkedin/drafts/2026-12-17-linkedin.txt, -note.txt, thu_1217.png; sent for approval, nothing scheduled. Dec 19 not drafted (asked Raj whether to post on Saturday). 4 reply drafts for the Dec 14 post (Robert Ballantyne, Joy Rosen-Mioduchowski, Stewardship 1st, Teddy S. Everidge). Built-in browser signed out of LinkedIn and Substack (fifth evening); Chrome signed in to LinkedIn. Dec 11 Note still pending with Raj.",
-  "evening_run_2026-12-16": "Run fired 3.7 hours late (02:22 UTC Dec 17). Dec 16 Neuquen post is live (natively scheduled by session_01WoQq126ZC8kQCgSGE8hzyQ; 743 impressions, 3 comments at 12h); no Substack Note for it (built-in browser signed out, sixth evening). Dec 17 draft from the Dec 15 run still unapproved and no publish scheduled; guard OK for 2026-12-17; re-sent the same draft for approval (Saudi figures re-verified: Arab News Jun 14 2026, Zawya, MEES May 15 2026) rather than drafting a competing post. 7 reply drafts: Dec 16 post (Robert Ballantyne, Martin Gonzalo Herrera, Matt Walls) and Dec 14 post (Joy Rosen-Mioduchowski, Robert Ballantyne, Stewardship 1st, Teddy S. Everidge). Dec 18 held by native schedule; Dec 19 still waiting on Raj.",
-  "replies_posted_2026-12-16": "Approved by Raj Dec 16 evening, posted once each in Chrome: Dec 16 post (Robert Ballantyne, Martin Gonzalo Herrera, Matt Walls); Dec 14 post (Robert Ballantyne, Stewardship 1st, Teddy S. Everidge); comment on Laura Capper's article 'Actual Reports on Data Center Water Usage, 2025-2026' (Berkeley Lab 17 vs 211 billion gallons; common reporting line; who should own it: PUC, TCEQ or TWDB). Joy Rosen-Mioduchowski reply pending until the Dec 17 post is live. Raj asked to see every reply to Robert Ballantyne before it goes up.",
-  "dec17_status": "Raj approved v3 text ('post'), scheduled 7:25 AM CT Dec 17 via send_later trig_013g4UPxtKQTJh6RXNLfQF4Z (Chrome, 6 images; Zapier backup)."
- },
- {
-  "date": "2026-12-17",
-  "theme": "Thursday: IDWS 2026 Jeddah and Rabigh, water security, resilience, circularity, energy expansion, water positive",
-  "hook": "Saudi Arabia has about 83.8 cubic meters of renewable water per person a year.",
-  "main_figure": "83.8 m3 per person; 1,063 / 218 / 122 / 722 MGD",
-  "text": "Saudi Arabia has about 83.8 cubic meters of renewable water per person a year. The Permian Basin lifts more than a billion gallons of water a day that few people count as supply.\n\nThis week I was in Jeddah for IDWS 2026. On Wednesday I moderated Session 5 of The Road to IDWS at the Water Innovation Oasis in Rabigh, with Mohammed Aldawsari of the @Saudi Water Authority and Francisco Ruiz of @Metyis, as we launched the report Centralize for Resilience, Compete for Efficiency.\n\nWater security. The Kingdom has no permanent rivers, and its desalination capacity passed 16 million cubic meters a day at the end of 2025.\n\nResilience. The report's answer is neither full centralization nor full competition: plan the backbone centrally and compete where it lowers cost.\n\nEnergy expansion. Mohammed noted that desalination energy has fallen from more than 16 to about 2.3 kWh per cubic meter over 50 years.\n\nCircularity. In the Permian, per the @Texas Produced Water Consortium, 218 million gallons a day were recycled for fracking in 2025 and 122 million went to enhanced oil recovery. 722 million still went to disposal.\n\nHere is the argument I brought home. Produced water is water the energy industry already lifts, from formations no town or farm draws on. Every barrel we treat and reuse is a barrel of fresh water no one has to pump. I believe that makes alternative sources such as produced water the only industry that can be truly water positive: returning more usable water than it takes from rivers and aquifers.\n\nIt only holds if we manage the salt. A coastal plant can return its brine to the sea. The Permian cannot. Water positive starts with a plan for the concentrate.\n\nJoy Rosen-Mioduchowski asked about communities that live on desalinated water. Rabigh was a good place to listen.\n\nThank you to Mohammed Aldawsari and Francisco Ruiz, to Hani Khalifa, who moderated Session 1, to Ammar Alnumani, CAITL, CInP, Bandar Alyami, Elena Athwal, Steve Coffee and the @IDWS Conference team, and to Hamid Samouei of @Texas A&M University and Malek Youssef for the conversations in Rabigh. Graphics: IDWS Conference.\n\nCongratulations to Mahdi Malmali and Team TechDesal at @Texas Tech University and the @Texas Produced Water Consortium, finalists for the Global Prize for Innovation in Water 2026 for pulling lithium from produced water.\n\nQuestions for the @Produced Water Society community, @Badwater Alchemy and the @Water Positive think tank:\n\nCan treated produced water count as new supply in a water balance, or only as avoided disposal?\n\nIn a basin, what should be planned centrally, and where should players compete?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #WaterPositive #WaterSecurity #CircularEconomy #IDWS2026 #SaudiArabia",
-  "note_text": "Saudi Arabia has about 83.8 cubic meters of renewable water per person a year. The Permian Basin lifts more than a billion gallons of water a day that few people count as supply.\n\nThis week I was in Jeddah for IDWS 2026. On Wednesday I moderated Session 5 of The Road to IDWS at the Water Innovation Oasis in Rabigh, with Mohammed Aldawsari of the Saudi Water Authority and Francisco Ruiz of Metyis, as we launched the report Centralize for Resilience, Compete for Efficiency.\n\nWater security. The Kingdom has no permanent rivers, and its desalination capacity passed 16 million cubic meters a day at the end of 2025.\n\nResilience. The report's answer is neither full centralization nor full competition: plan the backbone centrally and compete where it lowers cost.\n\nEnergy expansion. Mohammed noted that desalination energy has fallen from more than 16 to about 2.3 kWh per cubic meter over 50 years.\n\nCircularity. In the Permian, per the Texas Produced Water Consortium, 218 million gallons a day were recycled for fracking in 2025 and 122 million went to enhanced oil recovery. 722 million still went to disposal.\n\nHere is the argument I brought home. Produced water is water the energy industry already lifts, from formations no town or farm draws on. Every barrel we treat and reuse is a barrel of fresh water no one has to pump. I believe that makes alternative sources such as produced water the only industry that can be truly water positive: returning more usable water than it takes from rivers and aquifers.\n\nIt only holds if we manage the salt. A coastal plant can return its brine to the sea. The Permian cannot. Water positive starts with a plan for the concentrate.\n\nJoy Rosen-Mioduchowski asked about communities that live on desalinated water. Rabigh was a good place to listen.\n\nThank you to Mohammed Aldawsari and Francisco Ruiz, to Hani Khalifa, who moderated Session 1, to Ammar Alnumani, CAITL, CInP, Bandar Alyami, Elena Athwal, Steve Coffee and the IDWS Conference team, and to Hamid Samouei of Texas A&M University and Malek Youssef for the conversations in Rabigh. Graphics: IDWS Conference.\n\nCongratulations to Mahdi Malmali and Team TechDesal at Texas Tech University and the Texas Produced Water Consortium, finalists for the Global Prize for Innovation in Water 2026 for pulling lithium from produced water.\n\nQuestions for the Produced Water Society community, Badwater Alchemy and the Water Positive think tank:\n\nCan treated produced water count as new supply in a water balance, or only as avoided disposal?\n\nIn a basin, what should be planned centrally, and where should players compete?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "figures": {
-   "saudi_renewable_m3_per_person_2023": 83.8,
-   "saudi_desal_capacity_m3d_end2025": "16 million+",
-   "desal_energy_kwh_m3": "16+ to about 2.3 over 50 years (Aldawsari, IDWS)",
-   "permian_2025_mgd": {
-    "produced": 1063,
-    "frac_recycle": 218,
-    "eor": 122,
-    "disposal": 722
-   }
-  },
-  "sources": [
-   "SWA and Metyis report via IDWS Session 5 post (83.8 m3)",
-   "IDWS quote card, Mohammed Aldawsari (2.3 kWh)",
-   "Arab News Jun 14 2026 (16 million m3/d)",
-   "TXPWC 2026 Report to the Texas Legislature",
-   "PWS Day 1 post: Global Prize for Innovation in Water 2026 finalist, Team TechDesal"
-  ],
-  "tags": [
-   "Saudi Water Authority",
-   "Metyis",
-   "Texas Produced Water Consortium",
-   "IDWS Conference",
-   "Texas A&M University",
-   "Texas Tech University",
-   "Produced Water Society",
-   "Badwater Alchemy",
-   "Water Positive"
-  ],
-  "person_tags": [
-   "Mohammed Aldawsari",
-   "Francisco Ruiz",
-   "Joy Rosen-Mioduchowski",
-   "Hani Khalifa",
-   "Ammar Alnumani, CAITL, CInP",
-   "Bandar Alyami",
-   "Elena Athwal",
-   "Steve Coffee",
-   "Hamid Samouei",
-   "Malek Youssef",
-   "Mahdi Malmali"
-  ],
-  "post_urn": "urn:li:ugcPost:7539321583501295616",
-  "posted_via": "Claude in Chrome composer (6 images, all mentions in composer)",
-  "image_urls": [
-   "https://fiopoin.com/social/linkedin/2026-12-17-1.jpg",
-   "https://fiopoin.com/social/linkedin/2026-12-17-2.jpg",
-   "https://fiopoin.com/social/linkedin/2026-12-17-3.jpg",
-   "https://fiopoin.com/social/linkedin/2026-12-17-4.jpg",
-   "https://fiopoin.com/social/linkedin/2026-12-17-5.png",
-   "https://fiopoin.com/social/linkedin/2026-12-17-6.png"
-  ],
-  "posted": true,
-  "pending": [
-   "substack_note: handed to Raj 7:40 AM CT (text and 6 images in chat); 11:30 AM CT retry could not reach the built-in browser (tools unavailable, computer likely offline); not confirmed whether Raj posted it"
-  ],
-  "catchup_notified": "2026-12-18",
-  "catchup_2026-12-17T14": "Built-in browser reachable but signed out of Substack (401); Note left pending. joy_reply has no approved reply text stored on the entry; left pending for Raj.",
-  "catchup_2026-12-17T15": "Built-in browser reachable, still signed out of Substack (401); Note pending. joy_reply still has no approved text.",
-  "catchup_2026-12-18T00": "Built-in browser reachable, still signed out of Substack (401); profile feed shows no Dec 17 Note yet. Note pending. Already notified Raj on Dec 17 (Central), so no new notification.",
-  "evening_run_2026-12-17": "Run fired 00:30 UTC Dec 18 (1.8 h late). Dec 18 held by native LinkedIn schedule (lock session_01WoQq126ZC8kQCgSGE8hzyQ, geothermal 'heat' post, brief 2026-12-18.md); not drafted, no competing post. Dec 14 and Dec 16 native posts went live. Built-in browser reachable but signed out of LinkedIn and Substack (seventh evening); Chrome signed in to LinkedIn. Ghimire Wall Notes: none since Dec 10 (Dec 11, 14, 16, 17 Notes not posted). No new Substack article comments. 5 reply drafts sent for approval: Dec 17 post (Robert Ballantyne, Robert Weber), Dec 16 post (Martin Gonzalo Herrera), Dec 14 post (Robert Ballantyne SB 338 follow-up, Joy Rosen-Mioduchowski). Dec 19 (Saturday) still awaiting Raj's answer from Dec 15.",
-  "reply_drafts_2026-12-17": [
-   {
-    "who": "Robert Ballantyne (SVP, RWI Enhanced Evaporation)",
-    "post": "Dec 17 IDWS post",
-    "their": "A source counts as supply when the water pays for the plant; by TxPWC 2026 cost figures, produced water to drinking water needs a buyer at about $23,000 an acre-foot. Who is that buyer?",
-    "text": "Thank you, Robert. That is the right test, and you put real numbers on it. I agree a town buying drinking water is not the first buyer for treated produced water in the Permian, and I did not mean to suggest it is. The nearer buyers already pay for water and disposal today: frac crews first, then possibly power plants and industrial cooling. Even for them, the plant only works if the concentrate has a permanent home, which is the salt point we both keep coming back to. I will go through the TxPWC cost figures you cite. Where would you place the first paying buyer: frac, power or industry?"
-   },
-   {
-    "who": "Robert Weber (Shalestone Area Manager; frac water in the Permian)",
-    "post": "Dec 17 IDWS post",
-    "their": "722 million gallons a day to disposal shows how far there is to go; the salt decides everything; good to see TechDesal as a finalist.",
-    "text": "Thank you, Robert. Coming from someone who moves and treats frac water every day, that means a lot. The 722 million gallons a day is the number I keep returning to as well. From your side of the operation, what slows reuse most today: water quality, storage, or the timing between completions?"
-   },
-   {
-    "who": "Martin Gonzalo Herrera (Lean Black Belt, process consultant)",
-    "post": "Dec 16 Neuquen post (reply to Raj)",
-    "their": "Give water its own delay code on the daily frac report, multiply waiting minutes by spread cost; offers to compare notes and connect.",
-    "text": "Thank you, Martin. A water delay code on the daily frac report is a practical idea: it puts a number on time lost waiting for water, a cost that never shows up on an invoice. I appreciate you sharing it here where others can use it. My priorities are focused on current commitments right now, so I am not taking on outside work, but I am glad to stay connected."
-   },
-   {
-    "who": "Robert Ballantyne (SVP, RWI Enhanced Evaporation)",
-    "post": "Dec 14 Ghost and the Watershed post (follow-up in his thread)",
-    "their": "Texas bills SB 338 (PUC cooling water reporting shared with TWDB), HB 529 (TCEQ report), SB 35 (ERCOT load data to TWDB); the Railroad Commission is in none of them; where should the line sit between confidential site data and public county totals?",
-    "text": "Thank you, Robert. This is a useful map of where data center water reporting could land. Your point about the Railroad Commission stands out to me: produced water coming in and concentrate going back down a disposal well are RRC volumes, and none of these bills asks for them. I will read SB 338, HB 529 and SB 35 closely before saying more. On your question, keeping site data confidential while publishing county totals by source seems a reasonable place to start the conversation."
-   },
-   {
-    "who": "Joy Rosen-Mioduchowski",
-    "post": "Dec 14 Ghost and the Watershed post (reply to Raj)",
-    "their": "Thanks, thinking about it while wrapping up grades.",
-    "text": "Thank you, Joy. Good luck wrapping up grades, and no rush at all. I look forward to your thoughts."
-   }
-  ],
-  "spe_qa_replies_2026-12-18": "Raj approved ('post'). Posted once each from Raj's account under SPE WLCS's four viewer questions on its SPE Live recap (urn:li:ugcPost:7538959505401733136): Q1 and Q2 Mahta Vishkai (tagged; Adrianne Lopez Billings, TCEQ and Texas Produced Water Consortium tagged), Q3 Surendra Bateja (tagged; TXPWC tagged), Q4 Michael Okoh (plain name, several same-name profiles; Gabriel Collins tagged). Answers consistent with the Dec 8 recap post.",
-  "catchup_2026-12-18T10": "Computer reachable. Built-in browser signed out of Substack (profile/self 401). Note not in rajendraghimire's public Notes feed (latest Note Dec 10). Left pending; Raj notified.",
-  "catchup_2026-12-18T11": "Computer reachable. Built-in browser still signed out of Substack (profile/self 401). Latest Note in rajendraghimire's feed is still Dec 10. Left pending; already notified today, so no new notification.",
-  "catchup_2026-12-18T17": "Substack now signed in, but chart upload not possible (scripts blocked, no file upload); Note still not in feed. Left pending."
- },
- {
-  "date": "2026-12-18",
-  "theme": "Friday: capital and deals, DOE conditional loan to Fervo, geothermal as the next watershed",
-  "hook": "Our industry's next chapter may well be heat.",
-  "text": "Our industry's next chapter may well be heat.\n\nOn Monday, in The Ghost and the Watershed, I called geothermal our next watershed. Two days later, Washington put billions behind it.\n\nOn December 16, the @U.S. Department of Energy (DOE) announced a conditional commitment for a loan of up to $4.3 billion to @Fervo Energy to expand Cape Station in Utah toward one gigawatt. It is not a closed loan yet. @Google has contracted about 400 megawatts of the output.\n\nCape Station began commercial power on September 30. Its first unit delivers 33 megawatts.\n\nIt was built with tools from our playbook: horizontal wells, multistage fracturing and proppant.\n\nTexas is moving too. The Railroad Commission issued its first deep geothermal permit in February 2025 and its second in July 2026.\n\nGeothermal brings water questions we already know:\n\n1. Brine: hot, salty water that scales pipes and can hold lithium.\n2. Pressure: reinjection that has to be watched for seismicity.\n3. Supply: water to build reservoirs where water is already short. Fervo says Cape Station uses dry cooling and deeper brackish water to limit freshwater use.\n\nThe money is now following the drill bit. The water plan has to follow it too.\n\nIf we manage produced water as a watershed now, we carry that discipline into geothermal from the first well.\n\nThe Ghost and the Watershed, in full:\nLinkedIn: https://www.linkedin.com/pulse/ghost-watershed-rajendra-ghimire-gw6lc/\nSubstack: https://rajendraghimire.substack.com/p/the-ghost-and-the-watershed\n\nThank you to Under Secretary Kyle Haustveit and Greg Beard of DOE's Energy Dominance Financing office, to Tim Latimer and Jack Norbeck of Fervo, and to Steve Coffee, Zacariah Hildenbrand and Laura Capper for the conversations that shaped this series.\n\nSo I am asking the @Produced Water Society community:\n\nWhat is the most important water lesson oil and gas can hand to geothermal?\n\nA: Treat and reuse brine from day one\n\nB: Monitor pressure and seismicity from the first well\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#Geothermal #ProducedWater #WaterReuse #EnergyExpansion #Lithium",
-  "note_text": "Our industry's next chapter may well be heat.\n\nOn Monday, in The Ghost and the Watershed, I called geothermal our next watershed. Two days later, Washington put billions behind it.\n\nOn December 16, the U.S. Department of Energy (DOE) announced a conditional commitment for a loan of up to $4.3 billion to Fervo Energy to expand Cape Station in Utah toward one gigawatt. It is not a closed loan yet. Google has contracted about 400 megawatts of the output.\n\nCape Station began commercial power on September 30. Its first unit delivers 33 megawatts.\n\nIt was built with tools from our playbook: horizontal wells, multistage fracturing and proppant.\n\nTexas is moving too. The Railroad Commission issued its first deep geothermal permit in February 2025 and its second in July 2026.\n\nGeothermal brings water questions we already know:\n\n1. Brine: hot, salty water that scales pipes and can hold lithium.\n2. Pressure: reinjection that has to be watched for seismicity.\n3. Supply: water to build reservoirs where water is already short. Fervo says Cape Station uses dry cooling and deeper brackish water to limit freshwater use.\n\nThe money is now following the drill bit. The water plan has to follow it too.\n\nIf we manage produced water as a watershed now, we carry that discipline into geothermal from the first well.\n\nThe Ghost and the Watershed, in full:\nLinkedIn: https://www.linkedin.com/pulse/ghost-watershed-rajendra-ghimire-gw6lc/\nSubstack: https://rajendraghimire.substack.com/p/the-ghost-and-the-watershed\n\nThank you to Under Secretary Kyle Haustveit and Greg Beard of DOE's Energy Dominance Financing office, to Tim Latimer and Jack Norbeck of Fervo, and to Steve Coffee, Zacariah Hildenbrand and Laura Capper for the conversations that shaped this series.\n\nSo I am asking the Produced Water Society community:\n\nWhat is the most important water lesson oil and gas can hand to geothermal?\n\nA: Treat and reuse brine from day one\n\nB: Monitor pressure and seismicity from the first well\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
-  "image": "social/linkedin/drafts/fri_1218.png",
-  "posted_via": "LinkedIn native schedule (text updated Dec 17 with Raj's approval)",
-  "post_urn": "urn:li:activity:7539683416989122561",
-  "posted": true,
-  "pending": [
-   "substack_note: handed to Raj 7:40 AM CT"
-  ],
-  "post_url": "https://www.linkedin.com/posts/rajendraghimire_geothermal-producedwater-waterreuse-activity-7539683416989122561-OzIL",
-  "catchup_2026-12-18T17": "Computer reachable. Post confirmed live (native schedule, activity 7539683416989122561), guard done. Built-in browser now signed in to Substack as rajendraghimire, but page scripts are blocked on substack.com after a fresh sign-in and the pane has no file upload, so the chart cannot be attached; Note not posted (latest Note still Dec 10). Left pending; Raj notified.",
-  "catchup_notified": "2026-12-18"
- }
 ]
