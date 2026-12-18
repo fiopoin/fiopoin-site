@@ -13,6 +13,28 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 env = Environment(loader=FileSystemLoader("templates"), autoescape=True)
+
+# "Yesterday in 60 seconds" tiles (Dec 18, 2026): lead each row with its first sourced figure and a direction.
+import re as _yre
+def yday_stat(text):
+    t = (text or "").replace("S&P 500", "S&P").replace("FTSE 100", "FTSE").replace("Nikkei 225", "Nikkei")
+    for pat in (r"[-+]?\d[\d,]*(?:\.\d+)?%", r"\$\d[\d,]*(?:\.\d+)?(?:\s(?:billion|million|trillion))?", r"\d[\d,]*(?:\.\d+)?\s?percent"):
+        m = _yre.search(pat, t)
+        if m: return m.group(0).replace(" percent", "%")
+    return ""
+def yday_dir(text):
+    # the first direction word in the sentence wins, so "held ... wanted another hike" reads as flat
+    words = {"up": ("jumped", "rose", "gained", "climbed", "raised", "lifted", "surged", "rallied", "settled up", "increase", " up ", "rises", "climbs", "advanced"),
+             "dn": ("fell", "dropped", "slid", "lowered", "plunged", "lost", "settled down", "cut its", "cut the", " down ", "eased", "cuts ", "slipped", "declined", "fall "),
+             "flat": ("held", "kept", "unchanged", "paused", "steady", "left its", "left rates")}
+    t = " " + (text or "").lower().replace(",", " ") + " "; best, pos = "flat", len(t) + 1
+    for k, ws in words.items():
+        for w in ws:
+            i = t.find(w)
+            if 0 <= i < pos: best, pos = k, i
+    return best
+env.filters["ystat"] = yday_stat
+env.filters["ydir"] = yday_dir
 page = env.get_template("page.html.j2")
 
 editions = sorted(glob.glob("content/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json"))  # editions only; scorecard.json is not one

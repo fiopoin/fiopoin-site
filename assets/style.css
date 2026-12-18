@@ -294,3 +294,24 @@ a.pl{color:inherit;text-decoration:none}a.pl:hover{text-decoration:underline}
 .tgo{font-size:13px;font-weight:700;color:var(--blue)}
 @media (max-width:900px){.toprail{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.toprail{grid-template-columns:1fr;gap:10px}.thead{font-size:16px}}
+
+/* Yesterday in 60 seconds as a live tile band (Dec 18, 2026) */
+.yband{background:#0F1B33;color:#fff;padding:34px 0 26px}
+.yhead{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.yhead h2{font-weight:750;font-variation-settings:"wdth" 75;font-size:clamp(26px,3vw,36px);line-height:1}
+.yhead span{color:#8FA4C2;font-size:15px}
+.ytiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ytile{background:#18284A;border-radius:12px;padding:16px 18px;border-left:4px solid var(--amber)}
+.ytile.y2{border-left-color:var(--blue)}.ytile.y3{border-left-color:var(--green)}.ytile.y4{border-left-color:#E9A23B}.ytile.y5{border-left-color:#0091D2}.ytile.y6{border-left-color:#8CC63F}
+.ylab{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8FA4C2}
+.yfig{font-variation-settings:"wdth" 78;font-weight:750;font-size:34px;line-height:1.05;margin:6px 0 6px;color:#fff;display:flex;align-items:center;gap:8px}
+.yfig i{font-style:normal;font-size:16px}
+.yfig.up i{color:#8CC63F}.yfig.dn i{color:#FF7A6B}
+.ytile p{font-size:14.5px;line-height:1.45;color:#D3DDEB}
+.yscore{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14.5px;color:#C9D6E8}
+.yscore .sc{border-radius:30px;padding:4px 12px;font-weight:700;font-size:13px}
+.sc.hit{background:#2E6B1F;color:#E6F4D6}.sc.miss{background:#7A231C;color:#FBE1DE}.sc.open{background:#24365E;color:#C9D6E8}
+.ynext{color:#8FA4C2}
+.ysrc{margin-top:10px;font-size:12.5px;color:#7F93B3}.ysrc a{color:#A9B9D3}
+@media (max-width:900px){.ytiles{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.ytiles{grid-template-columns:1fr}.yfig{font-size:30px}}
