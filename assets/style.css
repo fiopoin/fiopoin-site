@@ -315,3 +315,71 @@ a.pl{color:inherit;text-decoration:none}a.pl:hover{text-decoration:underline}
 .ysrc{margin-top:10px;font-size:12.5px;color:#7F93B3}.ysrc a{color:#A9B9D3}
 @media (max-width:900px){.ytiles{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.ytiles{grid-template-columns:1fr}.yfig{font-size:30px}}
+
+/* ===== Color refresh (Dec 18, 2026): every section gets its own accent so the page reads as distinct desks ===== */
+/* Top stories rail: tinted cards, colored topic chips */
+.tcard{border-top-width:5px}
+.tcard:nth-child(1){background:#FFF6E6}.tcard:nth-child(2){background:#E8F4FC}.tcard:nth-child(3){background:#F0F8E6}.tcard:nth-child(4){background:#F1EDFF;border-top-color:#7048E8}
+.ttopic{align-self:flex-start;border-radius:20px;padding:3px 10px;color:#fff;letter-spacing:.05em}
+.tcard:nth-child(1) .ttopic{background:#B86E00}.tcard:nth-child(2) .ttopic{background:#00739F}.tcard:nth-child(3) .ttopic{background:#3F7A12}.tcard:nth-child(4) .ttopic{background:#5B37C9}
+.tgo::after{content:" \2192"}
+
+/* Section headers: a colored rule and tag per desk */
+.block{--acc:#1B2A4A;--tint:#EEF2F8}
+.block .shead{border-bottom-color:var(--acc)}
+.block .shead h2{display:flex;align-items:center;gap:12px}
+.block .shead h2::before{content:"";width:12px;height:34px;border-radius:3px;background:var(--acc);flex:none}
+.block .card{border-top:5px solid var(--acc);border-radius:10px;box-shadow:0 2px 10px rgba(20,33,59,.06)}
+.block .kick{align-self:flex-start;background:var(--tint);color:var(--acc);border-radius:20px;padding:3px 10px;font-size:12px}
+
+/* Today in three tenses: each story its own color, tense columns in brand meaning colors */
+#today{--acc:#1B2A4A}
+.story{border-radius:12px;box-shadow:0 2px 12px rgba(20,33,59,.07);border-top:6px solid #E9A23B}
+.story:nth-of-type(2){border-top-color:#0091D2}.story:nth-of-type(3){border-top-color:#8CC63F}.story:nth-of-type(4){border-top-color:#7048E8}
+.story > header{background:linear-gradient(180deg,#F7F9FC,#fff)}
+.tense.t1{background:#FFF8EC}.tense.t2{background:#EEF7FD}.tense.t3{background:#F3F9EC}
+.tense.t1 h4{color:#9A5B00}.tense.t2 h4{color:#00648C}.tense.t3 h4{color:#3F6E12}
+
+/* Around the world: one color per region */
+#regions{--acc:#0C8599;--tint:#E3F6F8}
+#regions .card:nth-child(1){--acc:#C2410C;--tint:#FDEDE4}
+#regions .card:nth-child(2){--acc:#B86E00;--tint:#FFF3DD}
+#regions .card:nth-child(3){--acc:#1D5FB8;--tint:#E5EEFB}
+#regions .card:nth-child(4){--acc:#7048E8;--tint:#EFEBFF}
+#regions .card:nth-child(5){--acc:#2B8A3E;--tint:#E6F4EA}
+#regions .card:nth-child(6){--acc:#0C8599;--tint:#E3F6F8}
+
+/* Sports green field, entertainment rose */
+#sportsent{background:linear-gradient(90deg,#ECF7EF 0 50%,#FCEEF3 50% 100%)}
+#sports{--acc:#2B8A3E;--tint:#DDF1E3}
+#entertainment{--acc:#C2255C;--tint:#FBE3EC}
+#sports .shead,#entertainment .shead{border-bottom-color:var(--acc)}
+#sports .shead h2::before,#entertainment .shead h2::before{background:var(--acc)}
+#sports .card,#entertainment .card{border-top-color:var(--acc)}
+#sports .kick,#entertainment .kick{background:var(--tint);color:var(--acc)}
+@media (max-width:900px){#sportsent{background:#F7F7FA}}
+
+/* Innovation violet, travel teal on sand, picks navy and blue */
+#innovation{--acc:#6741D9;--tint:#EFEBFF;background:#F7F5FF}
+#travel{--acc:#0C8599;--tint:#DFF4F6;background:#FBF6EC}
+#picks{--acc:#1D5FB8;--tint:#E5EEFB}
+
+/* Highlights: a night sky band */
+#highlights{--acc:#E9A23B;--tint:#3A2E14;background:radial-gradient(circle at 20% 10%,#22355F 0,#0F1B33 60%);color:#D3DDEB}
+#highlights .shead h2{color:#fff}#highlights .shead p{color:#8FA4C2}
+#highlights .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1);border-top-color:#E9A23B;box-shadow:none;color:#D3DDEB}
+#highlights .card:nth-child(2){border-top-color:#0091D2}#highlights .card:nth-child(3){border-top-color:#8CC63F}
+#highlights .kick{background:rgba(233,162,59,.18);color:#F2C27A}
+#highlights .rows li{border-bottom-color:rgba(255,255,255,.1)}
+#highlights .rows b{color:#fff}
+#highlights a{color:#A9C4E8}
+
+/* Events: date chips */
+#events{--acc:#00739F;--tint:#E3F2FA}
+#events .cal li > b:first-child,#events .cal li > :first-child{color:#00648C}
+#events .card + .card{--acc:#3F7A12;--tint:#EAF5DD}
+
+/* Calculator and how we work */
+#tool{--acc:#B86E00;--tint:#FFF3DD}
+#how{--acc:#1B2A4A}
+#highlights .src,#highlights .src a,#highlights .rows a{color:#B9CDEA}
