@@ -556,12 +556,20 @@
         "emailed": false,
         "note": "4:05 PM run fired 2 h 26 min late (6:31 PM CT). Account suspended. Evan & Aama dashboard (Chrome, handle fiopoin) says: account suspended, publication removed from public view for a violation of Substack's Spam & Phishing policy; Appeals Center offered. Nothing drafted or published; Dec 13 joke draft 229234755 still is_published false, email_sent_at null. Not added to posted_sources; the first run after Substack restores the account should cross post the Dec 17 joke and Time Fixers (and the Dec 13 joke draft)."
       }
+    },
+    "2026-12-18": {
+      "joke": {
+        "status": "blocked_wrong_account",
+        "emailed": false,
+        "note": "11:05 AM run: Chrome Substack session is Raj's personal account (handle rajendraghimire), not social@fiopoin.com; Evan & Aama publication also suspended since Dec 17. Nothing drafted or published. One send_later retry at 11:52 AM CT."
+      }
     }
   },
   "ea_retry": {
     "2026-12-14joke": false,
     "2026-12-14timefixers": false,
     "2026-12-15timefixers": false,
-    "2026-12-16timefixers": false
+    "2026-12-16timefixers": false,
+    "2026-12-18joke_chrome": true
   }
 }
