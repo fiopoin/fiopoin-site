@@ -31,3 +31,6 @@ Raj: "add the substack portion on each post everytime and the linked on substack
 - Every LinkedIn post Raj publishes (daily posts, series posts, article intros, announcements) ends, just above the hashtag line, with: "Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/". Check for it before approval and again before scheduling or publishing. If LinkedIn adds a link preview card for it, remove the card so the post keeps its own image.
 - Every Ghimire Wall article and every Substack Note ends with: "Follow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/" (after any third-person author line).
 - LinkedIn article intros: editing a scheduled article share may drop the article card, so put the Substack line in the intro before scheduling. The article body itself also ends with its Substack link.
+
+## Choice questions always offer a C (Raj, Dec 17, 2026)
+Raj: "when we are asking the questions, let's give them an option C something else, as we saw one comment saying C on other posts." Whenever a post (LinkedIn or Substack Note) asks readers to choose between options, add a last option "C: Something else. Tell us in the comments." (or the next letter if there are more options), each option on its own line, and end with "A, B or C?" as its own paragraph.
