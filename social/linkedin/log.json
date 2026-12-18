@@ -553,6 +553,39 @@
   "catchup_notified": "2026-12-17",
   "catchup_2026-12-17T14": "Built-in browser reachable but signed out of Substack (401); Note left pending. joy_reply has no approved reply text stored on the entry; left pending for Raj.",
   "catchup_2026-12-17T15": "Built-in browser reachable, still signed out of Substack (401); Note pending. joy_reply still has no approved text.",
-  "catchup_2026-12-18T00": "Built-in browser reachable, still signed out of Substack (401); profile feed shows no Dec 17 Note yet. Note pending. Already notified Raj on Dec 17 (Central), so no new notification."
+  "catchup_2026-12-18T00": "Built-in browser reachable, still signed out of Substack (401); profile feed shows no Dec 17 Note yet. Note pending. Already notified Raj on Dec 17 (Central), so no new notification.",
+  "evening_run_2026-12-17": "Run fired 00:30 UTC Dec 18 (1.8 h late). Dec 18 held by native LinkedIn schedule (lock session_01WoQq126ZC8kQCgSGE8hzyQ, geothermal 'heat' post, brief 2026-12-18.md); not drafted, no competing post. Dec 14 and Dec 16 native posts went live. Built-in browser reachable but signed out of LinkedIn and Substack (seventh evening); Chrome signed in to LinkedIn. Ghimire Wall Notes: none since Dec 10 (Dec 11, 14, 16, 17 Notes not posted). No new Substack article comments. 5 reply drafts sent for approval: Dec 17 post (Robert Ballantyne, Robert Weber), Dec 16 post (Martin Gonzalo Herrera), Dec 14 post (Robert Ballantyne SB 338 follow-up, Joy Rosen-Mioduchowski). Dec 19 (Saturday) still awaiting Raj's answer from Dec 15.",
+  "reply_drafts_2026-12-17": [
+   {
+    "who": "Robert Ballantyne (SVP, RWI Enhanced Evaporation)",
+    "post": "Dec 17 IDWS post",
+    "their": "A source counts as supply when the water pays for the plant; by TxPWC 2026 cost figures, produced water to drinking water needs a buyer at about $23,000 an acre-foot. Who is that buyer?",
+    "text": "Thank you, Robert. That is the right test, and you put real numbers on it. I agree a town buying drinking water is not the first buyer for treated produced water in the Permian, and I did not mean to suggest it is. The nearer buyers already pay for water and disposal today: frac crews first, then possibly power plants and industrial cooling. Even for them, the plant only works if the concentrate has a permanent home, which is the salt point we both keep coming back to. I will go through the TxPWC cost figures you cite. Where would you place the first paying buyer: frac, power or industry?"
+   },
+   {
+    "who": "Robert Weber (Shalestone Area Manager; frac water in the Permian)",
+    "post": "Dec 17 IDWS post",
+    "their": "722 million gallons a day to disposal shows how far there is to go; the salt decides everything; good to see TechDesal as a finalist.",
+    "text": "Thank you, Robert. Coming from someone who moves and treats frac water every day, that means a lot. The 722 million gallons a day is the number I keep returning to as well. From your side of the operation, what slows reuse most today: water quality, storage, or the timing between completions?"
+   },
+   {
+    "who": "Martin Gonzalo Herrera (Lean Black Belt, process consultant)",
+    "post": "Dec 16 Neuquen post (reply to Raj)",
+    "their": "Give water its own delay code on the daily frac report, multiply waiting minutes by spread cost; offers to compare notes and connect.",
+    "text": "Thank you, Martin. A water delay code on the daily frac report is a practical idea: it puts a number on time lost waiting for water, a cost that never shows up on an invoice. I appreciate you sharing it here where others can use it. My priorities are focused on current commitments right now, so I am not taking on outside work, but I am glad to stay connected."
+   },
+   {
+    "who": "Robert Ballantyne (SVP, RWI Enhanced Evaporation)",
+    "post": "Dec 14 Ghost and the Watershed post (follow-up in his thread)",
+    "their": "Texas bills SB 338 (PUC cooling water reporting shared with TWDB), HB 529 (TCEQ report), SB 35 (ERCOT load data to TWDB); the Railroad Commission is in none of them; where should the line sit between confidential site data and public county totals?",
+    "text": "Thank you, Robert. This is a useful map of where data center water reporting could land. Your point about the Railroad Commission stands out to me: produced water coming in and concentrate going back down a disposal well are RRC volumes, and none of these bills asks for them. I will read SB 338, HB 529 and SB 35 closely before saying more. On your question, keeping site data confidential while publishing county totals by source seems a reasonable place to start the conversation."
+   },
+   {
+    "who": "Joy Rosen-Mioduchowski",
+    "post": "Dec 14 Ghost and the Watershed post (reply to Raj)",
+    "their": "Thanks, thinking about it while wrapping up grades.",
+    "text": "Thank you, Joy. Good luck wrapping up grades, and no rush at all. I look forward to your thoughts."
+   }
+  ]
  }
 ]
