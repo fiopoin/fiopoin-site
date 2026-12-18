@@ -420,6 +420,14 @@
       "blocked": "Same as Dec 16: FIOPO editor (draft 229146059) still shows 'We've temporarily disabled your publishing ability because of potential problems with your email list. Please contact our Standards & Enforcement team.' Produced Water Society step up from Dec 13 to 15 still unresolved by Raj, so not attempted.",
       "new_drafts": 0,
       "_note": "No drafts made or published; nothing emailed. last_run_at unchanged so the first run after Substack restores publishing covers the backlog with fresh content."
+    },
+    "2026-12-18": {
+      "status": "blocked_wrong_account",
+      "checked_at": "2026-12-18T11:18:00-06:00",
+      "handle": "rajendraghimire",
+      "blocked": "Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, nothing emailed.",
+      "new_drafts": 0,
+      "_note": "last_run_at unchanged so the first clean run covers the backlog."
     }
   },
   "weeks": {
