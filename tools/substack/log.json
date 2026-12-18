@@ -570,6 +570,13 @@
         "status": "blocked_wrong_account",
         "emailed": false,
         "note": "11:05 AM run: Chrome Substack session is Raj's personal account (handle rajendraghimire), not social@fiopoin.com; Evan & Aama publication also suspended since Dec 17. Nothing drafted or published. One send_later retry at 11:52 AM CT. Retry at 11:52 AM CT: Chrome extension not reachable; Raj notified. Not added to posted_sources; the next run should pick up the Dec 17 and Dec 18 posts once Substack is restored."
+      },
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhGxsj8HDTJ/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-18.png",
+        "emailed": false,
+        "note": "4:05 PM run (on time): Dec 18 Time Fixers found on Instagram (4:00 PM CT). Chrome Substack session still Raj's personal account (rajendraghimire), not social@fiopoin.com; Evan & Aama publication suspended since Dec 17. Nothing drafted or published. No send_later retry: the suspension blocks posting regardless, and the 11:05 retry already failed today. Not added to posted_sources; pending: Dec 17 joke and Time Fixers, Dec 18 joke and Time Fixers, Dec 13 joke draft 229234755."
       }
     }
   },
