@@ -569,7 +569,7 @@
       "joke": {
         "status": "blocked_wrong_account",
         "emailed": false,
-        "note": "11:05 AM run: Chrome Substack session is Raj's personal account (handle rajendraghimire), not social@fiopoin.com; Evan & Aama publication also suspended since Dec 17. Nothing drafted or published. One send_later retry at 11:52 AM CT."
+        "note": "11:05 AM run: Chrome Substack session is Raj's personal account (handle rajendraghimire), not social@fiopoin.com; Evan & Aama publication also suspended since Dec 17. Nothing drafted or published. One send_later retry at 11:52 AM CT. Retry at 11:52 AM CT: Chrome extension not reachable; Raj notified. Not added to posted_sources; the next run should pick up the Dec 17 and Dec 18 posts once Substack is restored."
       }
     }
   },
