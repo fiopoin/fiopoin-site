@@ -59,6 +59,16 @@
   <div class="wrap">
     <h1>{{ d.hero.headline }}</h1>
     <p class="dek">{{ d.hero.dek }}</p>
+    {% if d.stories and d.stories[0].permalink %}
+    <nav class="toprail" aria-label="Today's top stories">
+      {% for s in d.stories %}<a class="tcard" href="{{ root }}{{ s.permalink }}">
+        <span class="ttopic">{{ s.topic }}</span>
+        <span class="thead">{{ s.headline }}</span>
+        <span class="tstake {{ s.stake.level }}">{{ s.stake.text }}</span>
+        <span class="tgo">Read the full story</span>
+      </a>{% endfor %}
+    </nav>
+    {% endif %}
     <div class="ripple" role="list" aria-label="How today's top story reaches your wallet">
       {% for n in d.hero.chain %}
       <div class="node" role="listitem">

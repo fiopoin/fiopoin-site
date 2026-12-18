@@ -594,6 +594,27 @@ def render_slot(d, s, base, slot="morning", fmt="classic"):
     render(sl, d, s, 1080, 1920, f"social/{base}-story.png")
     return "classic"
 
+
+# Social posts link to the story they are about, not the front page (Dec 18, 2026): readers who
+# tapped a post landed on an unrelated lead headline and left (86% of views were the homepage).
+def _toks(t):
+    import re as _r
+    return {w for w in _r.findall(r"[a-z0-9$%.]+", (t or "").lower()) if len(w) > 2}
+def story_for(d, ss):
+    text = " ".join([ss.get("headline", ""), " ".join(ss.get("points", [])), ss.get("caption", "")[:300]])
+    tw = _toks(text); best, score = None, 0
+    for s in d.get("stories", []):
+        sc = len(tw & _toks(s.get("headline", "") + " " + s.get("happened", "")))
+        if sc > score: best, score = s, sc
+    return best if best and score >= 3 and best.get("permalink") else None
+def linked_caption(d, ss):
+    cap = ss["caption"]; s = story_for(d, ss)
+    if not s: return cap
+    url = SITE + s["permalink"]
+    for tail in ("More at fiopoin.com.", "More at fiopoin.com", "What it means for you at fiopoin.com"):
+        if tail in cap: return cap.replace(tail, "Read the full story: " + url, 1)
+    return cap
+
 for d in data:
     if "social" not in d:
         continue
@@ -602,18 +623,18 @@ for d in data:
         allslots = {"morning": d["social"], **d.get("social_slots", {})}
         fm = FX.pick_formats(d, allslots) if d["date"] >= "2026-12-08" else {k: "classic" for k in allslots}
         got = {"morning": render_slot(d, d["social"], d["date"], "morning", fm["morning"])}
-        open(f"social/{d['date']}.txt", "w").write(d["social"]["caption"] + "\n")
+        open(f"social/{d['date']}.txt", "w").write(linked_caption(d, d["social"]) + "\n")
         for slot, ss in d.get("social_slots", {}).items():
             got[slot] = render_slot(d, ss, f"{d['date']}-{slot}", slot, fm[slot])
-            open(f"social/{d['date']}-{slot}.txt", "w").write(ss["caption"] + "\n")
+            open(f"social/{d['date']}-{slot}.txt", "w").write(linked_caption(d, ss) + "\n")
         if d is latest: print("formats", got)
 
 # Posting manifest for the scheduled social task: three posts a day
 slots = {"morning": {"image": f"https://fiopoin.com/social/{latest['date']}.png",
-                     "story": f"https://fiopoin.com/social/{latest['date']}-story.png", "caption": latest["social"]["caption"]}}
+                     "story": f"https://fiopoin.com/social/{latest['date']}-story.png", "caption": linked_caption(latest, latest["social"])}}
 for slot, ss in latest.get("social_slots", {}).items():
     slots[slot] = {"image": f"https://fiopoin.com/social/{latest['date']}-{slot}.png",
-                   "story": f"https://fiopoin.com/social/{latest['date']}-{slot}-story.png", "caption": ss["caption"]}
+                   "story": f"https://fiopoin.com/social/{latest['date']}-{slot}-story.png", "caption": linked_caption(latest, ss)}
 json.dump({"date": latest["date"], "slots": slots}, open("social/today.json", "w"), indent=1)
 # Spacing check (Raj, Dec 10, 2026): blank lines between paragraphs and after questions, short paragraphs
 import re as _re
