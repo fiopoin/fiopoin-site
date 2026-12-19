@@ -40,3 +40,6 @@ Before drafting, read social/linkedin/briefs/<post date>.md if it exists and fol
 
 ## Golden Rule of FIOPOIN
 Also follow GOLDEN-RULE.md at the repo root every run (Lessons log read at the start, one Lessons row for any wall).
+
+## Lesson (Dec 19, 2026): Note with chart when the composer cannot attach a file
+Wall: Dec 17 and 18 Notes sat pending for a day because the built-in browser pane has no file upload and page scripts were blocked after a fresh Substack sign-in. Fix that worked once scripts ran again: from a substack.com tab in the signed-in built-in browser (never Chrome), fetch the chart from fiopoin.com, POST it as a data URL to /api/v1/image, turn the returned url into an attachment with POST /api/v1/comment/attachment {url, type: "image"}, then POST /api/v1/comment/feed {bodyJson (ProseMirror doc: one paragraph per blank-line block, hard_break inside lists, link marks on URLs), attachmentIds, replyMinimumRole: "everyone"}. No link card is added. Check the profile Notes feed before and after so it posts once.
