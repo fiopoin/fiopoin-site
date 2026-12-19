@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Japan raised rates to a 31 year high a day after Europe hiked and Britain paused, lifting borrowing costs.](https://fiopoin.com/): Friday, December 18, 2026. Borrowers in Japan now face the highest rates in 31 years: the Bank of Japan raised its key rate to 1.5% on Friday.
-- [Markets: Chip stocks gave Wall Street its biggest gain since November, then Micron's forecast cooled futures.](https://fiopoin.com/news/2026-12-18/chip-stocks-gave-wall-street-its-biggest-gain-since-november-then.html)
-- [Energy and security: Iran hit at least eight tankers in a day, and Brent is heading for a weekly gain of more than 5%.](https://fiopoin.com/news/2026-12-18/iran-hit-at-least-eight-tankers-in-a-day-and-brent-is-heading-for-a.html)
-- [Central banks: The Bank of Japan raised rates to 1.5%, a 31 year high, a day after the ECB hiked and Britain paused.](https://fiopoin.com/news/2026-12-18/the-bank-of-japan-raised-rates-to-1-5-percent-a-31-year-high-a-day.html)
-- [Companies: Nike's quarterly sales fell 11% to $11.02 billion as Reuters reported a record slump in China.](https://fiopoin.com/news/2026-12-18/nike-s-quarterly-sales-fell-11-percent-to-11-02-billion-as-reuters.html)
+- [Brent rose more than 6% this week to $90.01 as tanker attacks spread; US gas sits 45 cents above a year ago.](https://fiopoin.com/): Saturday, December 19, 2026. Brent crude ended the week at $90.01 a barrel, up 6.18%, a cost that lands on fuel buyers from cruise lines to shippers.
+- [Markets: The S&P 500 gained 3.33% this week as a record options expiry passed calmly on Friday.](https://fiopoin.com/news/2026-12-19/the-s-and-p-500-gained-3-33-percent-this-week-as-a-record-options.html)
+- [Energy and security: Brent ended the week up 6.2% at $90.01 as Iran's Guards claimed more tankers hit mines near Hormuz.](https://fiopoin.com/news/2026-12-19/brent-ended-the-week-up-6-2-percent-at-90-01-as-iran-s-guards-claimed.html)
+- [Rates: Russia's central bank held its key rate at 14% and said a hike is back on the table.](https://fiopoin.com/news/2026-12-19/russia-s-central-bank-held-its-key-rate-at-14-percent-and-said-a-hike.html)
+- [Travel and leisure: Carnival posted record 2026 revenue of $27.7 billion and raised its dividend 33%, and its shares rose 6.5%.](https://fiopoin.com/news/2026-12-19/carnival-posted-record-2026-revenue-of-27-7-billion-and-raised-its.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Saturday, December 19, 2026: Brent rose more than 6% this week to $90.01 as tanker attacks spread; US gas sits 45 cents above a year ago.](https://fiopoin.com/archive/2026-12-19.html)
 - [Friday, December 18, 2026: Japan raised rates to a 31 year high a day after Europe hiked and Britain paused, lifting borrowing costs.](https://fiopoin.com/archive/2026-12-18.html)
 - [Thursday, December 17, 2026: Iran says four tankers are burning near Hormuz, and Brent crude jumped back toward $88 a barrel.](https://fiopoin.com/archive/2026-12-17.html)
 - [Wednesday, December 16, 2026: Europe, Britain and Japan are expected to raise interest rates this week, after the Fed's December 9 hike.](https://fiopoin.com/archive/2026-12-16.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sunday, November 22, 2026: Tankers hit near Hormuz as Iran vows to break the blockade. Here is how it reaches your gas tank.](https://fiopoin.com/archive/2026-11-22.html)
 - [Saturday, November 21, 2026: Nasdaq fell 5.3% as Nvidia lost 14%. Here is how the AI rout reaches your 401(k).](https://fiopoin.com/archive/2026-11-21.html)
 - [Friday, November 20, 2026: Stocks fell 2% for a sixth straight day. Here is how the slide reaches your 401(k).](https://fiopoin.com/archive/2026-11-20.html)
-- [Thursday, November 19, 2026: Anthropic's record $81 billion IPO trades today. Here is how it reaches your wallet.](https://fiopoin.com/archive/2026-11-19.html)

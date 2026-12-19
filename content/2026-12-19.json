@@ -1,0 +1,1628 @@
+{
+  "date": "2026-12-19",
+  "date_long": "Saturday, December 19, 2026",
+  "edition": "Morning edition, English.",
+  "hero": {
+    "headline": "Brent rose more than 6% this week to $90.01 as tanker attacks spread; US gas sits 45 cents above a year ago.",
+    "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+    "chain": [
+      {
+        "label": "The event",
+        "value": "200+",
+        "text": "AFP counts at least 200 confirmed attacks on commercial ships in and around the Strait of Hormuz since the war began. Iran's Revolutionary Guards said two more tankers hit mines on Saturday; the claim was not independently verified."
+      },
+      {
+        "label": "Crude",
+        "value": "$90.01",
+        "text": "Brent settled at $90.01 a barrel on Friday, up $5.24, or 6.18%, for the week. WTI settled at $81.25, up 5.25% for the week, Energy Now reports."
+      },
+      {
+        "label": "Companies",
+        "value": "$934",
+        "text": "Carnival paid $934 a metric ton for fuel in its latest quarter, up from $573 a year earlier, and its 2027 plan assumes about $781. Fuel buyers from cruise lines to shippers feel this first."
+      },
+      {
+        "label": "The pump",
+        "value": "$3.36",
+        "text": "AAA's US average was $3.3597 a gallon on December 18, against $2.9053 a year earlier. Drivers pay about 45 cents more than last December even after recent declines."
+      },
+      {
+        "label": "You",
+        "value": "Dec 23",
+        "text": "US PCE inflation for November comes out December 23. Budget fuel, travel and delivery costs at today's prices rather than last year's, and book holiday trips with fuel surcharges in mind."
+      }
+    ],
+    "caption": "Sources: Energy Now, Dec 18; Gulf News, Dec 18 and 19; Press TV carrying an IRGC Navy statement, Dec 19; Carnival 8-K, Dec 18; AAA, Dec 17 and 18. The chain itself is FIOPO analysis."
+  },
+  "tape": [
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "note": "Fri, +1.46%; week +3.33%",
+      "dir": "up"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "24,888.18",
+      "note": "Fri, +1.92%; week +5.51%",
+      "dir": "up"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$90.01",
+      "note": "Fri, +0.39%; week +6.18%",
+      "dir": "up"
+    },
+    {
+      "label": "Nikkei 225",
+      "value": "60,482.35",
+      "note": "Fri, +1.20%; week +5.07%",
+      "dir": "up"
+    },
+    {
+      "label": "STOXX 600",
+      "value": "644.30",
+      "note": "Fri, +1.22%; week +0.10%",
+      "dir": "up"
+    },
+    {
+      "label": "US gas, AAA",
+      "value": "$3.36",
+      "note": "Dec 18, AAA; down 2.8% in a week to Dec 17",
+      "dir": "down"
+    }
+  ],
+  "calc": {
+    "gas_now": 3.36,
+    "gas_year_ago": 2.91,
+    "gas_note": "US average $3.3597 on December 18, 2026 (AAA). AAA's December 17 release puts the year ago average at $2.9053 and the week ago average at $3.4631."
+  },
+  "yesterday": {
+    "label": "Friday, December 18",
+    "items": [
+      {
+        "label": "Stocks",
+        "text": "The S&P 500 rose 1.46% to 7,301.33, the Nasdaq 1.92% to 24,888.18 and the Dow 1.23% to 49,574.63. The S&P 500 gained 3.33% for the week."
+      },
+      {
+        "label": "Japan",
+        "text": "The Bank of Japan raised its policy rate a quarter point to 1.5% in a 7 to 2 vote. The Nikkei 225 rose 1.20% to 60,482.35, up 5.07% on the week."
+      },
+      {
+        "label": "Russia",
+        "text": "The Bank of Russia held its key rate at 14% and said it will assess the need for an increase at upcoming meetings, with annual inflation at 7.8%."
+      },
+      {
+        "label": "Oil",
+        "text": "Brent settled up 0.39% at $90.01 a barrel, up 6.18% for the week, after maritime sources told Reuters Iran struck at least eight tankers in 24 hours."
+      },
+      {
+        "label": "Companies",
+        "text": "Micron fell 6.22% to $806.37 after its forecast missed some estimates, and Nike fell 6.65% after its results."
+      },
+      {
+        "label": "Europe",
+        "text": "The STOXX 600 rose 1.22% to 644.30. German producer prices rose 8.5% from a year earlier in November, the fastest since February 2023."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Vista Partners weekly market summary, Dec 18",
+        "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+      },
+      {
+        "name": "The Company Chronicle market close, Dec 18",
+        "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+      },
+      {
+        "name": "IUX on the Bank of Japan, Dec 18",
+        "url": "https://www.iux24.com/news/japan-yields-retreat-and-yen-pares-gains-after-bank-of-japan-raises-rates-to-1-5-percent-20261218/"
+      },
+      {
+        "name": "Edge Consultancy Asia market wrap, Dec 18",
+        "url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/"
+      },
+      {
+        "name": "Bank of Russia press release, Dec 18",
+        "url": "https://www.cbr.ru/eng/press/keypr/"
+      },
+      {
+        "name": "EnergyNow oil settlement, Dec 18",
+        "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+      },
+      {
+        "name": "The Nation (Reuters) on oil, Dec 18",
+        "url": "https://www.nationthailand.com/news/world/40074805"
+      },
+      {
+        "name": "StockTitan market close, Dec 18",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+      },
+      {
+        "name": "MLQ on European stocks, Dec 18",
+        "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/"
+      },
+      {
+        "name": "Yahoo Finance on European stocks, Dec 18",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-week-higher-181828798.html"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "money",
+      "topic": "Markets",
+      "headline": "The S&P 500 gained 3.33% this week as a record options expiry passed calmly on Friday.",
+      "stake": {
+        "level": "md",
+        "text": "Medium stakes for index fund holders, tech investors and anyone with a 401(k)"
+      },
+      "happened": "The S&P 500 rose 1.46% to 7,301.33 on Friday, the Nasdaq 1.92% to 24,888.18 and the Dow 1.23% to 49,574.63. For the week the S&P 500 gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%. Friday was a quarterly expiry of options and futures that CNBC, cited by Vista Partners, described as the largest on record, near $10 trillion in notional value. The VIX volatility index fell 14.67% to 17.39.",
+      "happening": "Micron fell 6.22% to $806.37 after its forecast came in below some estimates, and Nike fell 6.65% after its results. Cybersecurity stocks led instead: CrowdStrike rose 5.8%, Fortinet 5.8% and Palo Alto Networks 4.6%. The 10 year Treasury yield ended at 4.98%, up from 4.88% a week earlier, and gold futures fell 1.7% to $3,669.30.",
+      "could": {
+        "odds": [
+          {
+            "label": "S&P 500 above 7,000 on Dec 31",
+            "pct": 70
+          },
+          {
+            "label": "S&P 500 below 7,000 on Dec 31",
+            "pct": 30
+          }
+        ],
+        "text": "With the expiry behind it and the index more than 4% above 7,000, the S&P 500 has room to absorb a soft week, but a 10 year yield near 5% and PCE inflation data on Dec 23 can still move a thin holiday market.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Hold an index fund? A 3.33% week followed two months of selling; check your mix against your time frame rather than reacting to one week.",
+        "Saving cash? With the 10 year Treasury yield near 5%, compare what your savings account or money market fund pays against Treasury yields.",
+        "Expect thin trading around Christmas, when US markets close on Dec 25; small volumes can exaggerate moves. General information, not financial advice."
+      ],
+      "watch": "China loan rates Dec 21; US PCE inflation and Q3 GDP Dec 23; US markets closed Dec 25.",
+      "sources": [
+        {
+          "name": "Vista Partners weekly market summary, Dec 18",
+          "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+        },
+        {
+          "name": "The Company Chronicle market close, Dec 18",
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        },
+        {
+          "name": "StockTitan market close, Dec 18",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "US stocks sold off for much of the autumn as investors questioned the payoff from AI spending and priced more Federal Reserve hikes. The Fed raised its policy rate a quarter point on December 9, and its projections showed a median of two more hikes in 2027, The Star reported. Tuesday's selloff this week erased the Dow's and Nasdaq's gains for 2026, Vista Partners noted.",
+              "The turn came midweek. The S&P 500 rose 1.2% on Wednesday and 3.2% on Thursday, its biggest two day gain since April 2025, before Friday's 1.46% added to it."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The S&P 500 finished the week at 7,301.33 against 7,066.17 a week earlier. The Nasdaq still sat more than 11% below its record. Outside the US the week was mixed: Japan's Nikkei 225 gained 5.07% to 60,482.35, while Europe's STOXX 600 rose only 0.10% to 644.30 after five straight losing sessions through Wednesday.",
+              "Rates moved the other way from stocks. The 10 year Treasury yield ended at 4.98% and the 2 year at 4.81%, against 4.74% on Thursday."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Holders of broad US index funds carry heavy exposure to chipmakers, which drove both the selloff and the rebound. Memory makers lagged on Friday: Sandisk fell 4.38%, Western Digital 3.93% and Seagate 2.73%. Savers and borrowers feel the bond side, since a 10 year yield near 5% feeds into mortgage and loan pricing."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "S&P 500 and Nasdaq 100 index changes take effect before the open on Monday, December 21. The US releases PCE inflation and third quarter GDP on December 23, and markets close on December 25. Fed task forces on communication report at the January meeting."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Star on the Fed's December 9 decision, Dec 10",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/10/fed039s-warsh-signals-dot-plot039s-days-are-numbered"
+          },
+          {
+            "name": "Edge Consultancy Asia market wrap, Dec 18",
+            "url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/"
+          },
+          {
+            "name": "MLQ on European stocks, Dec 18",
+            "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/"
+          },
+          {
+            "name": "Thrive in Markets calendar, week of Dec 21",
+            "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "world",
+      "topic": "Energy and security",
+      "headline": "Brent ended the week up 6.2% at $90.01 as Iran's Guards claimed more tankers hit mines near Hormuz.",
+      "stake": {
+        "level": "hi",
+        "text": "High stakes for drivers, airlines, shippers and fuel importing countries"
+      },
+      "happened": "Brent crude settled at $90.01 a barrel on Friday, up 35 cents on the day and $5.24, or 6.18%, for the week, Energy Now reports. WTI settled at $81.25, down 26 cents on the day but up 5.25% for the week. On Thursday, Iran's Revolutionary Guards Navy said two tankers caught fire after striking naval mines east of the Strait of Hormuz and later put the day's total at four, Gulf News reports; the claims were not independently verified.",
+      "happening": "On Saturday, the Guards' navy said two more \"non-compliant\" tankers struck mines, one north of Oman's Ghanam Island and one in the eastern part of the strait, Press TV reports, without naming the ships. Separately, UKMTO said a Saudi-linked tanker hit by a projectile about 33 nautical miles northeast of Djibouti on Friday caught fire with four crew missing, Gulf News reports. AFP has counted at least 200 confirmed attacks on commercial ships in and around the strait since the war began, and Qatar says it is continuing to mediate between the US and Iran.",
+      "could": {
+        "odds": [
+          {
+            "label": "Brent stays $80 to $100",
+            "pct": 60
+          },
+          {
+            "label": "Spike above $100",
+            "pct": 20
+          },
+          {
+            "label": "Falls below $80",
+            "pct": 20
+          }
+        ],
+        "text": "Attacks are spreading to mines and to waters off Djibouti, but JPMorgan estimates Middle East crude exports are running near 110% of prewar levels and traders still expect a 2027 surplus.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Planning holiday drives? Pump prices follow crude with a lag, so a Brent rally that holds would show up at the pump in January rather than this week.",
+        "Booking flights? Jet fuel tracks crude, so fares bought now reflect current fuel costs.",
+        "Ship goods through the Gulf or Red Sea? Ask carriers about war risk surcharges before signing new contracts."
+      ],
+      "watch": "Oil reopens Sunday evening; thin pre-Christmas trading can amplify moves; US PCE inflation Dec 23.",
+      "sources": [
+        {
+          "name": "Energy Now on weekly oil settlement, Dec 18",
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+        },
+        {
+          "name": "Gulf News on Hormuz and the Gulf, Dec 18 to 19",
+          "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+        },
+        {
+          "name": "Press TV carrying IRGC Navy statement, Dec 19",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
+        },
+        {
+          "name": "AAA gas prices, Dec 17 release and Dec 18 average",
+          "url": "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The US and Israel began a war with Iran on February 28, Al Jazeera reports, and before the war the Strait of Hormuz carried about one fifth of global oil supplies. Brent reached nearly $120 earlier in the conflict and was near $70 before it, Gulf News reports. On December 16, Iran's Revolutionary Guards declared a new phase of control over shipping in the strait, and on December 17 at least eight tankers were hit in a single day, a one day high, The Defense Post reported."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Brent closed at $84.77 on December 11, its lowest settle since August, Grafa reported. Friday's $90.01 is $5.24 above that level, a 6.18% weekly gain, Energy Now reports, yet still well below the spring peak. Both benchmarks rose about 3% on Wednesday and about 4% on Thursday, helped by an unexpected draw of about 2.1 million barrels in US crude stocks. The gap between Brent and WTI widened to $8.76 from $7.57 a week earlier, a sign the risk premium sits mostly on Middle East barrels."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Tanker owners, crews and insurers carry the direct risk; UKMTO reported four crew missing after Friday's strike off Djibouti, and on Thursday India's shipping minister said all 15 Indian crew on the Singapore flagged Navig8 Prestige JKB were safe after it was hit. Chinese and Indian refiners are seeking more flexibility in their 2027 crude contracts, Energy Now reports. Iranian crude exports to China have dropped to zero, ROIC AI reports, citing Bloomberg."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Energy Now lists possible Iran peace developments as the main risk to the rally next week, and Qatar says any deal should protect navigation and energy supply. US PCE inflation data come on December 23, and OPEC and its partners meet on June 6, 2027 to set quotas."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Defense Post on eight tankers, Dec 18",
+            "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
+          },
+          {
+            "name": "The Defense Post on the new phase, Dec 17",
+            "url": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/"
+          },
+          {
+            "name": "Grafa on Brent, Dec 18",
+            "url": "https://grafa.com/news/united-states/brent-crude-wti-hormuz-tanker-attacks-december-2026"
+          },
+          {
+            "name": "ROIC AI on US-China oil talks, Dec 17",
+            "url": "https://www.roic.ai/news/us-china-oil-talks-in-early-stages-wright-says-12-17-2026"
+          },
+          {
+            "name": "Al Jazeera live, Dec 19",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+          },
+          {
+            "name": "Traders Agency citing OPEC, Nov 29",
+            "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rates",
+      "topic": "Rates",
+      "headline": "Russia's central bank held its key rate at 14% and said a hike is back on the table.",
+      "stake": {
+        "level": "md",
+        "text": "Medium stakes for emerging market investors, companies trading with Russia and anyone tracking the global turn toward higher rates"
+      },
+      "happened": "The Bank of Russia kept its key rate at 14% on Friday, December 18, its third straight hold, and said it \"will assess the need for a key rate increase at its upcoming meetings.\" Annual inflation was 7.8% as of December 14. Seasonally adjusted price growth ran at an annualized 9.2% in October and November, up from 8.0% in the third quarter, and core inflation rose to 8.8% from 6.3%.",
+      "happening": "Governor Elvira Nabiullina said the main driver was a temporary reduction in production capacity, mainly in oil production and refining, IntelliNews reports. The bank still expects inflation to return to its 4% target in 2027. Analysts in its December survey expect the key rate to average 13.5% in 2027. The ruble was little changed on the Moscow Exchange.",
+      "could": {
+        "odds": [
+          {
+            "label": "Bank of Russia holds at 14% on Feb 12",
+            "pct": 55
+          },
+          {
+            "label": "Bank of Russia raises on Feb 12",
+            "pct": 40
+          },
+          {
+            "label": "Bank of Russia cuts on Feb 12",
+            "pct": 5
+          }
+        ],
+        "text": "The bank set out a hiking bias but tied any move to inflation and expectations, so the January price data will decide whether February brings a hold or an increase.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Hold emerging market bond funds? Check how much they hold in countries where central banks are now leaning toward hikes.",
+        "Doing business priced in rubles? Analysts surveyed by the bank expect the dollar to average 88 rubles in 2027, against 79.5 this year; plan budgets with a range of rates.",
+        "Watch the global picture: Japan, the euro area and the US all raised rates this month, which tends to keep borrowing costs high. General information, not financial advice."
+      ],
+      "watch": "Bank of Russia discussion summary Dec 30; next Russian rate decision Feb 12, 2027.",
+      "sources": [
+        {
+          "name": "Bank of Russia press release, Dec 18",
+          "url": "https://www.cbr.ru/eng/press/keypr/"
+        },
+        {
+          "name": "IntelliNews on the Bank of Russia, Dec 18",
+          "url": "https://www.intellinews.com/russias-central-bank-holds-rate-at-14-opens-door-to-a-hike-in-2027/"
+        },
+        {
+          "name": "The Moscow Times, Dec 18",
+          "url": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The Bank of Russia cut its key rate by 2 percentage points after January, reaching 14% by summer, IntelliNews reports. It then held in September, October and now December. In October it said underlying price growth was running at an annualized 5% to 6%, TASS reported. Prices then rose sharply in the autumn, driven by one off tariff increases in October, a livestock epidemic, bad weather and lower refining capacity."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Annual inflation of 7.8% is nearly double the 4% target. The bank now estimates underlying inflation at 5% to 7%. Its rate of 14% compares with 1.5% at the Bank of Japan after Friday's hike, and with China's one year loan prime rate of 3%, unchanged for 18 months as of November.",
+              "Russia's hold came a day after the European Central Bank raised its deposit rate to 2.75% and the Bank of England held at 4%, MLQ notes. Inflation expectations of households, businesses and analysts remained broadly unchanged but high, the Bank of Russia said, which slows the decline in inflation."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Russian companies borrowing at floating rates would pay more if the bank hikes; corporate lending remained elevated in the fourth quarter, the bank said. Fuel buyers inside Russia are exposed to the refining shortfall the bank cited. Foreign trade partners settling in yuan watch the exchange rate, which stood at 12.359 rubles per yuan at midday Friday."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "The bank publishes a summary of its rate discussion on December 30. Its next decision is February 12, 2027, alongside a new medium term forecast. Economist Anton Tabakh of Expert RA told The Moscow Times the rate could peak at up to 16%."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "TASS preview of the Bank of Russia meeting, Dec 18",
+            "url": "https://tass.com/economy/2237445"
+          },
+          {
+            "name": "IUX on the Bank of Japan, Dec 18",
+            "url": "https://www.iux24.com/news/japan-yields-retreat-and-yen-pares-gains-after-bank-of-japan-raises-rates-to-1-5-percent-20261218/"
+          },
+          {
+            "name": "Business Today on China's loan prime rate, Nov 20",
+            "url": "https://www.businesstoday.com.my/2026/11/20/china-holds-key-lending-rate-steady-for-18th-consecutive-month/"
+          },
+          {
+            "name": "MLQ on European stocks and central banks, Dec 18",
+            "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business",
+      "topic": "Travel and leisure",
+      "headline": "Carnival posted record 2026 revenue of $27.7 billion and raised its dividend 33%, and its shares rose 6.5%.",
+      "stake": {
+        "level": "md",
+        "text": "Medium stakes for travelers, cruise investors and port economies"
+      },
+      "happened": "Carnival Corporation reported record full year revenue of $27.7 billion and record adjusted net income of about $3.1 billion on Thursday, its filing shows. Fourth quarter revenue was a record $6.5 billion and adjusted earnings were 24 cents a share. It raised its quarterly dividend 33%, from 15 cents to 20 cents, starting with the payment due February 26, 2027.",
+      "happening": "Carnival shares closed up 6.51% on Friday, Stock Titan reports. The company says nearly two thirds of 2027 is already booked at historically high prices and customer deposits hit a fourth quarter record of about $7.7 billion. Fuel is the pressure point: Carnival paid $934 a metric ton in the quarter, up from $573 a year earlier, and its 2027 plan assumes about $781 a ton.",
+      "could": {
+        "odds": [
+          {
+            "label": "CCL above its Dec 18 close on Jan 18",
+            "pct": 55
+          },
+          {
+            "label": "CCL below its Dec 18 close on Jan 18",
+            "pct": 45
+          }
+        ],
+        "text": "Strong bookings and a higher dividend support the stock, but Carnival's fuel plan sits below what it paid last quarter, so a sustained oil rally is the main risk.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Planning a 2027 cruise? Carnival says most of next year is booked at high prices, so waiting for discounts on popular dates may not pay off.",
+        "Own cruise or travel stocks? Watch oil; Carnival expects about $2.26 billion in fuel expense next year based on $781 a ton.",
+        "Comparing dividend payers? Carnival's new 20 cent quarterly dividend has a record date of February 5, 2027."
+      ],
+      "watch": "Oil prices into January; Carnival's first quarter 2027 fuel assumption of about $811 a ton.",
+      "sources": [
+        {
+          "name": "Carnival Corporation 8-K earnings release, Dec 18",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000815097/000081509726000121/a20264qearningsrelease8-k.htm"
+        },
+        {
+          "name": "Stock Titan market wrap, Dec 18",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "A year ago, on December 19, 2025, Carnival reported record 2025 revenue of $26.6 billion and reinstated its dividend at 15 cents a share, Benzinga reported, after Fitch upgraded it to investment grade. It guided 2026 adjusted earnings to about $2.48 a share. This week's results close out that year."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Full year revenue rose to $27.7 billion from $26.6 billion. Adjusted net income was about $3.1 billion, roughly level with the record $3.1 billion of 2025. The fourth quarter was weaker on the bottom line: net income was $257 million against $422 million a year earlier, and adjusted earnings were 24 cents a share against 34 cents, even though the company says it beat its own guidance by 20%. Fuel explains much of the gap, with the price per metric ton rising to $934 from $573. Net debt fell to 3.1 times adjusted EBITDA from 3.4 times."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Carnival plans to burn about 2.7 million metric tons of fuel in 2027 at roughly $781 a ton, or about $2.26 billion, so every sustained rise in oil prices hits its margins. Brent gained 6.18% this week to $90.01 as tanker attacks spread in the Gulf, Energy Now reports. Shareholders gain from the higher dividend."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Carnival guides 2027 adjusted earnings to about $2.50 a share, adjusted EBITDA to about $7.43 billion and net yields up about 2.8% in constant currency. The higher dividend has a record date of February 5, 2027 and pays February 26. For the first quarter of 2027 alone, the company assumes fuel at about $811 a metric ton, above its full year figure."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Benzinga on Carnival 2025 results, Dec 19, 2025",
+            "url": "https://www.benzinga.com/node/49512998"
+          },
+          {
+            "name": "Energy Now on weekly oil settlement, Dec 18",
+            "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          }
+        ]
+      }
+    }
+  ],
+  "social": {
+    "kicker": "Morning: the big story",
+    "format": "number",
+    "headline": "Brent ends the week up 6.18% at $90.01",
+    "points": [
+      "Up $5.24 a barrel in a week",
+      "WTI settled at $81.25",
+      "AFP counts 200+ ship attacks"
+    ],
+    "stat": {
+      "value": "$90.01",
+      "label": "Brent crude's Friday settlement, up 6.18% for the week."
+    },
+    "watch": "US gas averaged $3.36 on Dec 18, 45 cents above a year ago. US PCE inflation Dec 23.",
+    "icon": "oil",
+    "caption": "Brent crude ended the week at $90.01 a barrel, up 6.18%, a cost that lands on fuel buyers from cruise lines to shippers.\n\nEnergy Now reports the settlement came as Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz, claims not independently verified.\n\nWTI settled at $81.25, up 5.25% for the week.\n\nUS gas averaged $3.36 on Dec 18, AAA says, 45 cents above a year ago.\n\nMore at fiopoin.com\n\n#FIOPO #Oil #Brent #Energy #Shipping"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: business and deals",
+      "format": "question",
+      "headline": "Carnival posts a record $27.7B year",
+      "points": [
+        "Dividend raised 33% to 20 cents",
+        "Shares rose 6.51% on Friday",
+        "Two thirds of 2027 already booked"
+      ],
+      "question": {
+        "ask": "Carnival says two thirds of 2027 is booked. When do you book trips?",
+        "a": "Early, to lock in a spot",
+        "b": "Late, hoping for a deal",
+        "fact": "Carnival: customer deposits hit a record $7.7 billion in Q4."
+      },
+      "watch": "Fuel cost Carnival $934 a ton in Q4, up from $573. Its 2027 plan assumes about $781.",
+      "icon": "ship",
+      "caption": "Carnival shareholders get a 33% bigger dividend after record 2026 revenue of $27.7 billion.\n\nThe cruise company reported Thursday, and its shares rose 6.51% on Friday, Stock Titan reports.\n\nNearly two thirds of 2027 is already booked, Carnival says, and customer deposits hit a record $7.7 billion.\n\nCarnival says two thirds of 2027 is booked. When do you book trips?\n\nA: Early, to lock in a spot\nB: Late, hoping for a deal\n\nA or B?\n\n#FIOPO #Carnival #Cruise #Travel #Earnings"
+    },
+    "evening": {
+      "kicker": "Evening: the world and the economy",
+      "format": "timeline",
+      "headline": "US and China trade truce ends January 10",
+      "points": [
+        "Oil talks at an early stage",
+        "China keeps 20% tariff on US crude",
+        "China crude imports up 20% in Nov"
+      ],
+      "timeline": [
+        {
+          "when": "Dec 17",
+          "what": "Wright: oil talks at an early stage",
+          "status": "Talks"
+        },
+        {
+          "when": "Jan 10",
+          "what": "US and China trade truce expires",
+          "status": "Due"
+        },
+        {
+          "when": "Jan 25",
+          "what": "US hearings on China tariffs begin",
+          "status": "Set"
+        }
+      ],
+      "watch": "China sets loan rates Monday. US PCE inflation Dec 23. Brent ended the week at $90.01.",
+      "icon": "ship",
+      "caption": "Exporters on both sides face a January 10 deadline: the US and China trade truce expires then, and Beijing says it has no news on an extension.\n\nUS Energy Secretary Chris Wright said Thursday that talks on selling US crude to China are at an early stage, ROIC AI reports.\n\nChina still charges a 20% tariff on US crude.\n\nUS hearings on proposed tariffs on Chinese goods begin January 25.\n\nMore at fiopoin.com\n\n#FIOPO #Trade #China #Tariffs #Oil"
+    }
+  },
+  "regions": [
+    {
+      "region": "China and East Asia",
+      "covers": "China, Japan, Korea, Taiwan",
+      "headline": "US and China talk about sending American crude to Chinese refineries as the trade truce nears its Jan 10 end",
+      "text": "US Energy Secretary Chris Wright said on Thursday that oil talks with China are in their early stages, with no volumes or timetable yet, ROIC AI reports. China still charges a 20% tariff on US crude, and its November crude imports rose 20% to 50.3 million tonnes, the year's high. China's foreign ministry said on Friday it had no further information on whether the truce that expires January 10 will be extended. The US trade office plans hearings from January 25 on proposed new tariffs on imports from 14 economies, including China.",
+      "you": "Exporters and importers with China exposure should plan for both outcomes on January 10 rather than assume an extension.",
+      "sources": [
+        {
+          "name": "ROIC AI on US-China oil talks, Dec 17",
+          "url": "https://www.roic.ai/news/us-china-oil-talks-in-early-stages-wright-says-12-17-2026"
+        },
+        {
+          "name": "China foreign ministry press conference, Dec 18",
+          "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261218_12082567.htm"
+        },
+        {
+          "name": "Newsquawk on USTR hearings",
+          "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+        },
+        {
+          "name": "BakerHostetler on USTR's proposed tariffs on 14 economies",
+          "url": "https://www.bakerlaw.com/insights/ustr-proposes-new-section-301-tariffs-on-imports-from-14-economies-comments-due-jan-5/"
+        }
+      ]
+    },
+    {
+      "region": "India and South Asia",
+      "covers": "India, Pakistan, Bangladesh, Sri Lanka",
+      "headline": "India and the EU signed their free trade deal, with tariff cuts expected by mid 2027",
+      "text": "India and the EU signed the agreement in Brussels on Wednesday after talks that ended in January, cutting or removing duties on 96.6% of EU exports to India and over 99% of Indian exports to the EU, IntelliNews reports. About $33 billion of Indian textiles, leather, footwear, marine goods and jewelry would enter the EU duty free once it takes effect. Indian car duties fall from up to 110% to 10% under a 250,000 vehicle annual quota. On Thursday the Sensex closed up 0.06% at 83,586.55 as higher crude prices weighed, HDFC Sky reports.",
+      "you": "Indian exporters of textiles and leather can start lining up EU buyers now, since an Indian official expects the deal to take effect within about five months.",
+      "sources": [
+        {
+          "name": "IntelliNews on India-EU FTA, Dec 16",
+          "url": "https://www.intellinews.com/india-and-eu-sign-free-trade-deal-with-tariff-cuts-expected-by-mid-2027/"
+        },
+        {
+          "name": "HDFC Sky market close, Dec 17",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
+        }
+      ]
+    },
+    {
+      "region": "Europe",
+      "covers": "EU, Germany, UK, France",
+      "headline": "German business expectations slipped in December even as current conditions improved",
+      "text": "Germany's Ifo business climate index rose to 90.7 in December from 90.6, in line with forecasts, FXStreet reports. The current assessment rose to 89.9, above the expected 89.4, but expectations fell to 91.5 from 91.9, below the 92.0 forecast. The Commission expects the new India trade deal to save EU firms about 4 billion euros a year in duties, IntelliNews reports.",
+      "you": "Companies selling into Germany should expect cautious orders into early 2027, since firms there are less hopeful about the months ahead.",
+      "sources": [
+        {
+          "name": "FXStreet on Ifo, Dec 17",
+          "url": "https://www.fxstreet.com/news/germanys-ifo-business-climate-index-improves-to-907-in-december-202612170901"
+        },
+        {
+          "name": "IntelliNews on India-EU FTA, Dec 16",
+          "url": "https://www.intellinews.com/india-and-eu-sign-free-trade-deal-with-tariff-cuts-expected-by-mid-2027/"
+        }
+      ]
+    },
+    {
+      "region": "Middle East",
+      "covers": "Lebanon, Israel, Gulf states, Iran",
+      "headline": "The UN Security Council backed a phased exit of its Lebanon peacekeepers during 2027",
+      "text": "The Security Council adopted a French drafted resolution on Friday for a phased, security dependent UNIFIL withdrawal over about a year, Al-Monitor reports. The current mandate ends December 31, 2026, and the Council wants a decision on continued multilateral support by the end of March. Lebanon's Prime Minister Nawaf Salam welcomed it but said it fell short of Lebanon's hopes for a permanent ceasefire; Israel's UN ambassador Danny Danon said responsibility for disarming Hezbollah now rests with Lebanon's government, and Hezbollah rejected the resolution.",
+      "you": "Businesses and aid groups working in south Lebanon should plan for UN logistics support to shrink through 2027.",
+      "sources": [
+        {
+          "name": "Al-Monitor, Dec 18",
+          "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+        }
+      ]
+    },
+    {
+      "region": "Africa",
+      "covers": "South Africa, Nigeria, Kenya, Ghana",
+      "headline": "China says its trade with Africa is set to top $400 billion as US trade benefits for South Africa near their end",
+      "text": "China's foreign ministry said on Friday that China-Africa trade hit a record and is expected to exceed $400 billion for the first time this year, and that African countries have drawn at least $19 billion in Chinese manufacturing investment since 2024. US Trade Representative Jamieson Greer has told lawmakers the US plans to suspend South Africa from AGOA duty free access from January 1, 2027, Finimize reported. Nigeria's banks cut overnight deposits at the central bank by 41.3% to 2.42 trillion naira on Friday, central bank data cited by The Rio Times show.",
+      "you": "South African exporters to the US should price in the loss of duty free access from January 1.",
+      "sources": [
+        {
+          "name": "China foreign ministry press conference, Dec 18",
+          "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261218_12082567.htm"
+        },
+        {
+          "name": "Finimize on AGOA, Nov 3",
+          "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+        },
+        {
+          "name": "The Rio Times on Nigeria bank deposits, Dec 18",
+          "url": "https://www.riotimesonline.com/nigeria-banks-cut-central-bank-deposits-december-2026"
+        }
+      ]
+    },
+    {
+      "region": "South America",
+      "covers": "Brazil, Argentina, Chile, Colombia",
+      "headline": "Brazil's central bank halved its 2027 growth forecast to 0.7%",
+      "text": "Brazil's central bank cut its 2027 GDP forecast to 0.7% from 1.4% in its December monetary policy report on Thursday, and trimmed 2026 to 1.7% from 1.8%, Bloomberg Linea reports. The Selic rate is 13.75% after a second straight hold, and annual inflation rose to 4.82% in November. The bank expects inflation to stay above its tolerance ceiling through the end of 2027 and above the 3% target until at least mid 2029.",
+      "you": "Borrowers in Brazil should not count on quick rate cuts, since the central bank sees inflation above target for years.",
+      "sources": [
+        {
+          "name": "Bloomberg Linea, Dec 17",
+          "url": "https://www.bloomberglinea.com.br/brasil/bc-reduz-pela-metade-projecao-para-o-pib-de-2027-e-preve-inflacao-acima-da-meta/"
+        }
+      ]
+    }
+  ],
+  "sports": [
+    {
+      "topic": "Football business",
+      "headline": "FIFA will pay $250 million to clubs that missed the Club World Cup and backs $2.7 billion for development",
+      "text": "The FIFA Council, meeting in Doha on December 16, approved a $250 million solidarity fund from the 2025 Club World Cup for clubs that did not take part, Reuters reports. Europe gets $125 million under a deal with European Football Clubs; Asia, Africa, North and Central America and South America get $30 million each and Oceania $5 million. The council also approved FIFA Forward 4.0, worth $2.7 billion through 2030 from January 1, 2027. Premier League News Now, citing The Athletic, reports Liverpool's share at about £670,000.",
+      "you": "Club World Cup money is now flowing well beyond the 32 teams that played; fans of smaller clubs should watch how their club and federation spend it.",
+      "sources": [
+        {
+          "name": "Reuters via The Star, Dec 16",
+          "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+        },
+        {
+          "name": "Premier League News Now, Dec 17",
+          "url": "https://premierleaguenewsnow.com/2026/12/17/fifa-payout-premier-league-clubs-club-world-cup"
+        }
+      ]
+    },
+    {
+      "topic": "Cricket business",
+      "headline": "After the Big Bash's first game in Chennai, Adelaide wants an IPL match in return",
+      "text": "The Big Bash League played outside Australia for the first time in its 16 seasons on December 12, when Perth Scorchers beat Melbourne Renegades before 24,731 fans in Chennai. South Australia's Premier Peter Malinauskas backs a push for a regular season IPL match at Adelaide Oval in late March in coming years, paired with a BBL game in Chennai. Any such match needs BCCI approval, and IPL 2027 is tentatively set for March 27 to May 30 without Adelaide.",
+      "you": "Leagues are trading home games to sell tickets and TV rights abroad; travelling fans in India and Australia may get more chances to see both leagues close to home.",
+      "sources": [
+        {
+          "name": "The Cricket News via Yahoo Sports, Dec 18",
+          "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+        }
+      ]
+    },
+    {
+      "topic": "Sports business",
+      "headline": "The $12.5 billion Lakers sale tops Yahoo Sports' list of 2026's biggest sports business stories",
+      "text": "Yahoo Sports ranked Mark Walter's August deal to sell the Lakers to Joshua Kushner and Bob Iger for $12.5 billion as the top sports business story of 2026. Next came the verdict finding Manchester City guilty on 114 of 115 charges, the Clippers' $30 million fine and lost draft picks, FIFA's withdrawn plan to sell stakes in a commercial entity, and the MLB lockout that began December 1. NBA owners stand to collect up to $18.5 billion in expansion fees from Las Vegas and Seattle.",
+      "you": "Team prices keep climbing faster than most assets; expect higher ticket, streaming and sponsorship prices as owners look to earn back what they paid.",
+      "sources": [
+        {
+          "name": "Yahoo Sports, Dec 18",
+          "url": "https://sports.yahoo.com/sports-business/articles/y-sports-biz-business-booming-160812844.html"
+        }
+      ]
+    }
+  ],
+  "entertainment": [
+    {
+      "topic": "Box office",
+      "headline": "Avengers: Doomsday is headed for a record $360 million to $380 million US opening",
+      "text": "Avengers: Doomsday took $100 million on Friday after a record $75 million in Thursday previews, The Disney Scoop reported on December 19, citing Deadline's projection of a $360 million to $380 million opening at 4,020 theaters. It had $243.4 million abroad as of Friday morning. Dune: Part Three is tracking for an $85 million opening after a $40 million Friday with previews.",
+      "you": "Expect crowded weekend showings and premium seat prices through the holidays; booking ahead usually gets better seats.",
+      "sources": [
+        {
+          "name": "The Disney Scoop, Dec 19",
+          "url": "https://thedisneyscoop.com/avengers-doomsday-heads-for-record-360m-380m-us-opening"
+        }
+      ]
+    },
+    {
+      "topic": "Indian cinema",
+      "headline": "Shah Rukh Khan's King sold 1.31 lakh opening day tickets in India a week before release",
+      "text": "Advance bookings for King, which opens on Thursday, December 24, reached 5.46 crore rupees for its first day as of December 18, with 1.31 lakh tickets booked across 4,781 shows in 718 cinemas and 189 cities, Sacnilk reports. A remake of Boney M.'s Daddy Cool made for the film entered YouTube's global music video chart at No. 3 with 24.3 million views in the week ending December 3.",
+      "you": "King and Avengers: Doomsday will compete for screens in India over Christmas; check show times early if you plan to go on opening weekend.",
+      "sources": [
+        {
+          "name": "Sacnilk, Dec 18",
+          "url": "https://www.sacnilk.com/quicknews/King_2026_First_Day_Advance_Booking_Report"
+        },
+        {
+          "name": "PPC Land",
+          "url": "https://ppc.land/shah-rukh-khan-remake-puts-boney-m-s-1976-daddy-cool-in-youtubes-top-10/"
+        }
+      ]
+    }
+  ],
+  "innovation": [
+    {
+      "topic": "Medicine",
+      "headline": "The FDA approved Grail's Galleri, a blood test that looks for many cancers at once",
+      "text": "The FDA has approved Grail's Galleri test for adults 50 and older who are not already being checked for suspected cancer, Cancer Today reported on December 18. It reads cancer signals in DNA fragments in the blood and is said to detect about 100 cancer types and subtypes. It is meant to add to, not replace, standard screenings, and a positive result needs more testing. The test has not yet shown it finds cancer early enough to improve survival.",
+      "you": "Ask your doctor whether the test suits you and whether your insurer covers it; keep up regular screenings either way.",
+      "sources": [
+        {
+          "name": "Cancer Today, Dec 18",
+          "url": "https://www.cancertodaymag.org/cancer-talk/the-week-in-cancer-news-multi-cancer-detection-test-approved/"
+        }
+      ]
+    },
+    {
+      "topic": "Electric cars",
+      "headline": "BYD's Denza Z took the Nurburgring lap record for production electric cars from Porsche",
+      "text": "BYD said on December 17 that the 1,582 horsepower Denza Z Racing lapped the Nurburgring Nordschleife in 6:50.964, 4.569 seconds faster than the Porsche Taycan Turbo GT's 6:55.533, CnEVPost reports. The lap was set on September 23. The Racing version is listed at 1,180,000 yuan in China.",
+      "you": "Chinese carmakers are now competing at the top of the performance market, not only on price; expect more pressure on European premium brands.",
+      "sources": [
+        {
+          "name": "CnEVPost, Dec 17",
+          "url": "https://cnevpost.com/2026/12/17/byd-reclaims-nurburgring-production-ev-lap-record-denza-z/"
+        }
+      ]
+    },
+    {
+      "topic": "AI hardware",
+      "headline": "OpenAI's first device, a screenless speaker, slips to March or April",
+      "text": "OpenAI's first hardware product, a donut shaped AI speaker with no screen, has slipped from February 2027 to March or April at the earliest, largely because of supply chain issues, The Information reports via 9to5Mac. It is expected to cost more than $300 and run ChatGPT as its only app.",
+      "you": "If you are weighing a smart speaker purchase, the first ChatGPT device is still months away and its price is not final.",
+      "sources": [
+        {
+          "name": "9to5Mac citing The Information, Dec 17",
+          "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more"
+        }
+      ]
+    }
+  ],
+  "highlights": {
+    "week": {
+      "label": "Last week",
+      "items": [
+        {
+          "date": "Dec 9",
+          "text": "CERN's ATLAS reported 4.3 sigma evidence of the Higgs boson decaying into two muons, about once in 5,000 decays.",
+          "source": "Interesting Engineering",
+          "url": "https://interestingengineering.com/science/largest-particle-accelerator-higgs-decay"
+        },
+        {
+          "date": "Dec 9",
+          "text": "NASA's Chandra confirmed two supermassive black holes 570 light years apart, a record tight pair.",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+        },
+        {
+          "date": "Dec 12",
+          "text": "SpaceX's Booster 24 reached Kennedy Space Center, the first Starship booster meant to launch from Florida.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+        }
+      ]
+    },
+    "month": {
+      "label": "December",
+      "items": [
+        {
+          "date": "Dec 6",
+          "text": "Swimmers had set 27 world records at the short course worlds in Beijing, including Leon Marchand's 3:52.23 in the 400m IM.",
+          "source": "Jamaica Gleaner",
+          "url": "https://jamaica-gleaner.com/article/sports/20261206/atkinsons-longstanding-world-record-among-27-broken-short-course-champs"
+        },
+        {
+          "date": "Dec 7",
+          "text": "NASA released the first images from the Roman Space Telescope, including a 10 gigapixel view of the Milky Way's core with over 300 million stars.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "date": "Dec 10",
+          "text": "ESA and JAXA's BepiColombo split into two orbiters at Mercury, and both are in contact with Earth.",
+          "source": "Alo Japan citing ESA",
+          "url": "https://www.alojapan.com/1574918/signal-acquired-europe-and-japans-bepicolombo-orbiters-separate-at-mercury/"
+        }
+      ]
+    },
+    "year": {
+      "label": "2026",
+      "items": [
+        {
+          "date": "Apr 10",
+          "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+          "source": "GV Wire",
+          "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+        },
+        {
+          "date": "Oct",
+          "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/best-of-2026"
+        },
+        {
+          "date": "Sep",
+          "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/best-of-2026"
+        }
+      ]
+    }
+  },
+  "trending": {
+    "label": "Trending online",
+    "items": [
+      {
+        "where": "TikTok",
+        "text": "The debate over Avengers: Doomsday's review scores was among the biggest film topics on December 16, peaking at about 162,000 views an hour, Virlo's tracker shows."
+      },
+      {
+        "where": "TikTok",
+        "text": "UK users shared clips on a proposed BBC licence fee reform to £150 a year, about 11,000 views an hour at its peak on December 16."
+      },
+      {
+        "where": "YouTube",
+        "text": "The Reserve Bank of India's channel was the 40th most viewed worldwide in the week of December 7 to 13, with about 351 million views, Tubefilter reports."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Virlo, Dec 16",
+        "url": "https://virlo.ai/trending/2026-12-16"
+      },
+      {
+        "name": "Tubefilter, Dec 14",
+        "url": "https://www.tubefilter.com/2026/12/14/top-50-most-viewed-youtube-channels-worldwide-week-of-12-13-2026/"
+      }
+    ]
+  },
+  "travel": [
+    {
+      "tag": "Hidden treasure",
+      "headline": "Sikkim's Tsomgo Lake in India's Himalayas moves to online permits on January 1.",
+      "text": "Sikkim will issue its restricted and protected area permits through an integrated online single window system from January 1, 2027, with travel agencies and tour operators registering from December 6, The Telegraph India reported on December 3. Registered agencies file each traveler's application and download a QR coded permit once it is approved, Deep Arrival reported on December 4, citing the state tourism portal. The state's eligibility guide lets eligible foreign visitors travel as far as Tsomgo Lake, also called Changu Lake, on the east route, while Nathu La on the same road is closed to foreign nationals.",
+      "you": "Book through a registered agency, ask who is filing your permit and when you will receive it, and get the furthest stop your group may visit in writing before you pay.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg/1280px-Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+        "alt": "Tsomgo Lake, also called Changu Lake, surrounded by mountains in East Sikkim, India",
+        "credit": "Indrajit Das",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg"
+      },
+      "sources": [
+        {
+          "name": "The Telegraph India, Dec 3",
+          "url": "https://www.telegraphindia.com/states/integrated-system-for-sikkim-tour-permits-to-go-online-from-january-1-prnt/cid/2192481"
+        },
+        {
+          "name": "Deep Arrival, Dec 4",
+          "url": "https://deeparrival.com/news/sikkim-online-tourist-permits-january-1-2027/"
+        }
+      ]
+    },
+    {
+      "tag": "Famous, done smarter",
+      "headline": "Venice will charge day visitors on 72 days in 2027, and booking 10 days ahead halves the fee.",
+      "text": "Venice's access fee for day visitors to the historic center will apply on 72 days from March 26 to August 15, 2027, the city said on October 15. The fee is 5 euros if paid by midnight on the tenth day before the visit and 10 euros from the ninth day before, under rules the city announced on November 25. It applies from 8:30 a.m. to 4:30 p.m., with two unbroken runs from April 23 to May 2 and May 28 to June 6, plus the Easter and mid August weekends.",
+      "you": "Check your dates against the calendar on cda.ve.it, where exemptions are listed, and pay at least 10 days ahead if your day trip lands on a fee day.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+        "alt": "Panorama of the Grand Canal and the Rialto Bridge in Venice",
+        "credit": "Martin Falbisoner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"
+      },
+      "sources": [
+        {
+          "name": "City of Venice, Nov 25",
+          "url": "https://live.comune.venezia.it/it/2026/11/contributo-di-accesso-2027-5-euro-chi-prenota-dieci-giorni-prima"
+        },
+        {
+          "name": "City of Venice, Oct 15",
+          "url": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-il-calendario-2027"
+        }
+      ]
+    },
+    {
+      "tag": "Travel money",
+      "headline": "Thailand approved a 450 baht entry fee for foreign tourists, starting with air arrivals.",
+      "text": "Thailand's Cabinet approved a flat 450 baht entry fee per foreign tourist on December 15, covering multiple entries within 30 days and including insurance coverage, The Nation reported. Collection starts for air arrivals 180 days after the rule is published in the Royal Gazette, and for land and sea arrivals a year later. Children aged two or under, international transit passengers and work permit holders are among eight exempt groups, and travelers can pay in the ticket price, online, by app or at kiosks. The government expects about 14.9 billion baht a year for attractions, safety and tourist insurance.",
+      "you": "Once collection starts, check whether your airfare already includes the fee before paying it separately, and keep the receipt for re-entry within 30 days.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg/1280px-Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+        "alt": "Entrance to the ordination hall at Wat Arun temple in Bangkok, Thailand",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
+      },
+      "sources": [
+        {
+          "name": "The Nation via Jiji Press, Dec 15",
+          "url": "https://jen.jiji.com/partners/nation/20261215NATION-40074674/"
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "kind": "Read",
+      "title": "1873",
+      "by": "Liaquat Ahamed",
+      "where": "Shortlisted for the 2026 FT Business Book of the Year",
+      "text": "Ahamed tells the story of the 19th century railway boom, the bond bust that ended it and the long depression that followed. A useful history in a week when central banks on three continents raised rates or held them high.",
+      "sources": [
+        {
+          "name": "Keen On America with Andrew Hill on the FT shortlist, Dec 7",
+          "url": "https://keenon.substack.com/p/six-business-books-to-be-thankful"
+        }
+      ]
+    },
+    {
+      "kind": "Watch",
+      "title": "an open field",
+      "by": "Netflix documentary short",
+      "where": "Netflix, from December 1, 2026",
+      "text": "A short documentary on the 2019 Ethiopian Airlines Boeing 737 MAX 8 crash and the villagers who helped at the site. It shows what flight software failures meant on the ground, years after the engineering inquiries.",
+      "sources": [
+        {
+          "name": "What's on Netflix",
+          "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+        }
+      ]
+    }
+  ],
+  "events": {
+    "global": [
+      {
+        "when": "Dec 21",
+        "what": "Argentina's October economic activity data",
+        "where": "INDEC, Buenos Aires",
+        "url": "https://www.riotimesonline.com/argentina-gdp-third-quarter-2026-recession"
+      },
+      {
+        "when": "Dec 21",
+        "what": "China loan prime rate decision",
+        "where": "People's Bank of China, Beijing",
+        "url": "https://wtvbam.com/2026/12/18/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms/"
+      },
+      {
+        "when": "Dec 21",
+        "what": "S&P 500 and Nasdaq 100 index changes take effect before the open",
+        "where": "US",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+      },
+      {
+        "when": "Dec 22",
+        "what": "UK third quarter GDP, final national accounts",
+        "where": "London",
+        "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+      },
+      {
+        "when": "Dec 23",
+        "what": "US PCE inflation for November",
+        "where": "Bureau of Economic Analysis",
+        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+      },
+      {
+        "when": "Dec 23",
+        "what": "ECB rate increase takes effect, deposit rate 2.75%",
+        "where": "Frankfurt",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "when": "Dec 24, 5 p.m. UK",
+        "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+        "where": "London, UK Takeover Panel rules",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+      },
+      {
+        "when": "Dec 24",
+        "what": "Shah Rukh Khan's King opens in theaters",
+        "where": "India",
+        "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+      },
+      {
+        "when": "Dec 25",
+        "what": "US markets closed for Christmas",
+        "where": "New York",
+        "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+      },
+      {
+        "when": "Dec 29",
+        "what": "China's export licenses for legged robots take effect",
+        "where": "China",
+        "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+      },
+      {
+        "when": "Dec 30",
+        "what": "Bank of Russia publishes summary of its key rate discussion",
+        "where": "Moscow",
+        "url": "https://www.cbr.ru/eng/press/keypr/"
+      },
+      {
+        "when": "Dec 31",
+        "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+        "where": "Lebanon",
+        "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+        "where": "Worldwide, FIFA",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "Planned US suspension of South Africa from AGOA",
+        "where": "Washington",
+        "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+      },
+      {
+        "when": "Jan 6, 2027, 5 p.m. UK",
+        "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+        "where": "London, UK Takeover Panel rules",
+        "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "when": "Jan 6 to 9, 2027",
+        "what": "CES 2027",
+        "where": "Las Vegas Convention Center and other venues, Las Vegas",
+        "url": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx"
+      },
+      {
+        "when": "Jan 10, 2027",
+        "what": "US-China trade truce expires",
+        "where": "Washington and Beijing",
+        "url": "https://whtc.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/"
+      },
+      {
+        "when": "Jan 10, 2027",
+        "what": "84th Golden Globe Awards",
+        "where": "On CBS and Paramount+, venue not yet listed",
+        "url": "https://www.highonfilms.com/where-to-watch-golden-globe-nominees-2027/"
+      },
+      {
+        "when": "Jan 11 to 31, 2027",
+        "what": "Australian Open tennis",
+        "where": "Melbourne Park, Melbourne",
+        "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+      },
+      {
+        "when": "Jan 18 to 22, 2027",
+        "what": "World Economic Forum Annual Meeting",
+        "where": "Davos Congress Centre, Davos, Switzerland",
+        "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027"
+      },
+      {
+        "when": "Jan 19, 2027",
+        "what": "Comment deadline for Medicare's CRUSH audit rule",
+        "where": "Online, regulations.gov",
+        "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+      },
+      {
+        "when": "Jan 25, 2027",
+        "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+        "where": "Washington, venue not yet listed",
+        "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+      },
+      {
+        "when": "Jan 26 to 27, 2027",
+        "what": "US Federal Reserve meeting",
+        "where": "Washington, D.C.",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "when": "Jan 27, 2027",
+        "what": "Bank of Canada rate decision",
+        "where": "Ottawa",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "when": "Feb 7, 2027",
+        "what": "Grammy Awards",
+        "where": "Los Angeles",
+        "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+      },
+      {
+        "when": "Feb 14, 2027",
+        "what": "Super Bowl LXI",
+        "where": "SoFi Stadium, Inglewood, California",
+        "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+      },
+      {
+        "when": "Mar 18, 2027",
+        "what": "FIFA presidential election at the FIFA Congress",
+        "where": "Rabat, Morocco",
+        "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+      },
+      {
+        "when": "Mar 24, 2027",
+        "what": "MLB Opening Day, if the lockout ends in time",
+        "where": "United States",
+        "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+      },
+      {
+        "when": "Mar 27 to May 30, 2027",
+        "what": "IPL 2027 season, tentative dates",
+        "where": "India, venues not yet listed",
+        "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+      },
+      {
+        "when": "Jun 6, 2027",
+        "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+        "where": "Venue not yet listed",
+        "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+      }
+    ],
+    "industry_title": "Industry: Produced Water Society 2027",
+    "industry": [
+      {
+        "when": "Feb 8 to 11",
+        "what": "37th Annual Conference",
+        "where": "Sugar Land Marriott, Sugar Land, Texas",
+        "url": "https://producedwatersociety.com/calendar-event/37th-annual-conference/"
+      },
+      {
+        "when": "Apr 11 to 15",
+        "what": "Dammam edition",
+        "where": "Dammam, Saudi Arabia, venue not yet listed",
+        "url": "https://producedwatersociety.com/calendar-event/dammam/"
+      },
+      {
+        "when": "Apr 19 to 21",
+        "what": "4th Annual African Conference",
+        "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+        "url": "https://producedwatersociety.com/calendar-event/4th-annual-african-conference/"
+      },
+      {
+        "when": "May 31 to Jun 2",
+        "what": "Aberdeen edition",
+        "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+        "url": "https://producedwatersociety.com/calendar-event/aberdeen/"
+      },
+      {
+        "when": "Aug 3 to 5",
+        "what": "Midland edition",
+        "where": "Bush Convention Center, Midland, Texas",
+        "url": "https://producedwatersociety.com/calendar-event/midland-texas/"
+      },
+      {
+        "when": "Sep 16 to 17",
+        "what": "Neuquén and Buenos Aires edition",
+        "where": "Neuquén, Argentina, venue not yet listed",
+        "url": "https://producedwatersociety.com/calendar-event/neuquen-buenos-aires/"
+      },
+      {
+        "when": "Nov 1",
+        "what": "Asia Edition",
+        "where": "City and venue not yet listed",
+        "url": "https://producedwatersociety.com/calendar-event/asia-edition/"
+      },
+      {
+        "when": "December",
+        "what": "United Arab Emirates edition",
+        "where": "UAE, venue not yet listed",
+        "url": "https://producedwatersociety.com/calendar-event/united-arab-emirates/"
+      }
+    ],
+    "industry_note": "Dates are from the Produced Water Society calendar; the UAE listing gives November 30 but describes the event as December 2027. Each link goes to the official event page.",
+    "sources": [
+      {
+        "name": "Produced Water Society calendar",
+        "url": "https://producedwatersociety.com/calendar/"
+      },
+      {
+        "name": "Federal Reserve",
+        "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/world/story/trump-xi-putin-set-for-unprecedented-trilateral-talks-at-apec-summit-in-shenzhen-567494-2026-11-14"
+      },
+      {
+        "name": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      },
+      {
+        "name": "Nobel Prize",
+        "url": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+      },
+      {
+        "name": "audioXpress on CES dates, Oct 8",
+        "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+      },
+      {
+        "name": "Davos",
+        "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027"
+      },
+      {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-retained-and-released-players-list-announcement-time-streaming-126111700251_1.html"
+      },
+      {
+        "name": "IC Markets",
+        "url": "https://www.ic.com/blog/europe-fundamental-forecast-17-november-2026-ic/"
+      },
+      {
+        "name": "FinChannel",
+        "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+      },
+      {
+        "name": "The Rio Times",
+        "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-19-2026"
+      },
+      {
+        "name": "AAA",
+        "url": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/"
+      },
+      {
+        "name": "The Nigeria Brief",
+        "url": "https://frontierbriefmedia.substack.com/p/the-nigeria-brief-thursday-19-november"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+      },
+      {
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-23-2026"
+      },
+      {
+        "name": "Korea Daily",
+        "url": "https://en.koreadaily.com/asia-artist-awards-2026-lineup/"
+      },
+      {
+        "name": "The Rio Times, Africa",
+        "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-november-21-2026/"
+      },
+      {
+        "name": "Yahoo Finance earnings calendar",
+        "url": "https://finance.yahoo.com/calendar/earnings?day=2026-11-24"
+      },
+      {
+        "name": "The Rio Times, Africa",
+        "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-november-25-2026/"
+      },
+      {
+        "name": "The Rio Times, sports",
+        "url": "https://www.riotimesonline.com/latin-america-sports-daily-thursday-november-26-2026/"
+      },
+      {
+        "name": "ESA",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+      },
+      {
+        "name": "Imperial Brands statement, Nov 26",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+      },
+      {
+        "name": "investingLive citing Reuters, Nov 27",
+        "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"
+      },
+      {
+        "name": "NASA, Nov 27",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
+      },
+      {
+        "name": "Reuters via WHTC, Nov 27",
+        "url": "https://whtc.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
+      },
+      {
+        "name": "PTI via Upstox, Nov 26",
+        "url": "https://upstox.com/news/business-news/economy/india-s-gdp-growth-seen-at-7-6-in-q2-led-by-investments-ind-ra/article-204039/"
+      },
+      {
+        "name": "Billionaires.Africa, Nov 27",
+        "url": "https://www.billionaires.africa/2026/11/27/african-wealth-briefing-fri-nov-27-2026/"
+      },
+      {
+        "name": "The Rio Times, Spain election, Nov 27",
+        "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets"
+      },
+      {
+        "name": "Newsquawk week in focus, Nov 27",
+        "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+      },
+      {
+        "name": "The Rio Times week ahead, Nov 29",
+        "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+      },
+      {
+        "name": "CMC Markets week ahead, Nov 27",
+        "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+      },
+      {
+        "name": "Formula 1, Nov 28",
+        "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+      },
+      {
+        "name": "AP via ABC News, Nov 28",
+        "url": "https://abcnews.com/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160"
+      },
+      {
+        "name": "Space.com, Nov 29",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+      },
+      {
+        "name": "The South Africa Brief, Nov 30",
+        "url": "https://thesouthafricabrief.substack.com/p/the-week-ahead-30-november-3-december"
+      },
+      {
+        "name": "Sports Illustrated, Nov 29",
+        "url": "https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-qatar-grand-prix"
+      },
+      {
+        "name": "Gulf News, Nov 30",
+        "url": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
+      },
+      {
+        "name": "Traders Agency citing OPEC statement, Nov 29",
+        "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+      },
+      {
+        "name": "Tesla Mag, Nov 30",
+        "url": "https://www.tesla-mag.com/en/spacex-tesla-merger-what-we-know/"
+      },
+      {
+        "name": "CappNotes closing look, Nov 30",
+        "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+      },
+      {
+        "name": "JBizNews citing CNBC and Reuters, Dec 1",
+        "url": "https://jbiznews.com/euro-zone-inflation-eases-to-3-7-in-november-as-markets-still-price-an-ecb-hike/"
+      },
+      {
+        "name": "IC Markets, Dec 2",
+        "url": "https://www.ic.com/blog/u-s-futures-steady-as-ai-stocks-drive-market-gains-2nd-december-2026-ic/"
+      },
+      {
+        "name": "Unite.AI, Dec 1",
+        "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+      },
+      {
+        "name": "AP via ClickOnDetroit, Dec 2",
+        "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+      },
+      {
+        "name": "Pinkvilla, Dec 1",
+        "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+      },
+      {
+        "name": "Kotak Neo, Dec 3",
+        "url": "https://kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations"
+      },
+      {
+        "name": "The Rio Times Africa brief, Dec 2",
+        "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-2-2026/"
+      },
+      {
+        "name": "IC Markets Asia forecast, Dec 3",
+        "url": "https://www.ic.com/blog/asia-fundamental-forecast-03-december-2026-ic/"
+      },
+      {
+        "name": "Fortune, Dec 2",
+        "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
+      },
+      {
+        "name": "Reuters via TimesLIVE, Dec 5",
+        "url": "https://www.timeslive.co.za/news/africa/2026-12-05-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
+      },
+      {
+        "name": "TechCrunch, Dec 4",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      },
+      {
+        "name": "StockTitan, Dec 4",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+      },
+      {
+        "name": "Euronews, Dec 4",
+        "url": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
+      },
+      {
+        "name": "Sidley Austin, Dec 4",
+        "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies"
+      },
+      {
+        "name": "The Private Banker, Dec 5",
+        "url": "https://leprivatebanker.com/2026/12/05/fed-and-bank-of-canada-head-into-next-weeks-decisions-with-rate-hikes-priced-in-and-a-half-point-move-still-on-the-table/"
+      },
+      {
+        "name": "FXStreet week ahead, Dec 4",
+        "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-central-banks-and-us-inflation-come-to-the-fore-202612041826"
+      },
+      {
+        "name": "Saxo, Dec 7",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+      },
+      {
+        "name": "Reuters poll via WHTC, Dec 7",
+        "url": "https://whtc.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/"
+      },
+      {
+        "name": "TipRanks, Dec 7",
+        "url": "https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline"
+      },
+      {
+        "name": "Business Standard, Dec 7",
+        "url": "https://www.business-standard.com/amp/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html"
+      },
+      {
+        "name": "beIN Sports, Dec 7",
+        "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/how-much-prize-money-is-at-stake-in-the-2026-fifa-intercontinental-cup-2026-12-07"
+      },
+      {
+        "name": "The Rio Times global briefing, Dec 9",
+        "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/"
+      },
+      {
+        "name": "J.P. Morgan Wealth Management on the Fed, Dec 9",
+        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+      },
+      {
+        "name": "ESPN, Dec 9",
+        "url": "https://www.espn.com/soccer/story/_/id/50733844/intercontinental-cup-2026-palmeiras-toluca-psg-derby-americas"
+      },
+      {
+        "name": "FinChannel on Melrose, Dec 10",
+        "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "name": "Bank of Canada, Dec 9",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "name": "High On Films, Dec 9",
+        "url": "https://www.highonfilms.com/where-to-watch-golden-globe-nominees-2027/"
+      },
+      {
+        "name": "GOV.HOUSE shutdown tracker, Dec 10",
+        "url": "https://gov.house/government-shutdown/"
+      },
+      {
+        "name": "Saxo quick take, Dec 11",
+        "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+      },
+      {
+        "name": "ScienceDaily, Dec 11",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+      },
+      {
+        "name": "FOX5 Las Vegas, Dec 10",
+        "url": "https://www.fox5vegas.com/2026/12/10/report-nba-expansion-committee-recommends-walton-laurie-bid-las-vegas-franchise/"
+      },
+      {
+        "name": "WLRN, Nov 23",
+        "url": "https://www.wlrn.org/government-politics/2026-11-23/g20-summit-miami-what-does-it-mean-for-locals"
+      },
+      {
+        "name": "Al Jazeera, Dec 12",
+        "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      },
+      {
+        "name": "The Rio Times Latin America, Dec 12",
+        "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
+      },
+      {
+        "name": "Front Office Sports, Dec 10",
+        "url": "https://frontofficesports.com/article/mlb-lockout-union-rejects-shorter-season-expanded-playoffs/"
+      },
+      {
+        "name": "Al Jazeera, Dec 10",
+        "url": "https://aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"
+      },
+      {
+        "name": "A News, Dec 13",
+        "url": "https://www.anews.com.tr/world/2026/12/13/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us"
+      },
+      {
+        "name": "Nonrev Travel News, Dec 12",
+        "url": "https://nonrevtravelnews.com/2026/12/12/asiana-airlines-flies-its-final-flights-dec-16-as-korean-air-takeover-completes/"
+      },
+      {
+        "name": "Irish Times (Reuters), Dec 14",
+        "url": "https://www.irishtimes.com/world/us/2026/12/14/divisions-over-ukraine-exposed-as-g20-summit-opens-in-florida/"
+      },
+      {
+        "name": "Goodreturns, Dec 15",
+        "url": "https://www.goodreturns.in/news/us-stock-market-crash-ppi-data-dow-jones-nasdaq-sp-500-futures-drops-wall-street-tuesday-december-15-1553901.html"
+      },
+      {
+        "name": "StockAnalysis on Nvidia, Dec 15",
+        "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/"
+      },
+      {
+        "name": "Saxo Market Quick Take, Dec 16",
+        "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+      },
+      {
+        "name": "Al Jazeera, Dec 15",
+        "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
+      },
+      {
+        "name": "Korea JoongAng Daily, Dec 4",
+        "url": "https://www.koreajoongangdaily.com/business/final-boarding-call-asiana-airlines-bids-farewell-after-38-years/13006556"
+      },
+      {
+        "name": "TLDR Daily News, Dec 11",
+        "url": "https://tldrdailynews.com/news/sports/sports/nba-to-vote-on-las-vegas-and-seattle-expansion-bids-dec-16-0adnu7pfvz"
+      },
+      {
+        "name": "The Private Banker, Dec 15",
+        "url": "https://leprivatebanker.com/2026/12/15/chile-raises-rates-25-basis-points-to-4-75-in-a-surprise-first-hike-since-2022-as-peso-weakness-and-fuel-costs-outweigh-recession/"
+      },
+      {
+        "name": "Business Standard, Dec 16",
+        "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html"
+      },
+      {
+        "name": "Business Standard, Dec 15",
+        "url": "https://www.business-standard.com/economy/news/india-eu-fta-to-be-signed-on-dec-16-126121500904_1.html"
+      },
+      {
+        "name": "The Rio Times on Argentina, Dec 16",
+        "url": "https://www.riotimesonline.com/argentina-gdp-third-quarter-2026-recession"
+      },
+      {
+        "name": "IG on the Bank of England, Dec 14",
+        "url": "https://www.ig.com/uk/learn/trading/uk-interest-rates-bank-of-england-december-2026"
+      },
+      {
+        "name": "Yahoo Finance (InvestorsHub), Dec 18",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-decline-micron-095939239.html"
+      },
+      {
+        "name": "Reuters via WTVB, Dec 18",
+        "url": "https://wtvbam.com/2026/12/18/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms/"
+      },
+      {
+        "name": "European Central Bank, Dec 17",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "name": "Reuters via The Star, Dec 16",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+      },
+      {
+        "name": "The Cricket News via Yahoo Sports, Dec 18",
+        "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+      }
+    ]
+  }
+}
