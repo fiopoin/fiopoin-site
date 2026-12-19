@@ -625,6 +625,7 @@
   "catchup_2026-12-19T00": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload for the chart). Left pending; notified Raj once for Dec 19.",
   "note_url": "https://substack.com/@rajendraghimire/note/c-416529760",
   "catchup_2026-12-19T01": "Computer reachable, Substack signed in as rajendraghimire, scripts now run on substack.com. Posted the stored note_text once with 1 image(s) via Substack's own API from the signed-in built-in browser (POST /api/v1/image, /api/v1/comment/attachment, /api/v1/comment/feed); no link card; confirmed once in the profile Notes feed.",
-  "dec19_status": "Raj approved Dec 18 8:30 PM CT ('if no new info, schedule to post saturday'); no new info found. Chart hosted (a1d5423). Publish scheduled 7:25 AM CT Dec 19 via send_later trig_019LBT3Z3jJRwtGim6bAgWAM (Zapier; Note in built-in browser). Reply drafts not yet approved."
+  "dec19_status": "Raj approved Dec 18 8:30 PM CT ('if no new info, schedule to post saturday'); no new info found. Chart hosted (a1d5423). Publish scheduled 7:25 AM CT Dec 19 via send_later trig_019LBT3Z3jJRwtGim6bAgWAM (Zapier; Note in built-in browser). Reply drafts not yet approved.",
+  "replies_status_2026-12-18": "Raj approved the six reply drafts from the Dec 18 evening run, to post Sunday Dec 20 (his words: 'hold for the comment replies. post the replies on Sunday'). Scheduled 9:00 AM CT Dec 20 via send_later trig_01CQXNifkRD6yRFSskffNKXE with the full texts. The Dec 19 7:25 publish does not post them."
  }
 ]
