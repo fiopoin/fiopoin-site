@@ -627,5 +627,49 @@
   "catchup_2026-12-19T01": "Computer reachable, Substack signed in as rajendraghimire, scripts now run on substack.com. Posted the stored note_text once with 1 image(s) via Substack's own API from the signed-in built-in browser (POST /api/v1/image, /api/v1/comment/attachment, /api/v1/comment/feed); no link card; confirmed once in the profile Notes feed.",
   "dec19_status": "Raj approved Dec 18 8:30 PM CT ('if no new info, schedule to post saturday'); no new info found. Chart hosted (a1d5423). Publish scheduled 7:25 AM CT Dec 19 via send_later trig_019LBT3Z3jJRwtGim6bAgWAM (Zapier; Note in built-in browser). Reply drafts not yet approved.",
   "replies_status_2026-12-18": "Raj approved the six reply drafts from the Dec 18 evening run, to post Sunday Dec 20 (his words: 'hold for the comment replies. post the replies on Sunday'). Scheduled 1:00 PM CT Dec 20 (moved from 9:00 AM at Raj's request) via send_later trig_01CQXNifkRD6yRFSskffNKXE with the full texts. The Dec 19 7:25 publish does not post them."
+ },
+ {
+  "date": "2026-12-19",
+  "theme": "Saturday recap: geothermal water loss (Project Red 30% measured vs Cape Station permit below 1%), makeup water as the opening for produced water",
+  "hook": "How much water does a geothermal reservoir lose underground?",
+  "main_figure": "30% measured loss at Project Red vs below 1% permit requirement at Cape Station",
+  "text": "How much water does a geothermal reservoir lose underground? Measured results run up to 30%. Cape Station's permits require less than 1%.\n\nOn my geothermal post, Robert Ballantyne made a point I agreed with: a geothermal doublet returns most of what it produces, while disposal is all net. So this week I looked for how much \"most\" is.\n\nThe range is wider than I expected.\n\n@Fervo Energy's permits for Cape Station in Utah require reservoir water losses below 1% to stay within the available supply, according to Enverus Intelligence Research.\n\nAt Fervo's Project Red in Nevada, Enverus reports measured losses of 30%. @ThinkGeoEnergy, covering 614 operating days, put steady recapture at around 70%.\n\nFenton Hill, the early test in New Mexico, lost 7%, per Enverus.\n\n@Sage Geosystems says its 3 megawatt site in Christine, Texas lost less than 10% over multiple cycles.\n\nAt @Utah FORGE, more than 90% of the water came back in the 2024 circulation test, per @Clean Air Task Force.\n\nEnverus says no commercial enhanced geothermal system has yet shown losses below 1%.\n\nTo be fair, these sites differ in rock, depth and design, and Cape Station may well do better. But the gap between 30% and 1% is the water story inside this week's $4.3 billion loan commitment.\n\nEvery point of loss is makeup water someone has to supply, in dry country, for decades.\n\nThat is where our industry can help. Clean Air Task Force, citing DOE's GeoVision study, says about 90% of next generation geothermal could run on water that is not fresh. Brackish and produced water are exactly that.\n\nAnd the salt follows the water. Makeup water has to match the reservoir, or it scales the wells we just paid to drill.\n\nOil and gas learned to count every barrel in and out. Geothermal needs the same ledger from the first well.\n\nThank you to Robert Ballantyne and John Pantano for the thread that started this, and to Tim Latimer and Jack Norbeck of Fervo, Cindy Taff and Lev Ring of Sage Geosystems, Adam Robinson of Enverus and Carlo Cariaga of ThinkGeoEnergy for the work behind these numbers.\n\nSo I am asking the @Produced Water Society community and the geothermal builders:\n\nWhere should makeup water for enhanced geothermal come from?\n\nA: Brackish groundwater\n\nB: Treated produced water\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#Geothermal #ProducedWater #WaterReuse #EnergyExpansion #WaterSecurity",
+  "note_text": "How much water does a geothermal reservoir lose underground? Measured results run up to 30%. Cape Station's permits require less than 1%.\n\nOn my geothermal post, Robert Ballantyne made a point I agreed with: a geothermal doublet returns most of what it produces, while disposal is all net. So this week I looked for how much \"most\" is.\n\nThe range is wider than I expected.\n\nFervo Energy's permits for Cape Station in Utah require reservoir water losses below 1% to stay within the available supply, according to Enverus Intelligence Research.\n\nAt Fervo's Project Red in Nevada, Enverus reports measured losses of 30%. ThinkGeoEnergy, covering 614 operating days, put steady recapture at around 70%.\n\nFenton Hill, the early test in New Mexico, lost 7%, per Enverus.\n\nSage Geosystems says its 3 megawatt site in Christine, Texas lost less than 10% over multiple cycles.\n\nAt Utah FORGE, more than 90% of the water came back in the 2024 circulation test, per Clean Air Task Force.\n\nEnverus says no commercial enhanced geothermal system has yet shown losses below 1%.\n\nTo be fair, these sites differ in rock, depth and design, and Cape Station may well do better. But the gap between 30% and 1% is the water story inside this week's $4.3 billion loan commitment.\n\nEvery point of loss is makeup water someone has to supply, in dry country, for decades.\n\nThat is where our industry can help. Clean Air Task Force, citing DOE's GeoVision study, says about 90% of next generation geothermal could run on water that is not fresh. Brackish and produced water are exactly that.\n\nAnd the salt follows the water. Makeup water has to match the reservoir, or it scales the wells we just paid to drill.\n\nOil and gas learned to count every barrel in and out. Geothermal needs the same ledger from the first well.\n\nThank you to Robert Ballantyne and John Pantano for the thread that started this, and to Tim Latimer and Jack Norbeck of Fervo, Cindy Taff and Lev Ring of Sage Geosystems, Adam Robinson of Enverus and Carlo Cariaga of ThinkGeoEnergy for the work behind these numbers.\n\nSo I am asking the Produced Water Society community and the geothermal builders:\n\nWhere should makeup water for enhanced geothermal come from?\n\nA: Brackish groundwater\n\nB: Treated produced water\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+  "figures": {
+   "project_red_loss_pct": 30,
+   "project_red_recapture_pct": 70,
+   "project_red_days": 614,
+   "cape_permit_loss_max_pct": 1,
+   "fenton_hill_loss_pct": 7,
+   "sage_loss_max_pct": 10,
+   "forge_2024_returned_min_pct": 90,
+   "non_fresh_share_pct": 90
+  },
+  "sources": [
+   "https://www.enverus.com/blog/big-news-bigger-assumptions-reassessing-frvos-valuation/",
+   "https://www.enverus.com/blog/utah-forges-longer-run-bears-frvos-water-wall/",
+   "https://www.thinkgeoenergy.com/fervo-highlights-stable-operations-of-project-red-geothermal-project-after-600-days/",
+   "https://www.thinkgeoenergy.com/sage-geosystems-validates-enhanced-geothermal-approach-over-120-days-of-operation-in-texas/",
+   "https://www.catf.us/wp-content/uploads/2026/04/water-use-fact-sheet.pdf"
+  ],
+  "tags": [
+   "Fervo Energy 18826348",
+   "ThinkGeoEnergy 303887",
+   "Sage Geosystems 70910478",
+   "Utah FORGE 53528609",
+   "Clean Air Task Force 807168",
+   "Produced Water Society 15980345"
+  ],
+  "person_tags": [],
+  "post_urn": "urn:li:share:7540045208860733440",
+  "image_urn": "urn:li:image:D5610AQGtR1iqF1MBrw",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-19.png",
+  "posted_via": "Zapier post_member_image_update 13:28 UTC Dec 19 (bytes 140,320 match)",
+  "posted": true,
+  "pending": [
+   "live_check: no browser reachable at 7:25 AM CT (Chrome extension not connected, built-in browser tools absent); published on lock and scheduled-task checks",
+   "substack_note: approved text in note_text; built-in browser only",
+   "person_tags: Robert Ballantyne, John Pantano, Tim Latimer, Jack Norbeck, Cindy Taff, Lev Ring, Adam Robinson, Carlo Cariaga; try Enverus org tag in editor"
+  ]
  }
 ]
