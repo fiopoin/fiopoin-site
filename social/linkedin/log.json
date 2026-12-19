@@ -550,7 +550,7 @@
     "pending": [
       "substack_note: handed to Raj 7:40 AM CT (text and 6 images in chat); 11:30 AM CT retry could not reach the built-in browser (tools unavailable, computer likely offline); not confirmed whether Raj posted it"
     ],
-    "catchup_notified": "2026-12-18",
+    "catchup_notified": "2026-12-19",
     "catchup_2026-12-17T14": "Built-in browser reachable but signed out of Substack (401); Note left pending. joy_reply has no approved reply text stored on the entry; left pending for Raj.",
     "catchup_2026-12-17T15": "Built-in browser reachable, still signed out of Substack (401); Note pending. joy_reply still has no approved text.",
     "catchup_2026-12-18T00": "Built-in browser reachable, still signed out of Substack (401); profile feed shows no Dec 17 Note yet. Note pending. Already notified Raj on Dec 17 (Central), so no new notification.",
@@ -596,7 +596,8 @@
     "catchup_2026-12-18T20": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
     "catchup_2026-12-18T21": "Computer reachable; Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Same blocker (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
     "catchup_2026-12-18T22": "Computer reachable; Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Same blocker (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
-    "catchup_2026-12-18T23": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today."
+    "catchup_2026-12-18T23": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
+    "catchup_2026-12-19T00": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload for the chart). Left pending; notified Raj once for Dec 19."
   },
   {
     "date": "2026-12-18",
@@ -613,7 +614,7 @@
     ],
     "post_url": "https://www.linkedin.com/posts/rajendraghimire_geothermal-producedwater-waterreuse-activity-7539683416989122561-OzIL",
     "catchup_2026-12-18T17": "Computer reachable. Post confirmed live (native schedule, activity 7539683416989122561), guard done. Built-in browser now signed in to Substack as rajendraghimire, but page scripts are blocked on substack.com after a fresh sign-in and the pane has no file upload, so the chart cannot be attached; Note not posted (latest Note still Dec 10). Left pending; Raj notified.",
-    "catchup_notified": "2026-12-18",
+    "catchup_notified": "2026-12-19",
     "catchup_2026-12-18T18": "Computer reachable, Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Scripts still blocked on substack.com and no file upload, so chart cannot be attached. Left pending; already notified today.",
     "edited": "Dec 18 about 12:40 PM CT: opening line changed from \"Our industry's next chapter may well be heat.\" at Raj's request, in the browser editor (all 11 mentions kept).",
     "raj_2026-12-18_direction": "Raj: hold the Dec 22 data center post for now; see how the Dec 21 'who can pay for produced water' post is received; focus on the articles and mine comments for original analysis. Deep dive and 8 article ideas from comments in Claude Doc https://claude.ai/artifact/HZjoszm1BpnA5jNg2VTXfK. Bottle reply to Robert Ballantyne confirmed live on the Dec 17 post.",
@@ -622,6 +623,7 @@
     "catchup_2026-12-18T21": "Computer reachable; Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Same blocker (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
     "catchup_2026-12-18T22": "Computer reachable; Substack signed in as rajendraghimire; latest Note in feed still Dec 10. Same blocker (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
     "evening_run_2026-12-18": "Run fired on time (22:41 UTC). Dec 19 (Saturday recap) drafted: geothermal water loss (Project Red 30% measured vs Cape Station permit below 1%), social/linkedin/drafts/2026-12-19-linkedin.txt, -note.txt, sat_1219.png; sent for approval with the open question whether to post on Saturdays. Guard OK, no other scheduled publish for Dec 19. Built-in browser: Substack signed in as rajendraghimire, LinkedIn signed out; Chrome signed in to LinkedIn. Ghimire Wall Notes still none since Dec 10. Zapier LinkedIn OK. 7 reply drafts sent (Dec 18: Robert Ballantyne, The Workover; Dec 17: Robert Ballantyne; carried from Dec 17: Martin Gonzalo Herrera, Robert Ballantyne SB 338, Joy Rosen-Mioduchowski).",
-    "catchup_2026-12-18T23": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today."
+    "catchup_2026-12-18T23": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload), so the chart cannot be attached. Left pending; already notified today.",
+    "catchup_2026-12-19T00": "Computer reachable; latest Note in rajendraghimire's feed still Dec 10. Same blocker as earlier hours (scripts blocked on substack.com in the built-in browser, no file upload for the chart). Left pending; notified Raj once for Dec 19."
   }
 ]
