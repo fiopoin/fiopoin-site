@@ -670,6 +670,7 @@
    "live_check: no browser reachable at 7:25 AM CT (Chrome extension not connected, built-in browser tools absent); published on lock and scheduled-task checks",
    "substack_note: approved text in note_text; built-in browser only",
    "person_tags: Robert Ballantyne, John Pantano, Tim Latimer, Jack Norbeck, Cindy Taff, Lev Ring, Adam Robinson, Carlo Cariaga; try Enverus org tag in editor"
-  ]
+  ],
+  "retry1_2026-12-19T14": "8:15 AM CT: Chrome extension not connected and built-in browser tools absent (computer likely asleep). Note, person tags and live check still pending; retries at 9:00 and 11:30 AM CT."
  }
 ]
