@@ -667,12 +667,15 @@
   "posted_via": "Zapier post_member_image_update 13:28 UTC Dec 19 (bytes 140,320 match)",
   "posted": true,
   "pending": [
-   "substack_note: handed to Raj 11:30 AM CT (text and chart in chat) after 3 retries with the computer offline; not confirmed",
-   "person_tags: handed to Raj 11:30 AM CT (8 names, try Enverus)",
-   "live_check: handed to Raj"
+   "person_tags: 8 names in the Thank you paragraph (Robert Ballantyne, John Pantano, Tim Latimer, Jack Norbeck, Cindy Taff, Lev Ring, Adam Robinson, Carlo Cariaga); unsaved edit lost when the computer went offline at 00:56 UTC Dec 20"
   ],
   "retry1_2026-12-19T14": "8:15 AM CT: Chrome extension not connected and built-in browser tools absent (computer likely asleep). Note, person tags and live check still pending; retries at 9:00 and 11:30 AM CT.",
   "retry2_2026-12-19T15": "9:00 AM CT: Chrome extension still not connected, built-in browser tools absent. Note, person tags and live check still pending; final retry 11:30 AM CT hands off to Raj if still unreachable.",
-  "retry3_2026-12-19T17": "11:30 AM CT: browsers still unreachable; handed off to Raj with Note text, chart, tags and link; PushNotification sent."
+  "retry3_2026-12-19T17": "11:30 AM CT: browsers still unreachable; handed off to Raj with Note text, chart, tags and link; PushNotification sent.",
+  "note_url": "https://substack.com/@rajendraghimire/note/c-417312549",
+  "note_posted_via": "hourly catch-up 00:52 UTC Dec 20, built-in browser API (image 140,320 bytes, no link card), posted once",
+  "live_check": "OK 00:53 UTC Dec 20: post live, text and spacing intact, 6 org mentions present, 2 comments",
+  "person_tags_progress": "00:55 UTC Dec 20: Chrome edit matched Robert Ballantyne (1st, SVP RWI Enhanced Evaporation), John Pantano (1st, Subsurface Systems Advisor), Tim Latimer (CEO Fervo Energy), Jack Norbeck (CTO Fervo Energy), Cindy D. Taff (CEO Sage Geosystems); computer went offline while typing Lev Ring, so nothing was saved. Remaining: Lev Ring, Adam Robinson, Carlo Cariaga. Redo all 8 in one edit.",
+  "catchup_notified": "2026-12-20"
  }
 ]
