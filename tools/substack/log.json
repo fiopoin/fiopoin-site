@@ -586,6 +586,15 @@
         "emailed": false,
         "note": "4:05 PM run (on time): Dec 18 Time Fixers found on Instagram (4:00 PM CT). Chrome Substack session still Raj's personal account (rajendraghimire), not social@fiopoin.com; Evan & Aama publication suspended since Dec 17. Nothing drafted or published. No send_later retry: the suspension blocks posting regardless, and the 11:05 retry already failed today. Not added to posted_sources; pending: Dec 17 joke and Time Fixers, Dec 18 joke and Time Fixers, Dec 13 joke draft 229234755."
       }
+    },
+    "2026-12-19": {
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhJWfV1jM6c/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-19.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 6:51 PM CT (2 h 46 min late). Dec 19 Time Fixers found on Instagram (4:00 PM CT, Sydney Opera House). Chrome Substack session still Raj's personal account (rajendraghimire), not social@fiopoin.com. Nothing drafted or published. One send_later retry at about 7:40 PM CT. No Dec 19 joke run entry was logged; Dec 19 joke https://www.instagram.com/p/DhI0KZfGi3W/ is also pending. Not added to posted_sources; pending: Dec 17 joke and Time Fixers, Dec 18 joke and Time Fixers, Dec 19 joke and Time Fixers, Dec 13 joke draft 229234755."
+      }
     }
   },
   "ea_retry": {
@@ -593,6 +602,7 @@
     "2026-12-14timefixers": false,
     "2026-12-15timefixers": false,
     "2026-12-16timefixers": false,
-    "2026-12-18joke_chrome": true
+    "2026-12-18joke_chrome": true,
+    "2026-12-19timefixers": true
   }
 }
