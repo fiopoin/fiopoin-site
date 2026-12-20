@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Brent rose more than 6% this week to $90.01 as tanker attacks spread; US gas sits 45 cents above a year ago.](https://fiopoin.com/): Saturday, December 19, 2026. Brent crude ended the week at $90.01 a barrel, up 6.18%, a cost that lands on fuel buyers from cruise lines to shippers.
-- [Markets: The S&P 500 gained 3.33% this week as a record options expiry passed calmly on Friday.](https://fiopoin.com/news/2026-12-19/the-s-and-p-500-gained-3-33-percent-this-week-as-a-record-options.html)
-- [Energy and security: Brent ended the week up 6.2% at $90.01 as Iran's Guards claimed more tankers hit mines near Hormuz.](https://fiopoin.com/news/2026-12-19/brent-ended-the-week-up-6-2-percent-at-90-01-as-iran-s-guards-claimed.html)
-- [Rates: Russia's central bank held its key rate at 14% and said a hike is back on the table.](https://fiopoin.com/news/2026-12-19/russia-s-central-bank-held-its-key-rate-at-14-percent-and-said-a-hike.html)
-- [Travel and leisure: Carnival posted record 2026 revenue of $27.7 billion and raised its dividend 33%, and its shares rose 6.5%.](https://fiopoin.com/news/2026-12-19/carnival-posted-record-2026-revenue-of-27-7-billion-and-raised-its.html)
+- [The Fed's rate tops out at 4.25% and mortgages cost 7.15%; Wednesday's inflation report sets the next step.](https://fiopoin.com/): Sunday, December 20, 2026. SFR's 25 million customers will move to Bouygues Telecom, Free or Orange under a €20.35 billion deal signed Saturday.
+- [Rates and markets: A short Christmas week puts US inflation and growth data on Wednesday, two weeks after the Fed lifted rates to 4.25%.](https://fiopoin.com/news/2026-12-20/a-short-christmas-week-puts-us-inflation-and-growth-data-on-wednesday.html)
+- [Energy and security: Iran's Guards said four more tankers caught fire near Hormuz on Saturday as oil heads into a thin holiday week at $90.](https://fiopoin.com/news/2026-12-20/iran-s-guards-said-four-more-tankers-caught-fire-near-hormuz-on.html)
+- [Deals: Bouygues, Free and Orange signed a binding €20.35 billion deal to split SFR, which would cut France to three mobile networks.](https://fiopoin.com/news/2026-12-20/bouygues-free-and-orange-signed-a-binding-20-35-billion-deal-to-split.html)
+- [Markets and AI: Anthropic joins the Nasdaq 100 on Monday after closing above $2 trillion in market value for the first time.](https://fiopoin.com/news/2026-12-20/anthropic-joins-the-nasdaq-100-on-monday-after-closing-above-2-trillion.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Sunday, December 20, 2026: The Fed's rate tops out at 4.25% and mortgages cost 7.15%; Wednesday's inflation report sets the next step.](https://fiopoin.com/archive/2026-12-20.html)
 - [Saturday, December 19, 2026: Brent rose more than 6% this week to $90.01 as tanker attacks spread; US gas sits 45 cents above a year ago.](https://fiopoin.com/archive/2026-12-19.html)
 - [Friday, December 18, 2026: Japan raised rates to a 31 year high a day after Europe hiked and Britain paused, lifting borrowing costs.](https://fiopoin.com/archive/2026-12-18.html)
 - [Thursday, December 17, 2026: Iran says four tankers are burning near Hormuz, and Brent crude jumped back toward $88 a barrel.](https://fiopoin.com/archive/2026-12-17.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Monday, November 23, 2026: Nvidia brings back Jensen Huang after Wall Street's worst week since 2020.](https://fiopoin.com/archive/2026-11-23.html)
 - [Sunday, November 22, 2026: Tankers hit near Hormuz as Iran vows to break the blockade. Here is how it reaches your gas tank.](https://fiopoin.com/archive/2026-11-22.html)
 - [Saturday, November 21, 2026: Nasdaq fell 5.3% as Nvidia lost 14%. Here is how the AI rout reaches your 401(k).](https://fiopoin.com/archive/2026-11-21.html)
-- [Friday, November 20, 2026: Stocks fell 2% for a sixth straight day. Here is how the slide reaches your 401(k).](https://fiopoin.com/archive/2026-11-20.html)
