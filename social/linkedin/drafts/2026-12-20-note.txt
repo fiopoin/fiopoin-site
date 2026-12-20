@@ -1,0 +1,37 @@
+If a geothermal well in Texas runs on treated produced water, which agency permits it?
+
+That was the question my week of posts kept leading to. On Saturday I asked where makeup water for enhanced geothermal should come from. Robert Ballantyne and Art Shane both answered treated produced water, matched to the reservoir chemistry. Then Robert asked who holds the permit.
+
+The answer is open for comment right now.
+
+The Railroad Commission of Texas has proposed amendments to its memorandum of understanding with the Texas Commission on Environmental Quality, the rule that splits jurisdiction between the two (16 TAC §3.30). It was published in the Texas Register on December 4. Comments close at 5:00 PM on January 19.
+
+Under the proposal:
+
+Closed-loop geothermal injection wells go to the Railroad Commission (SB 786, 2023).
+Open-loop geothermal wells, "in which fluid is not contained in the geothermal system," stay with TCEQ as Class V wells.
+Brine mining sits with the Railroad Commission (SB 1186, 2023).
+New permits to land-apply produced water, filed on or after September 1, 2025, go to TCEQ (SB 1145, 2025).
+Treated produced water used as evaporative cooling water at a TCEQ facility may go back to a Railroad Commission facility for recycling or disposal, if it is still chemically and physically similar to oil and gas waste.
+
+Read together, the lines follow the water, not the project. One cooling tower, one geothermal reservoir that does not return all its fluid, or one land application field can touch both agencies in a single water cycle.
+
+Robert's point stands: a reservoir that loses fluid is not fully contained, and the makeup water is oilfield water. The salt follows it too. Someone has to permit where the concentrate and the blowdown go.
+
+For anyone pricing a project, a clear permit path is part of the price of water. Tomorrow I will put numbers on that price and on who can pay it.
+
+Thank you to Robert Ballantyne, Art Shane and John Pantano for pushing this thread forward.
+
+So I am asking the Produced Water Society community and the people who write these rules:
+
+When treated produced water moves from the oilfield to a cooling tower or a geothermal reservoir, who should hold the permit?
+
+A: One agency for the whole water cycle
+
+B: Each agency for its own step, as proposed
+
+C: Something else. Tell us in the comments.
+
+A, B or C?
+
+Follow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/

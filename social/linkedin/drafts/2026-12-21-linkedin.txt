@@ -8,13 +8,13 @@ Same water. The price depends on where we are and how much we need it right then
 
 I ran the numbers from the @Texas Produced Water Consortium 2026 report to the Legislature.
 
-Gross: about $2.75 a barrel of product water, or about $21,300 an acre-foot. Robert's number holds.
+Gross: about $2.75 a barrel of product water, or about $21,300 an acre-foot. Robert's number holds. That cost already includes injecting the concentrate, at $0.50 a barrel.
 
-Net: each barrel of product avoids about 2 barrels of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,800 to $9,600 an acre-foot.
+Net: at about 50% recovery, each barrel of product takes about 2 barrels out of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,800 to $9,600 an acre-foot.
 
 Then I asked who can pay:
 
-1. AI compute earns about $0.5 million to $8.5 million per acre-foot of cooling water. Water is under 1% of revenue at CoreWeave's new contract prices, and under 5% at the Oracle and OpenAI rate.
+1. AI compute earns about $0.5 million to $6.8 million per acre-foot of cooling water. Water is under 1% of revenue at CoreWeave's new contract prices, and under 5% at the Oracle and OpenAI rate.
 2. A gas plant in ERCOT West sells about $67,000 of power per acre-foot. It can pay net. Gross is a stretch.
 3. Direct air capture can pay gross only in mild climates. In hot, dry Permian conditions, only net works.
 4. Green hydrogen: water is cents per kilogram next to the 45V credit.
@@ -22,7 +22,9 @@ Then I asked who can pay:
 
 For AI, the constraint is not the price of water. It is firm water, on the right day, for 20 years.
 
-The full deep dive, with every source and the math for power, carbon capture, hydrogen and minerals, is on Ghimire Wall.
+Yesterday's question was who permits the water. Today's is who pays for it. Both decide whether a project gets built.
+
+Thank you to Robert Ballantyne for the question that started this.
 
 A question for the @Produced Water Society community:
 
@@ -32,10 +34,10 @@ A: Gross
 
 B: Net of disposal
 
-C: Something else
+C: Something else. Tell us in the comments.
 
 A, B or C?
 
-#ProducedWater #WaterSecurity #DataCenters #Permian #EnergyExpansion
-
 Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
+
+#ProducedWater #WaterSecurity #DataCenters #Permian #EnergyExpansion

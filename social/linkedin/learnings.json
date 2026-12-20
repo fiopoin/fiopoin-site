@@ -20,6 +20,10 @@
   {
    "date": "2026-12-15",
    "count": 7599
+  },
+  {
+   "date": "2026-12-19",
+   "count": 7614
   }
  ],
  "posts": [
@@ -159,6 +163,32 @@
    "comments": 4,
    "reposts": 3,
    "as_of": "2026-12-15"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "IDWS Jeddah and Rabigh, water positive",
+   "format": "photo set",
+   "impressions": 444,
+   "reactions": 22,
+   "as_of": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "DOE conditional loan to Fervo, geothermal",
+   "format": "chart",
+   "impressions": 406,
+   "reactions": 6,
+   "comments": 8,
+   "as_of": "2026-12-19"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "geothermal water loss, makeup water",
+   "format": "comparison chart",
+   "impressions": 314,
+   "reactions": 8,
+   "comments": 2,
+   "as_of": "2026-12-19 (about 11 hours in)"
   }
  ],
  "lessons": [
@@ -196,6 +226,11 @@
    "date": "2026-12-18",
    "lesson": "At about 9 hours the Dec 18 Fervo geothermal post had 317 impressions and 8 comments, the Dec 17 IDWS post 417 and the Dec 16 Neuquen post 1,058. The geothermal thread drew new subsurface voices (John Pantano, mining and remediation) and a pore space ownership debate (Robert Ballantyne). Followers 7,612 (+13 since Dec 15).",
    "experiment": "Saturday recap tests a single comparison chart that answers a commenter's claim with sourced numbers (geothermal water loss), aimed at the geothermal audience the Dec 18 post opened."
+  },
+  {
+   "date": "2026-12-19",
+   "lesson": "The Dec 19 geothermal loss post drew 314 impressions and 2 comments in 11 hours, but both comments answered the A/B/C question with a reason (Robert Ballantyne and Art Shane, both B) and Robert raised a new, dated hook: the proposed Texas RRC and TCEQ rule on who permits open-loop geothermal wells. Followers 7,614 (+2 since Dec 18). Saturday reach stays low; the comment thread is where the next post comes from.",
+   "experiment": "Dec 20 Sunday post turns a commenter's question into a rulebook card (a table, not a bar chart) with a live comment deadline (Jan 19), and Dec 21 links back to it (permit, then price). Watch whether a public comment deadline draws regulators and lawyers into the thread."
   }
  ]
 }
