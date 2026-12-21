@@ -607,6 +607,15 @@
         "emailed": false,
         "note": "4:05 PM run fired 6:51 PM CT (2 h 46 min late). Dec 19 Time Fixers found on Instagram (4:00 PM CT, Sydney Opera House). Chrome Substack session still Raj's personal account (rajendraghimire), not social@fiopoin.com. Nothing drafted or published. One send_later retry at about 7:40 PM CT. No Dec 19 joke run entry was logged; Dec 19 joke https://www.instagram.com/p/DhI0KZfGi3W/ is also pending. Not added to posted_sources; pending: Dec 17 joke and Time Fixers, Dec 18 joke and Time Fixers, Dec 19 joke and Time Fixers, Dec 13 joke draft 229234755. Retry at 7:38 PM CT: Chrome extension not reachable (computer asleep, Chrome closed or extension signed out). Nothing posted; no second notification to Raj. The next run should pick up the whole backlog once Chrome is signed in to Substack as social@fiopoin.com."
       }
+    },
+    "2026-12-20": {
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhL7TZDADCl/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-20.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 7:53 PM CT (3 h 48 min late). Dec 20 Time Fixers found on Instagram (4:00 PM CT, Sagarmatha 1953). Dec 20 joke https://www.instagram.com/p/DhLY8vLDBMr/ also out; no 11:05 joke run entry was logged today. Chrome Substack session still Raj's personal account (rajendraghimire), third day. Nothing drafted or published. One send_later retry at 8:40 PM CT. Not added to posted_sources; pending: Dec 17, 18, 19 and 20 jokes and Time Fixers, Dec 13 joke draft 229234755."
+      }
     }
   },
   "ea_retry": {
@@ -615,6 +624,7 @@
     "2026-12-15timefixers": false,
     "2026-12-16timefixers": false,
     "2026-12-18joke_chrome": true,
-    "2026-12-19timefixers": true
+    "2026-12-19timefixers": true,
+    "2026-12-20timefixers_chrome": true
   }
 }
