@@ -38,7 +38,11 @@
     "post_urn": "urn:li:ugcPost:7540379413264371712",
     "author": "Alejandro Sturniolo (reposted by Steve Coffee)",
     "date": "2026-12-21",
-    "comment_text": "Alejandro Sturniolo, additionality is where produced water can count. Every barrel treated and reused in place of fresh water is fresh water no one has to pump.\n\nIntegrity is the harder pillar for us. Desalination leaves concentrate, and inland the salt has nowhere easy to go. A water positive claim should show where the salt ends up.\n\nShould a plan for the concentrate be part of the Water Positive integrity test?",
-    "status": "drafted"
+    "comment_text": "Alejandro Sturniolo, agreed. I would add that the greatest economic value is set locally, by a specific need in a place where water is short.\n\nThe same water is worth about $2.5 million an acre-foot in a $1 grocery store bottle and about $9.9 million in a $4 airport bottle. A farm can pay about $227 to $347 an acre-foot. AI compute earns $0.5 million to $6.8 million per acre-foot of cooling water.\n\nMeanwhile the Permian sent 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. Value shows up when local supply meets a local purpose.\n\nCan Water Positive credits reflect that local value?",
+    "status": "drafted (v2, local value, per Raj Dec 21)",
+    "sources": [
+      "Raj LinkedIn post Dec 21 2026 (bottle, farm and AI compute figures, TXPWC 2026)",
+      "Texas Produced Water Consortium 2026 report (722 MGD disposal, 2025)"
+    ]
   }
 ]
