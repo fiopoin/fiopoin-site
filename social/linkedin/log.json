@@ -805,6 +805,58 @@
     ],
     "approved": "Raj live Dec 21"
    }
-  ]
+  ],
+  "evening_run_2026-12-21": {
+   "series": "paused Dec 22 to 27 per Raj; no Dec 22 draft",
+   "browsers": "built-in browser signed out of LinkedIn, signed in to Substack as rajendraghimire; Chrome signed in to LinkedIn as Raj",
+   "guard_2026-12-22": "OK, nothing posted or claimed",
+   "scheduled_publishes_2026-12-22": "none",
+   "substack_comments_7d": 0,
+   "reply_drafts_sent": [
+    {
+     "to": "Zacariah Hildenbrand, Ph.D.",
+     "post": "2026-12-21",
+     "comment": "Airport water is closer to $9 than $4",
+     "reply": "Thank you, Zac. Fair point, $4 is the low end. At $9 for a half-liter bottle, it is about $22 million an acre-foot. The gap only gets wider."
+    },
+    {
+     "to": "Zacariah Hildenbrand, Ph.D.",
+     "post": "2026-12-21",
+     "comment": "Reference for what data centers will pay for cooling water?",
+     "reply": "Thank you, Zac. These are my own calculations, not prices any data center has said it would pay: revenue per acre-foot of cooling water, built from CoreWeave's contract (Sep 17, 2026), the OpenAI and Oracle contract (Jul 2025), NREL water factors and the Pacific Institute (Sep 2026). The sources are listed on the chart. Happy to share the math."
+    },
+    {
+     "to": "Joe Zuback",
+     "post": "2026-12-21",
+     "comment": "Imperial Irrigation District water was $12 an acre-foot 26 years ago",
+     "reply": "Thank you, Joe. $12 an acre-foot then, and TXPWC puts what Texas farms can pay today at $227 to $347. Cheap water has always set the bar every other source has to clear."
+    },
+    {
+     "to": "Robert Ballantyne",
+     "post": "2026-12-21",
+     "comment": "B with salt on the ledger; 345 tons/af; TWDB brackish $1,080/af; which buyers have no brackish water near the site?",
+     "reply": "Thank you, Robert. Agreed, the salt stays on the ledger, and $1,080 for brackish desalination is a fair bar wherever brackish water is in reach. On your question, I have not mapped brackish supply site by site yet. That is the next thing I want to check."
+    },
+    {
+     "to": "Stephen Sarver",
+     "post": "2026-12-21",
+     "comment": "Great insightful posts lately",
+     "reply": "Thank you, Stephen. Much appreciated, my friend."
+    },
+    {
+     "to": "Teddy S. Everidge",
+     "post": "2026-12-21",
+     "comment": "B with a condition: net is honest in Lea County; firm water decides it",
+     "reply": "Thank you, Teddy. Well put from Lea County: net is the honest comparison, and a buyer who needs water for 20 years pays for reliability first."
+    },
+    {
+     "to": "Robert Ballantyne",
+     "post": "2026-12-18",
+     "comment": "Flowback 16 to 19%; frac reuse is a flowing reservoir; how much Delaware surplus could reuse plus volume reduction keep out of the hole?",
+     "reply": "Thank you, Robert. A flowing reservoir is the right way to see frac reuse: it holds water only while completions run, so standby disposal has to stay. On the Delaware surplus, I do not have a number I trust yet. I will look before I answer."
+    }
+   ],
+   "status": "sent to Raj for approval; nothing posted"
+  }
  }
 ]
