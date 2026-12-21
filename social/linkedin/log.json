@@ -630,7 +630,8 @@
   "replies_attempt_2026-12-20T19": "1:00 PM CT: Chrome extension not connected, built-in browser tools absent; no replies posted. Retries at 1:45 and 2:30 PM CT (final hands texts to Raj).",
   "replies_attempt_2026-12-20T1945": "1:45 PM CT retry: Chrome still not connected; nothing posted. Final retry 2:30 PM CT hands off to Raj.",
   "replies_posted_2026-12-20": "None posted: Chrome not connected and built-in browser unavailable at 1:00, 1:45 and 2:30 PM CT. Handed to Raj 2:30 PM CT (all six texts with links in chat); PushNotification sent.",
-  "replies_evening_2026-12-20": "Evening run 02:10 UTC Dec 21 (Chrome): reply 1 (Robert Ballantyne, Dec 18 post) posted and verified once. Reply 2 (The Workover) skipped: the comment no longer matches the approved text; new draft sent. Replies 3 to 6 not posted: the session safety check blocked the Reply click because the approval came from an earlier session; re-sent to Raj for approval."
+  "replies_evening_2026-12-20": "Evening run 02:10 UTC Dec 21 (Chrome): reply 1 (Robert Ballantyne, Dec 18 post) posted and verified once. Reply 2 (The Workover) skipped: the comment no longer matches the approved text; new draft sent. Replies 3 to 6 not posted: the session safety check blocked the Reply click because the approval came from an earlier session; re-sent to Raj for approval.",
+  "replies_posted_2026-12-21": "Raj approved \"reply all\" live Dec 21. Posted in Chrome and verified once each: Robert (Dec 17, math), Martin Gonzalo Herrera (Dec 16), Joy Rosen-Mioduchowski and Robert (Dec 14, SB 338), The Workover (Dec 18, Salton Sea text), Art Shane and Robert (Dec 19). Earlier: Robert (Dec 18, division of labor) on Dec 20 evening."
  },
  {
   "date": "2026-12-19",
@@ -739,15 +740,17 @@
    "ERCOT 163669",
    "Produced Water Society 15980345"
   ],
-  "person_tags": [],
+  "person_tags": [
+   "Robert Ballantyne (/in/robertballantynejr)"
+  ],
   "post_urn": "urn:li:share:7540792337241772032",
   "image_urn": "urn:li:image:D4E10AQEJvymfk8bZyQ",
   "image_url": "https://fiopoin.com/social/linkedin/2026-12-21.png",
   "posted_via": "Zapier post_member_image_update 15:0x UTC Dec 21 after Raj's late-morning approval (bytes 157,934 match)",
   "posted": true,
-  "pending": [
-   "note",
-   "person_tags: Robert Ballantyne"
-  ]
+  "pending": [],
+  "note_url": "https://substack.com/@rajendraghimire/note/c-418539718",
+  "note_posted_via": "built-in browser API 14:57 UTC Dec 21, image 157,934 bytes, posted once",
+  "person_tags_note": "First edit picked the wrong Robert Ballantyne (GeoTech Drilling Scotland, /in/robert-ballantyne-61436683) because the mention list moved under a coordinate click; corrected within minutes by selecting the option element directly and verified on reload. Lesson: select mention options by element, not coordinates, and verify the profile link after saving."
  }
 ]
