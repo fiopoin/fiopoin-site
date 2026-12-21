@@ -1,0 +1,1387 @@
+{
+  "date": "2026-12-21",
+  "date_long": "Monday, December 21, 2026",
+  "edition": "Morning edition, English.",
+  "hero": {
+    "headline": "The Senate passed three AI chip export bills aimed at China; the House takes them up as Nvidia climbs.",
+    "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+    "chain": [
+      {
+        "label": "The event",
+        "value": "3 bills",
+        "text": "The Senate passed the Chip Security Act, the AI OVERWATCH Act and the MATCH Act by unanimous consent in the early hours of Sunday, after a defense bill carrying them stalled, Quartz reports."
+      },
+      {
+        "label": "Chips",
+        "value": "Tracked",
+        "text": "The Chip Security Act would require controlled AI chips sold abroad to carry location verification or other tracking, so they cannot be quietly diverted to China, Al Jazeera reports."
+      },
+      {
+        "label": "Allies",
+        "value": "ASML",
+        "text": "The MATCH Act would push allies to line up their own limits on chipmaking equipment for China, including ASML's immersion lithography machines, Quartz reports."
+      },
+      {
+        "label": "Markets",
+        "value": "+2.40%",
+        "text": "Nvidia rose 11.8% on Friday, AP reports, and was up 2.40% before Monday's open, Benzinga reports. Investors are weighing tighter rules against relief that the uncertainty is ending."
+      },
+      {
+        "label": "You",
+        "value": "House",
+        "text": "The House is set to take up the package Monday. Nvidia is one of the largest weights in the S&P 500 and Nasdaq 100, so the vote reaches most index funds and 401(k) plans."
+      }
+    ],
+    "caption": "Sources: Quartz, Dec 20; Al Jazeera, Dec 21; AP, Dec 21; Benzinga, Dec 21. The chain itself is FIOPO analysis."
+  },
+  "tape": [
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "note": "Fri, +1.46%; 6.6% below its record",
+      "dir": "up"
+    },
+    {
+      "label": "Nikkei 225",
+      "value": "61,276.35",
+      "note": "Mon, +1.3%; SoftBank +8.8%",
+      "dir": "up"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$90.57",
+      "note": "Mon Asia, +0.6%; up 49% this year",
+      "dir": "up"
+    },
+    {
+      "label": "10 yr Treasury",
+      "value": "4.98%",
+      "note": "Mon; 2 yr at 4.81%",
+      "dir": "flat"
+    },
+    {
+      "label": "Bitcoin",
+      "value": "$45,500",
+      "note": "Mon, about -0.6%; near $47,000 at the weekend",
+      "dir": "down"
+    },
+    {
+      "label": "US gas, AAA",
+      "value": "$3.35",
+      "note": "Dec 19, AAA; $3.46 a week earlier",
+      "dir": "down"
+    }
+  ],
+  "calc": {
+    "gas_now": 3.35,
+    "gas_year_ago": 2.91,
+    "gas_note": "US average $3.3491 on December 19, 2026 (AAA). AAA's December 17 release puts the year ago average at $2.9053 and the week ago average at $3.4631."
+  },
+  "yesterday": {
+    "label": "Sunday, December 20",
+    "items": [
+      {
+        "label": "Chips",
+        "text": "The Senate passed three bills tightening AI chip exports by unanimous consent in the early hours of Sunday and sent them to the House."
+      },
+      {
+        "label": "Box office",
+        "text": "Disney estimated a $975 million worldwide opening for Avengers: Doomsday, including $365 million in North America. Only Avengers: Endgame opened bigger worldwide."
+      },
+      {
+        "label": "Space",
+        "text": "SpaceX called off Starship Flight 16 during fueling after a significant leak in its ground side propellant system and moved the launch to Monday at 4 p.m. EST."
+      },
+      {
+        "label": "Iran",
+        "text": "State TV said all government offices will close on Tuesday to save gas, after two public holidays declared in recent weeks for the same reason."
+      },
+      {
+        "label": "Red Sea",
+        "text": "The Saudi led coalition said the Houthis attacked a pier at Saudi Arabia's Jazan port, near an oil refinery. No damage figures were given."
+      },
+      {
+        "label": "Fed",
+        "text": "President Trump posted a graphic claiming a three point Fed rate cut could bring $20 trillion in benefits over a decade. Benzinga notes it gave no method."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Quartz on the export control package, Dec 20",
+        "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026"
+      },
+      {
+        "name": "The Walt Disney Company, Dec 20",
+        "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+      },
+      {
+        "name": "Space.com Starship Flight 16 live updates, Dec 20",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+      },
+      {
+        "name": "Arab News (AFP) on Iran's shutdown, Dec 20",
+        "url": "https://www.arabnews.com/middle-east/iran-to-shut-government-on-tuesday-to-conserve-fuel-state-tv-3017175"
+      },
+      {
+        "name": "The Nation (Bloomberg) on Brent, Dec 21",
+        "url": "https://www.nationthailand.com/news/world/40074861"
+      },
+      {
+        "name": "Benzinga premarket report, Dec 21",
+        "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "tech",
+      "topic": "Chips and policy",
+      "headline": "The Senate passed three AI chip export bills aimed at China by unanimous consent; the House takes them up Monday.",
+      "stake": {
+        "level": "hi",
+        "text": "High stakes for chipmakers, AI buyers and anyone whose index fund holds Nvidia"
+      },
+      "happened": "In the early hours of Sunday the Senate passed a package of three bills by unanimous consent after lawmakers failed to attach them to a stalled defense bill, Quartz reports. The AI OVERWATCH Act, from Sen. Elizabeth Warren and Sen. Jim Banks, limits sales of top AI processors to China and other countries seen as security risks. The Chip Security Act, from Sen. Tom Cotton, requires location verification for controlled chips, and the MATCH Act aligns US limits on chipmaking tools with allies.",
+      "happening": "The House is set to take up the package Monday. Nvidia rose 11.8% on Friday, AP reports, and was up 2.40% before Monday's open, Benzinga reports. Congress is investigating how Nvidia's most advanced chips reached China despite US limits, and Senate Minority Leader Chuck Schumer said the bills were aimed in particular at Nvidia, Al Jazeera reports.",
+      "could": {
+        "odds": [
+          {
+            "label": "House passes the chip export package by Dec 31",
+            "pct": 65
+          },
+          {
+            "label": "House action slips into 2027",
+            "pct": 35
+          }
+        ],
+        "text": "The Senate vote was unanimous and the House has it on the calendar, but the holiday week is short and a defense bill carrying the same rules already stalled once.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Own an S&P 500 or Nasdaq 100 fund? Nvidia is one of its largest holdings, so expect bigger swings this week; check how much of your portfolio sits in a few chip stocks.",
+        "Buying AI services for a business? Tracking rules raise compliance work for sellers; ask your cloud or hardware vendor whether its contracts change.",
+        "Work in chips or export compliance? Read the three bill summaries now, since location checks and allied tool limits would change paperwork. General information, not investment advice."
+      ],
+      "watch": "House vote on the package this week; any Nvidia statement on the tracking rules; ASML and allied responses.",
+      "sources": [
+        {
+          "name": "Quartz on the export control package, Dec 20",
+          "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026"
+        },
+        {
+          "name": "Al Jazeera on the Senate chip bills, Dec 21",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        },
+        {
+          "name": "Benzinga premarket report, Dec 21",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+        },
+        {
+          "name": "AP on Asian markets, Dec 21",
+          "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "Commerce added Singapore based Megaspeed to its export blacklist on November 23, Quartz reports. On December 3 Nvidia chief executive Jensen Huang told a congressional committee he believes computers with Nvidia chips are being smuggled into China.",
+              "Commerce Secretary Howard Lutnick was questioned at a Senate Banking hearing on December 17 and blamed other agencies for oversight gaps, Al Jazeera reports. Lawmakers first tried to put the export rules in a defense policy bill and passed them separately when that bill stalled."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The package passed by unanimous consent, with no recorded objection. Markets took the news calmly: the S&P 500 rose 1.5% on Friday for its best three day stretch since two Aprils ago and sits 6.6% below its record, AP reports.",
+              "Chip stocks diverged. Nvidia rose 11.8% on Friday while Micron fell 6.2%, AP reports, and XTB says Micron's drop came despite results that beat forecasts, on worries about export controls and weak China demand."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Nvidia is the most directly named company. Equipment makers are next: the MATCH Act targets tools such as ASML's immersion lithography machines, and Europe's chip shares rose on Monday, with ASML up between 0.3% and 1%, Business Recorder reports.",
+              "Buyers of AI hardware in third countries face location checks, and households are exposed through index funds where Nvidia is a top holding."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "The House takes up the bills Monday. If it passes them, they go to the president. US markets close early on December 24 and stay shut December 25, so any market reaction to a vote lands in thin holiday trade."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "AP on Asian markets, Dec 21",
+            "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+          },
+          {
+            "name": "XTB morning wrap, Dec 21",
+            "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+          },
+          {
+            "name": "Business Recorder (Reuters) on European shares, Dec 21",
+            "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech"
+          }
+        ]
+      }
+    },
+    {
+      "id": "money",
+      "topic": "Rates and markets",
+      "headline": "The 10 year Treasury yield sits at 4.98% as a short Christmas week waits on Wednesday's inflation data.",
+      "stake": {
+        "level": "hi",
+        "text": "High stakes for borrowers, savers and anyone with a 401(k)"
+      },
+      "happened": "Stocks ended last week on a three day rally: the S&P 500 rose 1.5% on Friday and the Nasdaq composite 1.9%, AP reports. The dollar posted its eighth straight weekly gain, with the euro below $1.07 and the yen testing 162 per dollar, while gold eased to about $3,650 an ounce, down nearly 2% on the week, XTB reports. On Sunday President Trump posted a graphic claiming a three point Fed rate cut could bring $20 trillion over a decade; it gave no method, Benzinga reports.",
+      "happening": "On Monday the 10 year Treasury yield was 4.98% and the 2 year 4.81%, and stock futures rose modestly, Benzinga reports. On Wednesday the US releases November PCE inflation, personal income and spending, final third quarter GDP, durable goods and new home sales. Economists expect core PCE up 0.2% on the month and 3.4% on the year, XTB reports. US markets close Thursday and Friday for Christmas, XTB says.",
+      "could": {
+        "odds": [
+          {
+            "label": "10 year yield ends 2026 below 5%",
+            "pct": 55
+          },
+          {
+            "label": "10 year yield ends 2026 at 5% or higher",
+            "pct": 45
+          }
+        ],
+        "text": "The yield is two hundredths below 5% with a Fed that has signaled more hikes. Thin holiday trading means one inflation surprise could tip it either way.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Shopping for a mortgage? Rates follow the 10 year yield, now 4.98%; ask your lender how long a rate lock lasts if Wednesday's data push yields higher.",
+        "Holding cash? Treasury yields near 5% still beat most bank savings rates; compare before moving money, and keep an emergency fund easy to reach.",
+        "Paying for foreign trips or imports? The dollar has risen eight weeks in a row, which makes euro and yen costs cheaper for US buyers. General information, not financial advice."
+      ],
+      "watch": "PCE, GDP and durable goods Wednesday 8:30 a.m. ET; early close Dec 24; markets shut Dec 25.",
+      "sources": [
+        {
+          "name": "Benzinga premarket report, Dec 21",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+        },
+        {
+          "name": "XTB morning wrap, Dec 21",
+          "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+        },
+        {
+          "name": "AP on Asian markets, Dec 21",
+          "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The Federal Reserve raised its target range a quarter point to 4% to 4.25% on December 9 in a 12 to 0 vote, saying the move would support a timely return of inflation to 2%. Bond yields climbed with it, and the 10 year ended last week near 4.98%.",
+              "Officials also lifted their outlook. The median projection for the end of 2027 rose to 4.6% from 4.1%, which implies two more quarter point hikes, Raisin reports. Stocks fell nearly 12% earlier in the month before a three day rally into Friday, AP reports."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "US consumer prices rose 3.7% in the year to November, BLS says, with core prices up 2.9%. Economists expect core PCE, the Fed's preferred gauge, at 3.4% on the year, XTB reports.",
+              "Freddie Mac's 30 year fixed mortgage rate averaged 7.15% on December 17, against 6.21% a year earlier. The gap between the 2 year yield at 4.81% and the 10 year at 4.98% is small, a sign markets expect rates to stay high for a while."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Home buyers and anyone with a variable rate loan pay more while yields sit near 5%. Savers in Treasury bills and money market funds earn more, and Raisin puts the average bank savings account at just 0.39%. Importers and travelers gain from a strong dollar, while US exporters face tougher pricing abroad.",
+              "Stock investors face data in a thin market: XTB notes year end liquidity is low, so a surprise in Wednesday's numbers can move prices more than usual."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Wednesday brings PCE, GDP, durable goods and new home sales. Markets close at 1 p.m. ET on December 24 and stay shut on December 25. The Fed meets next on January 26 and 27, 2027."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Federal Reserve statement, Dec 9",
+            "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          },
+          {
+            "name": "BLS on November consumer prices, Dec 17",
+            "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm"
+          },
+          {
+            "name": "Freddie Mac mortgage survey, Dec 17",
+            "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
+          },
+          {
+            "name": "Raisin on the Fed's December projections, Dec 9",
+            "url": "https://www.raisin.com/en-us/news/fed-december-2026-rate-decision-2027-dot-plot-savings/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "world",
+      "topic": "Energy and security",
+      "headline": "Brent rose to $90.57 as Iran widened attacks on tankers and the Houthis struck near a Saudi refinery port.",
+      "stake": {
+        "level": "hi",
+        "text": "High stakes for fuel buyers, airlines, shippers and energy importers"
+      },
+      "happened": "Iran widened attacks over the weekend on tankers moving crude between ships, Bloomberg reports via The Nation, after Iran's Revolutionary Guards navy said on Saturday that four tankers caught fire during ship to ship transfers. The Saudi led coalition said the Houthis attacked a pier at Saudi Arabia's Jazan port on the Red Sea, near an oil refinery. Brent closed the week to December 18 at $90.02 after a 6.2% weekly gain.",
+      "happening": "Brent for February rose 0.6% to $90.57 early Monday in Asia and WTI for January 0.4% to $81.58, The Nation reports. Brent is up 49% this year, on course for its biggest annual rise since 2021. Fund managers more than tripled their combined net bets on higher Brent and WTI prices in the week to December 15. Inside Iran, state TV said all government offices will close on Tuesday to save gas.",
+      "could": {
+        "odds": [
+          {
+            "label": "Brent above $85 on January 20",
+            "pct": 65
+          },
+          {
+            "label": "Brent at $85 or below on January 20",
+            "pct": 35
+          }
+        ],
+        "text": "Attacks are spreading to new routes, but the IEA expects 2027 supply to run about 2.5 million barrels a day above demand, which caps how long a spike can last.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Heating with oil or propane? Prices follow crude; if you can fill a tank, compare quotes from two or three suppliers this week.",
+        "Flying in January? Airlines pass fuel costs into fares; if your dates are fixed, booking sooner limits the risk.",
+        "Running a business that ships goods? Ask carriers about fuel and war risk surcharges on Red Sea and Gulf routes before signing first quarter rates."
+      ],
+      "watch": "Any new tanker attacks or Red Sea incidents; Iran's Tuesday shutdown; US PCE Wednesday.",
+      "sources": [
+        {
+          "name": "The Nation (Bloomberg) on Brent, Dec 21",
+          "url": "https://www.nationthailand.com/news/world/40074861"
+        },
+        {
+          "name": "Arab News (AFP) on Iran's shutdown, Dec 20",
+          "url": "https://www.arabnews.com/middle-east/iran-to-shut-government-on-tuesday-to-conserve-fuel-state-tv-3017175"
+        },
+        {
+          "name": "Irish Times (Reuters) on four tankers, Dec 19",
+          "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "On December 19 Iran's Revolutionary Guards navy said four tankers caught fire after explosions during ship to ship oil transfers in the Strait of Hormuz; Reuters could not verify the claim. Bloomberg reports the attacks widened over the weekend to transfers outside the Persian Gulf.",
+              "Iran is short of gas at home. Nearly all its power plants and heating systems run on gas, and the crisis deepened after strikes on energy sites in the war that began in late February, AFP reports."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Brent's 49% rise this year is the biggest since 2021. AP put Brent at $90.52 and US crude at $81.20 in Monday's Asian trading. Against that, the IEA's December report forecasts 2027 world oil output of 106.9 million barrels a day, about 2.5 million above projected demand, The Nation reports.",
+              "Traders are positioning for more: fund managers more than tripled their combined net bets on higher Brent and WTI in the week to December 15. US drivers have not felt it yet: AAA's national average was $3.35 a gallon on December 19, down from $3.46 a week earlier."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Refiners and buyers in Asia that rely on Gulf crude face the most direct risk. Saudi exports from the Red Sea coast are now in range of Houthi attacks. Airlines, shipping lines and households that heat with oil feel higher crude first, and Iran's 85 million people face rationing and office closures."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Iran's government offices close Tuesday. The January WTI contract expires Monday. OPEC and its partners meet on June 6, 2027, and in the meantime prices will move on each new report of an attack."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "AP on Asian markets, Dec 21",
+            "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+          },
+          {
+            "name": "Irish Times (Reuters) on four tankers, Dec 19",
+            "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+          },
+          {
+            "name": "Arab News (AFP) on Iran's shutdown, Dec 20",
+            "url": "https://www.arabnews.com/middle-east/iran-to-shut-government-on-tuesday-to-conserve-fuel-state-tv-3017175"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business",
+      "topic": "Deals",
+      "headline": "Germany's MTU Aero Engines may challenge Advent and Bain's £8.8 billion offer for GKN Aerospace owner Melrose.",
+      "stake": {
+        "level": "md",
+        "text": "Medium stakes for Melrose shareholders, aerospace suppliers and UK industry"
+      },
+      "happened": "MTU Aero Engines said it approached Melrose's board on December 16 about buying the whole company and is in the preliminary stages of weighing an offer, with no certainty one will be made, TheBusinessDesk reports. Funds managed by Advent International and Bain Capital already have a possible offer of up to 705.4p a share, 700p in cash plus a final dividend of up to 5.4p, valuing Melrose at about £8.8 billion. Melrose's board said on December 9 it was minded to recommend a firm offer at that level.",
+      "happening": "Melrose called MTU's approach highly preliminary and said it will give MTU the same due diligence information as Advent and Bain. MTU shares rose 5% on Monday morning, Business Recorder reports, after falling sharply on Friday on the bid reports, XTB says. Under UK takeover rules Advent and Bain must make a firm offer or walk away by 5 p.m. on January 6; MTU has until 5 p.m. on January 15.",
+      "could": {
+        "odds": [
+          {
+            "label": "Advent and Bain make a firm offer by Jan 6",
+            "pct": 55
+          },
+          {
+            "label": "No firm Advent and Bain offer by Jan 6",
+            "pct": 45
+          }
+        ],
+        "text": "The board already backs Advent and Bain's price, but a second bidder asking for the same data can delay a firm offer or push the price up.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Own Melrose shares? The offer on the table is 700p cash plus up to 5.4p dividend; nothing is firm until a bidder announces under UK rules.",
+        "Supply GKN Aerospace or MTU? Ownership changes can reset contracts; keep close to your buyers through January.",
+        "Follow European aerospace stocks? Defence shares led Europe on Monday, up 1.7%, so a bidding war adds to an already busy sector. General information, not investment advice."
+      ],
+      "watch": "Advent and Bain deadline Jan 6, 5 p.m. UK; MTU deadline Jan 15, 5 p.m. UK.",
+      "sources": [
+        {
+          "name": "TheBusinessDesk on Melrose bidders, Dec 21",
+          "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+        },
+        {
+          "name": "FlightGlobal on MTU and Melrose, Dec 18",
+          "url": "https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "Melrose bought GKN in 2018 and now runs GKN Aerospace, based in the Birmingham area. Advent and Bain put forward their possible offer this month, and on December 9 the board said it was minded to recommend it, FlightGlobal reports.",
+              "MTU approached the board on December 16 and disclosed its interest on December 18. It has asked for the same due diligence information Advent and Bain received, and Melrose has agreed to provide it, TheBusinessDesk reports. That puts both camps on the same footing for the next three weeks."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The Advent and Bain offer values Melrose at £8.79 billion, about $11.5 billion. MTU had revenue of €8.7 billion in 2025, while Melrose and GKN Aerospace brought in about £3.5 billion, roughly €4.2 billion, FlightGlobal reports.",
+              "MTU shares fell sharply on Friday as the reports spread, XTB says, then rose 5% on Monday morning while Europe's defence sector gained 1.7%, Business Recorder reports."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Melrose shareholders gain if a contest lifts the price. Bain already holds a majority of ITP Aero, another engine parts maker, FlightGlobal notes. GKN Aerospace's airline and defence customers and its suppliers face a change of owner either way."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Advent and Bain must announce a firm offer or walk away by 5 p.m. on January 6. MTU must decide by 5 p.m. on January 15. A firm offer from either side would then go to shareholders for a vote.",
+              "MTU says there is no certainty an offer will be made, and Melrose called the approach highly preliminary, with no specific proposal yet. Until a firm offer is announced, neither price is binding."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Business Recorder (Reuters) on European shares, Dec 21",
+            "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech"
+          },
+          {
+            "name": "XTB morning wrap, Dec 21",
+            "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+          }
+        ]
+      }
+    }
+  ],
+  "social": {
+    "kicker": "Morning: the big story",
+    "format": "timeline",
+    "headline": "Senate passes 3 AI chip export bills",
+    "points": [
+      "Passed by unanimous consent Sunday",
+      "Exported chips must be trackable",
+      "House takes up the bills Monday"
+    ],
+    "timeline": [
+      {
+        "when": "Dec 3",
+        "what": "Huang says chips are smuggled to China",
+        "status": "Hearing"
+      },
+      {
+        "when": "Dec 17",
+        "what": "Lutnick questioned at Senate Banking",
+        "status": "Hearing"
+      },
+      {
+        "when": "Dec 20",
+        "what": "Senate passes three export bills",
+        "status": "Passed"
+      },
+      {
+        "when": "Dec 21",
+        "what": "House takes up the package",
+        "status": "Next"
+      }
+    ],
+    "watch": "Nvidia rose 2.40% before the bell after an 11.8% jump Friday. Brent is at $90.57.",
+    "icon": "chip",
+    "caption": "Nvidia and other US chipmakers face tighter China export rules after the Senate passed three AI chip bills by unanimous consent on Sunday.\n\nThe package would require trackable chips and push allies to curb chipmaking tools for China, Quartz reports.\n\nThe House takes it up Monday.\n\nNvidia rose 11.8% Friday and 2.40% before Monday's open.\n\nMore at fiopoin.com\n\n#FIOPO #Nvidia #Semiconductors #AI #ExportControls"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: business and deals",
+      "format": "question",
+      "headline": "Melrose draws a second bidder for GKN",
+      "points": [
+        "Advent and Bain offer 705.4p a share",
+        "Offer values Melrose at £8.8B",
+        "MTU must decide by Jan 15"
+      ],
+      "question": {
+        "ask": "Who should own GKN Aerospace's parent, Melrose?",
+        "a": "An engine maker like MTU",
+        "b": "Private equity: Advent and Bain",
+        "fact": "Advent and Bain offer 705.4p a share, about £8.8B in all."
+      },
+      "watch": "Advent and Bain must firm up by 5 p.m. UK on Jan 6. MTU shares rose 5% Monday.",
+      "icon": "plane",
+      "caption": "Melrose shareholders may get a bidding war for the £8.8 billion owner of GKN Aerospace.\n\nGermany's MTU Aero Engines said it approached the board on December 16, TheBusinessDesk reports.\n\nAdvent and Bain already offer up to 705.4p a share, and the board is minded to back it.\n\nWho should own GKN Aerospace's parent, Melrose?\n\nA: An engine maker like MTU\nB: Private equity: Advent and Bain\n\nA or B?\n\n#FIOPO #Aerospace #MergersAndAcquisitions #Melrose #MTU"
+    },
+    "evening": {
+      "kicker": "Evening: the world and the economy",
+      "format": "versus",
+      "headline": "China holds rates for a 19th month as Japan hikes",
+      "points": [
+        "1 year loan prime rate stays at 3%",
+        "5 year rate, the mortgage guide: 3.5%",
+        "Bank of Japan hit 1.5% on Dec 18"
+      ],
+      "versus": {
+        "title": "Asia's policy rates",
+        "a": {
+          "label": "China 1 yr LPR",
+          "value": "3.00%",
+          "n": 3.0
+        },
+        "b": {
+          "label": "Japan policy rate",
+          "value": "1.5%",
+          "n": 1.5
+        },
+        "note": "China has not moved since June 2025. Japan's rate is its highest in 31 years."
+      },
+      "watch": "US PCE inflation Wednesday 8:30 a.m. ET. The yen trades near 161.73 per dollar.",
+      "icon": "bank",
+      "caption": "Borrowers in China pay the same for a 19th month: the one year loan prime rate stayed at 3% and the five year at 3.5% on Monday.\n\nXinhua reports the rates have not moved since June 2025.\n\nJapan went the other way, lifting its policy rate to 1.5% on December 18, its highest in 31 years.\n\nThe US releases PCE inflation Wednesday.\n\nMore at fiopoin.com\n\n#FIOPO #China #Japan #InterestRates #Economy"
+    }
+  },
+  "regions": [
+    {
+      "region": "China and East Asia",
+      "covers": "China, Japan, Korea, Taiwan",
+      "headline": "China held its loan prime rates for a 19th month while Japan's market rose to 61,276",
+      "text": "China kept its one year loan prime rate at 3% and the five year rate, which guides most mortgages, at 3.5% on Monday, unchanged for 19 months since June 2025, Xinhua reports. New corporate loans averaged about 2.9% in November. In Tokyo the Nikkei 225 rose 1.3% to 61,276.35 and SoftBank jumped 8.8%, AP reports, three days after the Bank of Japan raised its policy rate to 1.5%, its highest in 31 years. The Kospi rose 1.8% and Taiwan's Taiex 2.9%.",
+      "you": "Borrowing in China costs the same as last month, while Japan keeps tightening; if you hold yen or yuan savings or loans, that gap shapes 2027 returns and payments.",
+      "sources": [
+        {
+          "name": "Xinhua on China's loan prime rates, Dec 21",
+          "url": "https://english.news.cn/20261221/d7d5667b7366409ca9de13f066a82cf4/c.html"
+        },
+        {
+          "name": "AP on Asian markets, Dec 21",
+          "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+        },
+        {
+          "name": "The Star (Reuters), BOJ raises rates to 31 year high, Dec 18",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
+        }
+      ]
+    },
+    {
+      "region": "India and South Asia",
+      "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+      "headline": "Fairfax's ₹52,878 crore deal for 60.72% of IDBI Bank leads India's 2026 deal list",
+      "text": "A Fairfax Financial unit was picked to buy 60.72% of IDBI Bank from the government and LIC for ₹52,878 crore, or ₹81 a share; cabinet has approved it but the RBI must still clear Fairfax, Business Standard reports. Its year end list also includes Sun Pharma's $11.75 billion purchase of Organon, completed December 11, and the ₹16,660 crore sale of Royal Challengers Bengaluru, completed December 17. The Sensex fell 0.4% on Monday, AP reports.",
+      "you": "IDBI shareholders should watch for the RBI decision, since the deal is not complete until regulators sign off.",
+      "sources": [
+        {
+          "name": "Business Standard, India's biggest deals of 2026, Dec 21",
+          "url": "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+        },
+        {
+          "name": "AP on Asian markets, Dec 21",
+          "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+        }
+      ]
+    },
+    {
+      "region": "Europe",
+      "covers": "EU, UK, Switzerland, Nordics",
+      "headline": "Europe's defence shares rose 1.7% as Novartis fell on a missed trial",
+      "text": "The STOXX 600 rose 0.12% to 644.52 by 0810 GMT on Monday, led by defence shares up 1.7% and tech up 0.9%, Business Recorder reports. MTU Aero Engines gained 5% and Infineon and STMicroelectronics about 2.5% each. Healthcare fell 0.7% and Novartis 1.3% after its drug for a rare autoimmune disorder missed its main trial goal. The euro traded at $1.0683, AP reports.",
+      "you": "The euro sits just above a 21 month low against the dollar, XTB reports, which makes European trips and goods cheaper for dollar earners.",
+      "sources": [
+        {
+          "name": "Business Recorder (Reuters) on European shares, Dec 21",
+          "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech"
+        },
+        {
+          "name": "AP on Asian markets, Dec 21",
+          "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+        },
+        {
+          "name": "XTB morning wrap, Dec 21",
+          "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+        }
+      ]
+    },
+    {
+      "region": "Middle East",
+      "covers": "Gulf, Iran, Israel, Turkey, Egypt",
+      "headline": "Iran will close all government offices on Tuesday to save gas",
+      "text": "Iran's state TV said all government offices and state run centers will close on Tuesday to conserve energy as gas shortages deepen, AFP reports via Arab News. Some banks stay open and schools and universities teach online; they are closed for in person classes for the rest of the term, which ends in March. Two public holidays were declared in recent weeks for the same reason. Nearly all of Iran's power plants and heating systems run on gas.",
+      "you": "Firms with suppliers or staff in Iran should expect more closures this winter and plan deliveries around them.",
+      "sources": [
+        {
+          "name": "Arab News (AFP) on Iran's shutdown, Dec 20",
+          "url": "https://www.arabnews.com/middle-east/iran-to-shut-government-on-tuesday-to-conserve-fuel-state-tv-3017175"
+        }
+      ]
+    },
+    {
+      "region": "Africa",
+      "covers": "Nigeria, South Africa, Kenya, Egypt, Ethiopia",
+      "headline": "Kenya's aviation workers called off a December 23 strike and suspended their notice until January 8",
+      "text": "The Kenya Aviation Workers Union called off a strike planned for December 23 and suspended its notice until January 8, Reuters reports via CNBC Africa. A joint statement with the Kenya Civil Aviation Authority said the pause gives more time to negotiate and approve three collective bargaining agreements, which the union says management has failed to sign. The seven day notice was issued December 16.",
+      "you": "Holiday flights through Kenya should run normally, but travelers booked after January 8 should watch for a new strike notice.",
+      "sources": [
+        {
+          "name": "CNBC Africa (Reuters), Kenya aviation workers, Dec 21",
+          "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+        }
+      ]
+    },
+    {
+      "region": "South America",
+      "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+      "headline": "Argentina is in recession after a 1.6% third quarter fall; October activity data land Monday",
+      "text": "Argentina's GDP fell 1.6% in the third quarter from the second, seasonally adjusted, and was 1.3% lower than a year earlier, INDEC says, The Rio Times reports. It was the second straight quarterly decline, which meets the common definition of a technical recession. INDEC publishes its October monthly activity estimate on December 21.",
+      "you": "Companies selling into Argentina should plan for weak demand into 2027 and watch Monday's October data for any turn.",
+      "sources": [
+        {
+          "name": "The Rio Times on Argentina's GDP, Dec 18",
+          "url": "https://www.riotimesonline.com/argentina-gdp-third-quarter-2026-recession"
+        }
+      ]
+    }
+  ],
+  "sports": [
+    {
+      "topic": "Cricket business",
+      "headline": "England's board blocked Harry Brook's reported $10 million PSL offer as T20 leagues bid up player pay",
+      "text": "The ECB rejected Harry Brook's request to explore a three year deal with Pakistan Super League side Multan Sultans worth about $10 million, The Current reports. Hyderabad Kingsmen agreed to pay Mitchell Marsh $8.4 million over three years after he left IPL side Lucknow Super Giants. The World Cricketers' Association's chief executive, Tom Moffat, said players should be able to choose who employs them. Cricexec reports the ECB lets contracted players take overlapping franchise deals only for the IPL.",
+      "you": "Franchise leagues are bidding for the same stars, which shapes which matches your streaming or TV package carries.",
+      "sources": [
+        {
+          "name": "The Current, WCA on Harry Brook, Dec 19",
+          "url": "https://thecurrent.pk/world-cricketers-association-slams-england-board-for-blocking-harry-brooks-move-to-psl"
+        },
+        {
+          "name": "Cricexec on the ECB policy, Dec 16",
+          "url": "https://www.cricexec.com/reports-ecb-rejects-harry-brooks-usd-10-million-psl-opportunity-with-multan-sultans-as-ipl-remains-sole-exception-to-franchise-participation-policy/689586389/"
+        }
+      ]
+    },
+    {
+      "topic": "Basketball business",
+      "headline": "The NBA fined the Milwaukee Bucks $15 million and took two first round picks over Gary Trent Jr.'s contract",
+      "text": "The NBA found the Bucks signed Trent to a discounted 2025 to 26 deal on a promise of a bigger one later, then gave him a four year, $64 million guaranteed contract in July, Front Office Sports reports. The team lost its 2031 and 2032 first round picks, general manager Jon Horst was suspended without pay through August 31, and agency Klutch agreed to a $750,000 fine. The Bucks said they accept the findings.",
+      "you": "Salary cap breaches now cost eight figures, which matters for anyone tracking team values or league finances.",
+      "sources": [
+        {
+          "name": "Front Office Sports, Dec 19",
+          "url": "https://frontofficesports.com/article/nba-fines-bucks-15m-two-draft-picks-for-cap-circumvention-with-gary-trent-jr/"
+        }
+      ]
+    },
+    {
+      "topic": "Football business",
+      "headline": "Conmebol extended IMG's digital partnership for South American football through 2030",
+      "text": "Conmebol extended its partnership with IMG covering editorial, social media, streaming and sponsorship work through 2030, Inside World Football reports. The value was not disclosed. Conmebol runs the Copa Libertadores and the Copa America.",
+      "you": "Expect more Conmebol matches and highlights on official digital channels, where sponsors will follow the audience.",
+      "sources": [
+        {
+          "name": "Inside World Football, Dec 18",
+          "url": "https://www.insideworldfootball.com/2026/12/18/conmebol-extends-digital-deal-with-img-through-2030"
+        }
+      ]
+    }
+  ],
+  "entertainment": [
+    {
+      "topic": "Box office",
+      "headline": "Avengers: Doomsday opened to an estimated $975 million worldwide, second only to Avengers: Endgame",
+      "text": "Disney estimates a $365 million North American opening and $975 million worldwide; only Avengers: Endgame, at $1.22 billion, opened bigger worldwide. Deadline says the domestic record is not settled, since Spider-Man: Brand New Day holds it at $360 million and Sunday's actuals could move about $5 million. Dune: Part Three opened to $78 million domestically and $181 million worldwide, and the US weekend total was $462.2 million.",
+      "you": "Premium screens are selling out over the holidays; book IMAX or reserved seats early if you plan to go.",
+      "sources": [
+        {
+          "name": "The Walt Disney Company, Dec 20",
+          "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+        },
+        {
+          "name": "Deadline weekend box office, Dec 20",
+          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+        }
+      ]
+    },
+    {
+      "topic": "Indian cinema",
+      "headline": "Shah Rukh Khan's King neared ₹26 crore in advance bookings before its December 24 release",
+      "text": "Advance bookings for King's first three days reached ₹25.64 crore including blocked seats, ₹19.51 crore without, Business Today reports, citing Sacnilk. Opening day alone stood at ₹13.66 crore with blocked seats, against ₹40.75 crore for Jawan and ₹32.01 crore for Pathaan. Siddharth Anand directs; Suhana Khan and Deepika Padukone star.",
+      "you": "Shows in Delhi NCR, Mumbai and Bengaluru are filling fastest; book early for the opening week.",
+      "sources": [
+        {
+          "name": "Business Today on King advance bookings, Dec 21",
+          "url": "https://www.businesstoday.in/trending/box-office/story/king-advance-booking-srks-film-races-towards-rs30-crore-eyes-jawan-pathaan-biz-574611-2026-12-21"
+        }
+      ]
+    }
+  ],
+  "innovation": [
+    {
+      "topic": "Space",
+      "headline": "SpaceX moved Starship Flight 16 to Monday at 4 p.m. EST after a ground fuel leak forced an abort",
+      "text": "SpaceX called off Sunday's attempt during propellant loading because of a significant leak in its ground side propellant system, Space.com reports. It is now targeting Monday at 4 p.m. EST from Starbase, Texas, with Tuesday as backup and a stand down until January 4 after that. The 124 meter rocket is set to deploy 24 Starlink V3 satellites, and SpaceX will try to catch both the booster and the ship on one flight for the first time.",
+      "you": "A fully reusable rocket is the main path to cheaper launches, which over time feeds satellite internet prices and capacity.",
+      "sources": [
+        {
+          "name": "Space.com Starship Flight 16 live updates, Dec 20",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+        }
+      ]
+    },
+    {
+      "topic": "Space business",
+      "headline": "Rocket Lab completed its purchase of Iridium and its 66 satellite network",
+      "text": "Rocket Lab completed its acquisition of satellite phone operator Iridium on December 17, taking on a constellation of 66 satellites and more than 2.62 million subscribers, Starlust's weekly space recap reports. The deal turns a launch company into an owner of a working global communications network.",
+      "you": "Iridium service for ships, planes and remote workers continues; customers should watch for new bundles or price changes in 2027.",
+      "sources": [
+        {
+          "name": "Starlust space weekly recap, Dec 18",
+          "url": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/"
+        }
+      ]
+    },
+    {
+      "topic": "AI",
+      "headline": "Google released Gemini Helium at $1.50 per million input tokens, about 25% below rival list prices",
+      "text": "Google's Gemini Helium costs $1.50 per million input tokens and $7.50 per million output tokens, the same as Gemini Hydrogen five weeks earlier, The New Stack reports. The article lists OpenAI's GPT-6.2 Sol and Anthropic's Claude Sonnet 5.5 at $2 and $10. Helium scores 55 on the Artificial Analysis Intelligence Index, up from Hydrogen's 50.",
+      "you": "Teams paying for AI tools should check whether a cheaper model tier now covers the same work.",
+      "sources": [
+        {
+          "name": "The New Stack, Dec 18",
+          "url": "https://thenewstack.io/google-gemini-helium-model/"
+        }
+      ]
+    }
+  ],
+  "highlights": {
+    "week": {
+      "label": "Last week",
+      "items": [
+        {
+          "date": "Dec 15",
+          "text": "The coronagraph on NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, enough to image nearby planets.",
+          "source": "ScienceDaily (NASA)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+        },
+        {
+          "date": "Dec 17",
+          "text": "The FDA approved Glemway, the first weekly shot combining semaglutide and cagrilintide; its trial showed 22.7% mean weight loss at 68 weeks.",
+          "source": "PharmExec",
+          "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss"
+        },
+        {
+          "date": "Dec 19",
+          "text": "Virat Kohli scored 107 not out against Sri Lanka in Ahmedabad, his 88th international century and 57th in ODIs.",
+          "source": "NewsX",
+          "url": "https://www.newsx.com/sports/virat-kohli-creates-history-becomes-first-player-in-the-world-to-achieve-massive-odi-record-with-88th-international-century-ind-vs-sl-3rd-odi-300165/"
+        }
+      ]
+    },
+    "month": {
+      "label": "December",
+      "items": [
+        {
+          "date": "Dec 5",
+          "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+        },
+        {
+          "date": "Dec 11",
+          "text": "The Vera C. Rubin Observatory in Chile was inaugurated; its 3.2 gigapixel camera had found almost 50,000 asteroids by December 8.",
+          "source": "Rubin Observatory",
+          "url": "https://rubinobservatory.org/news/rubin-inauguration"
+        },
+        {
+          "date": "Dec 17",
+          "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+          "source": "China Daily (Xinhua)",
+          "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+        }
+      ]
+    },
+    "year": {
+      "label": "2026",
+      "items": [
+        {
+          "date": "Apr 10",
+          "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+          "source": "GV Wire",
+          "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+        },
+        {
+          "date": "Oct",
+          "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/best-of-2026"
+        },
+        {
+          "date": "Sep",
+          "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/best-of-2026"
+        }
+      ]
+    }
+  },
+  "trending": {
+    "label": "Trending online",
+    "items": [
+      {
+        "where": "TikTok",
+        "text": "Avengers: Doomsday dominated short video feeds on December 20: Virlo tracked cast behind the scenes posts at 354,000 views an hour and fan edits at 241,000 an hour, as Disney estimated a $975 million global opening."
+      },
+      {
+        "where": "YouTube",
+        "text": "Trailers led YouTube's US trending list on December 20, including the Kagurabachi trailer from Crunchyroll at No. 3 and Spaceballs: The New One Trailer 2 at No. 8, Trendoday's ranking shows."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Virlo trending topics, Dec 20",
+        "url": "https://virlo.ai/trending"
+      },
+      {
+        "name": "Trendoday YouTube US, Dec 20",
+        "url": "https://trendoday.com/youtube/2026/12/20"
+      },
+      {
+        "name": "The Walt Disney Company, Dec 20",
+        "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+      }
+    ]
+  },
+  "travel": [
+    {
+      "tag": "Hidden treasure",
+      "headline": "Sikkim's Tsomgo Lake in India's Himalayas moves to online permits on January 1.",
+      "text": "Sikkim will issue its restricted and protected area permits through an integrated online single window system from January 1, 2027, with travel agencies and tour operators registering from December 6, The Telegraph India reported on December 3. Registered agencies file each traveler's application and download a QR coded permit once it is approved, Deep Arrival reported on December 4, citing the state tourism portal. The state's eligibility guide lets eligible foreign visitors travel as far as Tsomgo Lake, also called Changu Lake, on the east route, while Nathu La on the same road is closed to foreign nationals.",
+      "you": "Book through a registered agency, ask who is filing your permit and when you will receive it, and get the furthest stop your group may visit in writing before you pay.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg/1280px-Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+        "alt": "Tsomgo Lake, also called Changu Lake, surrounded by mountains in East Sikkim, India",
+        "credit": "Indrajit Das",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg"
+      },
+      "sources": [
+        {
+          "name": "The Telegraph India, Dec 3",
+          "url": "https://www.telegraphindia.com/states/integrated-system-for-sikkim-tour-permits-to-go-online-from-january-1-prnt/cid/2192481"
+        },
+        {
+          "name": "Deep Arrival, Dec 4",
+          "url": "https://deeparrival.com/news/sikkim-online-tourist-permits-january-1-2027/"
+        }
+      ]
+    },
+    {
+      "tag": "Famous, done smarter",
+      "headline": "Venice will charge day visitors on 72 days in 2027, and booking 10 days ahead halves the fee.",
+      "text": "Venice's access fee for day visitors to the historic center will apply on 72 days from March 26 to August 15, 2027, the city said on October 15. The fee is 5 euros if paid by midnight on the tenth day before the visit and 10 euros from the ninth day before, under rules the city announced on November 25. It applies from 8:30 a.m. to 4:30 p.m., with two unbroken runs from April 23 to May 2 and May 28 to June 6, plus the Easter and mid August weekends.",
+      "you": "Check your dates against the calendar on cda.ve.it, where exemptions are listed, and pay at least 10 days ahead if your day trip lands on a fee day.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+        "alt": "Panorama of the Grand Canal and the Rialto Bridge in Venice",
+        "credit": "Martin Falbisoner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"
+      },
+      "sources": [
+        {
+          "name": "City of Venice, Nov 25",
+          "url": "https://live.comune.venezia.it/it/2026/11/contributo-di-accesso-2027-5-euro-chi-prenota-dieci-giorni-prima"
+        },
+        {
+          "name": "City of Venice, Oct 15",
+          "url": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-il-calendario-2027"
+        }
+      ]
+    },
+    {
+      "tag": "Travel money",
+      "headline": "Thailand approved a 450 baht entry fee for foreign tourists, starting with air arrivals.",
+      "text": "Thailand's Cabinet approved a flat 450 baht entry fee per foreign tourist on December 15, covering multiple entries within 30 days and including insurance coverage, The Nation reported. Collection starts for air arrivals 180 days after the rule is published in the Royal Gazette, and for land and sea arrivals a year later. Children aged two or under, international transit passengers and work permit holders are among eight exempt groups, and travelers can pay in the ticket price, online, by app or at kiosks. The government expects about 14.9 billion baht a year for attractions, safety and tourist insurance.",
+      "you": "Once collection starts, check whether your airfare already includes the fee before paying it separately, and keep the receipt for re-entry within 30 days.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg/1280px-Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+        "alt": "Entrance to the ordination hall at Wat Arun temple in Bangkok, Thailand",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
+      },
+      "sources": [
+        {
+          "name": "The Nation via Jiji Press, Dec 15",
+          "url": "https://jen.jiji.com/partners/nation/20261215NATION-40074674/"
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "kind": "Read",
+      "title": "1873",
+      "by": "Liaquat Ahamed",
+      "where": "Shortlisted for the 2026 FT Business Book of the Year",
+      "text": "Ahamed tells the story of the 19th century railway boom, the bond bust that ended it and the long depression that followed. A useful history in a week when central banks on three continents raised rates or held them high.",
+      "sources": [
+        {
+          "name": "Keen On America with Andrew Hill on the FT shortlist, Dec 7",
+          "url": "https://keenon.substack.com/p/six-business-books-to-be-thankful"
+        }
+      ]
+    },
+    {
+      "kind": "Watch",
+      "title": "an open field",
+      "by": "Netflix documentary short",
+      "where": "Netflix, from December 1, 2026",
+      "text": "A short documentary on the 2019 Ethiopian Airlines Boeing 737 MAX 8 crash and the villagers who helped at the site. It shows what flight software failures meant on the ground, years after the engineering inquiries.",
+      "sources": [
+        {
+          "name": "What's on Netflix",
+          "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+        }
+      ]
+    }
+  ],
+  "events": {
+    "global": [
+      {
+        "when": "Dec 21",
+        "what": "Argentina's October economic activity data",
+        "where": "INDEC, Buenos Aires",
+        "url": "https://www.riotimesonline.com/argentina-gdp-third-quarter-2026-recession"
+      },
+      {
+        "when": "Dec 21",
+        "what": "US House set to take up the AI chip export package",
+        "where": "US Capitol, Washington",
+        "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026"
+      },
+      {
+        "when": "Dec 21, 4 p.m. EST",
+        "what": "SpaceX Starship Flight 16 launch attempt; Dec 22 backup",
+        "where": "Starbase, Texas",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      {
+        "when": "Dec 22",
+        "what": "RBA minutes of the December meeting, 11:30 a.m.",
+        "where": "Reserve Bank of Australia, Sydney",
+        "url": "https://www.rba.gov.au/schedules-events/"
+      },
+      {
+        "when": "Dec 22",
+        "what": "UK third quarter GDP, final national accounts",
+        "where": "London",
+        "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+      },
+      {
+        "when": "Dec 23",
+        "what": "US Q3 GDP third estimate and November PCE inflation, 8:30 a.m. ET",
+        "where": "Bureau of Economic Analysis, Washington",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "when": "Dec 23",
+        "what": "Bank of Japan minutes of the October meeting, 8:50 a.m.",
+        "where": "Bank of Japan, Tokyo",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      },
+      {
+        "when": "Dec 23",
+        "what": "Bank of Thailand rate decision",
+        "where": "Bank of Thailand, Bangkok",
+        "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+      },
+      {
+        "when": "Dec 23",
+        "what": "ECB rate increase takes effect, deposit rate 2.75%",
+        "where": "Frankfurt",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "when": "Dec 24",
+        "what": "US stock markets close early at 1 p.m. ET",
+        "where": "NYSE, New York",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+      },
+      {
+        "when": "Dec 24",
+        "what": "Shah Rukh Khan's King opens in theaters",
+        "where": "India",
+        "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+      },
+      {
+        "when": "Dec 24, 5 p.m. UK",
+        "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+        "where": "London, UK Takeover Panel rules",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+      },
+      {
+        "when": "Dec 25",
+        "what": "US stock markets closed for Christmas",
+        "where": "NYSE, New York",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+      },
+      {
+        "when": "Dec 25",
+        "what": "Tokyo consumer prices for December, 8:30 a.m. JST",
+        "where": "Ministry of Internal Affairs and Communications, Tokyo",
+        "url": "https://www.e-stat.go.jp/release-calendar/detail/00200573/202612250830"
+      },
+      {
+        "when": "Dec 28",
+        "what": "Bank of Japan summary of opinions from the December meeting",
+        "where": "Bank of Japan, Tokyo",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      },
+      {
+        "when": "Dec 29",
+        "what": "China's export licenses for legged robots take effect",
+        "where": "China",
+        "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+      },
+      {
+        "when": "Dec 30",
+        "what": "Bank of Russia publishes summary of its key rate discussion",
+        "where": "Moscow",
+        "url": "https://www.cbr.ru/eng/press/keypr/"
+      },
+      {
+        "when": "Dec 31",
+        "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+        "where": "Lebanon",
+        "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "US stock markets closed for New Year's Day",
+        "where": "NYSE, New York",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+        "where": "Worldwide, FIFA",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "Planned US suspension of South Africa from AGOA",
+        "where": "Washington",
+        "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+      },
+      {
+        "when": "Jan 6 to 9, 2027",
+        "what": "CES 2027",
+        "where": "LVCC, the Venetian and C Space, Las Vegas",
+        "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+      },
+      {
+        "when": "Jan 6, 2027, 5 p.m. UK",
+        "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+        "where": "London, UK Takeover Panel rules",
+        "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "when": "Jan 8, 2027",
+        "what": "Kenya aviation workers' suspended strike notice runs out",
+        "where": "Kenya, airports not named",
+        "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+      },
+      {
+        "when": "Jan 10, 2027",
+        "what": "US and China trade truce expires; Trump said Dec 10 it will be extended, with no new deadline",
+        "where": "Washington and Beijing",
+        "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+      },
+      {
+        "when": "Jan 10, 2027",
+        "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+        "where": "The Beverly Hilton, Beverly Hills",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+      },
+      {
+        "when": "Jan 11 to 31, 2027",
+        "what": "Australian Open tennis",
+        "where": "Melbourne Park, Melbourne",
+        "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+      },
+      {
+        "when": "Jan 15, 2027, 5 p.m. UK",
+        "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+        "where": "London (UK Takeover Code)",
+        "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+      },
+      {
+        "when": "Jan 18 to 22, 2027",
+        "what": "World Economic Forum Annual Meeting",
+        "where": "Davos, Switzerland",
+        "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+      },
+      {
+        "when": "Jan 19, 2027",
+        "what": "Comment deadline for Medicare's CRUSH audit rule",
+        "where": "Online, regulations.gov",
+        "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+      },
+      {
+        "when": "Jan 21 to 22, 2027",
+        "what": "Bank of Japan policy meeting",
+        "where": "Bank of Japan, Tokyo",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      },
+      {
+        "when": "Jan 25, 2027",
+        "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+        "where": "Washington, venue not yet listed",
+        "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+      },
+      {
+        "when": "Jan 26 to 27, 2027",
+        "what": "US Federal Reserve meeting",
+        "where": "Washington, D.C.",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "when": "Jan 27, 2027",
+        "what": "Bank of Canada rate decision",
+        "where": "Ottawa",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "when": "Feb 14, 2027",
+        "what": "Super Bowl LXI",
+        "where": "SoFi Stadium, Inglewood, California",
+        "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+      },
+      {
+        "when": "Feb 7, 2027",
+        "what": "Grammy Awards",
+        "where": "Los Angeles",
+        "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+      },
+      {
+        "when": "Mar 18, 2027",
+        "what": "FIFA presidential election at the FIFA Congress",
+        "where": "Rabat, Morocco",
+        "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+      },
+      {
+        "when": "Mar 24, 2027",
+        "what": "MLB Opening Day, if the lockout ends in time",
+        "where": "United States",
+        "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+      },
+      {
+        "when": "Mar 27 to May 30, 2027",
+        "what": "IPL 2027 season, tentative dates",
+        "where": "India, venues not yet listed",
+        "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+      },
+      {
+        "when": "Jun 6, 2027",
+        "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+        "where": "Venue not yet listed",
+        "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+      }
+    ],
+    "industry_title": "Industry: Produced Water Society 2027",
+    "industry": [
+      {
+        "when": "Feb 8 to 11",
+        "what": "37th Annual Conference",
+        "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+        "url": "https://producedwatersociety.com/annual-events/"
+      },
+      {
+        "when": "Apr 11 to 15",
+        "what": "Dammam edition",
+        "where": "Dammam, Saudi Arabia, venue not yet listed",
+        "url": "https://producedwatersociety.com/dammam/"
+      },
+      {
+        "when": "Apr 19 to 21",
+        "what": "4th Annual African Produced Water Conference",
+        "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+        "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+      },
+      {
+        "when": "May 31 to Jun 2",
+        "what": "UK edition",
+        "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+        "url": "https://producedwatersociety.com/aberdeen-2027/"
+      },
+      {
+        "when": "Aug 3 to 5",
+        "what": "11th Annual Permian Basin Conference",
+        "where": "Bush Convention Center, Midland, Texas",
+        "url": "https://producedwatersociety.com/midland-texas-2027/"
+      },
+      {
+        "when": "Sep 15 to 17",
+        "what": "Argentina edition",
+        "where": "Neuquén, Argentina, venue not yet listed",
+        "url": "https://producedwatersociety.com/argentina-edition-2027/"
+      },
+      {
+        "when": "November",
+        "what": "Asia edition, dates not yet listed",
+        "where": "City and venue not yet listed",
+        "url": "https://producedwatersociety.com/asia-edition/"
+      },
+      {
+        "when": "December",
+        "what": "United Arab Emirates edition, dates not yet listed",
+        "where": "UAE, venue not yet listed",
+        "url": "https://producedwatersociety.com/united-arab-emirates/"
+      }
+    ],
+    "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+    "sources": [
+      {
+        "name": "Produced Water Society annual events",
+        "url": "https://producedwatersociety.com/annual-events/"
+      },
+      {
+        "name": "Bureau of Economic Analysis schedule",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "name": "NYSE holiday calendar",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+      },
+      {
+        "name": "Bank of Japan meeting schedule",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      },
+      {
+        "name": "Reserve Bank of Australia schedule",
+        "url": "https://www.rba.gov.au/schedules-events/"
+      },
+      {
+        "name": "Stock Titan on the Nasdaq 100 changes",
+        "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+      },
+      {
+        "name": "Federal Reserve meeting calendar",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "World Economic Forum on Davos 2027",
+        "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.cbr.ru/eng/press/keypr/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+      },
+      {
+        "name": "Event page",
+        "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+      },
+      {
+        "name": "Event page",
+        "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+      },
+      {
+        "name": "Event page",
+        "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+      }
+    ]
+  }
+}
