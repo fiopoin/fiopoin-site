@@ -754,7 +754,7 @@
   "person_tags_note": "First edit picked the wrong Robert Ballantyne (GeoTech Drilling Scotland, /in/robert-ballantyne-61436683) because the mention list moved under a coordinate click; corrected within minutes by selecting the option element directly and verified on reload. Lesson: select mention options by element, not coordinates, and verify the profile link after saving.",
   "author_comments": [
    {
-    "text": "I would value your thoughts on this one, especially from the people who work these numbers every day: should treated produced water be priced gross, or net of the disposal it replaces? And who do you see paying first?",
+    "text": "[tags], gross or net of disposal? Who pays first? Thoughts?",
     "tagged": [
      "Shane Walker (TXPWC)",
      "Zachary Stoll (NMPWRC)",
@@ -764,15 +764,17 @@
      "Ted Wooten (NGL)",
      "Chad Unrau (Western Midstream)",
      "Adrianne Lopez Billings (Texas Pacific Water Resources)",
-     "Geoff Deane"
+     "Geoff Deane",
+     "Michael Stoltz (Xylem)"
     ],
     "untagged": [
      "Ryan Hall (mention would not attach; likely his mention setting)"
     ],
-    "approved": "Raj live Dec 21 ('yes post', Geoff Deane instead of Badwater Alchemy)"
+    "approved": "Raj live Dec 21 ('yes post', Geoff Deane instead of Badwater Alchemy)",
+    "edited": "Shortened Dec 21 at Raj's request; Michael Stoltz added"
    },
    {
-    "text": "A question for the teams building AI capacity: what would you need to see before you use treated produced water for cooling? A water quality spec, a firm supply for 20 years, a price, a clear permit path, or something else? I would like to learn from you.",
+    "text": "[tags], what would you need to cool with treated produced water? Thoughts?",
     "tagged": [
      "OpenAI 11130470",
      "Anthropic 74126343",
@@ -786,7 +788,21 @@
      "SpaceX 30846",
      "Meta 10667"
     ],
-    "approved": "Raj live Dec 21 ('tag all major ai companies including spacex on comments separately')"
+    "approved": "Raj live Dec 21 ('tag all major ai companies including spacex on comments separately')",
+    "edited": "Shortened Dec 21 at Raj's request"
+   },
+   {
+    "text": "[tags], how can we make this happen?",
+    "tagged": [
+     "Railroad Commission of Texas 1395385",
+     "Texas Commission on Environmental Quality 2955",
+     "Texas Water Development Board 433604",
+     "Public Utility Commission of Texas 612493",
+     "US Environmental Protection Agency (EPA) 4495",
+     "New Mexico Environment Department 66766192",
+     "Energy, Minerals and Natural Resources Department of New Mexico 25016229"
+    ],
+    "approved": "Raj live Dec 21"
    }
   ]
  }
