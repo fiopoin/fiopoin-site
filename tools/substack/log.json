@@ -632,6 +632,13 @@
         "image": "https://evanaama.com/social/daily/2026-12-21.png",
         "emailed": false,
         "note": "11:05 AM run on time. Dec 21 joke found on Instagram (11:00 AM CT, The Comet's Tail). Chrome Substack session still Raj's personal account (rajendraghimire), fourth day. Nothing drafted or published. One send_later retry at about 11:52 AM CT. Not added to posted_sources; pending: Dec 17 to 20 jokes and Time Fixers, Dec 21 joke, Dec 13 joke draft 229234755. Retry at 11:52 AM CT: Chrome still on Raj's Substack account (rajendraghimire); nothing posted; Raj notified."
+      },
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": null,
+        "image": "https://evanaama.com/social/timefixers/2026-12-21.png",
+        "emailed": false,
+        "note": "4:05 PM run on time. Chrome Substack session still Raj's personal account (rajendraghimire), fourth day. Zapier MCP hit its daily 250-call Pro trial cap, so Instagram could not be read (resets midnight UTC, 6 PM CT). Nothing drafted or published. One send_later retry at 6:10 PM CT, after the Zapier reset. Pending: Dec 17 to 21 jokes and Time Fixers, Dec 13 joke draft 229234755."
       }
     }
   },
@@ -643,6 +650,7 @@
     "2026-12-18joke_chrome": true,
     "2026-12-19timefixers": true,
     "2026-12-20timefixers_chrome": true,
-    "2026-12-21joke_chrome": true
+    "2026-12-21joke_chrome": true,
+    "2026-12-21timefixers_chrome": true
   }
 }
