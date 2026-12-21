@@ -1,260 +1,260 @@
 {
-  "note": "One entry per published post on Raj's personal LinkedIn. Evening runs update numbers for the last 7 days of posts (impressions, reactions, comments, reposts as shown on the activity page) and add followers, a lesson and the next experiment. Numbers only; no private details.",
-  "followers": [
-    {
-      "date": "2026-12-09",
-      "linkedin": 7580
-    },
-    {
-      "date": "2026-12-10",
-      "linkedin": 7582
-    },
-    {
-      "date": "2026-12-12",
-      "linkedin": 7585
-    },
-    {
-      "date": "2026-12-14",
-      "count": 7593
-    },
-    {
-      "date": "2026-12-15",
-      "count": 7599
-    },
-    {
-      "date": "2026-12-19",
-      "count": 7614
-    },
-    {
-      "date": "2026-12-21",
-      "count": 7618
-    }
-  ],
-  "posts": [
-    {
-      "date": "2026-12-02",
-      "topic": "Permian disposal 722 MGD, Pecos discharge permits, data centers",
-      "format": "chart",
-      "impressions": 1593,
-      "reactions": 52,
-      "comments": 13,
-      "reposts": 11,
-      "as_of": "2026-12-09"
-    },
-    {
-      "date": "2026-12-03",
-      "topic": "salt as a managed solid, value per ton",
-      "format": "chart",
-      "impressions": 1100,
-      "reactions": 16,
-      "comments": 10,
-      "reposts": 2,
-      "as_of": "2026-12-09"
-    },
-    {
-      "date": "2026-12-06",
-      "topic": "weekly recap plus SPE Live promotion",
-      "format": "chart",
-      "impressions": 543,
-      "reactions": 15,
-      "comments": 2,
-      "reposts": 5,
-      "as_of": "2026-12-09"
-    },
-    {
-      "date": "2026-12-07",
-      "topic": "SPE Live day announcement",
-      "format": "chart",
-      "impressions": 544,
-      "reactions": 9,
-      "comments": 1,
-      "reposts": 1,
-      "as_of": "2026-12-09"
-    },
-    {
-      "date": "2026-12-08",
-      "topic": "SPE Live recap, data center cooling",
-      "format": "chart",
-      "impressions": 546,
-      "reactions": 14,
-      "comments": 13,
-      "reposts": 3,
-      "as_of": "2026-12-10"
-    },
-    {
-      "date": "2026-12-09",
-      "topic": "NPC study findings",
-      "format": "chart",
-      "impressions": 1276,
-      "reactions": 38,
-      "comments": 7,
-      "reposts": 6,
-      "as_of": "2026-12-12"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "public trust: how to respond to 'toxic' headlines (five-step question list)",
-      "format": "cartoon plus before and after card",
-      "impressions": 427,
-      "reactions": 8,
-      "comments": 6,
-      "reposts": 3,
-      "as_of": "2026-12-10 (about 9 hours in)"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "same-day share of the Ghimire Wall essay behind the morning post",
-      "format": "article share",
-      "impressions": 365,
-      "reactions": 3,
-      "comments": 5,
-      "reposts": 0,
-      "as_of": "2026-12-10 (about 7 hours in)"
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Aquafortus Series B congratulations, how traditional industry supports start-ups",
-      "format": "photo card",
-      "impressions": 1485,
-      "reactions": 44,
-      "comments": 12,
-      "as_of": "2026-12-15"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "essay share: When the Headline Says Toxic (Substack link)",
-      "format": "article link",
-      "impressions": 670,
-      "reactions": 3,
-      "comments": 13,
-      "as_of": "2026-12-12"
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Aquafortus Series B congratulations",
-      "format": "photo card",
-      "impressions": 1485,
-      "reactions": 44,
-      "comments": 12,
-      "reposts": 1,
-      "as_of": "2026-12-15"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "public trust, toxic headlines",
-      "format": "question post plus cartoon",
-      "impressions": 592,
-      "reactions": 12,
-      "comments": 12,
-      "reposts": 3,
-      "as_of": "2026-12-14"
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "essay share: When the Headline Says Toxic",
-      "format": "article link",
-      "impressions": 715,
-      "reactions": 3,
-      "comments": 13,
-      "as_of": "2026-12-14"
-    },
-    {
-      "date": "2026-12-14",
-      "topic": "The Ghost and the Watershed (article plus intro)",
-      "format": "article link with intro",
-      "impressions": 551,
-      "reactions": 18,
-      "comments": 4,
-      "reposts": 3,
-      "as_of": "2026-12-15"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "IDWS Jeddah and Rabigh, water positive",
-      "format": "photo set",
-      "impressions": 444,
-      "reactions": 22,
-      "as_of": "2026-12-19"
-    },
-    {
-      "date": "2026-12-18",
-      "topic": "DOE conditional loan to Fervo, geothermal",
-      "format": "chart",
-      "impressions": 406,
-      "reactions": 6,
-      "comments": 8,
-      "as_of": "2026-12-19"
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "geothermal water loss, makeup water",
-      "format": "comparison chart",
-      "impressions": 314,
-      "reactions": 8,
-      "comments": 2,
-      "as_of": "2026-12-19 (about 11 hours in)"
-    },
-    {
-      "date": "2026-12-21",
-      "topic": "who can pay for treated produced water, gross vs net",
-      "format": "log-scale acre-foot chart",
-      "impressions": 736,
-      "reactions": 13,
-      "comments": 9,
-      "reposts": 1,
-      "as_of": "2026-12-21 (about 7 hours in; comments include 3 of Raj's own tag comments)"
-    }
-  ],
-  "lessons": [
-    {
-      "date": "2026-12-09",
-      "lesson": "Same skeleton and white chart every day lost reach after Dec 3.",
-      "experiment": "Dec 10: question-led trust post, humorous cartoon plus before and after card, broad tags across regulators and outlets, ask-not-tell framing."
-    },
-    {
-      "date": "2026-12-10",
-      "lesson": "The Dec 9 NPC study post kept climbing to 1,118 impressions, the best since Dec 3. The Dec 10 trust post drew the deepest discussion of the series (11 outside comments across the post and the essay share, from Jonna D Smoot, Richard C. Balmer, Zacariah Hildenbrand, Stewardship 1st and Robert Ballantyne) at lower reach so far. Question-led posts earn comments; named reports and deals earn reach.",
-      "experiment": "Dec 11 (Raj's Aquafortus Series B post): test whether a deal-led post with named investors lifts reach the way named-company posts did on the brand pages. Reply to every Dec 10 commenter within a day and see if replies pull the threads back into feeds."
-    },
-    {
-      "date": "2026-12-12",
-      "lesson": "The Dec 11 Aquafortus congratulations post reached 1,145 impressions and 40 reactions in a day, level with the Dec 9 NPC post (1,276), confirming that a named company and a deal draw reach. The essay link share drew 13 comments on only 670 impressions: the long-form audience is small but the most engaged. Followers 7,585 (+3 since Dec 10).",
-      "experiment": "Weekend pause (no posts Dec 12 to 13). Watch whether Monday's Ghost and the Watershed article, a philosophy essay rather than a data post, holds the comment depth of the Dec 10 essay."
-    },
-    {
-      "date": "2026-12-13",
-      "lesson": "Over the weekend pause the Dec 11 Aquafortus post kept growing (1,306 impressions, 41 reactions) and its thread turned into a founders' debate (Michael Dyson, Richard C. Balmer, Maher Tleimat) on how a start-up finds its first pilot partner. Followers 7,587 (+2 since Dec 12). Threads stay alive two to three days, so late replies still land.",
-      "experiment": "Keep replying to every follow-up within a day while traveling. Candidate hook for a later post: how a start-up finds its first pilot partner, built from that thread (ask Raj first)."
-    },
-    {
-      "date": "2026-12-14",
-      "lesson": "The Ghost and the Watershed article reached 381 impressions, 14 reactions, 3 comments and 3 reposts in its first 9 hours, the most reposts of any post this month that early; comments turned to the concentrate (Robert Ballantyne), the Pecos permit comment periods (Stewardship 1st) and trust built one honest report at a time (Teddy S. Everidge). Followers 7,593 (+6 since Dec 13).",
-      "experiment": "Dec 15 draft returns to a data-led Tuesday post built on a fresh primary source (ERCOT's Dec 10 data center survey) with one simple three-bar chart, to compare reach against the essay format between the Monday and Wednesday series posts."
-    },
-    {
-      "date": "2026-12-15",
-      "lesson": "The Ghost and the Watershed article reached 551 impressions, 18 reactions, 4 comments and 3 reposts in about 36 hours, while the Dec 11 Aquafortus post kept climbing to 1,485. The Dec 15 data post never ran (no approval while Raj traveled), so a two-day gap opened after Monday. Followers 7,599 (+6 since Dec 14). Comments on the essay asked for two things: the concentrate ledger (Robert Ballantyne) and stories of communities that already live on desalinated water (Joy Rosen-Mioduchowski).",
-      "experiment": "Dec 17 draft answers both commenters by name with a Saudi versus Permian comparison (one cheap number as the hook, a two-bar salinity chart), tied to Raj's own IDWS panel. Test whether crediting commenters in the post pulls them and their networks back in (watch comments from new names, not only reach)."
-    },
-    {
-      "date": "2026-12-18",
-      "lesson": "At about 9 hours the Dec 18 Fervo geothermal post had 317 impressions and 8 comments, the Dec 17 IDWS post 417 and the Dec 16 Neuquen post 1,058. The geothermal thread drew new subsurface voices (John Pantano, mining and remediation) and a pore space ownership debate (Robert Ballantyne). Followers 7,612 (+13 since Dec 15).",
-      "experiment": "Saturday recap tests a single comparison chart that answers a commenter's claim with sourced numbers (geothermal water loss), aimed at the geothermal audience the Dec 18 post opened."
-    },
-    {
-      "date": "2026-12-19",
-      "lesson": "The Dec 19 geothermal loss post drew 314 impressions and 2 comments in 11 hours, but both comments answered the A/B/C question with a reason (Robert Ballantyne and Art Shane, both B) and Robert raised a new, dated hook: the proposed Texas RRC and TCEQ rule on who permits open-loop geothermal wells. Followers 7,614 (+2 since Dec 18). Saturday reach stays low; the comment thread is where the next post comes from.",
-      "experiment": "Dec 20 Sunday post turns a commenter's question into a rulebook card (a table, not a bar chart) with a live comment deadline (Jan 19), and Dec 21 links back to it (permit, then price). Watch whether a public comment deadline draws regulators and lawyers into the thread."
-    },
-    {
-      "date": "2026-12-20",
-      "lesson": "Dec 19 geothermal loss post at about 37 hours: 414 impressions, 11 reactions, 2 comments, both answering the A/B/C question with a reason. Dec 18: 428 impressions, 6 comments; Dec 17: 462 impressions, 22 reactions, 6 comments, 3 reposts. Followers 7,615. No post on Dec 20 (no approval), so the series paused a day.",
-      "experiment": "Dec 21 answers a commenter's question with one acre-foot chart and tags the companies named (CoreWeave, Oracle, OpenAI, ERCOT). Watch whether data center readers join a produced water thread."
-    },
-    {
-      "date": "2026-12-21",
-      "lesson": "Dec 21 acre-foot post reached 736 impressions in about 7 hours, the best of the week (Dec 19: 476, Dec 18: 451 at 2 to 3 days). Six outside comments, two answering the A/B/C question with a reason (Robert Ballantyne B, Teddy Everidge B). None of the 11 tagged AI companies replied; the answers came from the produced water community. Zacariah Hildenbrand asked for the source of the AI value figures and challenged the $4 bottle.",
-      "experiment": "When the series returns Dec 28, store every chart figure with its source link in log.json sources, so a reader asking for a reference gets a link the same evening."
-    }
-  ]
+ "note": "One entry per published post on Raj's personal LinkedIn. Evening runs update numbers for the last 7 days of posts (impressions, reactions, comments, reposts as shown on the activity page) and add followers, a lesson and the next experiment. Numbers only; no private details.",
+ "followers": [
+  {
+   "date": "2026-12-09",
+   "linkedin": 7580
+  },
+  {
+   "date": "2026-12-10",
+   "linkedin": 7582
+  },
+  {
+   "date": "2026-12-12",
+   "linkedin": 7585
+  },
+  {
+   "date": "2026-12-14",
+   "count": 7593
+  },
+  {
+   "date": "2026-12-15",
+   "count": 7599
+  },
+  {
+   "date": "2026-12-19",
+   "count": 7614
+  },
+  {
+   "date": "2026-12-21",
+   "count": 7618
+  }
+ ],
+ "posts": [
+  {
+   "date": "2026-12-02",
+   "topic": "Permian disposal 722 MGD, Pecos discharge permits, data centers",
+   "format": "chart",
+   "impressions": 1593,
+   "reactions": 52,
+   "comments": 13,
+   "reposts": 11,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "salt as a managed solid, value per ton",
+   "format": "chart",
+   "impressions": 1100,
+   "reactions": 16,
+   "comments": 10,
+   "reposts": 2,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "weekly recap plus SPE Live promotion",
+   "format": "chart",
+   "impressions": 543,
+   "reactions": 15,
+   "comments": 2,
+   "reposts": 5,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "SPE Live day announcement",
+   "format": "chart",
+   "impressions": 544,
+   "reactions": 9,
+   "comments": 1,
+   "reposts": 1,
+   "as_of": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "SPE Live recap, data center cooling",
+   "format": "chart",
+   "impressions": 546,
+   "reactions": 14,
+   "comments": 13,
+   "reposts": 3,
+   "as_of": "2026-12-10"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "NPC study findings",
+   "format": "chart",
+   "impressions": 1276,
+   "reactions": 38,
+   "comments": 7,
+   "reposts": 6,
+   "as_of": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "public trust: how to respond to 'toxic' headlines (five-step question list)",
+   "format": "cartoon plus before and after card",
+   "impressions": 427,
+   "reactions": 8,
+   "comments": 6,
+   "reposts": 3,
+   "as_of": "2026-12-10 (about 9 hours in)"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "same-day share of the Ghimire Wall essay behind the morning post",
+   "format": "article share",
+   "impressions": 365,
+   "reactions": 3,
+   "comments": 5,
+   "reposts": 0,
+   "as_of": "2026-12-10 (about 7 hours in)"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Aquafortus Series B congratulations, how traditional industry supports start-ups",
+   "format": "photo card",
+   "impressions": 1485,
+   "reactions": 44,
+   "comments": 12,
+   "as_of": "2026-12-15"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "essay share: When the Headline Says Toxic (Substack link)",
+   "format": "article link",
+   "impressions": 670,
+   "reactions": 3,
+   "comments": 13,
+   "as_of": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Aquafortus Series B congratulations",
+   "format": "photo card",
+   "impressions": 1485,
+   "reactions": 44,
+   "comments": 12,
+   "reposts": 1,
+   "as_of": "2026-12-15"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "public trust, toxic headlines",
+   "format": "question post plus cartoon",
+   "impressions": 592,
+   "reactions": 12,
+   "comments": 12,
+   "reposts": 3,
+   "as_of": "2026-12-14"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "essay share: When the Headline Says Toxic",
+   "format": "article link",
+   "impressions": 715,
+   "reactions": 3,
+   "comments": 13,
+   "as_of": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "The Ghost and the Watershed (article plus intro)",
+   "format": "article link with intro",
+   "impressions": 551,
+   "reactions": 18,
+   "comments": 4,
+   "reposts": 3,
+   "as_of": "2026-12-15"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "IDWS Jeddah and Rabigh, water positive",
+   "format": "photo set",
+   "impressions": 444,
+   "reactions": 22,
+   "as_of": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "DOE conditional loan to Fervo, geothermal",
+   "format": "chart",
+   "impressions": 406,
+   "reactions": 6,
+   "comments": 8,
+   "as_of": "2026-12-19"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "geothermal water loss, makeup water",
+   "format": "comparison chart",
+   "impressions": 314,
+   "reactions": 8,
+   "comments": 2,
+   "as_of": "2026-12-19 (about 11 hours in)"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "who can pay for treated produced water, gross vs net",
+   "format": "log-scale acre-foot chart",
+   "impressions": 736,
+   "reactions": 13,
+   "comments": 9,
+   "reposts": 1,
+   "as_of": "2026-12-21 (about 7 hours in; comments include 3 of Raj's own tag comments)"
+  }
+ ],
+ "lessons": [
+  {
+   "date": "2026-12-09",
+   "lesson": "Same skeleton and white chart every day lost reach after Dec 3.",
+   "experiment": "Dec 10: question-led trust post, humorous cartoon plus before and after card, broad tags across regulators and outlets, ask-not-tell framing."
+  },
+  {
+   "date": "2026-12-10",
+   "lesson": "The Dec 9 NPC study post kept climbing to 1,118 impressions, the best since Dec 3. The Dec 10 trust post drew the deepest discussion of the series (11 outside comments across the post and the essay share, from Jonna D Smoot, Richard C. Balmer, Zacariah Hildenbrand, Stewardship 1st and Robert Ballantyne) at lower reach so far. Question-led posts earn comments; named reports and deals earn reach.",
+   "experiment": "Dec 11 (Raj's Aquafortus Series B post): test whether a deal-led post with named investors lifts reach the way named-company posts did on the brand pages. Reply to every Dec 10 commenter within a day and see if replies pull the threads back into feeds."
+  },
+  {
+   "date": "2026-12-12",
+   "lesson": "The Dec 11 Aquafortus congratulations post reached 1,145 impressions and 40 reactions in a day, level with the Dec 9 NPC post (1,276), confirming that a named company and a deal draw reach. The essay link share drew 13 comments on only 670 impressions: the long-form audience is small but the most engaged. Followers 7,585 (+3 since Dec 10).",
+   "experiment": "Weekend pause (no posts Dec 12 to 13). Watch whether Monday's Ghost and the Watershed article, a philosophy essay rather than a data post, holds the comment depth of the Dec 10 essay."
+  },
+  {
+   "date": "2026-12-13",
+   "lesson": "Over the weekend pause the Dec 11 Aquafortus post kept growing (1,306 impressions, 41 reactions) and its thread turned into a founders' debate (Michael Dyson, Richard C. Balmer, Maher Tleimat) on how a start-up finds its first pilot partner. Followers 7,587 (+2 since Dec 12). Threads stay alive two to three days, so late replies still land.",
+   "experiment": "Keep replying to every follow-up within a day while traveling. Candidate hook for a later post: how a start-up finds its first pilot partner, built from that thread (ask Raj first)."
+  },
+  {
+   "date": "2026-12-14",
+   "lesson": "The Ghost and the Watershed article reached 381 impressions, 14 reactions, 3 comments and 3 reposts in its first 9 hours, the most reposts of any post this month that early; comments turned to the concentrate (Robert Ballantyne), the Pecos permit comment periods (Stewardship 1st) and trust built one honest report at a time (Teddy S. Everidge). Followers 7,593 (+6 since Dec 13).",
+   "experiment": "Dec 15 draft returns to a data-led Tuesday post built on a fresh primary source (ERCOT's Dec 10 data center survey) with one simple three-bar chart, to compare reach against the essay format between the Monday and Wednesday series posts."
+  },
+  {
+   "date": "2026-12-15",
+   "lesson": "The Ghost and the Watershed article reached 551 impressions, 18 reactions, 4 comments and 3 reposts in about 36 hours, while the Dec 11 Aquafortus post kept climbing to 1,485. The Dec 15 data post never ran (no approval while Raj traveled), so a two-day gap opened after Monday. Followers 7,599 (+6 since Dec 14). Comments on the essay asked for two things: the concentrate ledger (Robert Ballantyne) and stories of communities that already live on desalinated water (Joy Rosen-Mioduchowski).",
+   "experiment": "Dec 17 draft answers both commenters by name with a Saudi versus Permian comparison (one cheap number as the hook, a two-bar salinity chart), tied to Raj's own IDWS panel. Test whether crediting commenters in the post pulls them and their networks back in (watch comments from new names, not only reach)."
+  },
+  {
+   "date": "2026-12-18",
+   "lesson": "At about 9 hours the Dec 18 Fervo geothermal post had 317 impressions and 8 comments, the Dec 17 IDWS post 417 and the Dec 16 Neuquen post 1,058. The geothermal thread drew new subsurface voices (John Pantano, mining and remediation) and a pore space ownership debate (Robert Ballantyne). Followers 7,612 (+13 since Dec 15).",
+   "experiment": "Saturday recap tests a single comparison chart that answers a commenter's claim with sourced numbers (geothermal water loss), aimed at the geothermal audience the Dec 18 post opened."
+  },
+  {
+   "date": "2026-12-19",
+   "lesson": "The Dec 19 geothermal loss post drew 314 impressions and 2 comments in 11 hours, but both comments answered the A/B/C question with a reason (Robert Ballantyne and Art Shane, both B) and Robert raised a new, dated hook: the proposed Texas RRC and TCEQ rule on who permits open-loop geothermal wells. Followers 7,614 (+2 since Dec 18). Saturday reach stays low; the comment thread is where the next post comes from.",
+   "experiment": "Dec 20 Sunday post turns a commenter's question into a rulebook card (a table, not a bar chart) with a live comment deadline (Jan 19), and Dec 21 links back to it (permit, then price). Watch whether a public comment deadline draws regulators and lawyers into the thread."
+  },
+  {
+   "date": "2026-12-20",
+   "lesson": "Dec 19 geothermal loss post at about 37 hours: 414 impressions, 11 reactions, 2 comments, both answering the A/B/C question with a reason. Dec 18: 428 impressions, 6 comments; Dec 17: 462 impressions, 22 reactions, 6 comments, 3 reposts. Followers 7,615. No post on Dec 20 (no approval), so the series paused a day.",
+   "experiment": "Dec 21 answers a commenter's question with one acre-foot chart and tags the companies named (CoreWeave, Oracle, OpenAI, ERCOT). Watch whether data center readers join a produced water thread."
+  },
+  {
+   "date": "2026-12-21",
+   "lesson": "Dec 21 acre-foot post reached 736 impressions in about 7 hours, the best of the week (Dec 19: 476, Dec 18: 451 at 2 to 3 days). Six outside comments, two answering the A/B/C question with a reason (Robert Ballantyne B, Teddy Everidge B). None of the 11 tagged AI companies replied; the answers came from the produced water community. Zacariah Hildenbrand asked for the source of the AI value figures and challenged the $4 bottle.",
+   "experiment": "When the series returns Dec 28, store every chart figure with its source link in log.json sources, so a reader asking for a reference gets a link the same evening."
+  }
+ ]
 }
