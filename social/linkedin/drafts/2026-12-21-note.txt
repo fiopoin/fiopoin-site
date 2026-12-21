@@ -10,7 +10,7 @@ I ran the numbers from the Texas Produced Water Consortium 2026 report to the Le
 
 Gross: about $2.75 a barrel of product water, or about $21,300 an acre-foot. Robert's number holds. That cost already includes injecting the concentrate, at $0.50 a barrel.
 
-Net: at about 50% recovery, each barrel of product takes about 2 barrels out of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,800 to $9,600 an acre-foot.
+Net: at about 50% recovery, each barrel of product takes about 2 barrels out of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,900 to $9,700 an acre-foot.
 
 Then I asked who can pay:
 
@@ -22,7 +22,7 @@ Then I asked who can pay:
 
 For AI, the constraint is not the price of water. It is firm water, on the right day, for 20 years.
 
-Yesterday's question was who permits the water. Today's is who pays for it. Both decide whether a project gets built.
+Price is one gate. The permit is the other, and Texas has a rule on that open for comment until January 19. More on it this week.
 
 Thank you to Robert Ballantyne for the question that started this.
 

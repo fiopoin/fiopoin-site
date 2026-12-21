@@ -629,7 +629,8 @@
   "replies_status_2026-12-18": "Raj approved the six reply drafts from the Dec 18 evening run, to post Sunday Dec 20 (his words: 'hold for the comment replies. post the replies on Sunday'). Scheduled 1:00 PM CT Dec 20 (moved from 9:00 AM at Raj's request) via send_later trig_01CQXNifkRD6yRFSskffNKXE with the full texts. The Dec 19 7:25 publish does not post them.",
   "replies_attempt_2026-12-20T19": "1:00 PM CT: Chrome extension not connected, built-in browser tools absent; no replies posted. Retries at 1:45 and 2:30 PM CT (final hands texts to Raj).",
   "replies_attempt_2026-12-20T1945": "1:45 PM CT retry: Chrome still not connected; nothing posted. Final retry 2:30 PM CT hands off to Raj.",
-  "replies_posted_2026-12-20": "None posted: Chrome not connected and built-in browser unavailable at 1:00, 1:45 and 2:30 PM CT. Handed to Raj 2:30 PM CT (all six texts with links in chat); PushNotification sent."
+  "replies_posted_2026-12-20": "None posted: Chrome not connected and built-in browser unavailable at 1:00, 1:45 and 2:30 PM CT. Handed to Raj 2:30 PM CT (all six texts with links in chat); PushNotification sent.",
+  "replies_evening_2026-12-20": "Evening run 02:10 UTC Dec 21 (Chrome): reply 1 (Robert Ballantyne, Dec 18 post) posted and verified once. Reply 2 (The Workover) skipped: the comment no longer matches the approved text; new draft sent. Replies 3 to 6 not posted: the session safety check blocked the Reply click because the approval came from an earlier session; re-sent to Raj for approval."
  },
  {
   "date": "2026-12-19",
@@ -689,5 +690,11 @@
   "person_tags_progress": "00:55 UTC Dec 20: Chrome edit matched Robert Ballantyne (1st, SVP RWI Enhanced Evaporation), John Pantano (1st, Subsurface Systems Advisor), Tim Latimer (CEO Fervo Energy), Jack Norbeck (CTO Fervo Energy), Cindy D. Taff (CEO Sage Geosystems); computer went offline while typing Lev Ring, so nothing was saved. Remaining: Lev Ring, Adam Robinson, Carlo Cariaga. Redo all 8 in one edit.",
   "catchup_notified": "2026-12-20",
   "person_tags_done": "01:5x UTC Dec 21 (hourly catch-up, Chrome editor): 7 of 8 mentions saved and confirmed on reload, linking to their profiles; 6 org mentions intact; spacing intact. Adam Robinson left as plain text (no clear match). Built-in browser is signed out of LinkedIn."
+ },
+ {
+  "date": "2026-12-20",
+  "theme": "Sunday: Texas permit rule for geothermal and produced water (draft)",
+  "posted": false,
+  "status": "Not posted: no approval by 11:00 AM CT Dec 20. Draft kept in drafts/2026-12-20-*; proposed for Wednesday Dec 23 (regulation day), comment deadline Jan 19."
  }
 ]
