@@ -698,5 +698,56 @@
   "theme": "Sunday: Texas permit rule for geothermal and produced water (draft)",
   "posted": false,
   "status": "Not posted: no approval by 11:00 AM CT Dec 20. Draft kept in drafts/2026-12-20-*; proposed for Wednesday Dec 23 (regulation day), comment deadline Jan 19."
+ },
+ {
+  "date": "2026-12-21",
+  "theme": "Monday: who can pay for treated produced water, gross vs net of disposal",
+  "hook": "A $4 bottle of water at the airport works out to about $9.9 million an acre-foot.",
+  "main_figure": "net $1,900 to $9,700 vs gross $21,300 an acre-foot (TXPWC 2026)",
+  "text": "A $4 bottle of water at the airport works out to about $9.9 million an acre-foot.\n\nThe same water at the grocery store, at $1, is about $2.5 million.\n\nSame water. The price depends on where we are and how much we need it right then.\n\n@Robert Ballantyne asked a fair question on my IDWS post: treated produced water costs about $23,000 an acre-foot, so who pays that? I answered with this bottle scenario in the comments. Here is the full math.\n\nI ran the numbers from the @Texas Produced Water Consortium 2026 report to the Legislature.\n\nGross: about $2.75 a barrel of product water, or about $21,300 an acre-foot. Robert's number holds. That cost already includes injecting the concentrate, at $0.50 a barrel.\n\nNet: at about 50% recovery, each barrel of product takes about 2 barrels out of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,900 to $9,700 an acre-foot.\n\nThen I asked who can pay:\n\n1. AI compute earns about $0.5 million to $6.8 million per acre-foot of cooling water. Water is under 1% of revenue at @CoreWeave's new contract prices, and under 5% at the @Oracle and @OpenAI rate.\n2. A gas plant in @ERCOT West sells about $67,000 of power per acre-foot. It can pay net. Gross is a stretch.\n3. Direct air capture can pay gross only in mild climates. In hot, dry Permian conditions, only net works.\n4. Green hydrogen: water is cents per kilogram next to the 45V credit.\n5. Cities (about $3,300) and farms ($227 to $347) cannot pay these prices.\n\nFor AI, the constraint is not the price of water. It is firm water, on the right day, for 20 years.\n\nPrice is one gate. The permit is the other, and Texas has a rule on that open for comment until January 19. More on it this week.\n\nThank you to Robert Ballantyne for the question that started this.\n\nA question for the @Produced Water Society community:\n\nShould treated produced water be priced gross, or net of the disposal it replaces?\n\nA: Gross\n\nB: Net of disposal\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #WaterSecurity #DataCenters #Permian #EnergyExpansion",
+  "note_text": "A $4 bottle of water at the airport works out to about $9.9 million an acre-foot.\n\nThe same water at the grocery store, at $1, is about $2.5 million.\n\nSame water. The price depends on where we are and how much we need it right then.\n\nRobert Ballantyne asked a fair question on my IDWS post: treated produced water costs about $23,000 an acre-foot, so who pays that? I answered with this bottle scenario in the comments. Here is the full math.\n\nI ran the numbers from the Texas Produced Water Consortium 2026 report to the Legislature.\n\nGross: about $2.75 a barrel of product water, or about $21,300 an acre-foot. Robert's number holds. That cost already includes injecting the concentrate, at $0.50 a barrel.\n\nNet: at about 50% recovery, each barrel of product takes about 2 barrels out of disposal. At $0.75 to $1.25 a barrel for disposal, the net cost falls to about $1,900 to $9,700 an acre-foot.\n\nThen I asked who can pay:\n\n1. AI compute earns about $0.5 million to $6.8 million per acre-foot of cooling water. Water is under 1% of revenue at CoreWeave's new contract prices, and under 5% at the Oracle and OpenAI rate.\n2. A gas plant in ERCOT West sells about $67,000 of power per acre-foot. It can pay net. Gross is a stretch.\n3. Direct air capture can pay gross only in mild climates. In hot, dry Permian conditions, only net works.\n4. Green hydrogen: water is cents per kilogram next to the 45V credit.\n5. Cities (about $3,300) and farms ($227 to $347) cannot pay these prices.\n\nFor AI, the constraint is not the price of water. It is firm water, on the right day, for 20 years.\n\nPrice is one gate. The permit is the other, and Texas has a rule on that open for comment until January 19. More on it this week.\n\nThank you to Robert Ballantyne for the question that started this.\n\nA question for the Produced Water Society community:\n\nShould treated produced water be priced gross, or net of the disposal it replaces?\n\nA: Gross\n\nB: Net of disposal\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+  "figures": {
+   "lcow_per_bbl": 2.75,
+   "brine_disposal_per_bbl": 0.5,
+   "recovery_pct": 50,
+   "disposal_per_bbl": [
+    0.75,
+    1.25
+   ],
+   "bbl_per_af": 7758.36,
+   "gross_per_af": 21335,
+   "net_per_af": [
+    1940,
+    9698
+   ],
+   "city_wtp_af": 3325,
+   "farm_wtp_af": [
+    227,
+    347
+   ]
+  },
+  "sources": [
+   "https://www.depts.ttu.edu/research/tx-water-consortium/downloads/TxPWC2026ReportTexasLegislature.pdf",
+   "https://www.depts.ttu.edu/research/tx-water-consortium/Watermarkettrends.pdf",
+   "https://www.depts.ttu.edu/research/tx-water-consortium/TxPWC-2024-Williams-Economics.pdf"
+  ],
+  "tags": [
+   "Texas Produced Water Consortium 112149139",
+   "CoreWeave 36121341",
+   "Oracle 1028",
+   "OpenAI 11130470",
+   "ERCOT 163669",
+   "Produced Water Society 15980345"
+  ],
+  "person_tags": [],
+  "post_urn": "urn:li:share:7540792337241772032",
+  "image_urn": "urn:li:image:D4E10AQEJvymfk8bZyQ",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-21.png",
+  "posted_via": "Zapier post_member_image_update 15:0x UTC Dec 21 after Raj's late-morning approval (bytes 157,934 match)",
+  "posted": true,
+  "pending": [
+   "note",
+   "person_tags: Robert Ballantyne"
+  ]
  }
 ]
