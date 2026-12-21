@@ -20,6 +20,7 @@ Every LinkedIn, Substack and brand task reads this file before drafting, and add
 - No hype words, no em or en dashes, no self-affiliation boasting on LinkedIn, no investment advice, politically neutral.
 - Layout: airy and natural. Blank line between paragraphs, around every list and between each question (Raj, Dec 10, 2026; see PUBLISHING.md).
 - Say "Untreated, it is." rather than defend: concede what is true, then show the rest.
+- Comments and replies (Raj, Dec 21, 2026): short and direct. Tag the names first, then one direct call to answer, e.g. "Name, Name, gross or net of disposal? Thoughts?". No filler such as "I would value your thoughts" or "I would like to learn from you". Replies to a commenter: a short thanks, the point, done.
 
 ## 3. What we are learning (add a dated line after each post's numbers come in)
 - Dec 9: Posts that look the same each day lose reach. Dec 2 (data centers plus Pecos permits, named companies) drew 1,593 impressions and 52 reactions; Dec 6 to 9 report-style posts drew 518 to 665. Lesson: change the angle, the format and the graphic; lead with a question or a tension people feel.
