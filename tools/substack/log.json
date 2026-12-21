@@ -444,6 +444,14 @@
       "blocked": "Third day: Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, nothing emailed. Sunday weekly highlights not sent. Brand publishing also disabled by Substack since Dec 16.",
       "new_drafts": 0,
       "_note": "last_run_at unchanged so the first clean run covers the backlog."
+    },
+    "2026-12-21": {
+      "status": "blocked_wrong_account",
+      "checked_at": "2026-12-21T08:56:00-06:00",
+      "handle": "rajendraghimire",
+      "blocked": "Fourth day: Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, nothing emailed. Brand publishing also disabled by Substack since Dec 16 (last seen).",
+      "new_drafts": 0,
+      "_note": "last_run_at unchanged so the first clean run covers the backlog."
     }
   },
   "weeks": {
