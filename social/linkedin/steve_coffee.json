@@ -25,7 +25,7 @@
     "author": "Steve Coffee",
     "date": "2026-12-21",
     "comment_text": "Steve Coffee, the value of water deserves a price tag.\n\nA $4 bottle at the airport works out to about $9.9 million an acre-foot. A Texas city can afford about $3,300. Same water.\n\nDemand keeps climbing. The UN expects 8.2 billion people to peak near 10.3 billion in the 2080s. Farms take about 72% of freshwater withdrawals and industry 15%, per FAO. Planned Texas data centers expect to withdraw 4.4 billion gallons a year, per ERCOT.\n\nMeanwhile the Permian produced 1,063 million gallons of water a day in 2025 and sent 722 million of it to disposal, per the Texas Produced Water Consortium. That is supply we have not yet valued.\n\nThe Global Commission on the Economics of Water says underpricing encourages waste, and the water crisis puts more than half of world food production at risk by 2050.\n\nWater, energy, food and carbon draw from the same supply.\n\nWhat will it take to price water like it matters?",
-    "status": "drafted (v3, adds produced water, per Raj Dec 21)",
+    "status": "posted",
     "sources": [
       "https://news.un.org/en/story/2024/07/1151971",
       "https://news.un.org/en/story/2025/12/1166582",
@@ -33,17 +33,21 @@
       "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
       "Raj LinkedIn post Dec 21 2026 (bottle and city figures, TXPWC 2026)",
       "Texas Produced Water Consortium 2026 report (1,063 MGD produced, 722 MGD disposal, 2025)"
-    ]
+    ],
+    "posted_at": "2026-12-21",
+    "approved": "Raj replied \"post\" Dec 21, 2026"
   },
   {
     "post_urn": "urn:li:ugcPost:7540379413264371712",
     "author": "Alejandro Sturniolo (reposted by Steve Coffee)",
     "date": "2026-12-21",
     "comment_text": "Alejandro Sturniolo, agreed. I would add that the greatest economic value is set locally, by a specific need in a place where water is short.\n\nThe same water is worth about $2.5 million an acre-foot in a $1 grocery store bottle and about $9.9 million in a $4 airport bottle. A farm can pay about $227 to $347 an acre-foot. AI compute earns $0.5 million to $6.8 million per acre-foot of cooling water.\n\nMeanwhile the Permian sent 722 million gallons a day of produced water to disposal in 2025, per the Texas Produced Water Consortium. Value shows up when local supply meets a local purpose.\n\nCan Water Positive credits reflect that local value?",
-    "status": "drafted (v2, local value, per Raj Dec 21)",
+    "status": "posted",
     "sources": [
       "Raj LinkedIn post Dec 21 2026 (bottle, farm and AI compute figures, TXPWC 2026)",
       "Texas Produced Water Consortium 2026 report (722 MGD disposal, 2025)"
-    ]
+    ],
+    "posted_at": "2026-12-21",
+    "approved": "Raj replied \"post\" Dec 21, 2026"
   }
 ]
