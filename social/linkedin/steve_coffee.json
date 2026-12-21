@@ -24,8 +24,15 @@
     "post_urn": "urn:li:share:7540839866251771904",
     "author": "Steve Coffee",
     "date": "2026-12-21",
-    "comment_text": "Steve Coffee, thank you for carrying this conversation into rooms that rarely heard it before.\n\nOn your point about planning industrial development, ERCOT's December 10 report says about 65% of the water planned Texas data centers expect to use would come from municipal supplies, and under 3% from reclaimed water. In 2025 the Permian still sent 722 million gallons a day of produced water to disposal, per the Texas Produced Water Consortium.\n\nTwo lines that have not met yet. Counting every source is a good place to start 2027.\n\nWhat would you put first on the 2027 list?",
-    "status": "drafted"
+    "comment_text": "Steve Coffee, the value of water deserves a price tag.\n\nA $4 bottle at the airport works out to about $9.9 million an acre-foot. A Texas city can afford about $3,300. Same water.\n\nDemand keeps climbing. The UN expects 8.2 billion people to peak near 10.3 billion in the 2080s. Farms take about 72% of freshwater withdrawals and industry 15%, per FAO. Planned Texas data centers expect to withdraw 4.4 billion gallons a year, per ERCOT.\n\nThe Global Commission on the Economics of Water says underpricing encourages waste, and the water crisis puts more than half of world food production at risk by 2050.\n\nWater, energy, food and carbon draw from the same supply.\n\nWhat will it take to price water like it matters?",
+    "status": "drafted (v2, value of water, per Raj Dec 21)",
+    "sources": [
+      "https://news.un.org/en/story/2024/07/1151971",
+      "https://news.un.org/en/story/2025/12/1166582",
+      "https://www.eurekalert.org/news-releases/1060476",
+      "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+      "Raj LinkedIn post Dec 21 2026 (bottle and city figures, TXPWC 2026)"
+    ]
   },
   {
     "post_urn": "urn:li:ugcPost:7540379413264371712",
