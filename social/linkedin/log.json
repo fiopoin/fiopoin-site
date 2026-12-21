@@ -751,6 +751,43 @@
   "pending": [],
   "note_url": "https://substack.com/@rajendraghimire/note/c-418539718",
   "note_posted_via": "built-in browser API 14:57 UTC Dec 21, image 157,934 bytes, posted once",
-  "person_tags_note": "First edit picked the wrong Robert Ballantyne (GeoTech Drilling Scotland, /in/robert-ballantyne-61436683) because the mention list moved under a coordinate click; corrected within minutes by selecting the option element directly and verified on reload. Lesson: select mention options by element, not coordinates, and verify the profile link after saving."
+  "person_tags_note": "First edit picked the wrong Robert Ballantyne (GeoTech Drilling Scotland, /in/robert-ballantyne-61436683) because the mention list moved under a coordinate click; corrected within minutes by selecting the option element directly and verified on reload. Lesson: select mention options by element, not coordinates, and verify the profile link after saving.",
+  "author_comments": [
+   {
+    "text": "I would value your thoughts on this one, especially from the people who work these numbers every day: should treated produced water be priced gross, or net of the disposal it replaces? And who do you see paying first?",
+    "tagged": [
+     "Shane Walker (TXPWC)",
+     "Zachary Stoll (NMPWRC)",
+     "Zacariah Hildenbrand, Ph.D.",
+     "Laura Capper",
+     "Steve Coffee",
+     "Ted Wooten (NGL)",
+     "Chad Unrau (Western Midstream)",
+     "Adrianne Lopez Billings (Texas Pacific Water Resources)",
+     "Geoff Deane"
+    ],
+    "untagged": [
+     "Ryan Hall (mention would not attach; likely his mention setting)"
+    ],
+    "approved": "Raj live Dec 21 ('yes post', Geoff Deane instead of Badwater Alchemy)"
+   },
+   {
+    "text": "A question for the teams building AI capacity: what would you need to see before you use treated produced water for cooling? A water quality spec, a firm supply for 20 years, a price, a clear permit path, or something else? I would like to learn from you.",
+    "tagged": [
+     "OpenAI 11130470",
+     "Anthropic 74126343",
+     "Google 1441",
+     "Microsoft 1035",
+     "Amazon Web Services (AWS) 2382910",
+     "NVIDIA 3608",
+     "Oracle 1028",
+     "CoreWeave 36121341",
+     "SpaceX Super Intelligence (xAI, x.ai) 96151950",
+     "SpaceX 30846",
+     "Meta 10667"
+    ],
+    "approved": "Raj live Dec 21 ('tag all major ai companies including spacex on comments separately')"
+   }
+  ]
  }
 ]
