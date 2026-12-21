@@ -24,14 +24,15 @@
     "post_urn": "urn:li:share:7540839866251771904",
     "author": "Steve Coffee",
     "date": "2026-12-21",
-    "comment_text": "Steve Coffee, the value of water deserves a price tag.\n\nA $4 bottle at the airport works out to about $9.9 million an acre-foot. A Texas city can afford about $3,300. Same water.\n\nDemand keeps climbing. The UN expects 8.2 billion people to peak near 10.3 billion in the 2080s. Farms take about 72% of freshwater withdrawals and industry 15%, per FAO. Planned Texas data centers expect to withdraw 4.4 billion gallons a year, per ERCOT.\n\nThe Global Commission on the Economics of Water says underpricing encourages waste, and the water crisis puts more than half of world food production at risk by 2050.\n\nWater, energy, food and carbon draw from the same supply.\n\nWhat will it take to price water like it matters?",
-    "status": "drafted (v2, value of water, per Raj Dec 21)",
+    "comment_text": "Steve Coffee, the value of water deserves a price tag.\n\nA $4 bottle at the airport works out to about $9.9 million an acre-foot. A Texas city can afford about $3,300. Same water.\n\nDemand keeps climbing. The UN expects 8.2 billion people to peak near 10.3 billion in the 2080s. Farms take about 72% of freshwater withdrawals and industry 15%, per FAO. Planned Texas data centers expect to withdraw 4.4 billion gallons a year, per ERCOT.\n\nMeanwhile the Permian produced 1,063 million gallons of water a day in 2025 and sent 722 million of it to disposal, per the Texas Produced Water Consortium. That is supply we have not yet valued.\n\nThe Global Commission on the Economics of Water says underpricing encourages waste, and the water crisis puts more than half of world food production at risk by 2050.\n\nWater, energy, food and carbon draw from the same supply.\n\nWhat will it take to price water like it matters?",
+    "status": "drafted (v3, adds produced water, per Raj Dec 21)",
     "sources": [
       "https://news.un.org/en/story/2024/07/1151971",
       "https://news.un.org/en/story/2025/12/1166582",
       "https://www.eurekalert.org/news-releases/1060476",
       "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
-      "Raj LinkedIn post Dec 21 2026 (bottle and city figures, TXPWC 2026)"
+      "Raj LinkedIn post Dec 21 2026 (bottle and city figures, TXPWC 2026)",
+      "Texas Produced Water Consortium 2026 report (1,063 MGD produced, 722 MGD disposal, 2025)"
     ]
   },
   {
