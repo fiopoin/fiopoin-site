@@ -749,7 +749,7 @@
   "posted_via": "Zapier post_member_image_update 15:0x UTC Dec 21 after Raj's late-morning approval (bytes 157,934 match)",
   "posted": true,
   "pending": [
-   "replies: 7 approved replies to post at 10 PM CT Dec 21 (see evening_run_2026-12-21.reply_drafts_sent)"
+   "replies: 7 approved replies not posted (Chrome offline at 10:00 and 10:31 PM CT Dec 21); texts sent to Raj. Before posting, check whether Raj posted them himself. Texts in evening_run_2026-12-21.reply_drafts_sent"
   ],
   "note_url": "https://substack.com/@rajendraghimire/note/c-418539718",
   "note_posted_via": "built-in browser API 14:57 UTC Dec 21, image 157,934 bytes, posted once",
@@ -858,7 +858,7 @@
      "reply": "Thank you, Robert. A flowing reservoir is the right way to see frac reuse: it holds water only while completions run, so standby disposal has to stay. On the Delaware surplus, I do not have a number I trust yet. I will look before I answer."
     }
    ],
-   "status": "Raj approved all 7 replies live ('post around 10 pm cst today'); scheduled to post at 10:00 PM CT Dec 21 in Chrome"
+   "status": "Raj approved all 7 replies live. 10:00 PM and 10:31 PM CT Dec 21: Chrome extension not connected (computer likely asleep); nothing posted. Texts sent to Raj to post himself; still pending."
   }
  }
 ]
