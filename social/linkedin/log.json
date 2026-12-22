@@ -748,9 +748,7 @@
   "image_url": "https://fiopoin.com/social/linkedin/2026-12-21.png",
   "posted_via": "Zapier post_member_image_update 15:0x UTC Dec 21 after Raj's late-morning approval (bytes 157,934 match)",
   "posted": true,
-  "pending": [
-   "replies: 7 approved replies not posted (Chrome offline at 10:00 and 10:31 PM CT Dec 21); texts sent to Raj. Before posting, check whether Raj posted them himself. Texts in evening_run_2026-12-21.reply_drafts_sent"
-  ],
+  "pending": [],
   "note_url": "https://substack.com/@rajendraghimire/note/c-418539718",
   "note_posted_via": "built-in browser API 14:57 UTC Dec 21, image 157,934 bytes, posted once",
   "person_tags_note": "First edit picked the wrong Robert Ballantyne (GeoTech Drilling Scotland, /in/robert-ballantyne-61436683) because the mention list moved under a coordinate click; corrected within minutes by selecting the option element directly and verified on reload. Lesson: select mention options by element, not coordinates, and verify the profile link after saving.",
@@ -859,6 +857,7 @@
     }
    ],
    "status": "Raj approved all 7 replies live. 10:00 PM and 10:31 PM CT Dec 21: Chrome extension not connected (computer likely asleep); nothing posted. Texts sent to Raj to post himself; still pending."
-  }
+  },
+  "replies_posted_2026-12-22": "Catch-up runner 08:00 UTC Dec 22 (Chrome, signed in as Raj): checked first that Raj had not replied himself, then posted all 7 approved replies once each, verified after reload: Dec 21 post (Zacariah Hildenbrand x2, Joe Zuback, Robert Ballantyne, Stephen Sarver, Teddy S. Everidge); Dec 18 post (Robert Ballantyne, flowback / flowing reservoir)."
  }
 ]
