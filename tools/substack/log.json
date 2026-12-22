@@ -635,10 +635,10 @@
       },
       "timefixers": {
         "status": "blocked_wrong_account",
-        "source": null,
+        "source": "https://www.instagram.com/p/DhOuUpoDlw7/",
         "image": "https://evanaama.com/social/timefixers/2026-12-21.png",
         "emailed": false,
-        "note": "4:05 PM run on time. Chrome Substack session still Raj's personal account (rajendraghimire), fourth day. Zapier MCP hit its daily 250-call Pro trial cap, so Instagram could not be read (resets midnight UTC, 6 PM CT). Nothing drafted or published. One send_later retry at 6:10 PM CT, after the Zapier reset. Pending: Dec 17 to 21 jokes and Time Fixers, Dec 13 joke draft 229234755."
+        "note": "4:05 PM run on time. Chrome Substack session still Raj's personal account (rajendraghimire), fourth day. Zapier MCP hit its daily 250-call Pro trial cap, so Instagram could not be read (resets midnight UTC, 6 PM CT). Nothing drafted or published. One send_later retry at 6:10 PM CT, after the Zapier reset. Pending: Dec 17 to 21 jokes and Time Fixers, Dec 13 joke draft 229234755. Retry at 6:10 PM CT: Zapier read worked; Dec 21 Time Fixers went out on Instagram at 6:04 PM CT (about 2 hours late; Josephine Cochrane's dish washing machine, 1886). Chrome still on Raj's Substack account (rajendraghimire); nothing posted; Raj notified."
       }
     }
   },
