@@ -858,6 +858,16 @@
    ],
    "status": "Raj approved all 7 replies live. 10:00 PM and 10:31 PM CT Dec 21: Chrome extension not connected (computer likely asleep); nothing posted. Texts sent to Raj to post himself; still pending."
   },
-  "replies_posted_2026-12-22": "Catch-up runner 08:00 UTC Dec 22 (Chrome, signed in as Raj): checked first that Raj had not replied himself, then posted all 7 approved replies once each, verified after reload: Dec 21 post (Zacariah Hildenbrand x2, Joe Zuback, Robert Ballantyne, Stephen Sarver, Teddy S. Everidge); Dec 18 post (Robert Ballantyne, flowback / flowing reservoir)."
+  "replies_posted_2026-12-22": "Catch-up runner 08:00 UTC Dec 22 (Chrome, signed in as Raj): checked first that Raj had not replied himself, then posted all 7 approved replies once each, verified after reload: Dec 21 post (Zacariah Hildenbrand x2, Joe Zuback, Robert Ballantyne, Stephen Sarver, Teddy S. Everidge); Dec 18 post (Robert Ballantyne, flowback / flowing reservoir).",
+  "evening_run_2026-12-22": {
+   "status": "Series paused (Raj, Dec 21); no draft. Dec 23 Christmas post already scheduled (trig_01VZTMeDaatHtokgY7G9mURb, 8:55 AM CT).",
+   "new_comments": [
+    "Ben Lucas (Dec 22): if priced net, who pays the treatment v. disposal delta",
+    "Apoorva Sharma (Dec 22): Great insights"
+   ],
+   "reply_drafts": "2 sent to Raj for approval Dec 22 evening",
+   "substack_comments": "none new",
+   "readiness": "Chrome LinkedIn OK; built-in browser Substack as rajendraghimire OK; Zapier LinkedIn connection Rajendra Ghimire OK"
+  }
  }
 ]

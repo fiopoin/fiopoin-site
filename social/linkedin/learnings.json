@@ -28,6 +28,10 @@
   {
    "date": "2026-12-21",
    "count": 7618
+  },
+  {
+   "date": "2026-12-22",
+   "count": 7623
   }
  ],
  "posts": [
@@ -172,37 +176,41 @@
    "date": "2026-12-17",
    "topic": "IDWS Jeddah and Rabigh, water positive",
    "format": "photo set",
-   "impressions": 444,
+   "impressions": 491,
    "reactions": 22,
-   "as_of": "2026-12-19"
+   "as_of": "2026-12-22 evening",
+   "comments": 7,
+   "reposts": 3
   },
   {
    "date": "2026-12-18",
    "topic": "DOE conditional loan to Fervo, geothermal",
    "format": "chart",
-   "impressions": 406,
-   "reactions": 6,
-   "comments": 8,
-   "as_of": "2026-12-19"
+   "impressions": 458,
+   "reactions": 7,
+   "comments": 10,
+   "as_of": "2026-12-22 evening",
+   "reposts": 1
   },
   {
    "date": "2026-12-19",
    "topic": "geothermal water loss, makeup water",
    "format": "comparison chart",
-   "impressions": 314,
-   "reactions": 8,
-   "comments": 2,
-   "as_of": "2026-12-19 (about 11 hours in)"
+   "impressions": 498,
+   "reactions": 11,
+   "comments": 4,
+   "as_of": "2026-12-22 evening",
+   "reposts": 1
   },
   {
    "date": "2026-12-21",
    "topic": "who can pay for treated produced water, gross vs net",
    "format": "log-scale acre-foot chart",
-   "impressions": 736,
-   "reactions": 13,
-   "comments": 9,
-   "reposts": 1,
-   "as_of": "2026-12-21 (about 7 hours in; comments include 3 of Raj's own tag comments)"
+   "impressions": 1223,
+   "reactions": 21,
+   "comments": 18,
+   "reposts": 2,
+   "as_of": "2026-12-22 evening"
   }
  ],
  "lessons": [
@@ -255,6 +263,11 @@
    "date": "2026-12-21",
    "lesson": "Dec 21 acre-foot post reached 736 impressions in about 7 hours, the best of the week (Dec 19: 476, Dec 18: 451 at 2 to 3 days). Six outside comments, two answering the A/B/C question with a reason (Robert Ballantyne B, Teddy Everidge B). None of the 11 tagged AI companies replied; the answers came from the produced water community. Zacariah Hildenbrand asked for the source of the AI value figures and challenged the $4 bottle.",
    "experiment": "When the series returns Dec 28, store every chart figure with its source link in log.json sources, so a reader asking for a reference gets a link the same evening."
+  },
+  {
+   "date": "2026-12-22",
+   "lesson": "The Dec 21 acre-foot post reached 1,223 impressions and 18 comments in about 32 hours, 2.5 times any other post that week (Dec 17 to 19: 458 to 498). It was reposted twice. A new commenter (Ben Lucas, an O&G controller) asked the money question: if pricing is net, who pays the delta. Price questions with a choice pull in finance people, not only water people.",
+   "experiment": "When the series returns Dec 28, consider a follow-up that answers Ben Lucas's question (who pays the treater: producer tipping fee vs buyer price), with Raj's approval, and keep the A/B/C format."
   }
  ]
 }
