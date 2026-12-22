@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://fiopoin.com/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://fiopoin.com/archive/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://fiopoin.com/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://fiopoin.com/archive/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://fiopoin.com/archive/2026-12-22.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-21.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-20.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-12-19.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -38,6 +39,10 @@
 <url><loc>https://fiopoin.com/archive/2026-11-18.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-11-17.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fiopoin.com/archive/2026-11-16.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-22/the-10-year-treasury-yield-retook-5-percent-as-stocks-rose-a-fourth-day.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-22/congress-sent-the-chip-export-package-to-trump-331-to-0-and-korea-s.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-22/iran-s-guards-said-two-more-tankers-hit-mines-near-hormuz-while-brent.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://fiopoin.com/news/2026-12-22/commerzbank-s-chief-executive-and-three-board-members-offered-to-step.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-21/the-senate-passed-three-ai-chip-export-bills-aimed-at-china-by.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-21/the-10-year-treasury-yield-sits-at-4-98-percent-as-a-short-christmas.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://fiopoin.com/news/2026-12-21/brent-rose-to-90-57-as-iran-widened-attacks-on-tankers-and-the-houthis.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

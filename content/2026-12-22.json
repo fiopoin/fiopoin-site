@@ -1,0 +1,1366 @@
+{
+ "date": "2026-12-22",
+ "date_long": "Tuesday, December 22, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "The 10 year Treasury yield is back above 5% as traders bet on a January Fed hike.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "5.018%",
+    "text": "The 10 year Treasury yield rose more than 3 basis points to 5.018% on Monday, back above 5% for the first time since December 9, CNBC and Saxo report."
+   },
+   {
+    "label": "The Fed",
+    "value": "85%",
+    "text": "Traders price an 85% chance of a quarter point rate hike in January, CME FedWatch shows. The Fed hiked on December 9 and signaled at least two more increases."
+   },
+   {
+    "label": "Prices",
+    "value": "3.7%",
+    "text": "Economists polled by Dow Jones expect Wednesday's PCE index, the Fed's preferred inflation gauge, to show prices up 3.7% on the year, CNBC reports."
+   },
+   {
+    "label": "Mortgages",
+    "value": "7.15%",
+    "text": "Freddie Mac's 30 year fixed rate averaged 7.15% on December 17, against 6.21% a year earlier. Mortgage rates tend to follow the 10 year yield."
+   },
+   {
+    "label": "You",
+    "value": "Lock",
+    "text": "Buyers and refinancers can ask lenders how long a rate lock lasts before Wednesday's data. Savers can compare Treasury bills, with the 3 month at 4.459%, against bank rates."
+   }
+  ],
+  "caption": "Sources: CNBC, Dec 21; Saxo, Dec 22; Freddie Mac, Dec 17. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,349.16",
+   "note": "Mon, +0.66%; fourth straight gain",
+   "dir": "up"
+  },
+  {
+   "label": "Nikkei 225",
+   "value": "61,013.60",
+   "note": "Tue early, -0.7%; Kospi -2.19%",
+   "dir": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$90.46",
+   "note": "Tue Europe early; up about 49% this year",
+   "dir": "flat"
+  },
+  {
+   "label": "10 yr Treasury",
+   "value": "5.018%",
+   "note": "Mon; first close above 5% since Dec 9",
+   "dir": "up"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$44,700",
+   "note": "Tue morning, about; $45,500 a day earlier",
+   "dir": "down"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.34",
+   "note": "Dec 21, AAA; 7 cents lower in a week",
+   "dir": "down"
+  }
+ ],
+ "calc": {
+  "gas_now": 3.34,
+  "gas_year_ago": 2.85,
+  "gas_note": "US average $3.34 on December 21, 2026, down 7 cents from a week earlier, against $2.85 a year ago (AAA, via WNY Papers)."
+ },
+ "yesterday": {
+  "label": "Monday, December 21",
+  "items": [
+   {
+    "label": "Chips",
+    "text": "The House passed the Export Controls Modernization Act 331 to 0 and sent it to President Trump, a day after the Senate passed it unanimously."
+   },
+   {
+    "label": "Rates",
+    "text": "The 10 year Treasury yield climbed to 5.018%, its first move above 5% since December 9, ahead of Wednesday's PCE inflation report."
+   },
+   {
+    "label": "Stocks",
+    "text": "The S&P 500 rose 0.66% to 7,349.16 for a fourth straight gain. GM jumped 7.4% on its first day in the Nasdaq 100, while Anthropic fell 4.2% on its debut there."
+   },
+   {
+    "label": "Banks",
+    "text": "Commerzbank chief executive Bettina Orlopp and three other board members offered to step down after UniCredit took a stake of about 50.05%."
+   },
+   {
+    "label": "Space",
+    "text": "SpaceX launched Starship Flight 16 from Starbase, Texas, and caught the Super Heavy booster with the tower's arms minutes later."
+   },
+   {
+    "label": "Hormuz",
+    "text": "Iran's Revolutionary Guards navy said two oil tankers struck naval mines in the Strait of Hormuz. An AFP review of about 200 attacks found no evidence of mine strikes."
+   }
+  ],
+  "sources": [
+   {
+    "name": "ABC News on the House vote, Dec 21",
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "name": "CNBC on Treasury yields, Dec 21",
+    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   },
+   {
+    "name": "Aktiencheck market briefing, Dec 22",
+    "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+   },
+   {
+    "name": "Global Banking and Finance Review (Reuters), Dec 21",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "name": "CNBC (Reuters) on Starship Flight 16, Dec 21",
+    "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+   },
+   {
+    "name": "Iran International on the IRGC mine claim, Dec 21",
+    "url": "https://www.iranintl.com/en/202612214620"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "money",
+   "topic": "Rates and markets",
+   "headline": "The 10 year Treasury yield retook 5% as stocks rose a fourth day ahead of Wednesday's inflation report.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for home buyers, borrowers and savers"
+   },
+   "happened": "Treasury yields rose again on Monday. The 10 year climbed more than 3 basis points to 5.018%, the 30 year to 5.403% and the 2 year to 4.86%, more than half a point above the Fed's 4% to 4.25% range, CNBC reports. Stocks rose anyway: the S&P 500 gained 0.66% to 7,349.16, the Dow 0.45% to 49,799.83 and the Nasdaq composite 0.52% to 25,017.28. New York Fed President John Williams said on Friday that AI investment is a persistent demand shock pushing up prices.",
+   "happening": "Traders price an 85% chance of a quarter point hike in January, CME FedWatch shows, per CNBC. Wednesday brings November PCE inflation, which economists polled by Dow Jones expect at 3.7% on the year. The Treasury sells $13 billion of 20 year bonds on Tuesday, and Nasdaq 100 futures were about 0.6% lower early Tuesday, Aktiencheck reports. Bond trading ends at 2 p.m. ET on Thursday for Christmas Eve.",
+   "could": {
+    "odds": [
+     {
+      "label": "10 year yield ends 2026 at 5% or higher",
+      "pct": 55
+     },
+     {
+      "label": "10 year yield ends 2026 below 5%",
+      "pct": 45
+     }
+    ],
+    "text": "The yield is now just above 5% with a Fed that has signaled more hikes. A soft PCE reading Wednesday could pull it back under in thin holiday trade.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Buying or refinancing a home? Ask your lender how long a rate lock lasts before Wednesday's data; the 30 year fixed averaged 7.15% last week, Freddie Mac says.",
+    "Holding cash? The 3 month Treasury bill yields 4.459%; compare that with your bank's savings rate, and keep an emergency fund easy to reach.",
+    "Carrying a credit card or variable loan balance? Another Fed hike in January would raise those rates again, so paying down balances now saves interest. General information, not financial advice."
+   ],
+   "watch": "20 year bond sale Tuesday; PCE and GDP Wednesday 8:30 a.m. ET; early close Dec 24.",
+   "sources": [
+    {
+     "name": "CNBC on Treasury yields, Dec 21",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    },
+    {
+     "name": "Saxo Asia market quick take, Dec 22",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026"
+    },
+    {
+     "name": "Aktiencheck market briefing, Dec 22",
+     "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Federal Reserve raised its target range a quarter point to 4% to 4.25% on December 9, its second increase since Labor Day, and signaled at least two more in 2027. US consumer prices were up 3.7% in the year to November, BLS data show, with core prices up 2.9%.",
+       "Bonds sold off as stocks recovered from steep losses in November and early December, CNBC reports. On Friday New York Fed President John Williams said AI related spending is pushing up consumer and business prices and could mean higher rates."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At 5.018%, the 10 year yield sits just above the 2 year at 4.86%. A flat curve like this says markets expect rates to stay high for a long stretch rather than fall soon.",
+       "Borrowers already feel it. Freddie Mac's 30 year fixed mortgage rate averaged 7.15% on December 17, down from 7.23% a week earlier but almost a full point above the 6.21% of a year ago. The 15 year averaged 6.55%."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Home buyers, builders and anyone with a variable rate loan pay more while long yields sit near 5%. Savers gain: one month bills yield 4.211% and one year bills 4.77%.",
+       "Stock investors are exposed through valuations. Higher yields raise the bar for companies whose profits lie far in the future, and Deutsche Bank analysts warn that the pre Christmas week has seen sharp moves before."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The Treasury auctions $13 billion of 20 year bonds on Tuesday. November PCE inflation and final third quarter GDP arrive Wednesday at 8:30 a.m. ET, and jobless claims Thursday. Stock markets close at 1 p.m. ET on December 24 and stay shut on December 25. The Fed meets next on January 26 and 27, 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Federal Reserve statement, Dec 9",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     },
+     {
+      "name": "BLS on November consumer prices, Dec 17",
+      "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm"
+     },
+     {
+      "name": "Freddie Mac mortgage survey, Dec 17",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tech",
+   "topic": "Chips and trade",
+   "headline": "Congress sent the chip export package to Trump 331 to 0, and Korea's chip stocks fell hardest in Asia.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for tech investors and AI hardware buyers"
+   },
+   "happened": "The House passed the Export Controls Modernization Act 331 to 0 on Monday, a day after the Senate passed it unanimously, ABC News reports. It sets two tiers of chips by performance: restricted, which includes Nvidia's Blackwell chips, and covered, which includes the older H200. The package folds in the AI OVERWATCH Act, the Chip Security Act and the MATCH Act, which pushes allies to match US limits on chipmaking equipment, Axios and Benzinga report.",
+   "happening": "On Tuesday the Kospi closed down 2.19% at 5,173.41, SK Hynix fell 5.21% and Samsung Electronics 3.61%, SBS reports, with foreign investors selling for a 13th straight session. Tokyo Electron and Advantest fell more than 3%, AP reports. European Commission President Ursula von der Leyen said the EU regrets the MATCH Act, and the Dutch government called it unnecessary and ill advised, Benzinga reports. The White House has not said whether Trump will sign.",
+   "could": {
+    "odds": [
+     {
+      "label": "Package becomes law by Jan 20, 2027",
+      "pct": 70
+     },
+     {
+      "label": "Package is not law by Jan 20, 2027",
+      "pct": 30
+     }
+    ],
+    "text": "Both chambers passed it without a single recorded no vote, which leaves little room for a veto to stick. The open question is timing and how Commerce writes the rules.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Own chip stocks or a tech fund? Korean and Japanese equipment makers fell between 3% and 8.5% on Tuesday; check how much of your fund sits in semiconductors before adding more.",
+    "Buying AI servers or GPUs for a business? Ask suppliers whether the new tracking and licensing rules change delivery dates or paperwork for 2027 orders.",
+    "Work in chips or export compliance? Read the final bill text and watch for Commerce Department guidance, which decides how the tiers apply. General information, not financial advice."
+   ],
+   "watch": "Trump's decision on signing; EU talks before the MATCH Act takes effect.",
+   "sources": [
+    {
+     "name": "ABC News on the House vote, Dec 21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "name": "SBS on the Kospi close, Dec 22",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008904992"
+    },
+    {
+     "name": "Benzinga on the EU reaction, Dec 21",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64364146/chip-export-bill-china-eu-trump"
+    },
+    {
+     "name": "AP on Asian markets, Dec 22",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Congress moved after hearings on how Nvidia's most advanced chips reached China despite US limits. Lawmakers first tried to attach the rules to a defense policy bill, then passed them on their own when that bill stalled, Quartz reports. The Senate cleared the package by unanimous consent in the early hours of Sunday, and the House followed on Monday."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "A 331 to 0 vote is rare for a trade measure. Markets in the US barely moved: Nvidia closed up 0.16% at $141.44, Benzinga reports. Asia took it harder. The Kospi opened at 5,261.63 and fell through the day to 5,173.41, and Kosdaq equipment maker Jusung Engineering dropped 8.48%, SBS reports. In Amsterdam ASML lost 2.06% to 1,295.40 euros on Monday, Aktiencheck reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Nvidia is named most often, since Blackwell sits in the restricted tier and the H200 in the covered tier. Equipment makers are next. The MATCH Act asks allies to line up their own limits, which puts ASML in the Netherlands and Tokyo Electron in Japan in focus. Korean chipmakers with plants in China face questions about servicing equipment there, although the bill exempts existing foreign production sites, SBS reports. Shinhan Securities said the passage was widely expected but left little momentum for a rebound."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The package now sits with President Trump. The EU says there is a window to find common ground with Washington before the MATCH Act takes effect. Commerce will then have to set licensing and tracking rules, and companies will price in the details once they are published."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Quartz on the export control package, Dec 20",
+      "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026"
+     },
+     {
+      "name": "Aktiencheck market briefing, Dec 22",
+      "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+     },
+     {
+      "name": "Axios on the chip package, Dec 21",
+      "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "topic": "Energy and conflict",
+   "headline": "Iran's Guards said two more tankers hit mines near Hormuz while Brent held near $90.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for fuel, freight and Gulf shipping"
+   },
+   "happened": "Iran's Revolutionary Guards navy said in a statement on state media on Monday that two oil tankers struck naval mines, with explosions and fires reported in the eastern and western parts of the Strait of Hormuz, Iran International reports. An AFP review of about 200 attacks on commercial shipping, published Saturday, found no evidence of mine strikes and pointed to missiles and drones. Separately, UKMTO said a bulk carrier and a tanker were hit by unknown projectiles on Monday and caught fire.",
+   "happening": "Brent traded near $90.46 early Tuesday in Europe and WTI near $81.49, Aktiencheck reports, citing Reuters prices. Brent is up about 49% this year. Rising Saudi exports have limited the rise: Saudi crude exports reached 6.27 million barrels a day in October, the most since February, JODI data show. The US Strategic Petroleum Reserve fell 3.7 million barrels last week to 259.4 million, the lowest since records began in 1982, the Energy Department says.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent above $85 on January 20",
+      "pct": 65
+     },
+     {
+      "label": "Brent at $85 or below on January 20",
+      "pct": 35
+     }
+    ],
+    "text": "Attacks keep coming, but rising Saudi exports and an expected 2027 supply surplus limit how far prices can run.",
+    "note": "FIOPO read for the next 30 days, unchanged from December 21. Judgment, not fact."
+   },
+   "you": [
+    "Driving for the holidays? AAA's average fell to $3.34 a gallon on December 21, down 7 cents in a week, so pump prices have not followed crude higher yet.",
+    "Heating with oil or running a fleet? Diesel averages $5.02, AAA says; consider locking part of your winter supply if a supplier offers a fixed price.",
+    "Shipping goods through the Gulf? Ask carriers about war risk surcharges and alternative routes before booking January cargo. General information, not financial advice."
+   ],
+   "watch": "UKMTO incident reports; US crude inventory data Wednesday.",
+   "sources": [
+    {
+     "name": "Iran International on the IRGC mine claim, Dec 21",
+     "url": "https://www.iranintl.com/en/202612214620"
+    },
+    {
+     "name": "Aktiencheck oil report (Reuters, UKMTO, DOE data), Dec 22",
+     "url": "https://aktiencheck.de/en/artikel/oelpreis-brent-90-dollar-saudi-exporte-us-reserve-rekordtief-22-12-2026"
+    },
+    {
+     "name": "HDFC Sky on Brent and WTI, Dec 22",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "On December 19 the Revolutionary Guards navy said four tankers caught fire during ship to ship oil transfers in the strait; Reuters could not verify the claim. Monday's statement added two more. Inside Iran a gas shortage has forced closures, and state TV said all government offices would close on Tuesday to save gas, AFP reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Brent has traded between about $89 and $91 over two days, around 24% below its 52 week high of about $119.50, Aktiencheck reports. Futures for later months are cheaper, which shows traders expect prices to ease.",
+       "Supply is rising elsewhere. China's crude imports from Saudi Arabia rose 60% from a year earlier in November to about 12.04 million tons. US emergency stocks are thinner than at any point since 1982, which leaves Washington less room to release oil if the strait closes."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Asian refiners that rely on Gulf crude face the most direct risk, along with tanker owners and their insurers. US drivers have been spared so far: the national average is $3.34, though that is up from $2.85 a year ago, and diesel at $5.02 compares with $3.60 a year earlier, AAA says. Airlines and trucking firms feel diesel and jet fuel first.",
+       "The attacks also reach ports. Kuwait's army reported threats from drones and missiles, and on Sunday a projectile hit Saudi Arabia's Jazan port, killing one worker, state media said, Aktiencheck reports."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Prices will move on each new attack report, and claims from all sides need independent checks. Holiday trading is thin this week. OPEC and its partners meet on June 6, 2027. Barclays Research forecasts Brent at $88, Aktiencheck reports."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Irish Times (Reuters) on four tankers, Dec 19",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+     },
+     {
+      "name": "Arab News (AFP) on Iran's shutdown, Dec 20",
+      "url": "https://www.arabnews.com/middle-east/iran-to-shut-government-on-tuesday-to-conserve-fuel-state-tv-3017175"
+     },
+     {
+      "name": "AAA via WNY Papers, Dec 21",
+      "url": "https://www.wnypapers.com/news/article/current/2026/12/21/167842/aaa-pump-prices-drop-as-holiday-travel-underway"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Banking",
+   "headline": "Commerzbank's chief executive and three board members offered to step down as UniCredit takes control.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for European bank investors and customers"
+   },
+   "happened": "Commerzbank chief executive Bettina Orlopp, deputy chief executive Michael Kotzbauer, finance chief Carsten Schmitt and human resources chief Sabine Mlnarsky made binding offers on Monday to leave under termination agreements, Ad hoc news reports, citing a Commerzbank statement. They stay until successors take office. UniCredit's stake reached about 50.05% of Commerzbank's share capital, including financial instruments, as of December 8, which gives it a controlling position, Reuters reports.",
+   "happening": "UniCredit dropped its request for no confidence votes on the four executives at an extraordinary general meeting on February 4, 2027, saying a resolution was no longer needed, Reuters reports. Commerzbank shares closed Monday up 0.7% at 32.13 euros before the announcement and traded at 32.74 euros on Tuesday morning. Germany's DAX rose 1.26% to 25,786.97 on Monday, Aktiencheck reports.",
+   "could": {
+    "odds": [
+     {
+      "label": "New Commerzbank CEO named by Feb 4, 2027",
+      "pct": 60
+     },
+     {
+      "label": "No new CEO named by Feb 4, 2027",
+      "pct": 40
+     }
+    ],
+    "text": "UniCredit holds control and the board has offered to go, so a successor is likely around the February meeting, but the new supervisory board must sign off first.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Bank with Commerzbank? Your accounts are not changed by a shift in ownership; watch for letters on fees or terms in 2027.",
+    "Own European bank shares or funds? Check how much of your fund sits in Commerzbank and UniCredit, since their prices now move together.",
+    "Run a business that borrows from Commerzbank? Ask your relationship manager whether credit lines or contacts will change. General information, not financial advice."
+   ],
+   "watch": "Commerzbank successor names; EGM on Feb 4, 2027.",
+   "sources": [
+    {
+     "name": "Global Banking and Finance Review (Reuters), Dec 21",
+     "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+    },
+    {
+     "name": "Ad hoc news on the Commerzbank board offers, Dec 22",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/commerzbank-stock-four-board-members-offer-to-step-down/70694686"
+    },
+    {
+     "name": "Aktiencheck market briefing, Dec 22",
+     "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "UniCredit has built its Commerzbank position over many months against opposition from the German lender's management. In May Orlopp pledged to defend shareholders in the takeover battle, CNBC reported. By December 8 UniCredit held about 50.05% of the share capital including financial instruments, Reuters reports. Tensions flared earlier this month when UniCredit called for no confidence votes on every Commerzbank board member, which Commerzbank called an unnecessary escalation."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Four of the seven management board members have now offered to leave. Commerzbank shares traded at 32.74 euros on Tuesday morning, up from Monday's close of 32.13 euros. The wider German market was strong: the DAX closed Monday at 25,786.97, about 213 points short of 26,000, and the MDAX rose 1.28%. Tuesday's 32.74 euro price is about 1.9% above Monday's close, which was set before the announcement."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Commerzbank's minority shareholders now hold stakes in a company controlled by a single owner. Staff face the prospect of restructuring once UniCredit sets its plan. Business customers who borrow from Commerzbank will want to know whether credit policy changes under the new owner."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The extraordinary general meeting on February 4, 2027 elects a new supervisory board, which can then countersign the termination agreements. The four executives stay in place until successors are appointed, so naming them is the next milestone. UniCredit had asked for separate no confidence votes on all seven management board members. With four offering to leave and that request withdrawn, the other three remain in office, and investors will watch whether UniCredit seeks further changes after the meeting."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC on Commerzbank and UniCredit, May 8",
+      "url": "https://www.cnbc.com/2026/05/08/commerzbank-unicredit-takeover-talks-shareholders-banks-europe-battle.html"
+     },
+     {
+      "name": "Aktiencheck market briefing, Dec 22",
+      "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+     }
+    ]
+   }
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "number",
+  "headline": "The 10 year Treasury yield retakes 5%",
+  "points": [
+   "Rose more than 3 basis points Monday",
+   "Traders see 85% odds of a Jan hike",
+   "PCE inflation report due Wednesday"
+  ],
+  "stat": {
+   "value": "5.018%",
+   "label": "The 10 year Treasury yield Monday, its first move above 5% since December 9."
+  },
+  "watch": "Mortgages averaged 7.15% last week. The S&P 500 still rose 0.66% Monday.",
+  "icon": "bank",
+  "caption": "US borrowers face higher long term rates: the 10 year Treasury yield rose to 5.018% on Monday, back above 5% for the first time since December 9.\n\nCNBC reports traders price an 85% chance of a Fed rate hike in January.\n\nWednesday's PCE report is expected to show prices up 3.7% on the year.\n\nFreddie Mac's 30 year mortgage rate averaged 7.15% last week.\n\nMore at fiopoin.com\n\n#FIOPO #Treasury #InterestRates #Mortgage #Inflation"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "timeline",
+   "headline": "UniCredit takes the wheel at Commerzbank",
+   "points": [
+    "UniCredit holds about 50.05%",
+    "CEO and 3 board members offer to go",
+    "Shareholders meet on Feb 4"
+   ],
+   "timeline": [
+    {
+     "when": "Dec 8",
+     "what": "UniCredit stake reaches about 50.05%",
+     "status": "Control"
+    },
+    {
+     "when": "Dec 21",
+     "what": "Orlopp and 3 board members offer to go",
+     "status": "Offered"
+    },
+    {
+     "when": "Feb 4",
+     "what": "Commerzbank extraordinary meeting",
+     "status": "Next"
+    }
+   ],
+   "watch": "Commerzbank traded at 32.74 euros Tuesday. The DAX closed Monday at 25,786.97.",
+   "icon": "bank",
+   "caption": "Commerzbank's chief executive and three board members offered to step down Monday as UniCredit takes control of the German bank.\n\nReuters reports UniCredit held about 50.05% of the share capital by December 8.\n\nThe executives stay until successors take office, and shareholders meet on February 4.\n\nCommerzbank shares traded at 32.74 euros Tuesday morning.\n\nMore at fiopoin.com\n\n#FIOPO #Banking #UniCredit #Commerzbank #MergersAndAcquisitions"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "question",
+   "headline": "Chip export bill heads to Trump, 331 to 0",
+   "points": [
+    "House passed it 331 to 0 Monday",
+    "Kospi fell 2.19% on Tuesday",
+    "SK Hynix fell 5.21%"
+   ],
+   "question": {
+    "ask": "Who will feel the new US chip export rules more?",
+    "a": "China's buyers of AI chips",
+    "b": "US and allied chipmakers",
+    "fact": "The House passed it 331 to 0; Korea's Kospi fell 2.19% Tuesday."
+   },
+   "watch": "Trump's decision on signing; US PCE inflation Wednesday 8:30 a.m. ET.",
+   "icon": "chip",
+   "caption": "Korea's chip stocks took the first hit: SK Hynix fell 5.21% and the Kospi 2.19% Tuesday after Congress sent a chip export package to President Trump.\n\nThe House passed it 331 to 0, ABC News reports, and the EU said it regrets the MATCH Act.\n\nWho will feel the new US chip export rules more?\n\nA: China's buyers of AI chips\nB: US and allied chipmakers\n\nA or B?\n\n#FIOPO #Semiconductors #ExportControls #Korea #AI"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan",
+   "headline": "The World Bank expects China to grow 4.5% this year and slow to 4.3% in 2027",
+   "text": "China's growth is on track to reach 4.5% in 2026, the World Bank said in its China Economic Update released in Beijing on December 21, before easing to 4.3% in 2027 and 4.2% in 2028 as export growth moderates and the property adjustment continues. It said growth picked up in the third quarter on high tech investment and exports while household demand stays soft. The state think tank CASS sees 2027 growth at 4.5% to 4.6% in its baseline, SCMP reports.",
+   "you": "If you sell to or buy from China, plan for steady but softer demand in 2027 rather than a rebound.",
+   "sources": [
+    {
+     "name": "World Bank press release, Dec 21",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/investing-in-people-to-unlock-demand-and-opportunity-china-economic-update"
+    },
+    {
+     "name": "SCMP on the CASS forecast, Dec 21",
+     "url": "https://www.scmp.com/economy/article/3378853/china-gdp-poised-45-46-growth-2027-top-state-think-tank-says"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+   "headline": "Goyal briefs Parliament on trade deals with the US, EU and Canada in one week",
+   "text": "Commerce Minister Piyush Goyal was set to brief Parliament on December 22 on what he called a historic hat trick, Business Standard reports: India concluded talks with Canada on December 12, substantially concluded an interim deal with the US on December 14 and signed a free trade agreement with the EU on December 16. Eligible Indian goods face a 17% US tariff, with more than 1,850 product categories, about $16 billion of exports, exempt. The EU will cut tariffs on 99.5% of the value of its imports from India.",
+   "you": "If you import from or export to India, check how the new tariff schedules affect your products before signing 2027 contracts.",
+   "sources": [
+    {
+     "name": "Business Standard on Goyal's briefing, Dec 22",
+     "url": "https://www.business-standard.com/amp/india-news/parliament-winter-session-2026-goyal-to-speak-on-trade-agreements-today-126122200153_1.html"
+    },
+    {
+     "name": "Business Standard year end review, Dec 22",
+     "url": "https://www.business-standard.com/amp/economy/news/india-economy-us-eu-canada-fta-trade-deal-inflation-rupee-exports-lpg-crisis-126122200461_1.html"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Switzerland, Nordics",
+   "headline": "ECB chief economist Lane sees euro area inflation at 3.8% this year, easing to 2.4% in 2027",
+   "text": "Speaking in Dublin on December 21, ECB chief economist Philip Lane set out the December staff projections: headline inflation of 3.8% in 2026, 2.4% in 2027, 2.3% in 2028 and 1.9% in 2029. Core inflation is projected at 2.5% this year and 2.8% next year, and real growth at 1.3% in both years. A rise in core inflation next year is the reason the ECB is keeping policy tight.",
+   "you": "Euro borrowers should expect rates to stay high into 2027, because the ECB sees core inflation rising next year.",
+   "sources": [
+    {
+     "name": "ECB, speech by Philip Lane, Dec 21",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf, Iran, Israel, Turkey, Egypt",
+   "headline": "Egypt's central bank held rates at 20% as a 10% fuel price rise feeds into inflation",
+   "text": "The Central Bank of Egypt kept its overnight deposit rate at 20% and lending rate at 21% at its last meeting of 2026, Egypt Independent and Enterprise report. Headline and core inflation both rose to 14.3% in November, and fuel prices rose about 10% on December 10, Enterprise reports. The bank expects inflation to fall to its 7% target, plus or minus 2 points, in the fourth quarter of 2027. Its next meeting is January 28, 2027.",
+   "you": "If you hold Egyptian pounds or do business in Egypt, expect high borrowing costs and price pressure at least through the first quarter.",
+   "sources": [
+    {
+     "name": "Enterprise on the CBE decision, Dec 20",
+     "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+    },
+    {
+     "name": "Egypt Independent, Dec 18",
+     "url": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, South Africa, Kenya, Egypt, Ethiopia",
+   "headline": "Nigeria cut its capital budget 21% as debt service rose to 30.5% of spending",
+   "text": "Nigeria's revised 2026 budget cuts capital spending 21% to N25.47 trillion, about $18.23 billion, from N32.2 trillion, Ecofin Agency reports. Debt service rises about 28% to N20.29 trillion, 30.5% of the budget, while total federal spending falls 2.7% to N66.46 trillion. Revenue from January to October was about 44% below target, and oil output averaged 1.72 million barrels a day against 1.84 million assumed. President Tinubu signed the amended budget on December 16.",
+   "you": "Firms that rely on Nigerian government contracts should expect delayed or smaller project payments in 2027.",
+   "sources": [
+    {
+     "name": "Ecofin Agency on Nigeria's budget, Dec 21",
+     "url": "https://www.ecofinagency.com/news-finances/2112-62056-nigeria-cuts-capital-budget-by-more-than-20-for-second-straight-year"
+    },
+    {
+     "name": "Rio Times on the signing, Dec 2026",
+     "url": "https://www.riotimesonline.com/nigeria-amended-2026-budget-signed-tinubu-december-2026"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "Argentina's economy was flat in October and 1.8% smaller than a year earlier",
+   "text": "Economic activity was unchanged in October from September and fell 1.8% from October 2025, INDEC data released December 21 show, Rio Times reports; economists had expected a 1.2% fall. Eleven of fifteen sectors shrank, with commerce down 5.6% and manufacturing down 2.6%. Growth from January to October slowed to 0.7%. Bloomberg's headline called it a flatlining economy ahead of President Milei's reelection bid.",
+   "you": "Anyone exposed to Argentina's peso or bonds should watch for more weak data heading into the 2027 election year.",
+   "sources": [
+    {
+     "name": "Rio Times on INDEC activity data, Dec 21",
+     "url": "https://www.riotimesonline.com/argentina-economic-activity-october-2026/"
+    },
+    {
+     "name": "Bloomberg, Dec 21",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/argentine-economy-flatlines-ahead-of-milei-s-reelection-bid"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Cricket rights",
+   "headline": "IPL founder Lalit Modi predicts the next IPL media rights cycle will fetch at least $12 billion",
+   "text": "Modi told Business Today the 2028 to 2032 rights could reach at least $12 billion, about double the roughly $6 billion paid for the 2023 to 2027 cycle. He said the league could grow from two months to four or five and that AI companies could join the bidding. The figure is his prediction, not a deal.",
+   "you": "Global streamers are circling cricket rights, so subscription prices in India and abroad could rise when the next cycle sells.",
+   "sources": [
+    {
+     "name": "Business Today, Dec 20",
+     "url": "https://businesstoday.in/sports/ipl/story/why-lalit-modi-believes-netflix-amazon-ai-firms-will-battle-for-12-billion-ipl-rights-574553-2026-12-20"
+    }
+   ]
+  },
+  {
+   "topic": "Local TV",
+   "headline": "The Lakers say Charter is trying to walk away from a $3 billion local TV deal",
+   "text": "Charter's Spectrum SportsNet plans to shut down at the end of December and stop paying its roughly $200 million yearly rights fee, The Sporting Tribune reports via Yahoo Sports. The 20 year, $3 billion contract has about five and a half seasons left. Lakers president Lon Rosen called Charter's proposal one that amounts to theft. Charter hired The Raine Group to find a buyer.",
+   "you": "Lakers fans in Southern California should check how their TV or streaming package will carry games after December 31.",
+   "sources": [
+    {
+     "name": "Yahoo Sports (The Sporting Tribune), Dec 21",
+     "url": "https://sports.yahoo.com/sports-business/articles/lakers-warn-charter-legal-fight-192823281.html"
+    }
+   ]
+  },
+  {
+   "topic": "Golf league",
+   "headline": "TMRW Sports, the TGL operator founded by Tiger Woods and Rory McIlroy, is valued at $1.2 billion",
+   "text": "A new funding round values TMRW Sports at $1.2 billion, more than double its June 2024 value, Sportcal reports, citing the Financial Times. Bessemer Venture Partners and Dynasty Equity led the round, and Lewis Hamilton and Bolt Ventures also invested; the size was not disclosed. Getty Images became photography partner of WTGL, the seven team women's league run with the LPGA.",
+   "you": "Investors keep paying up for made for TV sports formats, so expect more new leagues and sponsorships competing for your viewing time.",
+   "sources": [
+    {
+     "name": "Sportcal, Dec 21",
+     "url": "https://www.sportcal.com/news/tmrw-sports-valued-at-1-2bn-after-new-funding-round-wtgl-nets-getty-deal/"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Indian cinema",
+   "headline": "Shah Rukh Khan's King has about ₹29.57 crore in India advance bookings before its December 24 release",
+   "text": "Advance sales in India reached ₹29.57 crore gross, about 8.37 lakh tickets, as of 8 a.m. on December 22, The Hollywood Reporter India reports, citing Sacnilk, with day one presales at ₹15.05 crore across 9,930 shows. North American opening day presales were $800,000 as of December 21. Siddharth Anand directs.",
+   "you": "Indian films now open big in North America and the Gulf, so book opening weekend shows early if you plan to go.",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter India, Dec 22",
+     "url": "https://www.hollywoodreporterindia.com/features/insight/king-advance-booking-shah-rukh-khan-eyes-his-biggest-north-american-start-indian-shows-set-to-increase"
+    }
+   ]
+  },
+  {
+   "topic": "Box office",
+   "headline": "Avengers: Doomsday set a North American opening record of $365 million in a record $465 million weekend",
+   "text": "Disney's film beat the $360 million record held by Spider-Man: Brand New Day, AP reports, and with Dune: Part Three at $78 million, the weekend totaled about $465 million, above the prior $437 million record, per Comscore. TheWrap reports $120.9 million from China, $55.9 million from the UK and $41.6 million from India. These are studio estimates until actual figures are confirmed.",
+   "you": "Premium screens will sell out through the holidays, so book large format seats early and compare matinee prices.",
+   "sources": [
+    {
+     "name": "AP via WFTV, Dec 21",
+     "url": "https://www.wftv.com/news/business/doomsday-leads-box/X2KCQDEKCU673D4FSE6XRQYZBQ/?outputType=amp"
+    },
+    {
+     "name": "TheWrap, Dec 21",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Space",
+   "headline": "SpaceX caught the Starship booster on Flight 16 and is trying to recover the whole rocket",
+   "text": "Starship launched Monday from Starbase, Texas, and the Super Heavy booster was caught by the tower's arms minutes later, Reuters reports via CNBC. The ship was due back for a tower catch about 22 hours after the booster; success would be the first full recovery of an orbital class rocket in one mission. NASA has put about $3.2 billion into Starship and SpaceX at least $15 billion.",
+   "you": "Cheaper reusable launches drive satellite internet capacity and price, so watch Starlink plans and the Artemis moon schedule.",
+   "sources": [
+    {
+     "name": "CNBC (Reuters) on Starship Flight 16, Dec 21",
+     "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+    },
+    {
+     "name": "Spaceflight Now, Dec 20",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    }
+   ]
+  },
+  {
+   "topic": "Nuclear power",
+   "headline": "Radiant's Kaleidos microreactor reached first criticality at Idaho National Laboratory",
+   "text": "The shipping container sized reactor, rated 1 megawatt of electricity, reached first criticality at the DOME test facility using its full commercial fuel load, Neutron Bytes reports. Next come full rated power and 150 hours of continuous unattended operation, ahead of deliveries to military and commercial customers starting in 2028.",
+   "you": "Portable reactors could power remote sites, bases and data centers; watch utility and defense contracts for signs of real demand.",
+   "sources": [
+    {
+     "name": "Neutron Bytes, Dec 19",
+     "url": "https://neutronbytes.com/2026/12/19/radiant-achieves-first-criticality-at-inls-dome"
+    }
+   ]
+  },
+  {
+   "topic": "AI models",
+   "headline": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 with a tool that builds editable 3D models",
+   "text": "Anthropic updated both models about three months after the 5.5 releases, TechCrunch reports, aiming at coding and legal work. A new 3D Build feature generates editable 3D models that can be exported to CAD software, and TechCrunch reports pricing stays the same for both models.",
+   "you": "Upgrades at flat prices let teams test new features without new budget, but check outputs before relying on them.",
+   "sources": [
+    {
+     "name": "TechCrunch, Dec 21",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 15",
+     "text": "The coronagraph on NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, enough to image nearby planets.",
+     "source": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+    },
+    {
+     "date": "Dec 17",
+     "text": "The FDA approved Glemway, the first weekly shot combining semaglutide and cagrilintide; its trial showed 22.7% mean weight loss at 68 weeks.",
+     "source": "PharmExec",
+     "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss"
+    },
+    {
+     "date": "Dec 19",
+     "text": "Virat Kohli scored 107 not out against Sri Lanka in Ahmedabad, his 88th international century and 57th in ODIs.",
+     "source": "NewsX",
+     "url": "https://www.newsx.com/sports/virat-kohli-creates-history-becomes-first-player-in-the-world-to-achieve-massive-odi-record-with-88th-international-century-ind-vs-sl-3rd-odi-300165/"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 5",
+     "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
+     "date": "Dec 11",
+     "text": "The Vera C. Rubin Observatory in Chile was inaugurated; its 3.2 gigapixel camera had found almost 50,000 asteroids by December 8.",
+     "source": "Rubin Observatory",
+     "url": "https://rubinobservatory.org/news/rubin-inauguration"
+    },
+    {
+     "date": "Dec 17",
+     "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+     "source": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "trending": {
+  "label": "Trending online",
+  "items": [
+   {
+    "where": "TikTok",
+    "text": "Huss huss huss, a Roblox basketball animation first posted on November 13, had over 116 million views on its original video by December 21, and its audio was used in more than 620,000 TikTok videos; Dictionary.com added an informal entry on December 18, Mashable reports."
+   },
+   {
+    "where": "TikTok and Instagram",
+    "text": "Costco passing about $489 million in tariff refunds and interest back to members through lower prices, including $7 off ground beef, was a rising news topic at 226,000 views an hour on December 21, Virlo's tracker shows."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Mashable via Yahoo, Dec 21",
+    "url": "https://www.yahoo.com/entertainment/articles/huss-huss-huss-internets-latest-165050713.html"
+   },
+   {
+    "name": "IBTimes on Costco refunds, Dec 20",
+    "url": "https://www.ibtimes.co.uk/costco-tariff-refunds-lower-prices-shoppers-1839853"
+   },
+   {
+    "name": "Virlo trending topics, Dec 21",
+    "url": "https://virlo.ai/trending"
+   }
+  ]
+ },
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "Sikkim's Tsomgo Lake in India's Himalayas moves to online permits on January 1.",
+   "text": "Sikkim will issue its restricted and protected area permits through an integrated online single window system from January 1, 2027, with travel agencies and tour operators registering from December 6, The Telegraph India reported on December 3. Registered agencies file each traveler's application and download a QR coded permit once it is approved, Deep Arrival reported on December 4, citing the state tourism portal. The state's eligibility guide lets eligible foreign visitors travel as far as Tsomgo Lake, also called Changu Lake, on the east route, while Nathu La on the same road is closed to foreign nationals.",
+   "you": "Book through a registered agency, ask who is filing your permit and when you will receive it, and get the furthest stop your group may visit in writing before you pay.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg/1280px-Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+    "alt": "Tsomgo Lake, also called Changu Lake, surrounded by mountains in East Sikkim, India",
+    "credit": "Indrajit Das",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Telegraph India, Dec 3",
+     "url": "https://www.telegraphindia.com/states/integrated-system-for-sikkim-tour-permits-to-go-online-from-january-1-prnt/cid/2192481"
+    },
+    {
+     "name": "Deep Arrival, Dec 4",
+     "url": "https://deeparrival.com/news/sikkim-online-tourist-permits-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Venice will charge day visitors on 72 days in 2027, and booking 10 days ahead halves the fee.",
+   "text": "Venice's access fee for day visitors to the historic center will apply on 72 days from March 26 to August 15, 2027, the city said on October 15. The fee is 5 euros if paid by midnight on the tenth day before the visit and 10 euros from the ninth day before, under rules the city announced on November 25. It applies from 8:30 a.m. to 4:30 p.m., with two unbroken runs from April 23 to May 2 and May 28 to June 6, plus the Easter and mid August weekends.",
+   "you": "Check your dates against the calendar on cda.ve.it, where exemptions are listed, and pay at least 10 days ahead if your day trip lands on a fee day.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+    "alt": "Panorama of the Grand Canal and the Rialto Bridge in Venice",
+    "credit": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"
+   },
+   "sources": [
+    {
+     "name": "City of Venice, Nov 25",
+     "url": "https://live.comune.venezia.it/it/2026/11/contributo-di-accesso-2027-5-euro-chi-prenota-dieci-giorni-prima"
+    },
+    {
+     "name": "City of Venice, Oct 15",
+     "url": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-il-calendario-2027"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Thailand approved a 450 baht entry fee for foreign tourists, starting with air arrivals.",
+   "text": "Thailand's Cabinet approved a flat 450 baht entry fee per foreign tourist on December 15, covering multiple entries within 30 days and including insurance coverage, The Nation reported. Collection starts for air arrivals 180 days after the rule is published in the Royal Gazette, and for land and sea arrivals a year later. Children aged two or under, international transit passengers and work permit holders are among eight exempt groups, and travelers can pay in the ticket price, online, by app or at kiosks. The government expects about 14.9 billion baht a year for attractions, safety and tourist insurance.",
+   "you": "Once collection starts, check whether your airfare already includes the fee before paying it separately, and keep the receipt for re-entry within 30 days.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg/1280px-Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+    "alt": "Entrance to the ordination hall at Wat Arun temple in Bangkok, Thailand",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Nation via Jiji Press, Dec 15",
+     "url": "https://jen.jiji.com/partners/nation/20261215NATION-40074674/"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "1873",
+   "by": "Liaquat Ahamed",
+   "where": "Shortlisted for the 2026 FT Business Book of the Year",
+   "text": "Ahamed tells the story of the 19th century railway boom, the bond bust that ended it and the long depression that followed. A useful history in a week when central banks on three continents raised rates or held them high.",
+   "sources": [
+    {
+     "name": "Keen On America with Andrew Hill on the FT shortlist, Dec 7",
+     "url": "https://keenon.substack.com/p/six-business-books-to-be-thankful"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "an open field",
+   "by": "Netflix documentary short",
+   "where": "Netflix, from December 1, 2026",
+   "text": "A short documentary on the 2019 Ethiopian Airlines Boeing 737 MAX 8 crash and the villagers who helped at the site. It shows what flight software failures meant on the ground, years after the engineering inquiries.",
+   "sources": [
+    {
+     "name": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+    }
+   ]
+  }
+ ],
+ "events": {
+  "global": [
+   {
+    "when": "Dec 22, 10 a.m. ET",
+    "what": "US consumer confidence for December, Conference Board",
+    "where": "New York",
+    "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+   },
+   {
+    "when": "Dec 22",
+    "what": "US Treasury sells $13 billion of 20 year bonds",
+    "where": "US Treasury, Washington",
+    "url": "https://aktiencheck.de/en/artikel/boerse-heute-10-punkte-2026-12-22"
+   },
+   {
+    "when": "Dec 22",
+    "what": "Starship Flight 16 ship returns for a tower catch attempt",
+    "where": "Starbase, Texas",
+    "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+   },
+   {
+    "when": "Dec 23",
+    "what": "US Q3 GDP third estimate and November PCE inflation, 8:30 a.m. ET",
+    "where": "Bureau of Economic Analysis, Washington",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "when": "Dec 23",
+    "what": "Bank of Japan minutes of the October meeting, 8:50 a.m.",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Dec 23",
+    "what": "Bank of Thailand rate decision",
+    "where": "Bank of Thailand, Bangkok",
+    "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+   },
+   {
+    "when": "Dec 23",
+    "what": "ECB rate increase takes effect, deposit rate 2.75%",
+    "where": "Frankfurt",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   },
+   {
+    "when": "Dec 24",
+    "what": "US stock markets close early at 1 p.m. ET",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Dec 24",
+    "what": "Shah Rukh Khan's King opens in theaters",
+    "where": "India",
+    "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+   },
+   {
+    "when": "Dec 24, 5 p.m. UK",
+    "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Dec 25",
+    "what": "US stock markets closed for Christmas",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Dec 25",
+    "what": "Tokyo consumer prices for December, 8:30 a.m. JST",
+    "where": "Ministry of Internal Affairs and Communications, Tokyo",
+    "url": "https://www.e-stat.go.jp/release-calendar/detail/00200573/202612250830"
+   },
+   {
+    "when": "Dec 28",
+    "what": "Bank of Japan summary of opinions from the December meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Bank of Russia publishes summary of its key rate discussion",
+    "where": "Moscow",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "when": "Dec 31",
+    "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+    "where": "Lebanon",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "US stock markets closed for New Year's Day",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+    "where": "Worldwide, FIFA",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Planned US suspension of South Africa from AGOA",
+    "where": "Washington",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "LVCC, the Venetian and C Space, Las Vegas",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 8, 2027",
+    "what": "Kenya aviation workers' suspended strike notice runs out",
+    "where": "Kenya, airports not named",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "US and China trade truce expires; Trump said Dec 10 it will be extended, with no new deadline",
+    "where": "Washington and Beijing",
+    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+    "where": "The Beverly Hilton, Beverly Hills",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+    "where": "London (UK Takeover Code)",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos, Switzerland",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 21 to 22, 2027",
+    "what": "Bank of Japan policy meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Jan 25, 2027",
+    "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+    "where": "Washington, venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 28, 2027",
+    "what": "Central Bank of Egypt rate decision",
+    "where": "Cairo",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Feb 4, 2027",
+    "what": "Commerzbank extraordinary general meeting",
+    "where": "Frankfurt, venue not yet listed",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Mar 27 to May 30, 2027",
+    "what": "IPL 2027 season, tentative dates",
+    "where": "India, venues not yet listed",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Produced Water Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "UK edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "11th Annual Permian Basin Conference",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "Sep 15 to 17",
+    "what": "Argentina edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia edition, dates not yet listed",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition, dates not yet listed",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society annual events",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Bureau of Economic Analysis schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "NYSE holiday calendar",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "name": "Bank of Japan meeting schedule",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "name": "Reserve Bank of Australia schedule",
+    "url": "https://www.rba.gov.au/schedules-events/"
+   },
+   {
+    "name": "Stock Titan on the Nasdaq 100 changes",
+    "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+   },
+   {
+    "name": "Federal Reserve meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "World Economic Forum on Davos 2027",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   }
+  ]
+ }
+}

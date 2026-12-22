@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The Senate passed three AI chip export bills aimed at China; the House takes them up as Nvidia climbs.](https://fiopoin.com/): Monday, December 21, 2026. Nvidia and other US chipmakers face tighter China export rules after the Senate passed three AI chip bills by unanimous consent on Sunday.
-- [Chips and policy: The Senate passed three AI chip export bills aimed at China by unanimous consent; the House takes them up Monday.](https://fiopoin.com/news/2026-12-21/the-senate-passed-three-ai-chip-export-bills-aimed-at-china-by.html)
-- [Rates and markets: The 10 year Treasury yield sits at 4.98% as a short Christmas week waits on Wednesday's inflation data.](https://fiopoin.com/news/2026-12-21/the-10-year-treasury-yield-sits-at-4-98-percent-as-a-short-christmas.html)
-- [Energy and security: Brent rose to $90.57 as Iran widened attacks on tankers and the Houthis struck near a Saudi refinery port.](https://fiopoin.com/news/2026-12-21/brent-rose-to-90-57-as-iran-widened-attacks-on-tankers-and-the-houthis.html)
-- [Deals: Germany's MTU Aero Engines may challenge Advent and Bain's £8.8 billion offer for GKN Aerospace owner Melrose.](https://fiopoin.com/news/2026-12-21/germany-s-mtu-aero-engines-may-challenge-advent-and-bain-s-8-8-billion.html)
+- [The 10 year Treasury yield is back above 5% as traders bet on a January Fed hike.](https://fiopoin.com/): Tuesday, December 22, 2026. US borrowers face higher long term rates: the 10 year Treasury yield rose to 5.018% on Monday, back above 5% for the first time since December 9.
+- [Rates and markets: The 10 year Treasury yield retook 5% as stocks rose a fourth day ahead of Wednesday's inflation report.](https://fiopoin.com/news/2026-12-22/the-10-year-treasury-yield-retook-5-percent-as-stocks-rose-a-fourth-day.html)
+- [Chips and trade: Congress sent the chip export package to Trump 331 to 0, and Korea's chip stocks fell hardest in Asia.](https://fiopoin.com/news/2026-12-22/congress-sent-the-chip-export-package-to-trump-331-to-0-and-korea-s.html)
+- [Energy and conflict: Iran's Guards said two more tankers hit mines near Hormuz while Brent held near $90.](https://fiopoin.com/news/2026-12-22/iran-s-guards-said-two-more-tankers-hit-mines-near-hormuz-while-brent.html)
+- [Banking: Commerzbank's chief executive and three board members offered to step down as UniCredit takes control.](https://fiopoin.com/news/2026-12-22/commerzbank-s-chief-executive-and-three-board-members-offered-to-step.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Tuesday, December 22, 2026: The 10 year Treasury yield is back above 5% as traders bet on a January Fed hike.](https://fiopoin.com/archive/2026-12-22.html)
 - [Monday, December 21, 2026: The Senate passed three AI chip export bills aimed at China; the House takes them up as Nvidia climbs.](https://fiopoin.com/archive/2026-12-21.html)
 - [Sunday, December 20, 2026: The Fed's rate tops out at 4.25% and mortgages cost 7.15%; Wednesday's inflation report sets the next step.](https://fiopoin.com/archive/2026-12-20.html)
 - [Saturday, December 19, 2026: Brent rose more than 6% this week to $90.01 as tanker attacks spread; US gas sits 45 cents above a year ago.](https://fiopoin.com/archive/2026-12-19.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Wednesday, November 25, 2026: The AI chip selloff spreads to Asia: Korea's KOSPI falls 6.2% as Samsung drops nearly 10%.](https://fiopoin.com/archive/2026-11-25.html)
 - [Tuesday, November 24, 2026: Stocks have their best day since April 2025, but a December Fed hike looks near certain.](https://fiopoin.com/archive/2026-11-24.html)
 - [Monday, November 23, 2026: Nvidia brings back Jensen Huang after Wall Street's worst week since 2020.](https://fiopoin.com/archive/2026-11-23.html)
-- [Sunday, November 22, 2026: Tankers hit near Hormuz as Iran vows to break the blockade. Here is how it reaches your gas tank.](https://fiopoin.com/archive/2026-11-22.html)
