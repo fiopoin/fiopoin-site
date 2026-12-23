@@ -869,5 +869,47 @@
    "substack_comments": "none new",
    "readiness": "Chrome LinkedIn OK; built-in browser Substack as rajendraghimire OK; Zapier LinkedIn connection Rajendra Ghimire OK"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "theme": "Christmas: produced water from ghost to value creator; 2027 from permits to execution",
+  "hook": "Merry Christmas from our family to yours.",
+  "text": "Merry Christmas from our family to yours.\n\nFor most of our history, produced water has been a ghost: lifted from deep underground, unseen, uncounted, and sent back down.\n\nIn recent years the ghost has stepped into the light. The conversation now is about produced water as new water, as a value creator, and how water will be priced as new demand meets new supply.\n\nThe journey started in Houston in February. In August I opened the @Produced Water Society Permian Basin Conference in Midland with The Ghost and the Watershed. Then Rice University's Water Nexus Conference in September, Neuquén, Argentina in October, an SPE Live on data center cooling, and in December, IDWS in Jeddah and a panel in Rabigh.\n\nWe started with volume: the Permian lifts more than a billion gallons of water a day. We ended with value: what that water is worth, who pays for it, who permits it, and where the salt goes.\n\nData centers and AI asked for firm water. Geothermal asked for makeup water. Saudi Arabia showed how to plan for water security. Neuquén showed what a clear rule can do.\n\nThe sharpest thinking came from you, in the comments: who owns the pressure under a neighbor's land, why the concentrate belongs in the price, and whether treated produced water should be priced gross or net of disposal.\n\n2027 has to be about execution. Here is where I think the value is:\n\n1. Permits to projects. @NGL Energy Partners LP, @Western Midstream and Texas Pacific Water Resources (@Texas Pacific Land Corporation (TPL)) have accepted the terms of their @Texas Commission on Environmental Quality draft permits to discharge treated produced water in the Pecos watershed. Public meetings are in Pecos on January 20 to 22. At full build, the three add up to about 29.6 million gallons a day kept out of disposal wells.\n2. Salt to product. One 100,000 barrel a day project leaves about 710,000 tons of salt a year. Recovered as product, with lithium where the brine carries it, salt becomes revenue, not a disposal bill.\n3. Value set by new demand. Today's $0.75 to $1.25 a barrel disposal fee is only the floor. Data centers, AI and power will set what treated water is worth, and the industry has to manage produced water or risk curtailed production. Treating today's 722 million gallons a day of disposal at about 50% recovery would return about 361 million gallons of clean water a day for our industry, our communities and the next generation.\n\nThank you to Zacariah Hildenbrand, Ph.D., Robert Ballantyne, Laura Capper, Steve Coffee, Joy Rosen-Mioduchowski, John Pantano and Martin Gonzalo Herrera for the conversations that shaped this year.\n\nWishing you peace, good health and time with the people who matter most. The series returns on December 28.\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#MerryChristmas #ProducedWater #WaterSecurity #EnergyExpansion #CircularEconomy",
+  "note_text": "Merry Christmas from our family to yours.\n\nFor most of our history, produced water has been a ghost: lifted from deep underground, unseen, uncounted, and sent back down.\n\nIn recent years the ghost has stepped into the light. The conversation now is about produced water as new water, as a value creator, and how water will be priced as new demand meets new supply.\n\nThe journey started in Houston in February. In August I opened the Produced Water Society Permian Basin Conference in Midland with The Ghost and the Watershed. Then Rice University's Water Nexus Conference in September, Neuquén, Argentina in October, an SPE Live on data center cooling, and in December, IDWS in Jeddah and a panel in Rabigh.\n\nWe started with volume: the Permian lifts more than a billion gallons of water a day. We ended with value: what that water is worth, who pays for it, who permits it, and where the salt goes.\n\nData centers and AI asked for firm water. Geothermal asked for makeup water. Saudi Arabia showed how to plan for water security. Neuquén showed what a clear rule can do.\n\nThe sharpest thinking came from you, in the comments: who owns the pressure under a neighbor's land, why the concentrate belongs in the price, and whether treated produced water should be priced gross or net of disposal.\n\n2027 has to be about execution. Here is where I think the value is:\n\n1. Permits to projects. NGL, Western Midstream and Texas Pacific Water Resources have accepted the terms of their TCEQ draft permits to discharge treated produced water in the Pecos watershed. Public meetings are in Pecos on January 20 to 22. At full build, the three add up to about 29.6 million gallons a day kept out of disposal wells.\n2. Salt to product. One 100,000 barrel a day project leaves about 710,000 tons of salt a year. Recovered as product, with lithium where the brine carries it, salt becomes revenue, not a disposal bill.\n3. Value set by new demand. Today's $0.75 to $1.25 a barrel disposal fee is only the floor. Data centers, AI and power will set what treated water is worth, and the industry has to manage produced water or risk curtailed production. Treating today's 722 million gallons a day of disposal at about 50% recovery would return about 361 million gallons of clean water a day for our industry, our communities and the next generation.\n\nThank you to Zacariah Hildenbrand, Ph.D., Robert Ballantyne, Laura Capper, Steve Coffee, Joy Rosen-Mioduchowski, John Pantano and Martin Gonzalo Herrera for the conversations that shaped this year.\n\nWishing you peace, good health and time with the people who matter most. The series returns on December 28.\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+  "figures": {
+   "pecos_three_full_build_mgd": 29.63,
+   "salt_t_yr_per_100k_bbl": 710000,
+   "disposal_usd_bbl": [
+    0.75,
+    1.25
+   ],
+   "disposal_mgd": 722,
+   "returned_mgd_at_50pct": 361
+  },
+  "sources": [
+   "TXPWC 2026 Report to the Texas Legislature",
+   "TCEQ admin packages (Dec 2 entry)",
+   "Western Midstream release Dec 11 2026",
+   "NGL Nov 10 2026",
+   "Texas Pacific Water Resources release Dec 18 2026 (acceptance per Raj)"
+  ],
+  "tags": [
+   "Produced Water Society 15980345",
+   "NGL Energy Partners LP 5023318",
+   "Western Midstream 46264341",
+   "Texas Pacific Land Corporation (TPL) 8278656",
+   "Texas Commission on Environmental Quality 2955"
+  ],
+  "person_tags": [],
+  "post_urn": "urn:li:share:7541517528649588737",
+  "image_urn": "urn:li:image:D4E10AQFNNXOyoaqwEA",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-23.png",
+  "posted_via": "Zapier post_member_image_update 14:59 UTC Dec 23 (bytes 282,337 match)",
+  "posted": true,
+  "live_check": "skipped: Chrome extension not connected at 14:57 UTC; lock and scheduled task checks passed",
+  "pending": [
+   "note",
+   "person_tags: Zacariah Hildenbrand, Robert Ballantyne, Laura Capper, Steve Coffee, Joy Rosen-Mioduchowski, John Pantano, Martin Gonzalo Herrera"
+  ]
  }
 ]
