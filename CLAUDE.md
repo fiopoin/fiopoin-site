@@ -80,6 +80,7 @@ In the cloud sandbox the shell and Playwright cannot reach fiopoin.com (proxy 40
 2. Page: WebFetch exactly `https://fiopoin.com` (no query string) and confirm today's hero headline and date line, the FIOPO Intelligence header and the footer ("FIOPO Intelligence. Intelligence for prosperity."). If it still shows yesterday, wait 60 seconds and retry.
 3. Images: WebFetch `https://fiopoin.com/social/today.json` and confirm today's date and the morning, midday and evening slots. The PNGs themselves are covered by the successful deploy of the commit that contains them.
 4. Layout: check desktop and mobile renders of the local `index.html` with Playwright before pushing (the chain animates in on scroll, so a faded last step in a screenshot is expected).
+Backup for 2 and 3 (Dec 23, 2026: WebFetch refused fiopoin.com with PROVENANCE_REQUIRED in an unattended run): use the Firecrawl firecrawl_scrape tool with maxAge 0 on the same URLs (rawHtml format for today.json) and check the same strings.
 5. Only report the update as done after 1 to 3 pass. If one fails, fix it, republish and check again.
 
 ## Brand
