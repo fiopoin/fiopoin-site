@@ -49,5 +49,40 @@
     ],
     "posted_at": "2026-12-21",
     "approved": "Raj replied \"post\" Dec 21, 2026"
+  },
+  {
+    "post_urn": "urn:li:share:7541514525238476801",
+    "author": "Steve Coffee (quoting Water Positive on the G20 Doral Declaration)",
+    "date": "2026-12-23",
+    "url": "https://www.linkedin.com/posts/stevecoffee_a-good-sign-for-water-for-the-year-ahead-share-7541514525238476801-EhEv/",
+    "comment_text": "Steve Coffee, agreed. The G20 Doral Declaration of December 15 says water reuse, alongside desalination, can contribute to long term water resilience. It also welcomes the G20 Water Reuse Initiative launched in Houston in September, built on fit-for-purpose reuse.\n\nProduced water belongs in that count. The Texas Produced Water Consortium reports 1,063 million gallons a day produced in the Permian in 2025, and about two thirds of it went to disposal.\n\nReuse and desalination both end in a salt question. Plan for the concentrate and those volumes become supply.\n\nWhich table should water join next: energy, food or data centers?",
+    "status": "drafted",
+    "sources": [
+      "https://www.bundesregierung.de/resource/blob/2196306/2466782/b367a1e127b0d1a73e2ee72a98e79c15/2026-12-15-g20-doral-declaration-data.pdf?download=1",
+      "https://www.epa.gov/newsreleases/epa-administrator-zeldin-launches-g20-initiative-advance-water-security",
+      "Texas Produced Water Consortium 2026 report (1,063 MGD produced, 722 MGD disposal, 2025)"
+    ]
+  },
+  {
+    "post_urn": "urn:li:share:7541484875091128321",
+    "author": "Steve Coffee",
+    "date": "2026-12-23",
+    "url": "https://www.linkedin.com/posts/stevecoffee_indigenous-operators-now-account-for-over-share-7541484875091128321-BLrg/",
+    "comment_text": "Steve Coffee, well said. In a mature field the water plan is part of the production plan.\n\nThe Permian shows what happens when volumes grow faster than reuse. The Texas Produced Water Consortium counts 1,063 million gallons a day of produced water in 2025, and about two thirds still went to disposal.\n\nNigeria's operators have a chance to design for reuse from the start: separate well, treat to fit the use, and plan early where the salt goes.\n\nWhat would help local operators most right now: data, financing or shared infrastructure?",
+    "status": "drafted",
+    "sources": [
+      "Texas Produced Water Consortium 2026 report (1,063 MGD produced, 722 MGD disposal, 2025)"
+    ]
+  },
+  {
+    "post_urn": "urn:li:ugcPost:7541489052362072064",
+    "author": "Steve Coffee (quoting Alejandro Sturniolo, Vaca Muerta hidden water footprint)",
+    "date": "2026-12-23",
+    "url": "https://www.linkedin.com/posts/stevecoffee_great-post-crucial-distinction-treating-ugcPost-7541489052362072064-RYKJ/",
+    "comment_text": "Steve Coffee, Alejandro Sturniolo, an important point. Recovering a cubic meter is not the same as saving one, and the biggest hidden line is often the concentrate.\n\nProduced water is a salt management problem first. Salt does not burn off or break down. Every treatment step moves it somewhere, and inland it cannot go back to the sea.\n\nA fair footprint counts the energy, the chemicals and where the brine ends up. Then reuse inside the fence and replenishment outside it can be compared on the same basis.\n\nShould concentrate disposal sit inside the footprint, or as its own line?",
+    "status": "drafted",
+    "sources": [
+      "Raj's stated position: produced water is a salt management problem; plan for the concentrate (VOICE.md)"
+    ]
   }
 ]
