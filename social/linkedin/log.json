@@ -908,10 +908,11 @@
   "posted": true,
   "live_check": "skipped: Chrome extension not connected at 14:57 UTC; lock and scheduled task checks passed",
   "pending": [
-   "note",
-   "person_tags: Zacariah Hildenbrand, Robert Ballantyne, Laura Capper, Steve Coffee, Joy Rosen-Mioduchowski, John Pantano, Martin Gonzalo Herrera"
+   "handed to Raj: Substack Note",
+   "handed to Raj: person tags (Zacariah Hildenbrand, Robert Ballantyne, Laura Capper, Steve Coffee, Joy Rosen-Mioduchowski, John Pantano, Martin Gonzalo Herrera)"
   ],
   "retry1_2026-12-23T1544": "9:44 AM CT: Chrome extension not connected and built-in browser tools absent; Note and person tags still pending. Retries at 10:30 and 11:30 AM CT.",
-  "retry2_2026-12-23T1630": "10:30 AM CT: Chrome extension still not connected, built-in browser tools absent; Note and person tags still pending. Final retry 11:30 AM CT hands off to Raj."
+  "retry2_2026-12-23T1630": "10:30 AM CT: Chrome extension still not connected, built-in browser tools absent; Note and person tags still pending. Final retry 11:30 AM CT hands off to Raj.",
+  "retry3_2026-12-23T1730": "11:30 AM CT: browsers still unreachable; handed to Raj (card, exact Note text, 7 names and post link); PushNotification sent."
  }
 ]
