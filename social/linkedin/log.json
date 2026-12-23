@@ -900,7 +900,14 @@
       "Texas Pacific Land Corporation (TPL) 8278656",
       "Texas Commission on Environmental Quality 2955"
     ],
-    "person_tags": [],
+    "person_tags": [
+      "Zacariah Hildenbrand, Ph.D.",
+      "Robert Ballantyne",
+      "Laura Capper",
+      "Steve Coffee",
+      "Joy Rosen-Mioduchowski",
+      "John Pantano"
+    ],
     "post_urn": "urn:li:share:7541517528649588737",
     "image_urn": "urn:li:image:D4E10AQFNNXOyoaqwEA",
     "image_url": "https://fiopoin.com/social/linkedin/2026-12-23.png",
@@ -908,7 +915,7 @@
     "posted": true,
     "live_check": "skipped: Chrome extension not connected at 14:57 UTC; lock and scheduled task checks passed",
     "pending": [
-      "handed to Raj: person tags (Zacariah Hildenbrand, Robert Ballantyne, Laura Capper, Steve Coffee, Joy Rosen-Mioduchowski, John Pantano, Martin Gonzalo Herrera)"
+      "person_tags: Martin Gonzalo Herrera (no clear match in the mention list; top result was a 2nd degree process consultant. Raj to tag by hand if wanted)"
     ],
     "retry1_2026-12-23T1544": "9:44 AM CT: Chrome extension not connected and built-in browser tools absent; Note and person tags still pending. Retries at 10:30 and 11:30 AM CT.",
     "retry2_2026-12-23T1630": "10:30 AM CT: Chrome extension still not connected, built-in browser tools absent; Note and person tags still pending. Final retry 11:30 AM CT hands off to Raj.",
@@ -952,6 +959,8 @@
         "their": "If priced net, who pays the disposal vs treatment delta? The producer should pay the treater the disposal cost; it becomes a sunk cost to the producer.",
         "text": "Thank you, Ben. That is the right question. Net does not make the treatment cost go away. It only says who carries the disposal the plant replaces. As you describe it, the producer pays the treater roughly what disposal would have cost, and the buyer of the treated water pays the rest. So net is the price the end buyer sees, not what the plant earns. How would you book that payment on the producer's side?"
       }
-    ]
+    ],
+    "note_posted": "2026-12-23T23:50:22Z by hourly catch-up (built-in browser, chart attached, no link card, posted once)",
+    "catchup_2026-12-23T2350": "Built-in browser reachable but signed out of LinkedIn; Note posted via built-in browser (Substack signed in as rajendraghimire); 6 of 7 person tags added via Chrome editor, reload confirmed mentions and image intact."
   }
 ]
