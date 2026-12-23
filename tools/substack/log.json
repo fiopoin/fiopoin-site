@@ -460,6 +460,14 @@
       "blocked": "Fifth day: Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, nothing emailed.",
       "new_drafts": 0,
       "_note": "last_run_at unchanged so the first clean run covers the backlog."
+    },
+    "2026-12-23": {
+      "status": "blocked_wrong_account",
+      "checked_at": "2026-12-23T17:49:00-06:00",
+      "handle": "rajendraghimire",
+      "blocked": "Sixth day: run fired 5:48 PM CT (scheduled 7:41 AM). Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, nothing emailed.",
+      "new_drafts": 0,
+      "_note": "last_run_at unchanged so the first clean run covers the backlog."
     }
   },
   "weeks": {
