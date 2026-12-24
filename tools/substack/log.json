@@ -674,6 +674,15 @@
         "emailed": false,
         "note": "4:05 PM run fired 5:48 PM CT. Dec 23 Time Fixers found on Instagram (4:00 PM CT, Building the Eiffel Tower, 1889). Dec 23 joke https://www.instagram.com/p/DhTHVimJciy/ also out. Chrome Substack session still Raj's personal account (rajendraghimire), sixth day. Nothing drafted or published. One send_later retry at about 6:35 PM CT. Pending: Dec 17 to 23 jokes and Time Fixers, Dec 13 joke draft 229234755. Retry at 6:35 PM CT: Chrome extension not reachable (last seen on Raj's Substack account); nothing posted; Raj notified."
       }
+    },
+    "2026-12-24": {
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhWOdrHFBYQ/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-24.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 5:56 PM CT. Dec 24 Time Fixers found on Instagram (4:00 PM CT, Karl Drais and the running machine, 1817). Dec 24 joke https://www.instagram.com/p/DhVsIszjWlU/ also out and not posted. Chrome Substack session still Raj's personal account (rajendraghimire), seventh day. Nothing drafted or published. One send_later retry at about 6:42 PM CT. Pending: Dec 17 to 24 jokes and Time Fixers, Dec 13 joke draft 229234755."
+      }
     }
   },
   "ea_retry": {
@@ -687,6 +696,7 @@
     "2026-12-21joke_chrome": true,
     "2026-12-21timefixers_chrome": true,
     "2026-12-22timefixers_chrome": true,
-    "2026-12-23timefixers_chrome": true
+    "2026-12-23timefixers_chrome": true,
+    "2026-12-24timefixers_chrome": true
   }
 }
