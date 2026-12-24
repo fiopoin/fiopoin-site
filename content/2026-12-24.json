@@ -1,0 +1,1333 @@
+{
+ "date": "2026-12-24",
+ "date_long": "Thursday, December 24, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "The US and China extended their trade truce by six months, to July 10, 2027.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "Jul 10",
+    "text": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday the truce now runs to July 10, 2027, instead of ending January 10. China's commerce ministry confirmed it Thursday."
+   },
+   {
+    "label": "The cause",
+    "value": "30%",
+    "text": "Under the truce agreed in 2025, cumulative US tariffs on Chinese goods fell from 145% to 30% and China's on US goods from 125% to 10%, Al Jazeera reports. The deadline had been weeks away."
+   },
+   {
+    "label": "Supply chains",
+    "value": "Rare earths",
+    "text": "The original deal also paused US port fees on China linked ships and delayed China's rare earth export controls by a year, Supply Chain Dive reports. Factories that rely on those inputs get more time."
+   },
+   {
+    "label": "Markets",
+    "value": "+1.9%",
+    "text": "Taiwan's Taiex rose 1.9% and TSMC 2.7% on Thursday, AP reports. One risk remains open: President Trump has until January 1 to act on a chip export bill China has warned it will answer."
+   },
+   {
+    "label": "You",
+    "value": "Plan ahead",
+    "text": "Importers can price orders through mid 2027 with more confidence, but should keep a plan for chip and rare earth curbs if the export bill becomes law."
+   }
+  ],
+  "caption": "Sources: Al Jazeera, Dec 24; Supply Chain Dive, Dec 23; AP via ClickOnDetroit, Dec 24; Eurasia Business News, Dec 23. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,378.44",
+   "note": "Wed, +0.82%; Dow 50,106.46",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$90.65",
+   "note": "Wed settle, -3.5%; ends five day run",
+   "dir": "down"
+  },
+  {
+   "label": "Nikkei 225",
+   "value": "60,517.11",
+   "note": "Thu, +0.5%; Taiex +1.9%",
+   "dir": "up"
+  },
+  {
+   "label": "10 yr Treasury",
+   "value": "5.02%",
+   "note": "Wed, up 1 bp; 2 year 4.86%",
+   "dir": "up"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$47,142",
+   "note": "Thu 10:50 IST; 24h low $45,500",
+   "dir": "flat"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.35",
+   "note": "Dec 23, AAA; 2 cents lower in a week",
+   "dir": "down"
+  }
+ ],
+ "calc": {
+  "gas_now": 3.35,
+  "gas_year_ago": 2.85,
+  "gas_note": "US average $3.35 on December 23, 2026, down 2 cents from a week earlier and 28 cents from a month earlier (AAA, via Yahoo Finance). The year ago figure of $2.85 is from AAA's December 22 report."
+ },
+ "yesterday": {
+  "label": "Wednesday, December 23",
+  "items": [
+   {
+    "label": "Stocks",
+    "text": "The S&P 500 rose 0.82% to 7,378.44, the Nasdaq 1.14% and the Dow 0.65% to 50,106.46; Nvidia gained 4.4%."
+   },
+   {
+    "label": "Inflation",
+    "text": "Core PCE prices rose 3.4% in the year to November and headline prices 3.8%; third quarter growth held at 4.3%."
+   },
+   {
+    "label": "Trade",
+    "text": "The US and China extended their trade truce by six months to July 10, 2027."
+   },
+   {
+    "label": "Oil",
+    "text": "Brent fell 3.5% to $90.65 after President Trump said there is no immediate plan to attack Iran."
+   },
+   {
+    "label": "Deals",
+    "text": "Altria and Japan Tobacco made a best and final offer of £40 a share in cash for Imperial Brands, about £30 billion."
+   },
+   {
+    "label": "Europe",
+    "text": "The STOXX 600 rose 1% to 657.07, a fifth straight gain, led by industrials and defence."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Eurasia Business News on the US close, Dec 23",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "name": "Admirals on November PCE (BEA data), Dec 23",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
+   },
+   {
+    "name": "Al Jazeera on the trade truce, Dec 24",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "name": "The Nation on oil, Dec 23",
+    "url": "https://www.nationthailand.com/news/world/40075000"
+   },
+   {
+    "name": "Tobacco Reporter on the Imperial offer, Dec 23",
+    "url": "https://tobaccoreporter.com/2026/12/23/altria-jt-make-best-and-final-offer-in-imperial-bid/"
+   },
+   {
+    "name": "Business Recorder (Reuters) on European shares, Dec 23",
+    "url": "https://www.brecorder.com/news/40455127/european-shares-extend-winning-run-as-defence-sector-gains"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "money",
+   "topic": "Markets and inflation",
+   "headline": "The S&P 500 rose 0.82% and the Dow closed above 50,000 as core PCE inflation reached 3.4%.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for borrowers, savers and shoppers"
+   },
+   "happened": "The S&P 500 gained 60.37 points, or 0.82%, to 7,378.44 on Wednesday, the Nasdaq composite 1.14% to 25,028.96 and the Dow 0.65% to 50,106.46, Eurasia Business News reports. Ten of 11 sectors rose. Earlier the Commerce Department said core PCE prices rose 0.2% in November and 3.4% on the year, above the 3.3% forecast, while headline prices rose 3.8%. Third quarter growth held at a 4.3% annual rate.",
+   "happening": "Futures put the chance of a quarter point Fed rate increase on January 27 near 85% after the report, up from about 83%, Admirals reports citing CME FedWatch. The 10 year Treasury yield rose 1 basis point to 5.02% and the 2 year to 4.86%. In Asia on Thursday the Nikkei rose 0.5% and the Kospi 0.6%, AP reports. US stocks close at 1 p.m. ET Thursday and stay shut Friday.",
+   "could": {
+    "odds": [
+     {
+      "label": "10 year Treasury yield above 5% on January 22",
+      "pct": 60
+     },
+     {
+      "label": "10 year Treasury yield at 5% or below on January 22",
+      "pct": 40
+     }
+    ],
+    "text": "Inflation is moving the wrong way for the Fed and growth is strong, which keeps pressure on long yields. A weak January jobs report or a pullback in oil could pull them back under 5%.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Shopping for a mortgage or car loan? Rates track the 10 year yield, now 5.02%; get a written rate lock before you sign.",
+    "Carrying a card balance? Futures put a January Fed hike near 85%, so paying it down now limits the cost of another increase.",
+    "Holding cash? Compare savings and money market yields; with inflation at 3.8%, a low rate loses buying power. General information, not financial advice."
+   ],
+   "watch": "Early 1 p.m. ET close Thursday; markets shut Friday; Fed meets Jan 26 to 27.",
+   "sources": [
+    {
+     "name": "Eurasia Business News on the US close, Dec 23",
+     "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+    },
+    {
+     "name": "Admirals on November PCE (BEA data), Dec 23",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
+    },
+    {
+     "name": "AP via ClickOnDetroit on Asian markets, Dec 24",
+     "url": "https://www.clickondetroit.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Stocks fell on Tuesday, December 22, when the Philadelphia semiconductor index dropped 4.57% and the S&P 500 lost 0.42% to 7,318.07, its first loss in five sessions. Buyers came back on Wednesday. Ten of the 11 S&P 500 sectors rose, led by technology, and Nvidia gained 4.4%, Broadcom 2.8% and AMD 2.5%, AP reports.",
+       "The rally came on the day the government released November inflation and its third estimate of third quarter growth, the last big data before the Fed's January meeting."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Core PCE, the Fed's preferred inflation gauge, rose 3.4% in the year to November, up from 3.3% in October and above the 3.3% forecast. Headline PCE rose 3.8%, after a revised 3.9% in October. In October core PCE was 3.26%, which TheStreet then called the highest since November 2023, so November's reading moves further from the Fed's 2% goal.",
+       "Spending held up. Consumer spending rose 0.4% against a 0.3% forecast, and spending after inflation rose 0.3% after a 0.1% fall in October, Admirals reports from Commerce Department data. Third quarter growth stayed at a 4.3% annual rate."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Borrowers carry the most risk. The 10 year Treasury yield sits at 5.02%, the 2 year at 4.86% and the 30 year at 5.42%, Eurasia Business News reports, and mortgage and auto rates follow these yields. Tech heavy funds swing hardest: the Nasdaq rose 1.14% Wednesday after a 1.08% loss on Tuesday."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "US stocks close at 1 p.m. ET on December 24 and stay shut on December 25. President Trump has until January 1 to act on the chip export bill, which he told The Wall Street Journal could \"likely cause a large-scale trade war.\" The Fed meets on January 26 and 27, 2027, with futures pricing a rate increase near 85%."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Yahoo Finance (AP) index closes, Dec 22",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+     },
+     {
+      "name": "TheStreet on October PCE, Nov 25",
+      "url": "https://pro.thestreet.com/market-commentary/core-pce-inflation-climbs-to-highest-since-2023-as-real-spending-slips"
+     },
+     {
+      "name": "Federal Reserve meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "topic": "Trade",
+   "headline": "The US and China extended their trade truce to July 10 as Trump warned the chip bill could start a trade war.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for importers, farmers and chip buyers"
+   },
+   "happened": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said in a joint statement Wednesday that the truce will run to July 10, 2027, six months past its January 10 expiry. \"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" they said. China's commerce ministry confirmed the extension Thursday and said it \"will bring greater certainty and stability,\" Al Jazeera reports.",
+   "happening": "President Trump told The Wall Street Journal the chip export bill Congress sent him could \"likely cause a large-scale trade war\" and has not said whether he will sign it; he has until January 1 to act, Eurasia Business News reports. China has warned it may retaliate, possibly with rare earth limits, AP reports. Asian chip stocks rose Thursday: TSMC gained 2.7% and Tokyo Electron 1.7%.",
+   "could": {
+    "odds": [
+     {
+      "label": "US and China truce still in force on January 23",
+      "pct": 90
+     },
+     {
+      "label": "Truce breaks down by January 23",
+      "pct": 10
+     }
+    ],
+    "text": "Both governments put the extension in writing and China welcomed it. The chip bill is the main risk, and Trump's own doubts about it lower the chance of a quick rupture.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Import from China? Use the six months to July 10 to lock in 2027 orders and supplier prices, and keep a second source in case talks stall.",
+    "Buy chips, magnets or electronics parts? Ask suppliers how a new US export law and any Chinese rare earth response would change delivery times.",
+    "Farm or export to China? Watch for implementation notices both sides said will follow. General information, not financial advice."
+   ],
+   "watch": "Trump's January 1 deadline on the chip bill; implementation notices from both sides.",
+   "sources": [
+    {
+     "name": "Al Jazeera on the trade truce, Dec 24",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "name": "Supply Chain Dive on the trade truce, Dec 23",
+     "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+    },
+    {
+     "name": "Eurasia Business News on the US close, Dec 23",
+     "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+    },
+    {
+     "name": "AP via ClickOnDetroit on Asian markets, Dec 24",
+     "url": "https://www.clickondetroit.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The truce began as a 90 day pause after talks in Geneva in May 2025. Presidents Trump and Xi then agreed to a one year truce at the APEC summit in South Korea in October 2025, and extended it in September when Xi visited the White House. It was due to expire on January 10 after the two leaders left the G20 summit in Florida without a new deal, Al Jazeera reports.",
+       "Congress meanwhile passed the Export Controls Modernization Act, 331 to 0 in the House and unanimously in the Senate, tightening licenses for advanced AI chips, IJR reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The 2025 deal cut cumulative US tariffs on Chinese goods from 145% to 30% and China's tariffs on US goods from 125% to 10%. The US lowered fentanyl linked tariffs to 10% from 20% and suspended fees on China linked ships calling at US ports, and China delayed rare earth export controls by one year, Supply Chain Dive reports. Neither side has said whether any of these terms change under the extension."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Chip makers and their customers face the export bill. ByteDance, Alibaba and Tencent made nonbinding commitments to buy more than 2 million Intel AI chips worth $16 billion to $22 billion, and China provides more than 20% of Intel's revenue, IJR reports. Taiwan's Taiex rose 1.9% Thursday and the Kospi 0.6%, while the Shanghai Composite slipped 0.1%, AP reports."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Trump received the chip bill on December 21 and has until January 1 to act. China's commerce ministry said both sides will issue announcements on implementation in due course. The truce now ends July 10, 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "IJR on Intel's China chip commitments, Dec 22",
+      "url": "https://ijr.com/discover/tech-2026-12-22-intel-secures-potential-22b-china-ai-chip-commitments-28971b44"
+     },
+     {
+      "name": "AP via ClickOnDetroit on Asian markets, Dec 24",
+      "url": "https://www.clickondetroit.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "energy",
+   "topic": "Energy",
+   "headline": "Brent fell 3.5% to $90.65 after Trump said there is no immediate plan to attack Iran.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for drivers, airlines and shippers"
+   },
+   "happened": "Brent fell $3.25 to settle at $90.65 a barrel on Wednesday and WTI fell $3.05 to $81.29, erasing nearly all of Tuesday's gain, The Nation reports. After meeting Israeli Prime Minister Gadi Eisenkot, President Trump said, \"We have no immediate plan at all. We will see what happens.\" US crude stocks rose 828,000 barrels to 423.3 million in the week to December 18, against a Reuters poll forecast of a 764,000 barrel fall.",
+   "happening": "Brent eased another 0.6% in Asian trade on Thursday, AP reports. Attacks on shipping continue: drones hit three tankers in Iraqi waters near Basra on Wednesday, The Nation reports, and Iran said three more tankers caught fire near Hormuz, Bloomberg reports via Rigzone; these claims have not all been independently verified. Brent is still up about 50% this year.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent above $85 on January 20",
+      "pct": 65
+     },
+     {
+      "label": "Brent at $85 or below on January 20",
+      "pct": 35
+     }
+    ],
+    "text": "Wednesday's drop shows how much of the price rests on fear of a wider war. Attacks keep a floor under prices, while rising US stocks and an expected 2027 surplus cap them.",
+    "note": "FIOPO read for the next 30 days, unchanged from December 21. Judgment, not fact."
+   },
+   "you": [
+    "Driving for the holidays? AAA's average was $3.35 on December 23, 2 cents lower in a week; no need to rush to fill up.",
+    "Running a fleet or heating with oil? US distillate stocks rose 1.7 million barrels last week; ask suppliers for January quotes after the holiday.",
+    "Shipping through the Gulf? Ask carriers about war risk surcharges, since attacks continued Wednesday. General information, not financial advice."
+   ],
+   "watch": "Thin holiday trading; new attack claims; EIA weekly data next week.",
+   "sources": [
+    {
+     "name": "The Nation on oil, Dec 23",
+     "url": "https://www.nationthailand.com/news/world/40075000"
+    },
+    {
+     "name": "Rigzone (Bloomberg) on oil, Dec 23",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/"
+    },
+    {
+     "name": "AP via ClickOnDetroit on Asian markets, Dec 24",
+     "url": "https://www.clickondetroit.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    },
+    {
+     "name": "Yahoo Finance on AAA gas prices, Dec 23",
+     "url": "https://finance.yahoo.com/energy/articles/gas-prices-12-23-26-155415659.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Brent rose about 13% in the five sessions to Tuesday, December 22, when it settled at $93.90 after the Houthis claimed strikes on Saudi energy sites and more tankers were hit. On Wednesday the President said there was no immediate plan to strike Iran, and the price fell back below $91."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Brent is up about 50% this year and on track for its biggest annual gain since at least 2021, Bloomberg reports via Rigzone. US crude stocks rose for the sixth time in seven weeks, gasoline stocks rose 877,000 barrels and distillates 1.7 million barrels. Active US drilling rigs rose by 2 to 614, the most since April 2024, The Nation reports.",
+       "At the pump, AAA's average was $3.35 on December 23, down 28 cents in a month. Hawaii at $5.489 and California at $5.145 were the most expensive states, and Iowa at $2.839 the cheapest."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Gulf exporters and shippers sit closest to the risk. Saudi Arabia's index fell 0.5% on Wednesday and Saudi Aramco 0.2%, while Qatar rose 0.2%, Reuters reports via Business Recorder. Airlines gained in Europe as oil fell: Lufthansa and Air France rose about 2% each.",
+       "Supply is tight elsewhere too. Russian crude output fell in November to its lowest in more than 23 years after Ukrainian attacks cut processing capacity, though Deputy Prime Minister Alexander Novak expects it to rise in December, Bloomberg reports via Rigzone. Refiners in Asia that buy Gulf crude face the most direct risk from the tanker attacks."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Capital Economics' Hamad Hussain said further escalation would probably be needed for prices to break $100. Mizuho's Bob Yawger expects a long period of no war and no peace with Iran. Holiday trading is thin, so single headlines can move prices sharply."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Business Recorder (Reuters) on Gulf markets, Dec 23",
+      "url": "https://www.brecorder.com/news/40455000/gulf-bourses-end-mixed-as-shipping-risks-regional-tensions-weigh"
+     },
+     {
+      "name": "Business Recorder (Reuters) on European shares, Dec 23",
+      "url": "https://www.brecorder.com/news/40455127/european-shares-extend-winning-run-as-defence-sector-gains"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Deals",
+   "headline": "Altria and Japan Tobacco made a £40 a share best and final offer for Imperial Brands, about £30 billion.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for shareholders and tobacco investors"
+   },
+   "happened": "Altria and Japan Tobacco raised their cash proposal for Imperial Brands by £3.60 to £40 a share on Wednesday and called it best and final, valuing the company at about £30.2 billion, Tobacco Reporter reports. With dividends declared before closing, holders could receive up to £41.70 a share. The offer is a 47.5% premium to the three month average price to November 25. Japan Tobacco would take Imperial's US business.",
+   "happening": "Under UK takeover rules the pair must make a firm offer or walk away by 5 p.m. London time on December 24, unless Imperial's board asks for an extension and the Takeover Panel agrees. Imperial's board unanimously rejected £38.50 on December 21, Corp Intl reports, and had not responded publicly by Thursday morning. Jefferies expects the board to seek more time. Imperial shares were up 7.4% at £36.81 on Wednesday afternoon, Reuters reported.",
+   "could": {
+    "odds": [
+     {
+      "label": "Imperial's board backs an Altria and Japan Tobacco offer by January 23",
+      "pct": 55
+     },
+     {
+      "label": "No board backed offer by January 23",
+      "pct": 45
+     }
+    ],
+    "text": "The price rose five times in under a month and the bidders addressed the board's dividend concerns, but the board turned down £38.50 just two days earlier.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Own Imperial shares? The stock traded about 8% below the £40 cash price on Wednesday; read the board's response before acting.",
+    "Hold UK income funds? Check whether Imperial is a large holding, since a cash takeover would remove a dividend payer.",
+    "Own Altria? A deal this size adds debt; watch for financing details in any firm offer. General information, not financial advice."
+   ],
+   "watch": "5 p.m. London deadline today; board response or extension request.",
+   "sources": [
+    {
+     "name": "Tobacco Reporter on the Imperial offer, Dec 23",
+     "url": "https://tobaccoreporter.com/2026/12/23/altria-jt-make-best-and-final-offer-in-imperial-bid/"
+    },
+    {
+     "name": "Corp Intl on the Imperial offer, Dec 24",
+     "url": "https://corp-intl.com/news/altria-imperial-brands-offer-final-40-bid"
+    },
+    {
+     "name": "Bloomberg on the final Imperial offer, Dec 23",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Altria and Japan Tobacco made their first proposal of £36.40 a share on December 12. They raised it several times, and on December 21 Imperial's board unanimously rejected £38.50, saying it significantly undervalued the company, Corp Intl reports. On December 23 they raised it to £40 and called it final. The pair said the increase reflects shareholder feedback and the board's concern about keeping its progressive dividend."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At £40 the offer values Imperial at about £30.15 billion on 753.8 million diluted shares; Reuters put it at £30.06 billion, or $38.37 billion. That is a 47.5% premium to the three month average of £27.12, a 32% premium to the £30.30 close on November 25, and 19.7% above the five year high of £33.41 set on February 6, 2026. Allowed dividends could lift the total to £41.70 a share if the deal closes between September 30 and December 31, 2027."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Imperial shareholders face a choice between the cash and a dividend stream. Altria shareholders would take on a large cash deal, and Japan Tobacco would gain Imperial's US business. UK equity income funds would lose a dividend payer if the deal goes ahead.",
+       "At £36.81 on Wednesday afternoon, Imperial shares sat about 8% below the £40 cash price, Corp Intl notes. That gap is the price the market puts on the chance that no firm offer arrives, and it is what shareholders who sell now give up."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The deadline is 5 p.m. London time on December 24 under Rule 2.6 of the UK Takeover Code. The deal would be done by a scheme of arrangement, with an option to switch to a contractual offer. The bidders asked shareholders to press the board to extend the deadline."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Corp Intl on the Imperial offer, Dec 24",
+      "url": "https://corp-intl.com/news/altria-imperial-brands-offer-final-40-bid"
+     },
+     {
+      "name": "Bloomberg on the final Imperial offer, Dec 23",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final"
+     }
+    ]
+   }
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "timeline",
+  "headline": "US and China extend trade truce to July 10",
+  "points": [
+   "Announced Wednesday by Bessent, Greer",
+   "China confirmed it on Thursday",
+   "Old deadline was January 10"
+  ],
+  "timeline": [
+   {
+    "when": "2025",
+    "what": "US tariffs cut to 30% from 145%",
+    "status": "Done"
+   },
+   {
+    "when": "Dec 23",
+    "what": "Six month extension announced",
+    "status": "New"
+   },
+   {
+    "when": "Jan 10",
+    "what": "Old end date, now replaced",
+    "status": "Moved"
+   },
+   {
+    "when": "Jul 10",
+    "what": "Truce now runs to July 10, 2027",
+    "status": "Next"
+   }
+  ],
+  "watch": "Trump has until Jan 1 to act on the chip bill. Taiex rose 1.9% Thursday.",
+  "icon": "ship",
+  "caption": "The US and China extended their trade truce by six months to July 10, 2027, lifting a January deadline that hung over importers, farmers and factories.\n\nTreasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it Wednesday, and China's commerce ministry confirmed it Thursday.\n\nUnder the 2025 truce, US tariffs on Chinese goods fell from 145% to 30%, Al Jazeera reports.\n\nMore at fiopoin.com\n\n#FIOPO #Trade #China #Tariffs #SupplyChain"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "versus",
+   "headline": "Altria and JT bid £40 a share for Imperial",
+   "points": [
+    "Best and final offer, about £30bn",
+    "Board rejected £38.50 on Dec 21",
+    "Deadline 5 p.m. London today"
+   ],
+   "versus": {
+    "title": "Cash offer per Imperial Brands share",
+    "a": {
+     "label": "Rejected Dec 21",
+     "value": "£38.50",
+     "n": 38.5
+    },
+    "b": {
+     "label": "Final Dec 23",
+     "value": "£40.00",
+     "n": 40.0
+    },
+    "note": "Imperial shares were up 7.4% at £36.81 on Wednesday afternoon, Reuters reported. The bidders face a 5 p.m. London deadline on December 24."
+   },
+   "watch": "Offer values Imperial at about £30.2bn; up to £41.70 a share with dividends.",
+   "icon": "briefcase",
+   "caption": "Imperial Brands shareholders were offered £40 a share in cash, about £30 billion, in a best and final bid from Altria and Japan Tobacco.\n\nThe pair raised the offer Wednesday after Imperial's board rejected £38.50 on December 21, Tobacco Reporter and Corp Intl report.\n\nUnder UK takeover rules they must make a firm offer or walk away by 5 p.m. London time on December 24, unless the deadline is extended.\n\nMore at fiopoin.com\n\n#FIOPO #MergersAndAcquisitions #ImperialBrands #Altria #Deals"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "question",
+   "headline": "US core inflation rises to 3.4%",
+   "points": [
+    "Highest since 2023",
+    "Headline PCE at 3.8% in November",
+    "Q3 growth held at 4.3%"
+   ],
+   "question": {
+    "ask": "Which hits your budget harder in 2027?",
+    "a": "Higher prices at the store",
+    "b": "Higher loan and card rates",
+    "fact": "Core PCE prices rose 3.4% in the year to November, Commerce Department data show."
+   },
+   "watch": "Tokyo CPI Friday. Fed meets Jan 26 to 27; futures put a hike near 85%.",
+   "icon": "bank",
+   "caption": "US core inflation rose to 3.4% in November, the highest since 2023, and the pressure lands on shoppers and borrowers alike.\n\nThe Commerce Department's PCE report showed headline prices up 3.8% on the year, while third quarter growth held at 4.3%.\n\nFutures put the odds of a Fed rate increase on January 27 near 85%, Admirals reports, citing CME FedWatch.\n\nWhich hits your budget harder in 2027?\n\nA: Higher prices at the store\nB: Higher loan and card rates\n\nA or B?\n\nMore at fiopoin.com\n\n#FIOPO #Inflation #Fed #Economy #InterestRates"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan",
+   "headline": "China's commerce ministry confirmed the truce extension as Taiwan and Korea shares rose",
+   "text": "China's Ministry of Commerce said Thursday the six month extension \"will bring greater certainty and stability to China-US economic and trade cooperation,\" Al Jazeera reports. On Thursday Taiwan's Taiex rose 1.9%, the Kospi 0.6% to 5,252.53 and the Nikkei 0.5% to 60,517.11, while the Shanghai Composite slipped 0.1% to 3,574.93, AP reports. The People's Bank of China held its one year loan prime rate at 3.00% and five year rate at 3.50% on December 21.",
+   "you": "If you buy from Chinese suppliers, the truce gives you until July 10 to plan; ask them how a US chip law and any rare earth response would affect you.",
+   "sources": [
+    {
+     "name": "Al Jazeera on the trade truce, Dec 24",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "name": "AP via ClickOnDetroit on Asian markets, Dec 24",
+     "url": "https://www.clickondetroit.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    },
+    {
+     "name": "FXStreet on the PBOC rate decision, Dec 21",
+     "url": "https://www.fxstreet.com/news/confirmed-pboc-leaves-loan-prime-rates-unchanged-in-december-202612210105"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+   "headline": "The rupee fell for a sixth straight session to about 92.85 per dollar even as Indian stocks rose",
+   "text": "The Sensex rose 133.77 points, or 0.16%, to 82,965.33 on December 23 and the Nifty 50 rose 0.24% to 25,526, ending a two day losing run as crude prices fell, The Indian Wire reports. The rupee weakened for a sixth session to near 92.85 per dollar on dollar demand and oil worries. Nifty IT fell more than 1.2%. Maruti Suzuki flagged a production hit of about 35,000 cars in the fiscal year to March 2027 after a fire at a supplier.",
+   "you": "If you pay for imports, school fees or travel in dollars, a weaker rupee raises the cost; consider timing large payments rather than buying all at once.",
+   "sources": [
+    {
+     "name": "The Indian Wire on Indian markets, Dec 23",
+     "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Switzerland, Nordics",
+   "headline": "European shares rose a fifth straight day to their highest since December 9, led by industrials",
+   "text": "The STOXX 600 rose 1% to 657.07 on Wednesday, Reuters reports via Business Recorder. Industrials gained 2%, defence and aerospace 1.4% and airlines about 2% as oil fell, while energy was the weakest sector. Alstom rose 6.3% and Rheinmetall 3.6%, and Germany's DAX hit a five week high. London trades a half day on December 24 and Frankfurt's Xetra is shut.",
+   "you": "If you hold European funds, lower oil helps airlines and industrials; check how much of your fund sits in energy, which lagged.",
+   "sources": [
+    {
+     "name": "Business Recorder (Reuters) on European shares, Dec 23",
+     "url": "https://www.brecorder.com/news/40455127/european-shares-extend-winning-run-as-defence-sector-gains"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf, Iran, Israel, Turkey, Egypt",
+   "headline": "Saudi shares fell 0.5% as attacks on shipping and Saudi sites weighed on Gulf markets",
+   "text": "Saudi Arabia's index fell 0.5% to 9,839 on Wednesday and Abu Dhabi 0.3%, while Qatar rose 0.2% and Egypt 0.4%, Reuters reports via Business Recorder. Analyst Milad Azar of XTB MENA said threats to energy sites and shipping kept investors cautious. Saudi Arabia's approved 2027 budget plans spending of SR1.392 trillion and a deficit of 3.6% of GDP, down from an estimated 4.9% in 2026, Gulf News reports.",
+   "you": "Firms with Gulf suppliers should plan for shipping delays and surcharges into January; budgets in the region still assume large public spending.",
+   "sources": [
+    {
+     "name": "Business Recorder (Reuters) on Gulf markets, Dec 23",
+     "url": "https://www.brecorder.com/news/40455000/gulf-bourses-end-mixed-as-shipping-risks-regional-tensions-weigh"
+    },
+    {
+     "name": "Gulf News on Saudi Arabia's 2027 budget, Nov 24",
+     "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-approves-371-billion-budget-for-2027-projects-508-billion-deficit-1.500759709"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, South Africa, Kenya, Egypt, Ethiopia",
+   "headline": "Ethiopia's central bank drafted a rule to triple banks' minimum capital to 15 billion birr",
+   "text": "The National Bank of Ethiopia posted a draft directive on December 18 raising minimum paid up capital to 15 billion birr, about $93 million, from 5 billion birr, phased in by June 30, 2032, Rio Times reports. New banks would need the full amount from the start. Of 22 banks studied by Birr Metrics, 19 face a combined shortfall of 162.83 billion birr, about $1 billion; only Awash Bank, Bank of Abyssinia and Dashen Bank already meet it.",
+   "you": "Expect mergers and new share sales among Ethiopian banks; depositors and investors should check their bank's capital plan.",
+   "sources": [
+    {
+     "name": "Rio Times on Ethiopia's bank capital draft, Dec 19",
+     "url": "https://www.riotimesonline.com/ethiopia-banks-15-billion-birr-capital-draft-directive/"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "Brazil's incoming finance minister named his economic team and the Ibovespa rose 0.63%",
+   "text": "Luiz Carlos Trabuco, the former Bradesco chief executive who takes over the Finance Ministry when President Lula's new term begins on January 1, named Felipe Salto to run the Treasury, Samuel Pessôa for economic policy and Laura Carvalho for economic reforms, Rio Times reports, citing InfoMoney. The Ibovespa rose 0.63% to 166,987 on December 23 and the dollar fell 0.27% to 5.6453 reais. B3 is closed December 24 and 25.",
+   "you": "If you hold Brazilian assets, watch the new team's first fiscal targets in January; markets welcomed the names on day one.",
+   "sources": [
+    {
+     "name": "Rio Times on Brazilian markets, Dec 23",
+     "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Streaming rights",
+   "headline": "Netflix streams two NFL games on Christmas Day under a deal reported at $150 million a season",
+   "text": "Netflix has Bears vs. Packers at 1 p.m. ET and Broncos vs. Bills at 4:30 p.m. ET on December 25, while Seattle vs. Los Angeles airs on Fox, The Sporting News reports via Yahoo Sports. Netflix reportedly paid $150 million per season under a three year deal agreed in 2023 and has a newer deal for occasional games, including Christmas, through the 2029 to 30 season. International fans can watch on DAZN.",
+   "you": "Check which streaming subscriptions you need for holiday games before Christmas Day, and cancel the ones you only use once.",
+   "sources": [
+    {
+     "name": "Yahoo Sports (The Sporting News), Dec 24",
+     "url": "https://sports.yahoo.com/sports-business/articles/why-nfl-christmas-games-only-060001215.html"
+    }
+   ]
+  },
+  {
+   "topic": "Football",
+   "headline": "WHOOP replaced Gillette as Soccer Saturday's sponsor, the show's first new backer in 30 years",
+   "text": "Sky Sports' results show becomes WHOOP Soccer Saturday from Boxing Day, December 26, and midweek editions become WHOOP Soccer Special, Inside World Football reports. The deal covers the rest of this season plus 2027 to 28 and 2028 to 29; its value was not disclosed. Sky Media's Karin Seymour called it a significant moment for the broadcaster's ad sales arm.",
+   "you": "Sports shows are now sold like stadiums; expect more naming rights on broadcasts and podcasts.",
+   "sources": [
+    {
+     "name": "Inside World Football, Dec 22",
+     "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+    }
+   ]
+  },
+  {
+   "topic": "Cricket",
+   "headline": "IPL teams asked the BCCI to raise auction base prices after players left for Pakistan's PSL",
+   "text": "Franchises want the top base price raised to ₹5 crore from ₹2 crore and the minimum to ₹1 crore from ₹30 lakh from the 2028 mega auction, Khel Now reports, citing Cricinfo. Mitchell Marsh left his Lucknow contract for a three year, $8.4 million deal with Hyderabad Kingsmen, and Liam Livingstone left a ₹6 crore Chennai deal for Karachi Kings. BCCI secretary Devajit Saikia warned on December 16 that players who breach contracts could face lifetime bans.",
+   "you": "Rising player costs usually reach fans through ticket and streaming prices; watch for changes before the 2027 season.",
+   "sources": [
+    {
+     "name": "Khel Now, Dec 20",
+     "url": "https://khelnow.com/cricket/ipl-teams-propose-higher-base-prices-202612"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Indian cinema",
+   "headline": "Shah Rukh Khan's King opens today after about ₹56 crore in India advance sales",
+   "text": "Advance bookings for shows from December 24 to 28 reached ₹56.08 crore to ₹56.24 crore including blocked seats by early December 23, with ₹24.47 crore for opening day, The Indian Wire reports, citing Sacnilk. That is above Jawan's ₹40.75 crore and Pathaan's ₹32.01 crore. US opening day presales reached $683,400, ahead of Jawan's $628,729.",
+   "you": "Opening weekend shows are filling fast; book early and compare chain prices, which averaged about ₹493 a ticket.",
+   "sources": [
+    {
+     "name": "The Indian Wire, Dec 23",
+     "url": "https://www.theindianwire.com/entertainment/king-advance-booking-rs-56-crore-shah-rukh-khan-december-24-release-357155/"
+    }
+   ]
+  },
+  {
+   "topic": "Box office",
+   "headline": "Doomsday and Dune: Part Three set a $465 million weekend record despite split reviews",
+   "text": "Avengers: Doomsday opened to $365 million in North America, the biggest opening ever, and Dune: Part Three to $78 million, for a combined weekend of about $465 million, AP reports. Doomsday drew a B CinemaScore and 40% on Rotten Tomatoes, while Dune drew an A- and 77%. Dune added $103 million overseas against a budget of at least $250 million.",
+   "you": "Holiday premium format seats sell out early; book ahead and check matinee prices.",
+   "sources": [
+    {
+     "name": "AP via ABC7, Dec 20",
+     "url": "https://abc7news.com/story/doomsday-breaks-box-office-record-despite-bad-reviews-dune-scores-audiences/20182726"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "AI agents",
+   "headline": "Meta's Muse agents can now talk to each other to plan dinners and trips",
+   "text": "Meta's Chief AI Officer Alexandr Wang announced Muse Network on December 21, letting a user's Muse agent coordinate with a friend's agent, SiliconANGLE reports. Each connection has its own sharing rules, the agent asks before sending anything private, and a separate reviewer agent checks replies. Invitations go only to Facebook friends or mutual Instagram followers.",
+   "you": "Before linking an AI assistant to someone else's, set what it may share, starting with your calendar and location.",
+   "sources": [
+    {
+     "name": "SiliconANGLE, Dec 21",
+     "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/"
+    }
+   ]
+  },
+  {
+   "topic": "Electric vehicles",
+   "headline": "Lucid shipped its first commercial ready Gravity robotaxis to California for Uber",
+   "text": "Lucid builds the robotaxis beside its consumer Gravity at its Casa Grande, Arizona plant, with Nuro's sensor halo fitted nearby, TechCrunch reports. Uber plans about 10,000 Gravity robotaxis plus 25,000 based on Lucid's coming midsize EV. Free public rides are slated for the first quarter of 2027, pending a California driverless deployment permit, with Houston next.",
+   "you": "Robotaxi rides in the Bay Area start free; paid service needs state permits, so expect a slow rollout.",
+   "sources": [
+    {
+     "name": "TechCrunch, Dec 23",
+     "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+    }
+   ]
+  },
+  {
+   "topic": "Fusion",
+   "headline": "An EPFL theory predicts how much power fusion reactors need to hold heat, and SPARC may fall short",
+   "text": "Researchers at EPFL's Swiss Plasma Center published a theory in Physical Review Letters predicting the heating power a tokamak needs to reach high confinement mode, where heat loss drops, ScienceDaily reported on December 5. It puts ITER's minimum at 43 MW against 73 MW planned, and SPARC's at 26 MW against 25 MW planned.",
+   "you": "Fusion power is still years away; a better design rule can cut costly trial and error for the companies racing to build plants.",
+   "sources": [
+    {
+     "name": "ScienceDaily (EPFL), Dec 5",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 15",
+     "text": "The coronagraph on NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, enough to image nearby planets.",
+     "source": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+    },
+    {
+     "date": "Dec 17",
+     "text": "The FDA approved Glemway, the first weekly shot combining semaglutide and cagrilintide; its trial showed 22.7% mean weight loss at 68 weeks.",
+     "source": "PharmExec",
+     "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss"
+    },
+    {
+     "date": "Dec 19",
+     "text": "Virat Kohli scored 107 not out against Sri Lanka in Ahmedabad, his 88th international century and 57th in ODIs.",
+     "source": "NewsX",
+     "url": "https://www.newsx.com/sports/virat-kohli-creates-history-becomes-first-player-in-the-world-to-achieve-massive-odi-record-with-88th-international-century-ind-vs-sl-3rd-odi-300165/"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 5",
+     "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
+     "date": "Dec 17",
+     "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+     "source": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    },
+    {
+     "date": "Dec 22",
+     "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "Sikkim's Tsomgo Lake in India's Himalayas moves to online permits on January 1.",
+   "text": "Sikkim will issue its restricted and protected area permits through an integrated online single window system from January 1, 2027, with travel agencies and tour operators registering from December 6, The Telegraph India reported on December 3. Registered agencies file each traveler's application and download a QR coded permit once it is approved, Deep Arrival reported on December 4, citing the state tourism portal. The state's eligibility guide lets eligible foreign visitors travel as far as Tsomgo Lake, also called Changu Lake, on the east route, while Nathu La on the same road is closed to foreign nationals.",
+   "you": "Book through a registered agency, ask who is filing your permit and when you will receive it, and get the furthest stop your group may visit in writing before you pay.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg/1280px-Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+    "alt": "Tsomgo Lake, also called Changu Lake, surrounded by mountains in East Sikkim, India",
+    "credit": "Indrajit Das",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Telegraph India, Dec 3",
+     "url": "https://www.telegraphindia.com/states/integrated-system-for-sikkim-tour-permits-to-go-online-from-january-1-prnt/cid/2192481"
+    },
+    {
+     "name": "Deep Arrival, Dec 4",
+     "url": "https://deeparrival.com/news/sikkim-online-tourist-permits-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Venice will charge day visitors on 72 days in 2027, and booking 10 days ahead halves the fee.",
+   "text": "Venice's access fee for day visitors to the historic center will apply on 72 days from March 26 to August 15, 2027, the city said on October 15. The fee is 5 euros if paid by midnight on the tenth day before the visit and 10 euros from the ninth day before, under rules the city announced on November 25. It applies from 8:30 a.m. to 4:30 p.m., with two unbroken runs from April 23 to May 2 and May 28 to June 6, plus the Easter and mid August weekends.",
+   "you": "Check your dates against the calendar on cda.ve.it, where exemptions are listed, and pay at least 10 days ahead if your day trip lands on a fee day.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+    "alt": "Panorama of the Grand Canal and the Rialto Bridge in Venice",
+    "credit": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"
+   },
+   "sources": [
+    {
+     "name": "City of Venice, Nov 25",
+     "url": "https://live.comune.venezia.it/it/2026/11/contributo-di-accesso-2027-5-euro-chi-prenota-dieci-giorni-prima"
+    },
+    {
+     "name": "City of Venice, Oct 15",
+     "url": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-il-calendario-2027"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Thailand approved a 450 baht entry fee for foreign tourists, starting with air arrivals.",
+   "text": "Thailand's Cabinet approved a flat 450 baht entry fee per foreign tourist on December 15, covering multiple entries within 30 days and including insurance coverage, The Nation reported. Collection starts for air arrivals 180 days after the rule is published in the Royal Gazette, and for land and sea arrivals a year later. Children aged two or under, international transit passengers and work permit holders are among eight exempt groups, and travelers can pay in the ticket price, online, by app or at kiosks. The government expects about 14.9 billion baht a year for attractions, safety and tourist insurance.",
+   "you": "Once collection starts, check whether your airfare already includes the fee before paying it separately, and keep the receipt for re-entry within 30 days.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg/1280px-Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+    "alt": "Entrance to the ordination hall at Wat Arun temple in Bangkok, Thailand",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Nation via Jiji Press, Dec 15",
+     "url": "https://jen.jiji.com/partners/nation/20261215NATION-40074674/"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "1873",
+   "by": "Liaquat Ahamed",
+   "where": "Shortlisted for the 2026 FT Business Book of the Year",
+   "text": "Ahamed tells the story of the 19th century railway boom, the bond bust that ended it and the long depression that followed. A useful history in a week when central banks on three continents raised rates or held them high.",
+   "sources": [
+    {
+     "name": "Keen On America with Andrew Hill on the FT shortlist, Dec 7",
+     "url": "https://keenon.substack.com/p/six-business-books-to-be-thankful"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "an open field",
+   "by": "Netflix documentary short",
+   "where": "Netflix, from December 1, 2026",
+   "text": "A short documentary on the 2019 Ethiopian Airlines Boeing 737 MAX 8 crash and the villagers who helped at the site. It shows what flight software failures meant on the ground, years after the engineering inquiries.",
+   "sources": [
+    {
+     "name": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+    }
+   ]
+  }
+ ],
+ "events": {
+  "global": [
+   {
+    "when": "Dec 24",
+    "what": "US stock markets close early at 1 p.m. ET",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Dec 24",
+    "what": "Shah Rukh Khan's King opens in theaters",
+    "where": "India",
+    "url": "https://www.theindianwire.com/entertainment/king-advance-booking-rs-56-crore-shah-rukh-khan-december-24-release-357155/"
+   },
+   {
+    "when": "Dec 24, 5 p.m. UK",
+    "what": "Deadline for Altria to bid for Imperial Brands or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Dec 25",
+    "what": "US stock markets closed for Christmas",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Dec 25",
+    "what": "Two NFL games stream on Netflix",
+    "where": "Soldier Field, Chicago, and Buffalo",
+    "url": "https://sports.yahoo.com/sports-business/articles/why-nfl-christmas-games-only-060001215.html"
+   },
+   {
+    "when": "Dec 25",
+    "what": "Tokyo consumer prices for December, 8:30 a.m. JST",
+    "where": "Ministry of Internal Affairs and Communications, Tokyo",
+    "url": "https://www.e-stat.go.jp/release-calendar/detail/00200573/202612250830"
+   },
+   {
+    "when": "Dec 26",
+    "what": "First WHOOP Soccer Saturday on Sky Sports",
+    "where": "United Kingdom and Ireland",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "when": "Dec 28",
+    "what": "Bank of Japan summary of opinions from the December meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Bank of Russia publishes summary of its key rate discussion",
+    "where": "Moscow",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "when": "Dec 31",
+    "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+    "where": "Lebanon",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "US stock markets closed for New Year's Day",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+    "where": "Worldwide, FIFA",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Planned US suspension of South Africa from AGOA",
+    "where": "Washington",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Deadline for President Trump to act on the chip export bill",
+    "where": "Washington",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Lula's new term begins; Luiz Carlos Trabuco takes over Brazil's Finance Ministry",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "LVCC, the Venetian and C Space, Las Vegas",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 8, 2027",
+    "what": "Kenya aviation workers' suspended strike notice runs out",
+    "where": "Kenya, airports not named",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+    "where": "The Beverly Hilton, Beverly Hills",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+    "where": "London (UK Takeover Code)",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos, Switzerland",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 21 to 22, 2027",
+    "what": "Bank of Japan policy meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Jan 25, 2027",
+    "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+    "where": "Washington, venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 28, 2027",
+    "what": "Central Bank of Egypt rate decision",
+    "where": "Cairo",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Feb 4, 2027",
+    "what": "Commerzbank extraordinary general meeting",
+    "where": "Frankfurt, venue not yet listed",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Mar 27 to May 30, 2027",
+    "what": "IPL 2027 season, tentative dates",
+    "where": "India, venues not yet listed",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "when": "Jul 10, 2027",
+    "what": "Extended US and China trade truce expires",
+    "where": "Washington and Beijing",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Produced Water Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "UK edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "11th Annual Permian Basin Conference",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "Sep 15 to 17",
+    "what": "Argentina edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia edition, dates not yet listed",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition, dates not yet listed",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society annual events",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Bureau of Economic Analysis schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "NYSE holiday calendar",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "name": "Bank of Japan meeting schedule",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "name": "Reserve Bank of Australia schedule",
+    "url": "https://www.rba.gov.au/schedules-events/"
+   },
+   {
+    "name": "Federal Reserve meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "World Economic Forum on Davos 2027",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.pinkvilla.com/cinema/49-new-releases-in-theaters-ott-for-december-2026-shah-rukh-khans-king-avengers-doomsday-to-dune-part-3-1406739"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/sports-business/articles/why-nfl-christmas-games-only-060001215.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   }
+  ]
+ }
+}
