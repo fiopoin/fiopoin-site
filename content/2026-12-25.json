@@ -1,0 +1,1330 @@
+{
+ "date": "2026-12-25",
+ "date_long": "Friday, December 25, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "Trump signed the first farm bill since 2018, delaying SNAP cost sharing to 2029 and allowing E15 gas all year.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "Dec 23",
+    "text": "President Trump signed the five year farm bill at Mar-a-Lago on Wednesday. The 1,370 page law is projected to cost about $1.4 trillion over a decade and is the first farm bill since 2018, CBS News reports."
+   },
+   {
+    "label": "The cause",
+    "value": "88 to 9",
+    "text": "The last farm bill expired in 2023 and had been extended since. The Senate passed the new one 88 to 9 this month after a two year delay to SNAP changes won Democratic votes, AP reports."
+   },
+   {
+    "label": "Food aid",
+    "value": "2029",
+    "text": "States with SNAP payment error rates of 6% or more were due to start paying part of benefit costs in October 2027. That now starts in October 2029. The change was projected to cut $187 billion over 10 years."
+   },
+   {
+    "label": "Fuel and labels",
+    "value": "E15",
+    "text": "The law permanently allows year round sales of gasoline with up to 15% ethanol; most US gasoline is 10%. It also restores country of origin labels on beef."
+   },
+   {
+    "label": "You",
+    "value": "Check",
+    "text": "SNAP households should keep eligibility papers current, since a new executive order has states audit up to 10% of rolls. Drivers should check their owner's manual before choosing E15."
+   }
+  ],
+  "caption": "Sources: CBS News, Dec 24; KCCI (AP), Dec 24; Yahoo News, Dec 18; AAA, Dec 24. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,431",
+   "note": "Thu, +0.71%; Dow 50,539.15",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$90.80",
+   "note": "Thu settle, +0.2%; WTI $80.93",
+   "dir": "up"
+  },
+  {
+   "label": "Nikkei 225",
+   "value": "60,245.04",
+   "note": "Fri, -0.6%; Shanghai -0.8%",
+   "dir": "down"
+  },
+  {
+   "label": "10 yr Treasury",
+   "value": "5.03%",
+   "note": "Thu, about unchanged",
+   "dir": "flat"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$49,090",
+   "note": "Thu 10:01 a.m. ET, +4.1%",
+   "dir": "up"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.35",
+   "note": "Dec 24, AAA; 50 cents above a year ago",
+   "dir": "flat"
+  }
+ ],
+ "calc": {
+  "gas_now": 3.35,
+  "gas_year_ago": 2.85,
+  "gas_note": "US average $3.35 on December 24, 2026, 50 cents higher than a year earlier, AAA said in its last fuel report of 2026. The 2026 yearly average was $3.84; the next AAA report is January 7, 2027."
+ },
+ "yesterday": {
+  "label": "Thursday, December 24",
+  "items": [
+   {
+    "label": "Stocks",
+    "text": "In a session cut short at 1 p.m. ET, the S&P 500 rose 0.71% to 7,431, the Dow 432.69 points to 50,539.15 and the Nasdaq 0.63% to 25,187."
+   },
+   {
+    "label": "Chips",
+    "text": "President Trump said he will sign the chip export bill Congress passed unanimously; China's embassy warned of countermeasures."
+   },
+   {
+    "label": "Deals",
+    "text": "Imperial Brands' board said it is minded to recommend the £40 a share Altria and Japan Tobacco offer, and the deadline moved to January 15."
+   },
+   {
+    "label": "Ukraine",
+    "text": "A 48 hour Christmas truce between Ukraine and Russia was largely holding, with both sides reporting minor violations."
+   },
+   {
+    "label": "India",
+    "text": "The Sensex fell 786.12 points, or 0.95%, to 82,179.20 and the rupee weakened to 92.93 per dollar."
+   },
+   {
+    "label": "Oil",
+    "text": "Brent rose 0.2% to $90.80 after tankers were struck off Oman."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Motley Fool via Yahoo Finance on the US close, Dec 24",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-221829681.html"
+   },
+   {
+    "name": "CNBC markets live, Dec 24",
+    "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "Reuters via US News on the chip bill, Dec 24",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "name": "Reuters via MarketScreener on Imperial, Dec 24",
+    "url": "https://www.marketscreener.com/news/imperial-brands-supports-38-bln-takeover-bid-by-altria-japan-tobacco-ce7959dbd98af720"
+   },
+   {
+    "name": "AFP via Yahoo News on the Christmas truce, Dec 25",
+    "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html"
+   },
+   {
+    "name": "HDFC Sky market close report, Dec 24",
+    "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+   },
+   {
+    "name": "Global Oil Shock on Brent and the Oman tanker strikes, Dec 24",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "food",
+   "topic": "Food and farm policy",
+   "headline": "Trump signed a $1.4 trillion farm bill that delays SNAP cost sharing to 2029 and makes year round E15 permanent.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for SNAP households, drivers and farmers"
+   },
+   "happened": "President Trump signed the five year farm bill on Wednesday at Mar-a-Lago, the first since 2018, CBS News reports. The 1,370 page law is projected to cost about $1.4 trillion over a decade. It funds farm subsidies, loan support and disaster aid, reauthorizes SNAP, permanently allows year round sales of E15 gasoline and restores country of origin labels on beef, AP reports via KCCI. The Senate passed it 88 to 9.",
+   "happening": "The law moves the start of SNAP cost sharing for states with payment error rates of 6% or more from October 2027 to October 2029. States would then pay 5% to 15% of benefit costs depending on their error rate, and the Center on Budget and Policy Priorities estimated they would owe about $9 billion in the first year, Yahoo News reports. Trump also signed an executive order requiring states to audit eligibility for up to 10% of SNAP rolls.",
+   "could": {
+    "odds": [
+     {
+      "label": "USDA issues guidance to states on the SNAP audit order by January 24",
+      "pct": 60
+     },
+     {
+      "label": "No USDA guidance on the audit order by January 24",
+      "pct": 40
+     }
+    ],
+    "text": "The executive order puts the work on state agencies, which will want federal instructions before they start. The holidays and the January budget calendar could slow that down.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "On SNAP? Keep pay stubs, rent receipts and ID current, since states must audit up to 10% of rolls under the new order.",
+    "Seeing E15 at the pump? Check your owner's manual first, since not every engine is approved for it.",
+    "Buying ground beef? Country of origin labels are coming back, so read the label if where your beef comes from matters to you."
+   ],
+   "watch": "USDA guidance on the audit order; AAA's next fuel report January 7.",
+   "sources": [
+    {
+     "name": "CBS News on the farm bill signing, Dec 24",
+     "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+    },
+    {
+     "name": "KCCI (AP) on E15 and SNAP, Dec 24",
+     "url": "https://www.kcci.com/article/trump-signs-farm-bill-ethanol-snap-delay/74785588"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The 2018 farm bill expired in 2023, and Congress kept its programs running with short extensions for three years, CBS News reports. The SNAP fight that held up a new bill came from the One Big Beautiful Bill Act, which would have made states share benefit costs from October 2027. The Senate passed the farm bill 88 to 9 on December 18 after that start date was pushed to October 2029, and Trump signed it five days later."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At about $1.4 trillion over 10 years, nutrition aid makes up most of the bill's cost. SNAP enrollment has already fallen from 42.2 million in May 2025 to 36.6 million in May 2026, a drop of more than 13%, according to preliminary USDA data cited by Yahoo News. The delayed cost shift was projected to cut $187 billion over a decade, AP reports, and the Center on Budget and Policy Priorities put the first year bill for states at about $9 billion."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "States with error rates of 6% or more carry the risk: they would pay 5% of benefit costs at 6% to 8%, 10% at 8% to 10% and 15% above 10%. Senator Amy Klobuchar said the delay saves Minnesota about $260 million. In a June survey of 39 states, 11 said the cost shift could lead them to narrow eligibility.",
+       "Corn growers and ethanol makers gain a permanent year round E15 market, while lawmakers from states with small oil refiners opposed it, AP reports. For drivers the change lands as gas is cheaper than in summer: AAA put the average at $3.35 on December 24, against a 2026 average of $3.84."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "States now need instructions on the audit order, which covers up to 10% of SNAP rolls and requires anti fraud training for benefit workers. AAA publishes its next fuel report on January 7, the first read on prices since the E15 change. The cost sharing clock now runs to October 2029."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Yahoo News on the SNAP delay, Dec 18",
+      "url": "https://www.yahoo.com/news/us/article/the-farm-bill-will-delay-major-changes-to-snap-until-2029-experts-warn-the-hurdles-for-recipients-arent-going-away-155417324.html"
+     },
+     {
+      "name": "AAA holiday gas prices, Dec 24",
+      "url": "https://newsroom.aaa.com/2026/12/holiday-gas-prices-50-cents-higher-than-last-year/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "topic": "Trade and technology",
+   "headline": "Trump said he will sign the chip export bill, and China warned it will respond with countermeasures.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for chipmakers, factories and anyone buying electronics"
+   },
+   "happened": "President Trump said Thursday in an NBC interview, and again at Mar-a-Lago, that he will sign the Export Controls Modernization Act after reading it, Reuters reports. The bill passed both chambers unanimously. It bars licenses for the most advanced chips, including Nvidia's Blackwell, to companies in China, requires 15 days' notice to Congress for older chips such as the H200, tracks advanced chips shipped abroad and targets Chinese firms renting US chips through cloud providers, ABC News reports.",
+   "happening": "China's embassy in Washington said China \"will respond with resolute countermeasures\" if the bill becomes law. Reuters reported Wednesday that Beijing is weighing sweeping new limits on rare earth exports, including a possible outright ban. The bill also tightens rules on chipmaking equipment exports by US allies, which could hurt sales at AMD, Broadcom and ASML. Trump played down the risk: \"China and I have a good relationship.\" A senior official said the bill played no role in the six month trade truce extension.",
+   "could": {
+    "odds": [
+     {
+      "label": "Trump signs the chip export bill by January 1",
+      "pct": 85
+     },
+     {
+      "label": "Bill not signed by January 1",
+      "pct": 15
+     }
+    ],
+    "text": "Trump said twice on Thursday that he will sign it, and a unanimous Congress makes a veto unlikely. His earlier doubts about chip stocks are the main reason for any delay.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Buying a laptop, phone or car in early 2027? Rare earth curbs could raise prices, so if you planned the purchase anyway, there is no reason to wait.",
+    "Running a business that imports magnets, motors or electronics? Ask suppliers now how a rare earth ban would affect lead times and price.",
+    "Holding chip stocks through a fund? Check how much of it sits in companies with China sales; this is general information, not investment advice."
+   ],
+   "watch": "Trump's signature; any rare earth move from Beijing; Asia reopens Monday.",
+   "sources": [
+    {
+     "name": "Reuters via US News on the chip bill, Dec 24",
+     "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+    },
+    {
+     "name": "ABC News on the chip bill, Dec 24",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Senate passed the bill unanimously on Sunday, December 20, and the House on Monday, December 21, ABC News reports. On Tuesday Trump told The Wall Street Journal the bill could drive chip stocks down \"very substantially\" and hurt relations with China. On Wednesday the US announced a six month extension of the trade truce to July 10, 2027. On Thursday Trump said he will sign the chip bill."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Under the truce agreed in 2025, US tariffs on Chinese goods fell from 145% to 30% and China's on US goods from 125% to 10%, Al Jazeera reports. The chip bill sits outside that deal, and so do the Section 301 tariffs of up to 20% on Chinese goods the US Trade Representative proposed on November 25. In Thursday's short session the Philadelphia semiconductor index fell 0.9%, while USA Rare Earth rose 4.73% and MP Materials 3.69%, StockTitan reports. Nvidia rose 0.7%, AMD fell 1.3% and Broadcom 0.3%, AP reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Nvidia loses any path to sell its most advanced chips in China. Equipment makers in the Netherlands and Japan face tighter rules on their China sales, and ASML is named by Reuters as a company that could be hurt. If Beijing restricts rare earths, carmakers, electronics makers and defense suppliers that rely on rare earth magnets are next in line. US rare earth miners have traded up on that risk."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Watch for the signature and China's first response, then for rare earth export licensing. Written comments on the Section 301 tariff proposals are due January 5, and hearings start January 25. The truce runs to July 10."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "StockTitan on the Christmas Eve session, Dec 24",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+     },
+     {
+      "name": "AP via KSAT on Asian markets, Dec 25",
+      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+     },
+     {
+      "name": "Al Jazeera on the trade truce, Dec 24",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+     },
+     {
+      "name": "USTR Section 301 determinations, Nov 25",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+     }
+    ]
+   }
+  },
+  {
+   "id": "money",
+   "topic": "Markets",
+   "headline": "The S&P 500 rose 0.71% and the Dow 432 points in a short Christmas Eve session.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for savers, borrowers and retirement accounts"
+   },
+   "happened": "The S&P 500 rose 0.71% to 7,431 on Thursday, the Nasdaq 0.63% to 25,187 and the Dow 432.69 points, or 0.86%, to 50,539.15, in a session that ended at 1 p.m. ET, Motley Fool and CNBC report. About 400 of the 500 S&P stocks gained. The 10 year Treasury yield held at 5.03%, AP reports. Gold rose 0.37% to $3,646.49 an ounce, USAGOLD reports.",
+   "happening": "US markets are closed Friday and reopen Monday. In Asia on Friday the Nikkei fell 0.6% to 60,245.04 and the Shanghai Composite 0.8% to 3,557.74 while most other markets were shut, AP reports. Tokyo core consumer prices rose 3.1% in December, the first reading above 3% since June 2025. Futures put the chance of a quarter point Fed rate increase in January near 85%, USAGOLD reports, citing CME FedWatch.",
+   "could": {
+    "odds": [
+     {
+      "label": "S&P 500 above its 7,431 Christmas Eve close on January 22",
+      "pct": 55
+     },
+     {
+      "label": "S&P 500 at or below 7,431 on January 22",
+      "pct": 45
+     }
+    ],
+    "text": "Stocks have momentum and a trade truce behind them, but a likely Fed rate increase and a 10 year yield above 5% make it close.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Rebalancing before year end? Thin holiday trading can exaggerate moves, so set limit orders rather than market orders.",
+    "Shopping for a mortgage? Rates follow the 10 year yield, now 5.03%; ask lenders for a written rate lock.",
+    "Holding cash? Compare savings yields; a likely January rate increase could lift them, but lock a CD only if you will not need the money. General information, not financial advice."
+   ],
+   "watch": "Markets reopen Monday; BOJ opinions Dec 28; Fed meets Jan 26 to 27.",
+   "sources": [
+    {
+     "name": "Motley Fool via Yahoo Finance on the US close, Dec 24",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-221829681.html"
+    },
+    {
+     "name": "CNBC markets live, Dec 24",
+     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+     "name": "AP via KSAT on Asian markets, Dec 25",
+     "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    },
+    {
+     "name": "USAGOLD precious metals report, Dec 24",
+     "url": "https://usagold.com/daily-precious-metals-market-report-december-24-2026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Stocks dropped on Tuesday, December 22, when chip shares sold off, then recovered: the S&P 500 rose 0.82% to 7,378.44 on Wednesday after November inflation data, Eurasia Business News reports. Thursday's gain came after the US and China extended their trade truce, and CNBC notes it opened the Santa Claus rally window, the last five trading days of December and the first two of January."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Since 1950 the S&P 500 has averaged a gain of more than 1% in that window, CNBC reports, though it fell in the window in each of the last three years. Gold at $3,646.49 had dipped toward $3,580 on Wednesday before buyers returned, USAGOLD reports. In Japan the Bank of Japan raised its rate to 1.50% on December 18, its third increase of 2026, and the yen traded at 161.82 per dollar early Friday.",
+       "The Dow's 432.69 point gain built on Wednesday, when it closed above 50,000 for the first time at 50,106.46, Eurasia Business News reports. Bitcoin traded near $49,090 on Thursday morning, up about 4.1% from Wednesday's close, StockTitan reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Borrowers face the most direct pressure: with futures near 85% for a January Fed increase, card and loan rates are more likely to rise than fall. Savers in money market funds stand to gain. Chip investors face a mixed picture after the chip export news, with Nvidia up and AMD down on Thursday."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "US markets reopen Monday, December 28, the same day the Bank of Japan publishes its summary of opinions. New Year's Day closes US markets on January 1. The Bank of Japan meets January 21 to 22 and the Fed January 26 to 27."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Eurasia Business News on the Dec 23 close",
+      "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+     },
+     {
+      "name": "Le Private Banker on Tokyo CPI, Dec 25",
+      "url": "https://leprivatebanker.com/2026/12/25/tokyo-core-inflation-hits-3-1-in-december-the-first-reading-above-3-since-june-2025-but-misses-the-3-2-forecast/"
+     },
+     {
+      "name": "USAGOLD precious metals report, Dec 24",
+      "url": "https://usagold.com/daily-precious-metals-market-report-december-24-2026"
+     },
+     {
+      "name": "StockTitan on the Christmas Eve session, Dec 24",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Deals",
+   "headline": "Imperial Brands' board said it is minded to back the £40 a share Altria and Japan Tobacco offer, worth $38.5 billion.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for Imperial shareholders and income funds"
+   },
+   "happened": "Imperial Brands said Thursday its board is \"minded to recommend\" the fifth, best and final proposal of £40 a share in cash, valuing the company at £30.2 billion, or $38.5 billion, if Altria and Japan Tobacco make a firm offer, Reuters reports. The board must first be satisfied on deliverability and wants firm commitments on regulatory hurdles. Under the plan Japan Tobacco takes Imperial's US business and the rest combines with Altria.",
+   "happening": "UK regulators extended the deadline for a firm offer from 5 p.m. Thursday to January 15. Imperial shares rose about 5% to £38.39, the highest since April 2017, and are up more than 26% since late November, when Altria first confirmed it was exploring an offer, Yahoo Finance reports. Imperial rejected four earlier proposals, starting at £36.40.",
+   "could": {
+    "odds": [
+     {
+      "label": "Altria and Japan Tobacco announce a firm offer for Imperial by January 15",
+      "pct": 70
+     },
+     {
+      "label": "No firm offer by January 15",
+      "pct": 30
+     }
+    ],
+    "text": "The board's backing removes the biggest obstacle, and the bidders asked for the extension. Regulatory checks and financing details could still slow a firm offer.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Own Imperial shares? At £38.39 they trade below the £40 cash price; that gap is the risk the deal fails, so weigh it before you sell.",
+    "Holding a UK income fund? Check whether it owns Imperial, since a takeover would remove a dividend payer.",
+    "This is general information, not investment advice."
+   ],
+   "watch": "Firm offer deadline January 15 under UK takeover rules.",
+   "sources": [
+    {
+     "name": "Reuters via MarketScreener on Imperial, Dec 24",
+     "url": "https://www.marketscreener.com/news/imperial-brands-supports-38-bln-takeover-bid-by-altria-japan-tobacco-ce7959dbd98af720"
+    },
+    {
+     "name": "Yahoo Finance on Imperial's board, Dec 24",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-minded-recommend-fifth-084001190.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Altria and Japan Tobacco proposed £36.40 a share on December 12 and raised it several times. On December 21 Imperial's board rejected £38.50 as undervaluing the company, Corp Intl reports. On December 23 the bidders offered £40 and called it final, saying the increase reflects shareholder feedback and the board's concern about its dividend, Tobacco Reporter reports. A day later the board signalled its support."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At £40 the offer is a 47.5% premium to the three month average share price of £27.12 and 32% above the £30.30 close on November 25, Corp Intl reports. Allowed dividends could lift the total to £41.70 a share if the deal closes between September 30 and December 31, 2027. Thursday's close of £38.39 left the shares about 4% below the cash price.",
+       "In dollar terms the offer is worth $38.5 billion at 0.7844 pounds per dollar, Reuters reports. Thursday's roughly 5% gain took the shares to their highest level since April 2017."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Imperial shareholders choose between cash now and the risk that no firm offer arrives. Altria would run an international business for the first time in decades, a risk analysts flagged to Reuters, and Japan Tobacco would gain Imperial's US operations, including the Blu vape brand. UK equity income funds would lose a large dividend payer.",
+       "Imperial owns Davidoff cigarettes and Blu vapes, and the approach comes as slowing cigarette sales push the industry to consolidate, Yahoo Finance reports."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The bidders must make a firm offer or walk away by January 15. A firm offer would set out financing and the regulatory approvals needed in the US, the UK and elsewhere, and then go to a shareholder vote."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Corp Intl on the Imperial offer, Dec 24",
+      "url": "https://corp-intl.com/news/altria-imperial-brands-offer-final-40-bid"
+     },
+     {
+      "name": "Tobacco Reporter on the Imperial offer, Dec 23",
+      "url": "https://tobaccoreporter.com/2026/12/23/altria-jt-make-best-and-final-offer-in-imperial-bid/"
+     },
+     {
+      "name": "Reuters via MarketScreener on Imperial, Dec 24",
+      "url": "https://www.marketscreener.com/news/imperial-brands-supports-38-bln-takeover-bid-by-altria-japan-tobacco-ce7959dbd98af720"
+     }
+    ]
+   }
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "question",
+  "headline": "Trump signs first farm bill since 2018",
+  "points": [
+   "Year round E15 gas made permanent",
+   "SNAP cost shift delayed to 2029",
+   "Projected cost: $1.4 trillion"
+  ],
+  "question": {
+   "ask": "Would you buy 15% ethanol gas all year?",
+   "a": "Yes, if it costs less",
+   "b": "No, I'll stay with E10",
+   "fact": "The farm bill signed December 23 makes year round E15 sales permanent, AP reports."
+  },
+  "watch": "SNAP cost sharing now starts Oct 2029. US gas averages $3.35, AAA says.",
+  "icon": "drop",
+  "caption": "States get two more years before they must share SNAP benefit costs under the $1.4 trillion farm bill President Trump signed.\n\nThe law, signed Wednesday at Mar-a-Lago, also makes year round sales of E15 gasoline permanent, CBS News and AP report.\n\nWould you buy 15% ethanol gas all year?\n\nA: Yes, if it costs less\nB: No, I'll stay with E10\n\nA or B?\n\nMore at fiopoin.com\n\n#FIOPO #FarmBill #SNAP #Ethanol #Economy"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "number",
+   "headline": "Nigeria commits $2.5bn to its first floating LNG",
+   "points": [
+    "NNPC and UTM FLNG took the FID",
+    "1.5m tonnes of LNG a year",
+    "First gas targeted for Q2 2031"
+   ],
+   "stat": {
+    "value": "$2.5bn",
+    "label": "Final investment decision on Nigeria's first floating LNG project, taken by NNPC and UTM FLNG."
+   },
+   "stats": [
+    {
+     "label": "Floating LNG investment",
+     "value": "$2.5bn",
+     "note": "NNPC and UTM FLNG, Dec 23"
+    }
+   ],
+   "watch": "Brent settled at $90.80 Thursday. All LPG output is set aside for Nigeria.",
+   "icon": "ship",
+   "caption": "Nigeria's NNPC and UTM FLNG committed $2.5 billion to the country's first floating LNG plant, about 60 km off Akwa Ibom.\n\nThe partners took the final investment decision this week, Nairametrics reports, with first gas targeted for the second quarter of 2031.\n\nThe plant is designed for 1.5 million tonnes of LNG a year, and NNPC expects about 7,000 jobs.\n\nMore at fiopoin.com\n\n#FIOPO #LNG #Nigeria #Energy #Deals"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "timeline",
+   "headline": "Trump says he will sign the chip export bill",
+   "points": [
+    "Passed both chambers unanimously",
+    "China warns of countermeasures",
+    "Nvidia, AMD and ASML exposed"
+   ],
+   "timeline": [
+    {
+     "when": "Dec 20",
+     "what": "Senate passes it unanimously",
+     "status": "Done"
+    },
+    {
+     "when": "Dec 21",
+     "what": "House passes it unanimously",
+     "status": "Done"
+    },
+    {
+     "when": "Dec 24",
+     "what": "Trump says he will sign it",
+     "status": "New"
+    },
+    {
+     "when": "Jul 10",
+     "what": "US and China trade truce ends",
+     "status": "Next"
+    }
+   ],
+   "watch": "Chip index fell 0.9% Thursday. Asia reopens Monday; watch rare earths.",
+   "icon": "chip",
+   "caption": "Nvidia, AMD and ASML face tighter limits on China sales after President Trump said he will sign the chip export bill.\n\nTrump told NBC on Thursday he will sign it after reading it, Reuters reports. Congress passed it unanimously.\n\nChina's embassy said it will respond with resolute countermeasures, and Reuters reported Beijing is weighing rare earth curbs.\n\nMore at fiopoin.com\n\n#FIOPO #Semiconductors #Nvidia #China #Trade"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan",
+   "headline": "Tokyo core inflation rose to 3.1% as Tokyo and Shanghai shares fell on Christmas Day",
+   "text": "Tokyo consumer prices excluding fresh food rose 3.1% in December from a year earlier, up from 2.9% in November and the first reading above 3% since June 2025, though below the 3.2% forecast, Le Private Banker reports. The Bank of Japan raised its rate to 1.50% on December 18. On Friday the Nikkei fell 0.6% to 60,245.04 and the Shanghai Composite 0.8% to 3,557.74, AP reports, as China's embassy in Washington warned of countermeasures against the US chip bill.",
+   "you": "Paying in yen or planning a trip to Japan? The yen was at 161.82 per dollar on Friday; a January rate increase would likely strengthen it, so lock in costs you know.",
+   "sources": [
+    {
+     "name": "Le Private Banker on Tokyo CPI, Dec 25",
+     "url": "https://leprivatebanker.com/2026/12/25/tokyo-core-inflation-hits-3-1-in-december-the-first-reading-above-3-since-june-2025-but-misses-the-3-2-forecast/"
+    },
+    {
+     "name": "AP via KSAT on Asian markets, Dec 25",
+     "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    },
+    {
+     "name": "Reuters via US News on the chip bill, Dec 24",
+     "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+   "headline": "Indian stocks fell nearly 1% and the rupee slipped to 92.93 on oil and Fed worries",
+   "text": "The Sensex fell 786.12 points, or 0.95%, to 82,179.20 on Thursday and the Nifty 245.60 points to 25,280.40, HDFC Sky reports, citing US inflation, expected Fed rate increases and Brent near $90. Every sector index fell, with realty, consumer goods and IT down about 2% each. The rupee weakened 8 paise to 92.93 per dollar. Indian markets are closed Friday for Christmas.",
+   "you": "Sending money to India? A weaker rupee means more rupees per dollar; compare transfer fees, which can cancel out the gain.",
+   "sources": [
+    {
+     "name": "HDFC Sky market close report, Dec 24",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Ukraine, Switzerland, Norway",
+   "headline": "The Christmas truce in Ukraine largely held as European leaders urged an extension",
+   "text": "A US brokered 48 hour truce between Ukraine and Russia that began late Wednesday was largely holding into Christmas Day, with both sides reporting minor violations, AFP reports. It is the first of three planned two day ceasefires, around December 25, New Year and Orthodox Christmas. The leaders of Britain, France, Germany, Italy, Poland and the EU called for the ceasefire to continue after Christmas; Russia's Vladimir Putin said Moscow had received no other requests. European shares rose 0.3% on Thursday, Kalkine reports.",
+   "you": "If you give to aid groups working in Ukraine, check that donations reach registered charities; the truce ends Friday night unless it is extended.",
+   "sources": [
+    {
+     "name": "AFP via Yahoo News on the Christmas truce, Dec 25",
+     "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html"
+    },
+    {
+     "name": "Kalkine on Asia and Europe closes, Dec 24",
+     "url": "https://kalkine.com/news/general-news/how-did-asia-and-europe-close-christmas-eve-as-the-nikkei-rose-070"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf states, Iran, Iraq, Israel, Levant, Turkey, Egypt",
+   "headline": "Tankers were struck off Oman and two Indian seafarers are missing",
+   "text": "The UK Maritime Trade Operations center reported a tanker at anchor struck about 22 nautical miles north of Sohar and a projectile hitting a tugboat tied to a tanker near Shinas on Thursday, Global Oil Shock reports. India's shipping minister Sarbananda Sonowal said two Indian seafarers are missing and three injured from the Nicaragua flagged MT Al Tarf. Neither UKMTO nor the minister said who fired. Kuwait said its air defenses intercepted hostile drones. Brent settled 0.2% higher at $90.80.",
+   "you": "Shipping goods through the Gulf? Ask your freight forwarder about war risk surcharges before you book January cargo.",
+   "sources": [
+    {
+     "name": "Global Oil Shock on Brent and the Oman tanker strikes, Dec 24",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, South Africa, Kenya, Ethiopia, Egypt, Ghana",
+   "headline": "Nigeria took a $2.5 billion investment decision on its first floating LNG plant",
+   "text": "NNPC and UTM FLNG reached a final investment decision on a $2.5 billion floating LNG project about 60 km off Akwa Ibom State, Nairametrics reports. It is designed for 1.5 million tonnes a year of LNG plus 300,000 tonnes of natural gas liquids, fed by about 200 million cubic feet a day from Seplat's Yoho field. First gas is targeted for the second quarter of 2031, all LPG output is earmarked for Nigeria and NNPC expects about 7,000 jobs.",
+   "you": "Following African energy stocks? Projects like this take years; track the 2030 sail away date before treating it as near term revenue. General information only.",
+   "sources": [
+    {
+     "name": "Nairametrics on the Nigeria FLNG decision, Dec 23",
+     "url": "https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "Argentina paid the IMF $332 million and faces $4.4 billion in bond payments on January 9",
+   "text": "Argentina made its last IMF payment of 2026, $332 million, on December 24, after the IMF released about $900 million on December 15 when it completed the third review of the program, The Rio Times reports. About $4.4 billion in dollar bonds falls due on January 9, 2027. Finance Secretary Federico Furiase listed Treasury cash, pending lender money, the sale of water company AySA and dollars bought from the central bank as sources.",
+   "you": "Holding Argentine bonds or funds? Watch January 9 and whether the $1 billion in pending lender money arrives. General information only.",
+   "sources": [
+    {
+     "name": "Rio Times on Argentina's IMF payment, Dec 24",
+     "url": "https://www.riotimesonline.com/argentina-pays-imf-332-million-christmas-eve/"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "League expansion",
+   "headline": "NBA owners approved a $13 billion Las Vegas expansion team, the league's first new club in 24 years",
+   "text": "The NBA board of governors unanimously accepted a $13 billion bid from a group led by Nancy Walton Laurie and Bill Laurie: a $10.5 billion expansion fee and $2.5 billion for a new arena, theScore reports. The team starts in the 2029 to 30 season. Seattle's bid, with an expected $8 billion fee, may be voted on early next year.",
+   "you": "Expansion fees are shared among existing owners; if you follow team valuations, $10.5 billion is now the market's benchmark for a new franchise.",
+   "sources": [
+    {
+     "name": "theScore (AP) on the Las Vegas vote, Dec 22",
+     "url": "https://www.thescore.com/news/3691202"
+    }
+   ]
+  },
+  {
+   "topic": "Football",
+   "headline": "The Premier League plays seven Boxing Day matches, its fullest festive slate in years",
+   "text": "Seven Premier League matches are set for Saturday, December 26, starting with Aston Villa against Leeds at 12:30 on TNT Sports and ending with Newcastle against Manchester City at 20:00 on Sky Sports, the league says. Live UK picks for December 26 to January 7 were made more than three months ahead, and clubs get at least 60 hours between festive fixtures.",
+   "you": "Watching from the UK? Matches are split between TNT Sports and Sky Sports, so check which subscription covers your team before Saturday.",
+   "sources": [
+    {
+     "name": "Premier League festive fixtures",
+     "url": "https://www.premierleague.com/en/news/4713230"
+    }
+   ]
+  },
+  {
+   "topic": "Cricket",
+   "headline": "New Zealand lead Australia 1 to 0 heading into the Boxing Day Test at the MCG",
+   "text": "New Zealand took a 1 to 0 lead in the four Test series with a win in Adelaide on Monday, and the third Test starts at the Melbourne Cricket Ground on December 26, 1News reports. The MCG curator is preparing the pitch with the 2024 India Test as a model.",
+   "you": "Streaming from abroad? Check your local rights holder before the first ball rather than relying on unofficial streams.",
+   "sources": [
+    {
+     "name": "1News on the MCG pitch, Dec 23",
+     "url": "https://www.1news.co.nz/2026/12/23/how-will-mcg-pitch-play-for-boxing-day-test/"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Indian cinema",
+   "headline": "Shah Rukh Khan's King took an estimated ₹51 crore net in India on opening day",
+   "text": "King earned about ₹51 crore net, or ₹60.18 crore gross, in India on Thursday, Koimoi reports. That ranks third among Shah Rukh Khan's openings, behind Jawan at ₹75 crore and Pathaan at ₹57 crore, and makes him the first Bollywood star with three openings above ₹50 crore net.",
+   "you": "Holiday weekend shows are busy; book ahead and compare chains, since prices vary by city and format.",
+   "sources": [
+    {
+     "name": "Koimoi on King's opening day, Dec 25",
+     "url": "https://www.koimoi.com/box-office/king-box-office-collection-day-1-shah-rukh-khan-makes-history-becomes-the-first-bollywood-star-to-deliver-three-50-crore-net-openers/"
+    }
+   ]
+  },
+  {
+   "topic": "Box office",
+   "headline": "Avengers: Doomsday is forecast to top the Christmas weekend with $140 million to $150 million",
+   "text": "Boxoffice Pro forecasts Avengers: Doomsday at $140 million to $150 million for December 25 to 27 after a $365.3 million domestic opening and a record $47.2 million Monday. Jumanji: Open World is forecast at $60 million to $70 million in its debut, and Dune: Part Three at $40 million to $45 million in its second weekend.",
+   "you": "Going to the movies this weekend? Matinee and weekday tickets usually cost less than prime evening shows.",
+   "sources": [
+    {
+     "name": "Boxoffice Pro weekend preview, Dec 23",
+     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Medicine",
+   "headline": "The FDA approved Lohypto, a daily pill for blood pressure that other drugs have not controlled",
+   "text": "Mineralys Therapeutics' Lohypto (lorundrostat), an aldosterone synthase inhibitor, was approved this week for adults whose blood pressure stays high on other medicines, Yahoo Health reports. In a trial of more than 1,000 patients, systolic pressure fell about 17 mm Hg on the drug against just under 8 mm Hg on placebo. The wholesale price is $900 for 30 tablets, and it is expected in US pharmacies by early January.",
+   "you": "If your blood pressure stays high despite treatment, ask your doctor whether it applies to you and check your insurer's coverage before filling it.",
+   "sources": [
+    {
+     "name": "Yahoo Health on Lohypto, Dec 23",
+     "url": "https://health.yahoo.com/conditions/cardiovascular/hypertension/articles/drug-uncontrolled-blood-pressure-gets-210239703.html"
+    }
+   ]
+  },
+  {
+   "topic": "Autonomous vehicles",
+   "headline": "Tesla delivered its first Cybercab to a private customer, priced at $29,990",
+   "text": "Tesla delivered the two seat Cybercab, which has no steering wheel or pedals, to a private customer in Austin on Wednesday, Reuters reports. It sells for $29,990 plus $299 a month for self driving features, and use is limited to approved areas. The National Highway Traffic Safety Administration is still investigating whether it meets federal safety standards.",
+   "you": "Thinking of buying one? Read the use limits and buyback terms, and wait for the federal review to finish if that matters to you.",
+   "sources": [
+    {
+     "name": "Reuters on the first Cybercab delivery, Dec 23",
+     "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+    }
+   ]
+  },
+  {
+   "topic": "Robotics",
+   "headline": "European robot makers raised about $3 billion in 2026, against $7 billion in the US and $11 billion in China",
+   "text": "European companies building AI powered humanoid robots drew about $3 billion in funding in 2026, well behind the US at $7 billion and China at $11 billion, Reuters reports. They are betting on factory partnerships instead: London based Humanoid plans trials with Schaeffler in Germany. Bank of America projects shipments could reach 1.2 million a year by 2030.",
+   "you": "Work in manufacturing or logistics? Robots aimed at flat floor warehouse and factory tasks are arriving first; learning to supervise them is a practical skill.",
+   "sources": [
+    {
+     "name": "Reuters on Europe's robot makers, Dec 23",
+     "url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "Off the Scales",
+   "by": "Aimee Donnellan",
+   "where": "Shortlisted for the 2026 FT Business Book of the Year",
+   "text": "The inside story of GLP-1 weight loss drugs, from their discovery to Novo Nordisk's rise and the wider cultural shift around them. Timely after the FDA's December 17 approval of a weekly combination shot.",
+   "sources": [
+    {
+     "name": "Five Books with Andrew Hill on the FT shortlist",
+     "url": "https://fivebooks.com/best-books/best-business-books-2026-andrew-hill/"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Beyond Society",
+   "by": "J.A. Bayona",
+   "where": "Netflix, from December 18, 2026",
+   "text": "A three part documentary series from the Spanish director on the survivors of Uruguayan Air Force Flight 571 and the 50 years after the Andes crash. A quiet look at how a community rebuilt.",
+   "sources": [
+    {
+     "name": "What's on Netflix, December documentaries",
+     "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "Sikkim's Tsomgo Lake in India's Himalayas moves to online permits on January 1.",
+   "text": "Sikkim will issue its restricted and protected area permits through an integrated online single window system from January 1, 2027, with travel agencies and tour operators registering from December 6, The Telegraph India reported on December 3. Registered agencies file each traveler's application and download a QR coded permit once it is approved, Deep Arrival reported on December 4, citing the state tourism portal. The state's eligibility guide lets eligible foreign visitors travel as far as Tsomgo Lake, also called Changu Lake, on the east route, while Nathu La on the same road is closed to foreign nationals.",
+   "you": "Book through a registered agency, ask who is filing your permit and when you will receive it, and get the furthest stop your group may visit in writing before you pay.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg/1280px-Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+    "alt": "Tsomgo Lake, also called Changu Lake, surrounded by mountains in East Sikkim, India",
+    "credit": "Indrajit Das",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Telegraph India, Dec 3",
+     "url": "https://www.telegraphindia.com/states/integrated-system-for-sikkim-tour-permits-to-go-online-from-january-1-prnt/cid/2192481"
+    },
+    {
+     "name": "Deep Arrival, Dec 4",
+     "url": "https://deeparrival.com/news/sikkim-online-tourist-permits-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Venice will charge day visitors on 72 days in 2027, and booking 10 days ahead halves the fee.",
+   "text": "Venice's access fee for day visitors to the historic center will apply on 72 days from March 26 to August 15, 2027, the city said on October 15. The fee is 5 euros if paid by midnight on the tenth day before the visit and 10 euros from the ninth day before, under rules the city announced on November 25. It applies from 8:30 a.m. to 4:30 p.m., with two unbroken runs from April 23 to May 2 and May 28 to June 6, plus the Easter and mid August weekends.",
+   "you": "Check your dates against the calendar on cda.ve.it, where exemptions are listed, and pay at least 10 days ahead if your day trip lands on a fee day.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+    "alt": "Panorama of the Grand Canal and the Rialto Bridge in Venice",
+    "credit": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"
+   },
+   "sources": [
+    {
+     "name": "City of Venice, Nov 25",
+     "url": "https://live.comune.venezia.it/it/2026/11/contributo-di-accesso-2027-5-euro-chi-prenota-dieci-giorni-prima"
+    },
+    {
+     "name": "City of Venice, Oct 15",
+     "url": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-il-calendario-2027"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Thailand approved a 450 baht entry fee for foreign tourists, starting with air arrivals.",
+   "text": "Thailand's Cabinet approved a flat 450 baht entry fee per foreign tourist on December 15, covering multiple entries within 30 days and including insurance coverage, The Nation reported. Collection starts for air arrivals 180 days after the rule is published in the Royal Gazette, and for land and sea arrivals a year later. Children aged two or under, international transit passengers and work permit holders are among eight exempt groups, and travelers can pay in the ticket price, online, by app or at kiosks. The government expects about 14.9 billion baht a year for attractions, safety and tourist insurance.",
+   "you": "Once collection starts, check whether your airfare already includes the fee before paying it separately, and keep the receipt for re-entry within 30 days.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg/1280px-Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+    "alt": "Entrance to the ordination hall at Wat Arun temple in Bangkok, Thailand",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Nation via Jiji Press, Dec 15",
+     "url": "https://jen.jiji.com/partners/nation/20261215NATION-40074674/"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 15",
+     "text": "The coronagraph on NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, enough to image nearby planets.",
+     "source": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+    },
+    {
+     "date": "Dec 17",
+     "text": "The FDA approved Glemway, the first weekly shot combining semaglutide and cagrilintide; its trial showed 22.7% mean weight loss at 68 weeks.",
+     "source": "PharmExec",
+     "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss"
+    },
+    {
+     "date": "Dec 19",
+     "text": "Virat Kohli scored 107 not out against Sri Lanka in Ahmedabad, his 88th international century and 57th in ODIs.",
+     "source": "NewsX",
+     "url": "https://www.newsx.com/sports/virat-kohli-creates-history-becomes-first-player-in-the-world-to-achieve-massive-odi-record-with-88th-international-century-ind-vs-sl-3rd-odi-300165/"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 5",
+     "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
+     "date": "Dec 17",
+     "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+     "source": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    },
+    {
+     "date": "Dec 22",
+     "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Dec 25",
+    "what": "US stock markets closed for Christmas",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Dec 25",
+    "what": "Two NFL games stream on Netflix",
+    "where": "Soldier Field, Chicago, and Buffalo",
+    "url": "https://sports.yahoo.com/sports-business/articles/why-nfl-christmas-games-only-060001215.html"
+   },
+   {
+    "when": "Dec 26",
+    "what": "First WHOOP Soccer Saturday on Sky Sports",
+    "where": "United Kingdom and Ireland",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "when": "Dec 26",
+    "what": "Seven Premier League Boxing Day matches",
+    "where": "England, Villa Park to St James' Park",
+    "url": "https://www.premierleague.com/en/news/4713230"
+   },
+   {
+    "when": "Dec 28",
+    "what": "Bank of Japan summary of opinions from the December meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Bank of Russia publishes summary of its key rate discussion",
+    "where": "Moscow",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "when": "Dec 31",
+    "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+    "where": "Lebanon",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "US stock markets closed for New Year's Day",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+    "where": "Worldwide, FIFA",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Planned US suspension of South Africa from AGOA",
+    "where": "Washington",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Deadline for President Trump to act on the chip export bill, which he says he will sign",
+    "where": "Washington",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Lula's new term begins; Luiz Carlos Trabuco takes over Brazil's Finance Ministry",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "when": "Jan 5, 2027",
+    "what": "Comment deadline on proposed Section 301 tariffs on 14 economies",
+    "where": "Online, USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "LVCC, the Venetian and C Space, Las Vegas",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 8, 2027",
+    "what": "Kenya aviation workers' suspended strike notice runs out",
+    "where": "Kenya, airports not named",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+    "where": "The Beverly Hilton, Beverly Hills",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+    "where": "London (UK Takeover Code)",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands",
+    "where": "London, UK Takeover Code",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos, Switzerland",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 21 to 22, 2027",
+    "what": "Bank of Japan policy meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Jan 25, 2027",
+    "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+    "where": "Washington, venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Jan 28, 2027",
+    "what": "Central Bank of Egypt rate decision",
+    "where": "Cairo",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "when": "Feb 4, 2027",
+    "what": "Commerzbank extraordinary general meeting",
+    "where": "Frankfurt, venue not yet listed",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Mar 27 to May 30, 2027",
+    "what": "IPL 2027 season, tentative dates",
+    "where": "India, venues not yet listed",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "when": "Jul 10, 2027",
+    "what": "Extended US and China trade truce expires",
+    "where": "Washington and Beijing",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Produced Water Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "UK edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "11th Annual Permian Basin Conference",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "Sep 15 to 17",
+    "what": "Argentina edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia edition, dates not yet listed",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition, dates not yet listed",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society annual events",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Bureau of Economic Analysis schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "NYSE holiday calendar",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "name": "Bank of Japan meeting schedule",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "name": "Reserve Bank of Australia schedule",
+    "url": "https://www.rba.gov.au/schedules-events/"
+   },
+   {
+    "name": "Federal Reserve meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "World Economic Forum on Davos 2027",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/sports-business/articles/why-nfl-christmas-games-only-060001215.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.premierleague.com/en/news/4713230"
+   },
+   {
+    "name": "Event page",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   }
+  ]
+ }
+}
