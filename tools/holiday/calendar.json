@@ -23,7 +23,8 @@
       "slug": "christmas-2026",
       "name": "Christmas",
       "headline": "Merry Christmas",
-      "motif": "snow"
+      "motif": "snow",
+      "posted": true
     },
     {
       "date": "2027-01-01",
