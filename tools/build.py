@@ -623,6 +623,8 @@ def _toks(t):
     import re as _r
     return {w for w in _r.findall(r"[a-z0-9$%.]+", (t or "").lower()) if len(w) > 2}
 def story_for(d, ss):
+    if "story_id" in ss:  # explicit link target; empty string means no story page fits (link to the homepage)
+        return next((s for s in d.get("stories", []) if s.get("id") == ss["story_id"] and s.get("permalink")), None)
     text = " ".join([ss.get("headline", ""), " ".join(ss.get("points", [])), ss.get("caption", "")[:300]])
     tw = _toks(text); best, score = None, 0
     for s in d.get("stories", []):
