@@ -94,7 +94,11 @@ def main(spec_path, out):
 
     # name
     y += 120
-    nf, nl = fit(d, s["name"], "newsreader-latin-700-normal.ttf", 150, inner, 2, 60)
+    # one line first when it stays large; a two line name pushes copy into the footer
+    try:
+        nf, nl = fit(d, s["name"], "newsreader-latin-700-normal.ttf", 150, inner, 1, 90)
+    except SystemExit:
+        nf, nl = fit(d, s["name"], "newsreader-latin-700-normal.ttf", 150, inner, 2, 60)
     for l in nl:
         d.text((M, y), l, font=nf, fill=(255, 255, 255))
         y += int(nf.size * 1.05)
