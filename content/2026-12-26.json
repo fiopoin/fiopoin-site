@@ -1,0 +1,1374 @@
+{
+ "date": "2026-12-26",
+ "date_long": "Saturday, December 26, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "Qatar, which shipped nearly a fifth of the world's LNG, is buying US gas after Iranian strikes cut exports.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "7m tons",
+    "text": "QatarEnergy has agreed to buy about 7 million metric tons of US liquefied natural gas a year from Cheniere Energy and Woodside, The New York Times reported Friday, according to Arab Times."
+   },
+   {
+    "label": "The cause",
+    "value": "17%",
+    "text": "Iranian missile attacks in March damaged two of Qatar's 14 LNG trains at Ras Laffan, removing about 12.8 million tons a year, roughly 17% of its export capacity. Exports now run at about half their prewar level."
+   },
+   {
+    "label": "Shipping",
+    "value": "Dec 25",
+    "text": "Qatar wrote to the UN on Thursday condemning Iran's targeting of its LNG carrier Al Shamal in the Gulf. On December 7 another Qatari carrier, the Umm Salal, was struck in the Gulf."
+   },
+   {
+    "label": "Prices",
+    "value": "$3.444",
+    "text": "US gas futures fell 2.8% to $3.444 per million British thermal units on December 24 as warm forecasts outweighed record flows to LNG plants. Europe's benchmark fell to €65.70, about 25% lower over the month."
+   },
+   {
+    "label": "You",
+    "value": "Compare",
+    "text": "Wholesale gas has eased this month, while the US cargoes for Qatar only start around 2030 and 2031. If your supplier offers a fixed winter rate, compare it with the variable one before you decide."
+   }
+  ],
+  "caption": "Sources: Arab Times (The New York Times), Dec 26; The Peninsula, Dec 25; IranWire, Dec 9; Startup Fortune, Dec 24. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,431",
+   "note": "Thu close, +0.71%; US shut Fri, opens Mon",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$90.80",
+   "note": "Thu settle, +0.2%; WTI $80.93",
+   "dir": "up"
+  },
+  {
+   "label": "Nikkei 225",
+   "value": "60,245.04",
+   "note": "Fri, -0.6%; Shanghai -0.8%",
+   "dir": "down"
+  },
+  {
+   "label": "10 yr Treasury",
+   "value": "5.03%",
+   "note": "Thu, about unchanged",
+   "dir": "flat"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$49,042.64",
+   "note": "Sat, Binance; -1.3% in 24 hours",
+   "dir": "down"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.35",
+   "note": "Dec 24, AAA; 50 cents above a year ago",
+   "dir": "flat"
+  }
+ ],
+ "calc": {
+  "gas_now": 3.35,
+  "gas_year_ago": 2.85,
+  "gas_note": "US average $3.35 on December 24, 2026, 50 cents higher than a year earlier, AAA said in its last fuel report of 2026. The 2026 yearly average was $3.84; the next AAA report is January 7, 2027."
+ },
+ "yesterday": {
+  "label": "Friday, December 25",
+  "items": [
+   {
+    "label": "Ukraine",
+    "text": "The 48 hour Christmas truce ended at 11:01 p.m. Kyiv time, and Russian missiles hit Kyiv about an hour later; Moscow had refused to extend it."
+   },
+   {
+    "label": "Japan",
+    "text": "The cabinet approved a record ¥151.66 trillion budget for the year from April, with debt costs up 10.8%."
+   },
+   {
+    "label": "Chips",
+    "text": "China's Commerce Ministry said the US chip export bill could cause chaos in supply chains and promised countermeasures."
+   },
+   {
+    "label": "Gulf",
+    "text": "Qatar wrote to the UN condemning Iran's targeting of its LNG carrier Al Shamal; Kuwait said drones that hit it came from Iraq."
+   },
+   {
+    "label": "Asia",
+    "text": "The Nikkei fell 0.6% to 60,245.04 and the Shanghai Composite 0.8% while US and most European markets were shut."
+   },
+   {
+    "label": "Movies",
+    "text": "Shah Rukh Khan's King took about ₹45.75 crore net in India on Christmas Day, beating Dangal's holiday record."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera on the end of the truce, Dec 26",
+    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+   },
+   {
+    "name": "Xinhua on Japan's fiscal 2027 budget, Dec 25",
+    "url": "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"
+   },
+   {
+    "name": "BBC via The Star on China and the chip law, Dec 25",
+    "url": "https://www.the-star.co.ke/news/world/2026-12-25-china-warns-of-global-economic-chaos-over-us-chip-law"
+   },
+   {
+    "name": "The Peninsula on Qatar's UN letters over the Al Shamal, Dec 25",
+    "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
+   },
+   {
+    "name": "Gulf News Middle East updates, Dec 26",
+    "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
+   },
+   {
+    "name": "AP via KSAT on Asian markets, Dec 25",
+    "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+   },
+   {
+    "name": "Sacnilk on King's second day, Dec 26",
+    "url": "https://www.sacnilk.com/news/king-box-office-day-2-shah-rukh-khans-film-breaks-dangals-decade-old-christmas-record"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "energy",
+   "topic": "Energy",
+   "headline": "QatarEnergy agreed to buy about 7 million tons of US LNG a year as Iranian strikes cut its exports to about half.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for gas buyers in Europe and Asia and for US exporters"
+   },
+   "happened": "QatarEnergy has agreed to buy about 7 million metric tons of US liquefied natural gas a year from Cheniere Energy and Woodside, The New York Times reported Friday, according to Arab Times. Before the war Qatar supplied nearly 20% of the world's LNG, almost all of it through the Strait of Hormuz. Iranian missile attacks in March damaged two of its 14 LNG trains at Ras Laffan, removing about 12.8 million tons of yearly capacity, roughly 17%. CEO Saad Sherida Al-Kaabi put the lost revenue at about $20 billion a year.",
+   "happening": "Some US volumes start in 2030 and 2031, so they bring no near term relief, and Qatar's exports run at about half their prewar level, the Times reports. On Thursday Qatar sent letters to the UN Secretary-General and the Security Council president condemning Iran's targeting of its LNG carrier Al Shamal in the Gulf, The Peninsula reports. QatarEnergy is reportedly seeking another 7 million to 10 million tons a year of US supply.",
+   "could": {
+    "odds": [
+     {
+      "label": "QatarEnergy announces another US LNG supply deal by January 25",
+      "pct": 30
+     },
+     {
+      "label": "No new QatarEnergy US LNG deal announced by January 25",
+      "pct": 70
+     }
+    ],
+    "text": "Al-Kaabi has said the Hormuz crisis sped up plans to diversify, and more US volumes are being sought. Long term supply contracts usually take months to negotiate, and the holidays slow that further.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Paying a gas or heating bill? Wholesale prices have eased this month; if your supplier offers a fixed winter rate, compare it with the variable rate before you lock in.",
+    "Importing goods through the Gulf? Ask your freight forwarder whether war risk surcharges are still in January quotes, since carriers there are still being hit.",
+    "Holding energy funds? US LNG exporters are gaining long term buyers; check how much your fund holds them. This is general information, not investment advice."
+   ],
+   "watch": "Any new QatarEnergy contract; Gulf shipping attacks; AAA's next fuel report January 7.",
+   "sources": [
+    {
+     "name": "Arab Times (The New York Times) on QatarEnergy and US LNG, Dec 26",
+     "url": "https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/"
+    },
+    {
+     "name": "The Peninsula on Qatar's UN letters over the Al Shamal, Dec 25",
+     "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Iranian missile attacks in March 2026 damaged two of the 14 LNG trains at Ras Laffan Industrial City, Arab Times reports. In October QatarEnergy signed two US deals: up to 4 million tons a year from Cheniere from the early 2030s, 1 million of it tied to an expansion, and up to 3 million tons a year for 20 years from Woodside's Louisiana LNG, which is still under construction, Euronews reports. At the Doha Forum on December 5, Al-Kaabi said the situation in Hormuz \"only expedited our diversification plans.\"",
+       "On December 7 an unidentified object struck the Qatari LNG carrier Umm Salal in the Gulf, its owner Nakilat said, and Qatar complained to the UN, IranWire reports. On December 25 Qatar wrote to the UN again, this time over the Al Shamal."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The roughly 7 million tons a year Qatar has agreed to buy from US producers equals a little over half of the 12.8 million tons of yearly capacity it lost at Ras Laffan. QatarEnergy also has access to 11 million tons a year from Golden Pass in Texas, its partnership with ExxonMobil, which shipped its first cargo in April, Euronews reports.",
+       "Prices have eased despite the disruption. US gas futures fell 2.8% to $3.444 per million British thermal units on December 24, while flows to US LNG terminals reached 21.63 billion cubic feet a day on December 20. Europe's TTF benchmark fell to €65.70 a megawatt hour, about 25% lower over the month, Startup Fortune reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "European and Asian buyers that relied on Qatari cargoes face tighter supply until new capacity arrives, and Qatar faces about $20 billion a year in lost revenue. Cheniere, Woodside and ExxonMobil gain a large long term buyer. Economist Frederic Schneider of the Middle East Council on Global Affairs told Euronews that insurance costs are rising and that alternative export routes are more expensive and exposed to attack."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The first unit of Qatar's North Field East expansion is due in the first half of 2027, with three more later that year, and two more Golden Pass units are expected in 2027, Euronews reports. The damaged Ras Laffan units are not expected back before mid to late 2029. In the US, AAA's next fuel report is due January 7."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Euronews on QatarEnergy and US LNG, Dec 8",
+      "url": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"
+     },
+     {
+      "name": "IranWire on the Umm Salal attack and UN letters, Dec 9",
+      "url": "https://iranwire.com/en/news/161352-qatar-complains-to-un-security-council-after-attack-on-qatari-lng-tanker/"
+     },
+     {
+      "name": "Startup Fortune on US and European gas prices, Dec 24",
+      "url": "https://startupfortune.com/us-natural-gas-slid-on-christmas-eve-as-warm-forecasts-beat-record-lng-demand/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "topic": "Ukraine war",
+   "headline": "Russian missiles hit Kyiv about an hour after the Christmas truce ended, killing one person and injuring 13.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for Ukrainians and for Europe's security and energy"
+   },
+   "happened": "The US brokered 48 hour truce expired at 11:01 p.m. Kyiv time on Friday. Explosions began at 12:05 a.m., and Mayor Vitali Klitschko said critical infrastructure was hit, cutting water to the city's left bank and parts of the right bank, the Kyiv Independent reports. A 52 year old man died in hospital and 13 people aged 23 to 86 were injured in the Dniprovskyi district, Ukraine's State Emergency Service and Kyiv police said, Ukrinform reports.",
+   "happening": "Russia turned down Kyiv's request to extend the pause to January 8, and the Kremlin said Vladimir Putin had received no concrete proposals. During the truce Ukraine said Russian strikes killed two people in the Donetsk region, while Russia said Ukraine committed more than 3,000 breaches, mostly drone strikes, Al Jazeera reports. Two more 48 hour pauses are planned, starting at 11:01 p.m. Kyiv time on December 30 and January 5.",
+   "could": {
+    "odds": [
+     {
+      "label": "The New Year truce starts as planned on December 30",
+      "pct": 65
+     },
+     {
+      "label": "The New Year truce is called off or delayed",
+      "pct": 35
+     }
+    ],
+    "text": "Both sides agreed to three holiday pauses and a US led monitoring mechanism exists. Saturday's strikes and the refused extension show how easily the next one could slip.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Giving to Ukraine relief? Use registered charities, and look for ones repairing power and water, which this attack hit.",
+    "Paying European gas or power bills? Wholesale gas there is down about 25% this month, but strikes on Ukraine's grid can move regional prices; compare fixed offers.",
+    "Travelling in the region? Check your government's travel advice before booking; the next pause lasts only 48 hours."
+   ],
+   "watch": "New Year truce from 11:01 p.m. Kyiv time Dec 30; next pause Jan 5.",
+   "sources": [
+    {
+     "name": "Kyiv Independent on the Kyiv attack, Dec 26",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "Ukrinform on casualties in Kyiv, Dec 26",
+     "url": "https://www.ukrinform.net/rubric-ato/4199047-one-killed-13-injured-in-russian-attack-on-kyiv.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Moscow agreed to the Christmas pause on December 14, reportedly at President Trump's request, and said it would apply only if Ukraine also observed it, Al Jazeera reports. Hours before it began at 11:01 p.m. on Wednesday, Russian attacks on Kyiv killed at least seven people and injured 30, and President Volodymyr Zelensky said energy, water and transport infrastructure were targeted, the Kyiv Independent reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The pause brought a marked drop in large scale attacks but not an end to fighting. Ukraine's General Staff counted 101 Russian attacks on its forces on Christmas Day, and Russian strikes on front line communities in the Zaporizhzhia and Kherson regions killed at least one person and injured five. Russia's Defense Ministry claimed Ukraine launched 337 drones on December 24, a figure the Kyiv Independent could not verify. Russia occupies about a fifth of Ukraine, Al Jazeera reports.",
+       "On the Kyiv side, the overnight strikes came in two waves, at 12:05 a.m. and 2:15 a.m., and damaged homes, an educational building, a shop and vehicles, Kyiv police said, according to Ukrinform."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Kyiv residents face water and power cuts in winter. On Thursday the leaders of Britain, France, Germany, Italy, Poland and the EU called the truce \"a unique opportunity to move towards a more permanent peace.\" Zelensky had asked for the ceasefire to run through January 8, and Moscow said it had no concrete proposals, Profile News reports."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The New Year pause runs from December 30 to January 1 and the Orthodox Christmas pause from January 5 to 7, the Kyiv Independent reports. US led talks on a permanent end to the war have made little progress.",
+       "Russia had said the pauses depend on Ukraine observing them, so each side's account of violations in the first truce will shape whether the second one holds."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera on the end of the truce, Dec 26",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+     },
+     {
+      "name": "Profile News daily report, Dec 25",
+      "url": "https://www.profilenews.com/en/daily-report-december-25-2026/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "money",
+   "topic": "Rates and budgets",
+   "headline": "Japan's cabinet approved a record ¥151.66 trillion budget as rising interest rates push debt costs up 10.8%.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for bond investors, yen holders and Japanese taxpayers"
+   },
+   "happened": "Japan's cabinet approved a record ¥151.66 trillion, about $940 billion, draft budget for the fiscal year starting April on Friday, Xinhua reports. It is nearly ¥30 trillion above the fiscal 2026 initial budget, the largest yearly increase on record. Defense gets ¥13.39 trillion, social security rises 6.2% to ¥41.47 trillion and debt servicing rises 10.8% to ¥34.67 trillion because of higher interest rates. New bond issuance of ¥39.51 trillion stays below Prime Minister Sanae Takaichi's ¥40 trillion limit.",
+   "happening": "Tax revenue is projected at a record ¥99.76 trillion after a cut of about ¥2 trillion from a planned consumption tax reduction on food and drinks starting April 2027. Kyodo News said the lack of a clear funding plan for that cut could raise concerns about Japan's finances. On Friday the Nikkei fell 0.6% to 60,245.04 and the yen traded at 161.82 per dollar, AP reports. US markets were closed and reopen Monday.",
+   "could": {
+    "odds": [
+     {
+      "label": "Nikkei 225 closes above 60,245.04 on January 25",
+      "pct": 55
+     },
+     {
+      "label": "Nikkei 225 at or below 60,245.04 on January 25",
+      "pct": 45
+     }
+    ],
+    "text": "Bigger government spending supports Japanese stocks, but a possible Bank of Japan increase at its January 21 to 22 meeting and a stronger yen would weigh on exporters.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Holding Japanese stocks or funds? Check whether your fund hedges the yen, since a January rate increase could move the currency sharply.",
+    "Planning a trip to Japan? The yen was at 161.82 per dollar on Christmas Day; if you know your costs, locking some in removes the currency risk.",
+    "Saving in dollars? The US 10 year yield is near 5.03%, so compare savings and CD rates. General information, not financial advice."
+   ],
+   "watch": "BOJ summary of opinions Dec 28; BOJ meets Jan 21 to 22; US markets reopen Monday.",
+   "sources": [
+    {
+     "name": "Xinhua on Japan's fiscal 2027 budget, Dec 25",
+     "url": "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"
+    },
+    {
+     "name": "AP via KSAT on Asian markets, Dec 25",
+     "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The budget follows Takaichi's \"responsible and proactive\" fiscal policy and is the third straight record initial budget, Xinhua reports. The government also passed a second supplementary budget for fiscal 2026 worth ¥14.1 trillion, including gasoline subsidies and disaster recovery. The Bank of Japan raised its policy rate to 1.50% on December 18, its third increase of 2026, Le Private Banker reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Debt servicing of ¥34.67 trillion is about 23% of total spending, and it rises faster than social security, 10.8% against 6.2%. New borrowing of ¥39.51 trillion covers a little over a quarter of the budget. Defense spending is planned to reach ¥66.3 trillion over the five years from fiscal 2027, and Japan agreed to raise its contribution to hosting US forces to ¥1.66 trillion, about $10.25 billion, over five fiscal years from 2027, Profile News reports.",
+       "Prices are rising too: Tokyo consumer prices excluding fresh food rose 3.1% in December, the first reading above 3% since June 2025, Le Private Banker reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Bond investors carry the risk of more supply and higher rates, and taxpayers carry the rising interest bill. Households gain from the planned food consumption tax cut from April 2027. Defense contractors gain from the larger defense budget, while exporters are exposed if a rate increase strengthens the yen from 161.82 per dollar."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The draft goes to the Diet, which normally passes the budget before the fiscal year starts on April 1. The Bank of Japan publishes its summary of opinions from the December meeting on December 28 and next meets January 21 to 22."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Le Private Banker on Tokyo CPI, Dec 25",
+      "url": "https://leprivatebanker.com/2026/12/25/tokyo-core-inflation-hits-3-1-in-december-the-first-reading-above-3-since-june-2025-but-misses-the-3-2-forecast/"
+     },
+     {
+      "name": "Profile News daily report, Dec 25",
+      "url": "https://www.profilenews.com/en/daily-report-december-25-2026/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Tech and privacy",
+   "headline": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands, with fines of €100,000 a day from January 18.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for Meta, smart glasses buyers and EU privacy rules"
+   },
+   "happened": "The Amsterdam District Court on Thursday ordered Meta to immediately stop selling its smart glasses in the Netherlands and barred it from storing recordings of people living there or using them to train AI models, Engadget reports. If Meta does not comply, fines of €100,000, about $107,000, a day start January 18, capped at €10 million, AP reports. Consumentenbond, Offlimits and The Firewall brought the case in November; the court cited the discreet design and an insufficiently reliable recording light.",
+   "happening": "Meta said it disagrees, will appeal and that its glasses comply with GDPR and offer safeguards beyond a smartphone's. Ray-Ban Meta glasses launched in 2021, and more than 7 million AI powered devices were sold last year, AP reports. Dutch retailer Hans Anders suspended sales earlier in 2026, and Norway proposed a temporary ban in October for places such as healthcare facilities and gyms.",
+   "could": {
+    "odds": [
+     {
+      "label": "Meta files an appeal against the Dutch ruling by January 18",
+      "pct": 75
+     },
+     {
+      "label": "No Meta appeal filed by January 18",
+      "pct": 25
+     }
+    ],
+    "text": "Meta has said it will appeal, and the fines start January 18, which gives it a reason to move quickly. Court filings can take longer than a month to become public.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Own Meta glasses in the Netherlands? The order stops sales, not use; watch for Meta's notice on how your recordings will be handled.",
+    "Shopping for smart glasses anywhere? Check how visible the recording light is and where footage is stored before you buy.",
+    "Running a gym, clinic or school? Set a clear rule on camera glasses now, since Norway has proposed limits in such places."
+   ],
+   "watch": "Fines start January 18 if Meta does not comply; Meta's appeal.",
+   "sources": [
+    {
+     "name": "AP via PBS on the Meta glasses ruling, Dec 24",
+     "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    },
+    {
+     "name": "Engadget on the Meta glasses ruling, Dec 24",
+     "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Ray-Ban Meta glasses went on sale in 2021. In October US Senators Ron Wyden and Edward Markey said they were investigating the glasses' privacy and safety risks, and days before the Dutch suit the Netherlands' data protection authority advised consumers not to buy smart glasses after testing six models, Engadget reports. Consumentenbond, Offlimits and The Firewall asked the court in November to halt sales, and it ruled on December 24.",
+       "The Dutch eyewear chain Hans Anders had already suspended sales of the glasses earlier in 2026, AP reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At €100,000 a day, the €10 million cap would be reached after 100 days of non compliance. That is small against a business that sold more than 7 million AI powered devices last year, AP reports, but the ban on using Dutch recordings to train AI models reaches beyond sales."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Meta loses a European market and faces a ruling other groups can cite. The court rejected Meta's argument that users should be responsible for misuse, ABC News reports. The Firewall chairman Eric Smit said it is now up to politicians to make sure wearable spying devices are banned. The European Commission is preparing guidance with the European Data Protection Board on AI Act and GDPR transparency rules.",
+       "Meta also sells smart glasses made with Oakley, AP reports, so the order reaches beyond one product line."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Fines start on January 18 if Meta does not comply. Meta's appeal will test whether the ruling stands, while Norway's proposed limits and the Commission's guidance could set rules for camera glasses beyond the Netherlands."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "ABC News (Australia) on the Meta glasses ruling, Dec 24",
+      "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+     },
+     {
+      "name": "ABC News (AP) on the Meta glasses ruling, Dec 24",
+      "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+     }
+    ]
+   }
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "versus",
+  "headline": "Qatar, nearly 20% of world LNG, now buys US gas",
+  "points": [
+   "7m tons a year from Cheniere, Woodside",
+   "Iran strikes cut 17% of capacity",
+   "Exports at about half prewar"
+  ],
+  "versus": {
+   "title": "Qatar LNG, tons a year",
+   "a": {
+    "label": "Lost at Ras Laffan",
+    "value": "12.8m",
+    "n": 12.8
+   },
+   "b": {
+    "label": "Agreed from US firms",
+    "value": "7m",
+    "n": 7
+   },
+   "note": "Iranian missile attacks in March cut Qatar's export capacity. Some US cargoes start in 2030 and 2031."
+  },
+  "watch": "US gas futures $3.444 on Dec 24. Europe's TTF €65.70, down about 25% in a month.",
+  "icon": "ship",
+  "story_id": "energy",
+  "caption": "Qatar, which shipped nearly a fifth of the world's LNG, will buy about 7 million tons of US gas a year after Iranian strikes.\n\nQatarEnergy agreed the purchases with Cheniere and Woodside, The New York Times reported Friday.\n\nIranian missiles cut about 17% of Qatar's export capacity in March, and some US cargoes start only in 2030.\n\nMore at fiopoin.com\n\n#FIOPO #LNG #Qatar #Energy #NaturalGas"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "question",
+   "headline": "Dutch court halts Meta smart glasses sales",
+   "points": [
+    "Fines of €100,000 a day from Jan 18",
+    "Capped at €10 million",
+    "Meta says it will appeal"
+   ],
+   "question": {
+    "ask": "Should camera smart glasses face tighter limits?",
+    "a": "Yes, protect bystanders' privacy",
+    "b": "No, users should be responsible",
+    "fact": "An Amsterdam court ordered Meta to stop selling its glasses in the Netherlands on Dec 24, AP reports."
+   },
+   "watch": "Meta sold over 7 million AI devices last year. Fines start Jan 18.",
+   "icon": "chip",
+   "story_id": "business",
+   "caption": "Meta must stop selling its smart glasses in the Netherlands or pay €100,000 a day from January 18, up to €10 million.\n\nAn Amsterdam court ruled on Christmas Eve after Dutch consumer and privacy groups sued, AP reports. Meta says it will appeal.\n\nShould camera smart glasses face tighter limits?\n\nA: Yes, protect bystanders' privacy\nB: No, users should be responsible\n\nA or B?\n\nMore at fiopoin.com\n\n#FIOPO #Meta #Privacy #SmartGlasses #Tech"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "number",
+   "headline": "Japan's record budget lifts debt costs 10.8%",
+   "points": [
+    "Debt costs up 10.8% on higher rates",
+    "Defense gets ¥13.39 trillion",
+    "New bonds kept under ¥40 trillion"
+   ],
+   "stat": {
+    "value": "¥151.66tn",
+    "label": "Japan's record draft budget for the year from April, approved by the cabinet on Friday."
+   },
+   "watch": "BOJ opinions Dec 28 and Asia reopens Monday. BOJ meets Jan 21 to 22.",
+   "icon": "bank",
+   "story_id": "money",
+   "caption": "Japan's cabinet approved a record ¥151.66 trillion budget, about $940 billion, as rising rates lift debt costs 10.8%.\n\nThe draft for the year from April is nearly ¥30 trillion above this year's initial budget, Xinhua reports.\n\nNew bond sales of ¥39.51 trillion stay under Prime Minister Sanae Takaichi's ¥40 trillion limit.\n\nMore at fiopoin.com\n\n#FIOPO #Japan #Budget #BOJ #Economy"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan",
+   "headline": "China said the US chip bill could bring chaos to supply chains and promised countermeasures",
+   "text": "China's Commerce Ministry said the chip export bill President Trump has said he will sign could cause \"massive disruption and chaos in international supply chains\" and that China \"will definitely take resolute countermeasures,\" BBC reports via The Star. China controls about 90% of global rare earth refining. The EU and Japan have criticized the controls, ASML warned they could worsen chip shortages and analyst Dan Ives said 15% to 20% of Nvidia's chip sales could be affected in a worst case.",
+   "you": "Buying electronics or a car early in 2027? If you planned the purchase anyway, there is little to gain by waiting while a rare earth response is possible.",
+   "sources": [
+    {
+     "name": "BBC via The Star on China and the chip law, Dec 25",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-25-china-warns-of-global-economic-chaos-over-us-chip-law"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+   "headline": "The RBI said inflation has become more persistent and broad based after its half point rate increase",
+   "text": "The Reserve Bank of India's December bulletin, released December 24, said inflation pressures are more persistent and broad based after the Monetary Policy Committee raised the policy rate by 50 basis points when inflation rose above the top of its tolerance band. Growth stayed strong in the July to September quarter and indicators point to continued momentum. A study of about 1.08 lakh complaints resolved for customers found digital payments, credit reporting, loan servicing and credit cards made up nearly 60%.",
+   "you": "Have a floating rate home loan in India? Ask your bank how the 50 basis point increase changes your payment or tenure.",
+   "sources": [
+    {
+     "name": "Indian Masterminds on the RBI bulletin, Dec 25",
+     "url": "https://indianmasterminds.com/news/rbi-bulletin-december-2026-inflation-global-liquidity-indian-economy-261193/"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Ukraine, Switzerland, Norway",
+   "headline": "Finland said the object it shot down was most likely a Russian cruise missile, with no sign it was aimed at Finland",
+   "text": "President Alexander Stubb said on Friday the object Finnish F/A-18 jets shot down on December 23 was most likely a Russian Kh-101 cruise missile carrying explosives, but there was no evidence it was deliberately directed at Finland, Helsinki Times reports. It was in Finnish airspace for about 35 minutes. Finland asked Moscow for an explanation; Kremlin spokesman Dmitry Peskov said the object could have come from anywhere. Finland did not raise its defense readiness.",
+   "you": "Flying in the Nordic or Baltic region? Airspace alerts can cause short delays; check your airline's app on the day of travel.",
+   "sources": [
+    {
+     "name": "Helsinki Times on Stubb's statement, Dec 25",
+     "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html"
+    },
+    {
+     "name": "Al Jazeera on the shootdown, Dec 24",
+     "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf states, Iran, Iraq, Israel, Levant, Turkey, Egypt",
+   "headline": "Kuwait said drones came from Iraq as a tanker was hit off Saudi Arabia",
+   "text": "Kuwait's Foreign Ministry said Thursday's drone attacks came from Iraqi territory, and the Iran backed Iraqi group Kataeb Hezbollah claimed an attack on a US base in Kuwait, a claim not independently verified, Gulf News reports. On Friday a tanker was hit by an unidentified projectile 66 nautical miles northeast of Al Jubail, according to UKMTO; the fire was put out and the crew was safe. Iran's Revolutionary Guards claimed four tankers hit mines near Hormuz, which was not independently confirmed.",
+   "you": "Shipping goods through the Gulf? Ask your freight forwarder about war risk surcharges before you book January cargo.",
+   "sources": [
+    {
+     "name": "Gulf News Middle East updates, Dec 26",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, South Africa, Kenya, Ethiopia, Egypt, DR Congo",
+   "headline": "Floods in Kinshasa killed at least 115 people in four days",
+   "text": "At least 115 people were killed in floods in Congo's capital Kinshasa from Monday through Thursday, 81 of them between Wednesday and Thursday, according to a provincial health report, AP reports. At least 5,600 households were affected and 12 people were missing. Governor Daniel Bumba said collapsing walls, landslides and overflowing rivers were the main causes; the Ndjili river and a tributary burst their banks. Floods killed at least 120 people in Kinshasa in December 2022.",
+   "you": "Want to help? Give through established groups already working in Kinshasa, such as the Red Cross, rather than unverified appeals online.",
+   "sources": [
+    {
+     "name": "AP via Anchorage Daily News on the Kinshasa floods, Dec 24",
+     "url": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "A landslide in southern Peru killed at least 61 people, with 60 missing",
+   "text": "A landslide linked to El Niño rains hit the Interoceanic Highway near San Gabán in Peru's Puno region late on Monday, sweeping away two buses, five cars and a minivan, many carrying people home for Christmas, Africanews reports. A civil defense report put the toll at 61 dead and 60 missing; 60 people were injured. About 2 km of road remains blocked, and President Keiko Fujimori cancelled a trip to the United States to oversee the response.",
+   "you": "Travelling in Peru this season? Check road and weather alerts before long bus trips in the southern Andes during the rainy season.",
+   "sources": [
+    {
+     "name": "Africanews on the Peru landslide, Dec 24",
+     "url": "https://www.africanews.com/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61/"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Cricket",
+   "headline": "Rain cut the Boxing Day Test short with Australia 81 for 3 against New Zealand before 83,620 fans",
+   "text": "Australia reached 81 for 3 in 29 overs on day one at the Melbourne Cricket Ground before rain ended play early, The News Mill reports. Kyle Jamieson took two wickets, including Travis Head for 48, and Matt Henry one. Steve Smith is 14 not out. New Zealand lead the series 1 to 0 after a 77 run win in Adelaide and are chasing their first Test series win in Australia since 1985 to 86.",
+   "you": "Watching from abroad? Check your local rights holder before play resumes rather than relying on unofficial streams.",
+   "sources": [
+    {
+     "name": "The News Mill on day one at the MCG, Dec 26",
+     "url": "https://thenewsmill.com/2026/12/kyle-jamieson-takes-two-wickets-on-rain-hit-boxing-day/"
+    }
+   ]
+  },
+  {
+   "topic": "Cricket",
+   "headline": "England's Ollie Robinson struck early as South Africa batted first in the Centurion Test",
+   "text": "South Africa chose to bat in the second Test at Centurion and were 48 for 3 after 16 overs on Saturday morning, with Ollie Robinson dismissing Aiden Markram in the first over, The Newcastle Times reports. England lead the three match series 1 to 0 after winning in Johannesburg by 218 runs. The final Test is in Cape Town from January 3 to 7.",
+   "you": "Planning to attend the Cape Town Test? Book transport and tickets early; New Year week is peak season there.",
+   "sources": [
+    {
+     "name": "The Newcastle Times on day one at Centurion, Dec 26",
+     "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+    }
+   ]
+  },
+  {
+   "topic": "Basketball business",
+   "headline": "Karl-Anthony Towns agreed to a four year, $220 million Knicks extension, $56 million below his maximum",
+   "text": "Towns and the New York Knicks agreed to a four year, $220 million extension that runs through 2031, a person with knowledge of the deal told AP. It is $56 million less than his maximum. He earns $57 million this season and had a $61 million player option for 2027 to 28. The Knicks are 15 and 15 after winning their first title since 1973.",
+   "you": "Taking less than the maximum leaves the Knicks room under the salary cap; that flexibility, not the headline number, is what shapes their next trades.",
+   "sources": [
+    {
+     "name": "AP via KSAT on the Towns extension, Dec 25",
+     "url": "https://www.ksat.com/sports/2026/12/25/knicks-and-karl-anthony-towns-agree-to-4-year-220-million-extension-ap-source-says/"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Indian cinema",
+   "headline": "Shah Rukh Khan's King broke Dangal's Christmas Day record with about ₹45.75 crore net",
+   "text": "King took about ₹45.75 crore net in India on Christmas Day, down about 8% from its opening day but ahead of Dangal's Christmas Day record of about ₹42.40 crore, Sacnilk reports. After two days it has about ₹94.50 crore net in India and a worldwide gross of about ₹188.30 crore, including ₹75 crore overseas.",
+   "you": "Weekend shows fill fast in a holiday week; book ahead and compare prices across chains and formats.",
+   "sources": [
+    {
+     "name": "Sacnilk on King's second day, Dec 26",
+     "url": "https://www.sacnilk.com/news/king-box-office-day-2-shah-rukh-khans-film-breaks-dangals-decade-old-christmas-record"
+    }
+   ]
+  },
+  {
+   "topic": "Box office",
+   "headline": "Avengers: Doomsday reached $519 million in North America and $1.2 billion worldwide in its first week",
+   "text": "Avengers: Doomsday took $24.2 million on Christmas Eve, bringing its domestic total to $519 million and its global total to $1.2 billion after one week, tied for the second fastest film to $500 million domestically, Yahoo Entertainment reports. Jumanji: Open World made $5.6 million in previews, and the domestic box office passed $10 billion for the first time since the pandemic.",
+   "you": "Going this weekend? Matinee and weekday tickets usually cost less than prime evening shows.",
+   "sources": [
+    {
+     "name": "Yahoo Entertainment on the Christmas Eve box office, Dec 25",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/christmas-eve-box-office-avengers-183740344.html"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Space",
+   "headline": "NASA astronauts spent Christmas Eve outside the space station starting a cooling pump repair",
+   "text": "NASA's Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a 6 hour, 20 minute spacewalk on December 24 to begin replacing a failed ammonia pump module that cools station systems, NASA says. They removed two of four fluid lines and three of five electrical connectors, but a stuck clamp stopped work on a fourth line. NASA plans one or more further spacewalks to finish the job; dates are being re-evaluated.",
+   "you": "Following space stocks or missions? Station repairs can shift other work on board, so watch NASA's updates for schedule changes.",
+   "sources": [
+    {
+     "name": "NASA space station blog, Dec 24",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+    }
+   ]
+  },
+  {
+   "topic": "Cybersecurity",
+   "headline": "Ransomware attacks hit a record 1,123 in November as AI speeds up familiar hacking methods",
+   "text": "Organizations faced an average of 2,332 cyberattacks a week in November, up 16% from a year earlier, and 1,123 ransomware attacks were reported that month, the most on record and 54% more than in November 2025, Check Point data cited by CNBC show. Security executives told CNBC that AI makes attacks faster but that hackers still rely on stolen logins and phishing.",
+   "you": "Turn on two factor login for email and banking and treat unexpected payment requests with suspicion; stolen passwords remain the main way in.",
+   "sources": [
+    {
+     "name": "CNBC on AI and cyberattacks, Dec 24",
+     "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+    },
+    {
+     "name": "SyncAI summary of the CNBC report, Dec 25",
+     "url": "https://syncai.news/article/ai-is-accelerating-cyberattacks-the-playbook-looks-familiar-d54441"
+    }
+   ]
+  },
+  {
+   "topic": "Medicine",
+   "headline": "Beam Therapeutics plans to seek approval for the first base edited therapy, for sickle cell disease, as early as year end",
+   "text": "Beam's risto-cel met its main goal of at least 12 straight months free of severe pain crises in the BEACON trial, and the company plans to file for FDA approval as early as the end of 2026, BioSpace reports. As of October 20, 39 adults and 10 adolescents had been treated. CEO John Evans said it could be the first approval filing for a base editing therapy; CRISPR Therapeutics already has an approved gene edited treatment.",
+   "you": "Living with sickle cell disease? Ask your hematologist about gene based options and trials, and check insurer coverage early, since approval takes months.",
+   "sources": [
+    {
+     "name": "BioSpace on Beam's filing plans, Nov 10",
+     "url": "https://biospace.com/drug-development/beam-preps-fda-run-for-industry-first-base-edited-therapy-after-pivotal-sickle-cell-success"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "Off the Scales",
+   "by": "Aimee Donnellan",
+   "where": "Shortlisted for the 2026 FT Business Book of the Year",
+   "text": "The inside story of GLP-1 weight loss drugs, from their discovery to Novo Nordisk's rise and the wider cultural shift around them. Timely after the FDA's December 17 approval of a weekly combination shot.",
+   "sources": [
+    {
+     "name": "Five Books with Andrew Hill on the FT shortlist",
+     "url": "https://fivebooks.com/best-books/best-business-books-2026-andrew-hill/"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Beyond Society",
+   "by": "J.A. Bayona",
+   "where": "Netflix, from December 18, 2026",
+   "text": "A three part documentary series from the Spanish director on the survivors of Uruguayan Air Force Flight 571 and the 50 years after the Andes crash. A quiet look at how a community rebuilt.",
+   "sources": [
+    {
+     "name": "What's on Netflix, December documentaries",
+     "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "New Zealand's Tongariro Northern Circuit is a full loop again, with a new 28 bunk hut.",
+   "text": "The new Oturere Hut on the Tongariro Northern Circuit took its first walkers on December 18, and track structures damaged by fires in late 2025 have been replaced, so the roughly 45 km circuit can again be walked as a loop over three to four days, Karmactive reports. The solar powered hut sits at 1,360 metres and was designed with Ngāti Hikairo ki Tongariro. Bookings are required; international adults pay NZ$66 a night and New Zealand adults NZ$44. The Great Walks season runs to April 30, 2027.",
+   "you": "Book huts before you fly, and plan to finish by April 30; outside the season there are no wardens or gas cookers and the route needs alpine skills.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Ngauruhoe_01.jpg/1280px-Mount_Ngauruhoe_01.jpg",
+    "alt": "Mount Ngauruhoe, a cone shaped volcano in Tongariro National Park, New Zealand",
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Ngauruhoe_01.jpg"
+   },
+   "sources": [
+    {
+     "name": "Karmactive on the Oturere Hut, Dec 26",
+     "url": "https://karmactive.com/tongariro-northern-circuit-reopens-new-oturere-hut"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Denali's park road reopens past mile 43 in 2027, and Kantishna buses are expected from June 8.",
+   "text": "A 2021 landslide near mile 45 cut the 92 mile Denali Park Road, and buses have turned around at East Fork, about mile 43, ever since. The National Park Service has finished the 475 foot Pretty Rocks Bridge over the slide, and public bus service to the western road is expected to return in 2027, with service to Kantishna expected from June 8, AFAR reports. Private vehicles are limited to the first 15 miles, and the Eielson Visitor Center at mile 66 stays closed in 2027.",
+   "you": "Bus routes and schedules will appear in the 2027 reservation system once final; Wonder Lake Campground reservations opened December 1, so book a campsite and your bus together.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg/1280px-The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg",
+    "alt": "The gravel Denali Park Road climbing toward an alpine pass in Denali National Park, Alaska",
+    "credit": "NPS Photo / Mary Lewandowski",
+    "license": "Public domain",
+    "license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg"
+   },
+   "sources": [
+    {
+     "name": "AFAR on the Denali Park Road, Sep 29",
+     "url": "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Congress passed a parks bill that adds a surcharge for foreign visitors at US national parks.",
+   "text": "The House passed the America the Beautiful Act 408 to 15 on December 16 and the Senate approved it by unanimous consent on December 17, sending $3.6 billion over two years to repair national parks and other public lands, Alabama Political Reporter reports. Part of the money comes from a surcharge on foreign visitors to national parks, Pew says, along with energy revenue and a new lifetime parks pass. No amount or start date for the surcharge has been published, and the bill still needs the president's signature.",
+   "you": "Visiting US parks from abroad in 2027? Budget for a possible extra fee and check nps.gov for the amount before you buy a pass or book a tour.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg/1280px-Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg",
+    "alt": "Visitors at Mather Point overlooking the Grand Canyon on the South Rim",
+    "credit": "Grand Canyon National Park (NPS Photo by Michael Quinn)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg"
+   },
+   "sources": [
+    {
+     "name": "Alabama Political Reporter on the America the Beautiful Act, Dec 23",
+     "url": "https://www.alreporter.com/2026/12/23/congress-passes-america-the-beautiful-act"
+    },
+    {
+     "name": "Senator Daines on Senate passage, Dec 15",
+     "url": "https://www.daines.senate.gov/2026/12/15/daines-king-america-the-beautiful-act-passes-u-s-senate/"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 15",
+     "text": "The coronagraph on NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, enough to image nearby planets.",
+     "source": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+    },
+    {
+     "date": "Dec 17",
+     "text": "The FDA approved Glemway, the first weekly shot combining semaglutide and cagrilintide; its trial showed 22.7% mean weight loss at 68 weeks.",
+     "source": "PharmExec",
+     "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss"
+    },
+    {
+     "date": "Dec 19",
+     "text": "Virat Kohli scored 107 not out against Sri Lanka in Ahmedabad, his 88th international century and 57th in ODIs.",
+     "source": "NewsX",
+     "url": "https://www.newsx.com/sports/virat-kohli-creates-history-becomes-first-player-in-the-world-to-achieve-massive-odi-record-with-88th-international-century-ind-vs-sl-3rd-odi-300165/"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 5",
+     "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
+     "date": "Dec 17",
+     "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+     "source": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    },
+    {
+     "date": "Dec 22",
+     "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Dec 26",
+    "what": "First WHOOP Soccer Saturday on Sky Sports",
+    "where": "United Kingdom and Ireland",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "when": "Dec 26",
+    "what": "Seven Premier League Boxing Day matches",
+    "where": "England, Villa Park to St James' Park",
+    "url": "https://www.premierleague.com/en/news/4713230"
+   },
+   {
+    "when": "Dec 27",
+    "what": "China industrial profits for November",
+    "where": "National Bureau of Statistics, Beijing",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+   },
+   {
+    "when": "Dec 28",
+    "what": "Bank of Japan summary of opinions from the December meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Bank of Russia publishes summary of its key rate discussion",
+    "where": "Moscow",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "when": "Dec 30, 11:01 p.m. Kyiv",
+    "what": "Second 48 hour Russia and Ukraine holiday truce begins",
+    "where": "Ukraine and Russia",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "when": "Dec 31",
+    "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+    "where": "Lebanon",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "US stock markets closed for New Year's Day",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+    "where": "Worldwide, FIFA",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Planned US suspension of South Africa from AGOA",
+    "where": "Washington",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Deadline for President Trump to act on the chip export bill, which he says he will sign",
+    "where": "Washington",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Lula's new term begins; Luiz Carlos Trabuco takes over Brazil's Finance Ministry",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "when": "Jan 3 to 7, 2027",
+    "what": "Third South Africa v England Test",
+    "where": "Cape Town",
+    "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+   },
+   {
+    "when": "Jan 5, 2027",
+    "what": "Comment deadline on proposed Section 301 tariffs on 14 economies",
+    "where": "Online, USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "when": "Jan 5, 2027, 11:01 p.m. Kyiv",
+    "what": "Third 48 hour truce, for Orthodox Christmas, begins",
+    "where": "Ukraine and Russia",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "LVCC, the Venetian and C Space, Las Vegas",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 8, 2027",
+    "what": "Kenya aviation workers' suspended strike notice runs out",
+    "where": "Kenya, airports not named",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+    "where": "The Beverly Hilton, Beverly Hills",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+    "where": "London (UK Takeover Code)",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands",
+    "where": "London, UK Takeover Code",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos, Switzerland",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "when": "Jan 18, 2027",
+    "what": "Daily fines start if Meta keeps selling smart glasses in the Netherlands",
+    "where": "Netherlands, Amsterdam District Court order",
+    "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 21 to 22, 2027",
+    "what": "Bank of Japan policy meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Jan 25, 2027",
+    "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+    "where": "Washington, venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Jan 28, 2027",
+    "what": "Central Bank of Egypt rate decision",
+    "where": "Cairo",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "when": "Feb 4, 2027",
+    "what": "Commerzbank extraordinary general meeting",
+    "where": "Frankfurt, venue not yet listed",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Mar 27 to May 30, 2027",
+    "what": "IPL 2027 season, tentative dates",
+    "where": "India, venues not yet listed",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "when": "Jul 10, 2027",
+    "what": "Extended US and China trade truce expires",
+    "where": "Washington and Beijing",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Produced Water Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "UK edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "11th Annual Permian Basin Conference",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "Sep 15 to 17",
+    "what": "Argentina edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia edition, dates not yet listed",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition, dates not yet listed",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society annual events",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Bureau of Economic Analysis schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "NYSE holiday calendar",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "name": "Bank of Japan meeting schedule",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "name": "Reserve Bank of Australia schedule",
+    "url": "https://www.rba.gov.au/schedules-events/"
+   },
+   {
+    "name": "Federal Reserve meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "World Economic Forum on Davos 2027",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.premierleague.com/en/news/4713230"
+   },
+   {
+    "name": "Event page",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+   },
+   {
+    "name": "Event page",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "name": "Event page",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "name": "Event page",
+    "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+   },
+   {
+    "name": "Event page",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   }
+  ]
+ },
+ "trending": {
+  "label": "Trending online",
+  "items": [
+   {
+    "where": "TikTok",
+    "text": "Clips of Cédric Doumbé knocking out Jake Paul with a left hook at 2:59 of the sixth round in Dubai led TikTok's sports trends, at about 590,000 views an hour on Christmas Day."
+   },
+   {
+    "where": "TikTok and X",
+    "text": "A possible Jake Paul and KSI fight drew attention after KSI entered the ring and MVP co-founder Nakisa Bidarian teased the matchup."
+   }
+  ],
+  "sources": [
+   {
+    "name": "theScore on Doumbé and Paul, Dec 24",
+    "url": "https://thescore.com/news/3692576"
+   },
+   {
+    "name": "Virlo trending topics, Dec 25",
+    "url": "https://virlo.ai/trending/2026-12-25"
+   }
+  ]
+ }
+}
