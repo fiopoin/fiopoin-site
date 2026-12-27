@@ -32,6 +32,8 @@ A: Yes, both
 
 B: Site only
 
-A or B?
+C: Something else. Tell us in the comments.
+
+A, B or C?
 
 Follow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/

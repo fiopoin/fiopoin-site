@@ -34,3 +34,7 @@ Raj: "add the substack portion on each post everytime and the linked on substack
 
 ## Choice questions always offer a C (Raj, Dec 17, 2026)
 Raj: "when we are asking the questions, let's give them an option C something else, as we saw one comment saying C on other posts." Whenever a post (LinkedIn or Substack Note) asks readers to choose between options, add a last option "C: Something else. Tell us in the comments." (or the next letter if there are more options), each option on its own line, and end with "A, B or C?" as its own paragraph.
+
+
+## Questions always offer a C option (Raj, Dec 27, 2026)
+Raj: "for questions, always put C? something else". Every A/B question in a post, Note or first-hour comment adds "C: Something else. Tell us in the comments." on its own line, and the closing line is "A, B or C?" (not "A or B?").

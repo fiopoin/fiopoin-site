@@ -32,7 +32,9 @@ A: Yes, both
 
 B: Site only
 
-A or B?
+C: Something else. Tell us in the comments.
+
+A, B or C?
 
 Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
 
