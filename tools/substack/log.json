@@ -724,6 +724,13 @@
         "image": "https://evanaama.com/social/daily/2026-12-26.png",
         "emailed": false,
         "note": "11:05 AM run fired 2:37 PM CT. Dec 26 joke found on Instagram (11:00 AM CT, snowman in summer). Chrome Substack session still Raj's personal account (rajendraghimire), ninth day. Nothing drafted or published. One send_later retry at about 3:23 PM CT. Pending: Dec 17 to 26 jokes and Time Fixers, Dec 13 joke draft 229234755. Retry at 3:24 PM CT: Chrome extension not reachable; nothing posted; Raj notified."
+      },
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhbX-QODfmm/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-26.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 12:39 AM CT Dec 27. Dec 26 Time Fixers found on Instagram (4:00 PM CT, Angkor Wat's giant moat, 1150). Chrome Substack session still Raj's personal account (rajendraghimire), tenth day. Nothing drafted or published. One send_later retry at about 1:25 AM CT. Pending: Dec 17 to 26 jokes and Time Fixers, Dec 13 joke draft 229234755."
       }
     }
   },
@@ -741,6 +748,7 @@
     "2026-12-23timefixers_chrome": true,
     "2026-12-24timefixers_chrome": true,
     "2026-12-25timefixers_chrome": true,
-    "2026-12-26joke_chrome": true
+    "2026-12-26joke_chrome": true,
+    "2026-12-26timefixers_chrome": true
   }
 }
