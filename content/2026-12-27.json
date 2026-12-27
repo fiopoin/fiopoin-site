@@ -1,0 +1,1398 @@
+{
+ "date": "2026-12-27",
+ "date_long": "Sunday, December 27, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "China's 10 year bond yield hit a record low of 1.49% as factory profit growth slowed to 4.9% in November.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "1.49%",
+    "text": "China's 10 year government bond yield fell to a record low of 1.49% on Friday, a week after it dropped below 1.5% for the first time in data going back to 2000, Fortune reports."
+   },
+   {
+    "label": "The cause",
+    "value": "4.9%",
+    "text": "Profits at China's large industrial firms rose 4.9% in November from a year earlier, down from 20.1% in October, the statistics bureau said Sunday. Automakers' profits fell 28.5% over the first 11 months."
+   },
+   {
+    "label": "Policy",
+    "value": "PBOC",
+    "text": "The People's Bank of China said Friday it will watch for \"irrational trading behaviors\" in the bond market while keeping monetary policy loose and liquidity ample."
+   },
+   {
+    "label": "Markets",
+    "value": "10.4%",
+    "text": "The Shanghai Composite is down 10.4% this year. In Bank of America's December survey, 2% of fund managers named a China recession as the biggest tail risk, the first time in nearly 11 years it made the list."
+   },
+   {
+    "label": "You",
+    "value": "Check",
+    "text": "US 10 year yields are near 5.03%, against 1.49% in China. If you own a global or emerging markets fund, check how much of it sits in China before Asian markets reopen Monday."
+   }
+  ],
+  "caption": "Sources: Fortune, Dec 26; Free Malaysia Today (Reuters), Dec 27; China Daily (Xinhua), Dec 27. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500",
+   "value": "7,431",
+   "note": "Thu close, +0.71%; US opens Mon",
+   "dir": "up"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$90.80",
+   "note": "Thu settle; trading resumes Mon",
+   "dir": "up"
+  },
+  {
+   "label": "China 10 yr",
+   "value": "1.49%",
+   "note": "Fri, record low (Fortune)",
+   "dir": "down"
+  },
+  {
+   "label": "10 yr Treasury",
+   "value": "5.03%",
+   "note": "Thu, about unchanged",
+   "dir": "flat"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$48,900",
+   "note": "Sat, Coinbase; down 44.1% this year",
+   "dir": "down"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.35",
+   "note": "Dec 24, AAA; 50 cents above a year ago",
+   "dir": "flat"
+  }
+ ],
+ "calc": {
+  "gas_now": 3.35,
+  "gas_year_ago": 2.85,
+  "gas_note": "US average $3.35 on December 24, 2026, 50 cents higher than a year earlier, AAA said in its last fuel report of 2026. The 2026 yearly average was $3.84; the next AAA report is January 7, 2027."
+ },
+ "yesterday": {
+  "label": "Saturday, December 26",
+  "items": [
+   {
+    "label": "Saudi Arabia",
+    "text": "Debris from an intercepted Houthi missile fell on homes in Riyadh, killing two women and injuring 24, Saudi Civil Defence said."
+   },
+   {
+    "label": "Lebanon",
+    "text": "Israel struck near Beirut targeting Hezbollah's military chief of staff, Bilal Abu Issa, its first strike near the capital since June."
+   },
+   {
+    "label": "Africa",
+    "text": "Sudan's foreign minister called Ethiopian \"aggression\" through the RSF a declaration of war; Ethiopia rejected the charge and urged a ceasefire."
+   },
+   {
+    "label": "Football",
+    "text": "Brighton beat Fulham 4 to 0 to move second, and Sone Aluko became the first African to manage a side in a Premier League match."
+   },
+   {
+    "label": "Movies",
+    "text": "Jumanji: Open World took $25.8 million on Christmas Day, a record for a Christmas Day opening, while Avengers: Doomsday led with about $38.6 million."
+   },
+   {
+    "label": "Crypto",
+    "text": "Bitcoin traded at $48,900 on Coinbase Saturday morning after briefly reaching $50,681 on Christmas Day."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Gulf News Middle East updates, Dec 26",
+    "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422"
+   },
+   {
+    "name": "The Times of Israel on the Beirut area strike, Dec 26",
+    "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+   },
+   {
+    "name": "Al Jazeera on the Sudan and Ethiopia border, Dec 26",
+    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+   },
+   {
+    "name": "Naija News on Boxing Day results, Dec 26",
+    "url": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/"
+   },
+   {
+    "name": "WDW News Today on the Christmas box office, Dec 26",
+    "url": "https://wdwnt.com/2026/12/avengers-doomsday-leads-near-record-christmas-weekend-at-the-box-office/"
+   },
+   {
+    "name": "FinanceFeeds on bitcoin, Dec 26",
+    "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "money",
+   "topic": "China's economy",
+   "headline": "China's 10 year bond yield fell to a record 1.49% as industrial profit growth slowed to 4.9% in November.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for exporters, commodity producers and anyone holding global or emerging markets funds"
+   },
+   "happened": "China's 10 year government bond yield fell to a record low of 1.49% on Friday, after slipping below 1.5% the week before for the first time in data going back to 2000, Fortune reports. On Sunday the National Bureau of Statistics said profits at large industrial firms rose 4.9% in November from a year earlier, down from 20.1% in October and the slowest pace in three months. Profits for January to November rose 14.8% to 7.45 trillion yuan, about $1.12 trillion, Reuters reports via Free Malaysia Today.",
+   "happening": "The People's Bank of China said Friday it will monitor the bond market for \"irrational trading behaviors\" while keeping monetary policy loose and liquidity ample, Fortune reports. Growth is narrow: electronics makers' profits rose 103.1% in the 11 months on AI demand, while automakers fell 28.5% and furniture makers 41.7%. The Shanghai Composite is down 10.4% this year. China's growth target for 2026 is 4.5% to 5%.",
+   "could": {
+    "odds": [
+     {
+      "label": "China 10 year yield still below 1.60% on January 26",
+      "pct": 60
+     },
+     {
+      "label": "China 10 year yield at or above 1.60% on January 26",
+      "pct": 40
+     }
+    ],
+    "text": "The central bank's warning may slow the bond rally, but slowing profits and forecasts of 4.3% to 4.6% growth next year point to low yields for longer.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Own a global or emerging markets fund? Check its China weighting: Shanghai stocks are down 10.4% this year even as Chinese bonds rallied.",
+    "Paying suppliers in yuan? US 10 year yields near 5.03% against 1.49% in China is a wide gap; compare exchange rates across two providers before you pay.",
+    "Saving in dollars? Compare savings and CD rates with the 5.03% Treasury yield. General information, not financial advice."
+   ],
+   "watch": "Asian markets reopen Monday after Sunday's profit data; BOJ opinions Dec 28.",
+   "sources": [
+    {
+     "name": "Fortune on China's record low yields, Dec 26",
+     "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/"
+    },
+    {
+     "name": "Free Malaysia Today (Reuters) on November profits, Dec 27",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "China's 10 year yield slipped under 1.5% in the week before Christmas for the first time in data going back to 2000, and reached 1.49% on December 25, Fortune reports. Wall Street strategist Ed Yardeni wrote on December 20 that the drop suggests the economy is in \"freefall.\" Retail sales stayed tepid and the fall in fixed asset investment sped up in the latest data.",
+       "Profit growth was strong earlier in the year: industrial profits rose 16% in the first 10 months, CGTN reported on November 27. November's 4.9% gain pulled the 11 month figure down to 14.8%."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The gains are concentrated. High tech manufacturing profits rose 51.3% and added 10.1 percentage points to growth, and electronics alone added 10.0 points, China Daily reports, citing Xinhua. Mining profits rose 38.3% while electricity, heat, gas and water suppliers fell 17.6%. The profit margin on revenue was 5.68%, up 0.41 points.",
+       "Forecasts for 2027 cluster below this year's target of 4.5% to 5%: 4.5% to 4.6% from the Chinese Academy of Social Sciences, 4.5% from JPMorgan and 4.3% from the World Bank, Fortune reports."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Carmakers and furniture makers carry the weakest profits, down 28.5% and 41.7% over 11 months. Suppliers to China's electronics boom are on the other side: South Korea's exports to China reached $30.6 billion in November, the first time any single destination passed that mark, and semiconductors were 51.8% of Korean shipments, The Korea Times reports. Investors in Chinese stocks have lost ground, with the Shanghai Composite down 10.4% this year."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Asian markets reopen Monday, the first trading since the profit data. President Trump has until January 1 to sign the chip export bill, which Beijing says would bring countermeasures, and the extended US and China trade truce runs to July 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "China Daily (Xinhua) on 11 month profits, Dec 27",
+      "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b307088e4b03ebf851a494b.html"
+     },
+     {
+      "name": "CGTN on 10 month profits, Nov 27",
+      "url": "https://news.cgtn.com/news/2026-11-27/China-s-industrial-profits-up-16-in-first-10-months-of-2026-1Spl8XG8dq0/p.html"
+     },
+     {
+      "name": "The Korea Times on Korea's exports, Dec 27",
+      "url": "https://www.koreatimes.co.kr/economy/20261227/s-korea-reaps-benefits-of-ai-boom-in-2026-but-worries-grow-over-what-comes-next"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "topic": "Middle East war",
+   "headline": "Debris from an intercepted Houthi missile killed two women in Riyadh as the Saudi-led coalition acted against four ships in Yemen.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for Gulf residents, oil shipping and fuel buyers"
+   },
+   "happened": "Saudi Civil Defence said debris from an intercepted Houthi missile fell on homes in Riyadh on Saturday, killing two women, an Egyptian and a Syrian, and injuring 24 people, 8 Saudis and 16 foreign nationals, Gulf News reports. Houthi spokesman Yahya Sarea claimed strikes on two Riyadh power stations and a radar site in Khamis Mushait; the claims could not be independently verified. Coalition spokesman Turki Al Maliki said the coalition acted against four ships at Yemen's Ras Isa port that had entered Yemeni waters without authorization.",
+   "happening": "In Iraq, Kataib Hezbollah claimed Thursday's drone attack on Kuwait, and an Iraqi security source told AFP a campaign of arrests against the group's leaders had begun, Gulf News reports. Iran's military said four tankers struck mines near the Strait of Hormuz on Friday, a claim that could not be immediately verified, and Baghdad said more than 10 tankers had been attacked off southern Iraq in recent days, The Times of Israel reports. Brent settled at $90.80 on Thursday before the holiday break.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent below $100 on January 26",
+      "pct": 65
+     },
+     {
+      "label": "Brent at or above $100 on January 26",
+      "pct": 35
+     }
+    ],
+    "text": "Attacks now reach power plants, ports and capitals, but Brent has stayed near $90 through weeks of tanker strikes. A confirmed hit on Saudi oil export sites would change that.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Flying through Gulf hubs this week? Check your airline's travel alerts before you leave, since airspace can close with little notice.",
+    "Heating with oil? Brent was $90.80 at Thursday's settle; if your supplier offers a capped winter price, compare it with the variable rate.",
+    "Living or working in Saudi Arabia, Kuwait or Iraq? Register with your embassy's alert service and follow local civil defence instructions."
+   ],
+   "watch": "Oil trading resumes Monday; watch for Saudi statements on the power station claims.",
+   "sources": [
+    {
+     "name": "Gulf News Middle East updates, Dec 26",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422"
+    },
+    {
+     "name": "The Times of Israel live blog, Dec 26",
+     "url": "https://www.timesofisrael.com/liveblog-december-26-2026/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The wider war began in March 2026, when Hezbollah opened fire in support of Tehran during the US and Israeli war with Iran, The Times of Israel reports. The Saudi-led coalition's Ras Isa action on Saturday was its second in a week: the previous Saturday it struck Houthi assets and acted against three vessels, so seven ships have been targeted across the two operations, NationPress reports. Sarea said the latest Houthi attacks answered Saudi airstrikes on Yemeni power stations."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Of the 24 people injured in Riyadh, 16 were foreign nationals, and both women killed were foreign residents, according to Saudi Civil Defence as reported by Gulf News. The shipping toll is wider: Iran's military claimed four mine strikes near Hormuz in one day, Baghdad counted more than 10 tankers attacked off southern Iraq, and Qatar wrote to the UN on December 25 over Iran's targeting of its LNG carrier Al Shamal."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Residents of Riyadh, including a large foreign workforce, face falling debris from intercepted missiles. Iraq's government is caught between Iran aligned militias and its Gulf neighbors: a high level Iraqi delegation went to Tehran to discuss tanker attacks and disarming factions, and Iran's foreign minister Abbas Araghchi urged Iraqi parties to show restraint. Lebanon is exposed too: on Saturday Israel struck near Beirut targeting Hezbollah's chief of staff, Bilal Abu Issa, after notifying US counterparts."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Oil futures resume trading Monday after the Christmas break. The UN peacekeeping mandate in Lebanon expires on December 31, and Iraq's counter terrorism service has vowed to respond to militia threats \"with an iron fist.\""
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "NationPress on the coalition action, Dec 26",
+      "url": "https://www.nationpress.com/international/coalition-acts-on-4-ships-as-houthis-hit-riyadh"
+     },
+     {
+      "name": "The Times of Israel on the Beirut area strike, Dec 26",
+      "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+     },
+     {
+      "name": "The Peninsula on Qatar's UN letters, Dec 25",
+      "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chips",
+   "topic": "Trade and chips",
+   "headline": "Trump said he will sign a bill tightening AI chip exports by January 1 as China promised countermeasures and allies objected.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for chipmakers, toolmakers and companies that rely on Chinese rare earths"
+   },
+   "happened": "President Trump said Thursday he will sign the Export Controls Modernization Act, which Congress passed this month, Al Jazeera reports. \"I think it's a bill that can cause lots of problems, but I'm going to sign it,\" he said. He must sign or veto it by January 1. The bill requires the most advanced chips to carry a tracking mechanism with regular location checks, makes exporters report diversions promptly and raises penalties from $300,000 to $1.2 million.",
+   "happening": "China said it will take \"resolute countermeasures\" if the bill becomes law and called it \"a serious departure\" from the arrangement between the two presidents, Tom's Hardware reports. ASML warned of \"unintended consequences,\" Dutch Trade Minister Sjoerd Sjoerdsma called part of it \"unnecessary and ill-advised,\" and Japan's Ryosei Akazawa said it could undermine cooperation. China controls about 90% of global rare earth refining, BBC reports via The Star.",
+   "could": {
+    "odds": [
+     {
+      "label": "China announces specific countermeasures against US chip or tech firms by January 26",
+      "pct": 60
+     },
+     {
+      "label": "No specific Chinese countermeasures by January 26",
+      "pct": 40
+     }
+    ],
+    "text": "Beijing has warned several times and the signing looks settled. The open question is whether China answers with rare earth limits, action against US companies in China, or both.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Planning a big electronics purchase? There is no sourced sign of consumer price changes yet, so buy on need rather than on headlines.",
+    "Hold chip stocks or funds? Note the January 1 deadline and watch China's response, since rare earth limits would reach far beyond chipmakers. General information, not financial advice.",
+    "Ship technology abroad for work? Ask your compliance team how the location reporting and diversion rules would apply to your products."
+   ],
+   "watch": "Signing deadline Jan 1; CES opens in Las Vegas Jan 6.",
+   "sources": [
+    {
+     "name": "Al Jazeera on the chip bill, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "name": "Tom's Hardware on the chip bill, Dec 25",
+     "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+    },
+    {
+     "name": "BBC via The Star on China and the chip law, Dec 25",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-25-china-warns-of-global-economic-chaos-over-us-chip-law"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Senate approved the bill on a Sunday and the House a day later, and Trump received it on Monday, Al Jazeera reports. In a Christmas Eve interview he criticized it as harmful to the economy at a time his administration wants advanced chipmaking back in the US, then said he would not veto it, Tom's Hardware reports. ASML and the Dutch government raised concerns about two weeks before the vote, and the EU objected to US controls applying outside the US."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The maximum penalty rises fourfold, from $300,000 to $1.2 million, and the time allowed for prosecution doubles to 10 years, Al Jazeera reports. The trade at stake is large: semiconductors made up 51.8% of South Korea's November exports, and Korean exports to China hit $30.6 billion that month, The Korea Times reports. In China, electronics makers' profits rose 103.1% in the first 11 months of 2026, Reuters reports via Free Malaysia Today."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Nvidia, which some lawmakers said the bill targets, and equipment makers ASML and Tokyo Electron are named in reporting on the bill. Foreign toolmakers would have to align their systems with US rules. Samsung Electronics and SK hynix are South Korea's two main export pillars. Any Chinese reply aimed at rare earths would reach carmakers and electronics makers worldwide."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Trump must act by January 1. European Commission President Ursula von der Leyen said the Commission hopes to work with the US before parts of the law take effect. The US and China have extended their trade truce to July 2027, which a Chinese countermeasure could test."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Korea Times on Korea's exports, Dec 27",
+      "url": "https://www.koreatimes.co.kr/economy/20261227/s-korea-reaps-benefits-of-ai-boom-in-2026-but-worries-grow-over-what-comes-next"
+     },
+     {
+      "name": "Free Malaysia Today (Reuters) on China's profits, Dec 27",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+     },
+     {
+      "name": "The Rio Times Europe brief on the trade truce, Dec 26",
+      "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Savings",
+   "headline": "One million Trump Accounts were claimed in a single day after SpaceX put two shares into each claimed child's account.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for US families with children born from 2025 through 2028"
+   },
+   "happened": "Treasury said 1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX deposited two SpaceX shares into each claimed account, Fortune reports. The gift reached about 9.2 million accounts and is worth about $2.8 billion in total. The program site says more than 10 million accounts have been claimed and more than $13 billion contributed. US citizen children born from 2025 through 2028 get a one time $1,000 Treasury deposit once a parent claims the account.",
+   "happening": "About 60 million accounts were still unclaimed as of Tuesday, Fortune reports. Investor Brad Gerstner, who helped design the program, said the 1 million claims came on Monday, December 21, First for Money reports via AOL. Families who missed the first round have until December 2028 to claim. Family, friends and employers can add up to $5,000 per child a year.",
+   "could": {
+    "odds": [
+     {
+      "label": "Claimed Trump Accounts top 15 million by January 26",
+      "pct": 55
+     },
+     {
+      "label": "Claimed Trump Accounts stay below 15 million by January 26",
+      "pct": 45
+     }
+    ],
+    "text": "The SpaceX shares and the $1,000 seed reward claiming, but most families have not acted, and awareness was much lower among lower income parents in an October survey.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Have a US citizen child born from 2025 through 2028? Claim the account in the official Trump Accounts app to receive the $1,000 Treasury deposit.",
+    "Ask your employer whether it contributes: workers can exclude up to $2,500 a year in qualifying employer contributions.",
+    "Use only the official app or trumpaccounts.gov. Ignore texts or calls offering to claim an account for you."
+   ],
+   "watch": "Treasury claim counts; $5,000 yearly contribution limit per child.",
+   "sources": [
+    {
+     "name": "Fortune via Yahoo Finance on Trump Accounts, Dec 26",
+     "url": "https://finance.yahoo.com/economy/policy/articles/1-million-trump-accounts-were-142845064.html"
+    },
+    {
+     "name": "TrumpAccounts.gov on 10 million claims, Dec 22",
+     "url": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Eligible children began enrolling in October with the $1,000 government seed, First for Money reports via AOL. SpaceX president Gwynne Shotwell gifted two million shares, deposited December 14, and Musk matched the SpaceX gift for 18.4 million shares in total, worth roughly $300 per child. Michael and Susan Dell seeded 25 million accounts with $250 each, and more than 90% of those are unclaimed, Fortune reports."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Of the more than $13 billion deposited so far, about $2.4 billion came from Treasury and about $11 billion from private donors, Fortune reports. Gerstner estimated in October that private contributions could reach $100 billion by the end of 2027. Will McBride of the Tax Foundation estimated that selling Musk's roughly 73 million pledged shares would have generated about $2.6 billion in federal capital gains tax."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Families who do not claim miss the money. In an October JAMA Pediatrics survey, 47% of parents earning under $45,000 had heard of the accounts, against 80% of those earning $150,000 or more. Research co-authored by Brigitte Madrian found automatic enrollment raised 401(k) participation among newer workers from 37% to 86%, a gap the program's claim step may recreate."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Families can claim through the official app, and late claimers have until December 2028. Gerstner said he would match donations on the America Gives site up to the first $1 million this week.",
+       "Contributions from family, friends and employers are capped at $5,000 per child a year, and workers can exclude up to $2,500 a year in qualifying employer contributions, the program site says. The next Treasury claim count will show whether the one day surge after the SpaceX deposit holds."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "First for Money via AOL on one million claims, Dec 23",
+      "url": "https://www.aol.com/articles/1-million-trump-accounts-claimed-153812000.html"
+     },
+     {
+      "name": "Around Prague US briefing, Dec 26",
+      "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-26-2026-cuba-warship-sighting-lawmakers-warnings-on"
+     }
+    ]
+   }
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "number",
+  "headline": "China bond yield hits record low as profits slow",
+  "points": [
+   "10 year yield at a record 1.49%",
+   "Nov factory profits up just 4.9%",
+   "Down from 20.1% in October"
+  ],
+  "stat": {
+   "value": "1.49%",
+   "label": "China's 10 year government bond yield on Friday, the lowest on record."
+  },
+  "chart": {
+   "title": "China industrial profit growth, %",
+   "items": [
+    {
+     "label": "October",
+     "value": 20.1,
+     "display": "20.1%"
+    },
+    {
+     "label": "November",
+     "value": 4.9,
+     "display": "4.9%"
+    },
+    {
+     "label": "Jan to Nov",
+     "value": 14.8,
+     "display": "14.8%"
+    }
+   ],
+   "source": "National Bureau of Statistics via Reuters, Dec 27"
+  },
+  "watch": "Shanghai stocks are down 10.4% this year. Asian markets reopen Monday.",
+  "icon": "factory",
+  "story_id": "money",
+  "caption": "China's 10 year bond yield hit a record low of 1.49% as profit growth at its big factories slowed to 4.9% in November.\n\nThe statistics bureau released the profit data on Sunday; October's gain was 20.1%, Reuters reports.\n\nThe central bank says it will watch for \"irrational trading\" in bonds while keeping policy loose.\n\nMore at fiopoin.com\n\n#FIOPO #China #Bonds #Economy #Markets"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "quote",
+   "headline": "Trump will sign AI chip export bill by Jan 1",
+   "points": [
+    "Tracking on the most advanced chips",
+    "Penalties rise to $1.2 million",
+    "China vows countermeasures"
+   ],
+   "quote": {
+    "text": "I think it's a bill that can cause lots of problems, but I'm going to sign it.",
+    "who": "Donald Trump",
+    "role": "US President, on the chip export bill"
+   },
+   "watch": "ASML and Tokyo Electron must comply. Deadline Jan 1; CES opens Jan 6.",
+   "icon": "chip",
+   "story_id": "chips",
+   "caption": "Chipmakers and toolmakers such as ASML and Tokyo Electron face tighter US export rules after Trump said he will sign an AI chip bill by Jan 1.\n\nThe bill requires tracking on the most advanced chips and raises penalties to $1.2 million, Al Jazeera reports.\n\nChina says it will take \"resolute countermeasures\" if it becomes law.\n\nMore at fiopoin.com\n\n#FIOPO #Chips #AI #Trade #ASML"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "question",
+   "headline": "1 million Trump Accounts claimed in one day",
+   "points": [
+    "SpaceX shares in 9.2m accounts",
+    "Gift worth about $2.8 billion",
+    "About 60 million still unclaimed"
+   ],
+   "question": {
+    "ask": "Should savings accounts for kids open automatically?",
+    "a": "Yes, enroll every child automatically",
+    "b": "No, parents should choose to opt in",
+    "fact": "Treasury said 1 million accounts were claimed in a day after SpaceX's gift, Fortune reports."
+   },
+   "watch": "Asia reopens Monday after China's profit data. Fed minutes due Dec 30.",
+   "icon": "coins",
+   "story_id": "business",
+   "caption": "Families claimed 1 million Trump Accounts in one day after SpaceX put two shares, about $2.8 billion in all, into children's accounts.\n\nTreasury released the figure, Fortune reports. About 60 million accounts are still unclaimed.\n\nChildren born 2025 through 2028 get $1,000 from Treasury once a parent claims.\n\nShould savings accounts for kids open automatically?\n\nA: Yes, enroll every child automatically\nB: No, parents should choose to opt in\n\nA or B?\n\nMore at fiopoin.com\n\n#FIOPO #TrumpAccounts #Savings #SpaceX #Money"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan",
+   "headline": "South Korea's exports passed $1 trillion this year as chips topped half of November shipments",
+   "text": "South Korea's exports reached $1.05 trillion from January to November, with a monthly record of $121.6 billion in November, The Korea Times reports. Semiconductors were 51.8% of November shipments, the first time above half, and exports to China hit $30.6 billion. Household income adjusted for inflation fell 2.1% in July to September, and the OECD expects growth to slow to 3.1% in 2027 from an estimated 3.8% this year.",
+   "you": "Own Korean or Asian tech funds? Much of the gain rests on Samsung Electronics and SK hynix, so check how concentrated your fund is in those two names.",
+   "sources": [
+    {
+     "name": "The Korea Times on Korea's 2026 economy, Dec 27",
+     "url": "https://www.koreatimes.co.kr/economy/20261227/s-korea-reaps-benefits-of-ai-boom-in-2026-but-worries-grow-over-what-comes-next"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka",
+   "headline": "Foreign investors pulled Rs 13,804 crore from Indian stocks in a holiday week as the rupee slipped to 92.85",
+   "text": "The Nifty 50 fell 1.74% to 25,280.40 and the Sensex 1.76% to 82,179.20 in the week to December 24, Marketcalls reports. Foreign institutions sold a net Rs 13,804.49 crore in four sessions while domestic institutions bought Rs 13,357.34 crore. The rupee weakened 0.60% over the week to 92.85 per dollar.",
+   "you": "Sending money home to India? A weaker rupee means more rupees per dollar, so compare transfer fees as well as the rate before you send.",
+   "sources": [
+    {
+     "name": "Marketcalls weekly roundup, Dec 26",
+     "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Switzerland, Nordics",
+   "headline": "The euro fell to about $1.07, down nearly 9% against the dollar this year",
+   "text": "The euro traded near $1.07 on December 24, down nearly 9% against the dollar in 2026, Belgium's La Libre reported, according to The Rio Times. In a Eurobarometer survey, prices were Europeans' top concern at 22%, just ahead of the war in Ukraine at 21%. Spain and Italy publish December inflation on Wednesday, with forecasts of 3.7% and 5.5%.",
+   "you": "Planning a trip to Europe in 2027? A weaker euro stretches dollars further, so pricing hotels and rail passes now can lock in the rate.",
+   "sources": [
+    {
+     "name": "The Rio Times Europe brief, Dec 26",
+     "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf, Levant, Iran, Turkey",
+   "headline": "Israel struck near Beirut targeting Hezbollah's chief of staff, its first strike near the capital since June",
+   "text": "The Israeli military said it struck a hideout in Dohat al Hoss, just south of Beirut, on Saturday, targeting Bilal Abu Issa, Hezbollah's military chief of staff, and believes he was likely killed, The Times of Israel reports. An Israeli official said the US was told in advance through military channels. There was no immediate statement from Hezbollah. Earlier in the day Hezbollah supporters blocked roads to Beirut's airport.",
+   "you": "Flying to or from Beirut? Check your airline before leaving for the airport, since road blockades have disrupted access.",
+   "sources": [
+    {
+     "name": "The Times of Israel on the Beirut area strike, Dec 26",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+    },
+    {
+     "name": "The Times of Israel live blog, Dec 26",
+     "url": "https://www.timesofisrael.com/liveblog-december-26-2026/"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "North, West, East and Southern Africa",
+   "headline": "Sudan said Ethiopian aggression through the RSF amounts to a declaration of war; Ethiopia rejected the charge",
+   "text": "Sudan's Foreign Minister Mohieldin Salem told Al Jazeera that \"the Ethiopian aggression against our territory using terrorist militias is a declaration of war on Sudan,\" after the army said RSF fighters crossed from Ethiopia to attack positions in Gadarif. Ethiopia's Foreign Ministry rejected responsibility for the RSF and called for an immediate ceasefire. Anadolu reported no sign of direct fighting between the two national armies.",
+   "you": "Giving to Sudan relief? Use established agencies with access on the ground, and watch for any direct clash between the two armies, which would widen the crisis.",
+   "sources": [
+    {
+     "name": "Al Jazeera on the Sudan and Ethiopia border, Dec 26",
+     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+   "headline": "Colombia's president signed an economic rescue law that raises some taxes from 2027 and cuts state spending",
+   "text": "Colombia's Congress passed the Economic Rescue Law on December 21, and President Abelardo de la Espriella signed it as Law 2646 of 2026 on December 24, The Rio Times reports. It raises some taxes from 2027 and cuts state spending, and takes force once published in the Diario Oficial. In Argentina, five northern provinces lost power on December 23, the second grid failure in a week, with the cause not yet confirmed.",
+   "you": "Doing business in Colombia? Ask your accountant which 2027 tax changes apply to you once the law is published.",
+   "sources": [
+    {
+     "name": "The Rio Times Latin American Pulse, Dec 26",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Cricket",
+   "headline": "New Zealand reached 109 for 3 in reply to Australia's 228 on day two of the Boxing Day Test",
+   "text": "Rachin Ravindra took 4 for 14 as Australia were bowled out for 228 in 75.4 overs at the Melbourne Cricket Ground, with captain Pat Cummins top scoring on 58, TBS News reports. Devon Conway made 47 before Scott Boland had him caught behind, and New Zealand closed on 109 for 3. New Zealand lead the series 1 to 0.",
+   "you": "Watching from abroad? Check your local rights holder for day three coverage rather than relying on unofficial streams.",
+   "sources": [
+    {
+     "name": "TBS News on day two at the MCG, Dec 27",
+     "url": "https://www.tbsnews.net/sports/australia-strike-late-new-zealand-reach-109-3-stumps-day-2-boxing-day-test-1644271"
+    }
+   ]
+  },
+  {
+   "topic": "Football",
+   "headline": "Brighton won 4 to 0 to go second, and Ipswich's Sone Aluko became the first African to manage in a Premier League match",
+   "text": "Jack Hinshelwood scored twice as Brighton beat Fulham 4 to 0 on Boxing Day, Naija News reports. Aston Villa beat Leeds 2 to 0, Tottenham beat Bournemouth 1 to 0 through James Maddison and Ipswich drew 0 to 0 with Brentford. Aluko was Ipswich's caretaker after Gary O'Neil left the club.",
+   "you": "Buying tickets for the holiday fixtures? Use club or league sales channels; resale sites can charge far above face value.",
+   "sources": [
+    {
+     "name": "Naija News on Boxing Day results, Dec 26",
+     "url": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/"
+    }
+   ]
+  },
+  {
+   "topic": "College sports business",
+   "headline": "The Protect College Sports Act awaits Trump's signature, capping international athletes at 20% of rosters",
+   "text": "The Senate passed the bill 71 to 27 on December 21, sending it to President Trump, CBS News reports. It sets national rules for athlete pay, adds limits on transfers, caps international athletes at 20% of a roster, limits coach buyouts and gives colleges more legal protection to enforce rules. It leaves open whether athletes are school employees. Trump said on Christmas Eve he plans to sign it soon.",
+   "you": "Have a college athlete in the family? Ask the school's compliance office how the new pay and transfer rules would apply before signing any deal.",
+   "sources": [
+    {
+     "name": "CBS News on the college sports bill, Dec 21",
+     "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
+    },
+    {
+     "name": "Around Prague US briefing, Dec 26",
+     "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-26-2026-cuba-warship-sighting-lawmakers-warnings-on"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Box office",
+   "headline": "Jumanji: Open World set a Christmas Day opening record as Avengers: Doomsday led a near record holiday weekend",
+   "text": "Sony's Jumanji: Open World took $25.8 million on Christmas Day including previews, beating the $24.6 million Sherlock Holmes record from 2009, WDW News Today reports. Avengers: Doomsday made about $38.6 million on the day, second only to The Force Awakens, and the Christmas weekend is projected at about $280 million, behind only 2015's $296.7 million.",
+   "you": "Going to the movies this week? Weekday matinees are usually cheaper than weekend evenings, and theater apps often add discounts.",
+   "sources": [
+    {
+     "name": "WDW News Today on the Christmas box office, Dec 26",
+     "url": "https://wdwnt.com/2026/12/avengers-doomsday-leads-near-record-christmas-weekend-at-the-box-office/"
+    }
+   ]
+  },
+  {
+   "topic": "Indian cinema",
+   "headline": "Shah Rukh Khan's King passed ₹130 crore net in India in three days",
+   "text": "King collected ₹35.55 crore net in India on Saturday, its third day, according to Sacnilk figures reported by Outlook, taking its India total to about ₹130.55 crore. Worldwide it has made ₹256.55 crore in three days. Saturday's take was about 22% below Friday's.",
+   "you": "Watching King abroad? Check local listings for subtitled shows, which often have fewer screenings than the original language version.",
+   "sources": [
+    {
+     "name": "Outlook on King's third day, Dec 27",
+     "url": "https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-3-shah-rukh-khans-film-stumbles-on-saturday-earns-13055-crore-india-net"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Batteries",
+   "headline": "GAC dropped its 2026 target for solid state battery car trials, saying cycle life still falls short",
+   "text": "GAC Group said on December 25 it can continuously make all solid state pouch cells above 60Ah, but told investors that cycle life and consistency are not yet good enough for automotive mass production, so it dropped its late 2026 small batch vehicle trials without a new date, CarNewsChina reports. CATL keeps a 2027 small batch target and aims for about 500 Wh/kg per cell; BYD also targets 2027.",
+   "you": "Waiting for a solid state battery car before you buy? Mass production is still years away by automakers' own dates, so judge today's cars on their current range and warranty.",
+   "sources": [
+    {
+     "name": "CarNewsChina on GAC's solid state battery, Dec 25",
+     "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target"
+    }
+   ]
+  },
+  {
+   "topic": "Energy storage",
+   "headline": "Germany added 12.77 GWh of battery storage in 2026, almost double the year before",
+   "text": "Germany installed 12.77 GWh of battery storage in 2026, up from 6.90 GWh in 2025, Shanghai Metals Market reports: 6.09 GWh of home batteries, 5.92 GWh of large systems and 0.76 GWh of commercial storage. In Italy, Zelestra won 15 year capacity contracts for more than 1 GW of storage, and in the US, Apex Clean Energy closed $692 million in financing for solar and storage projects due in 2027.",
+   "you": "Thinking about a home battery? Ask your utility about time of use tariffs first, since the savings depend on the gap between peak and off peak prices.",
+   "sources": [
+    {
+     "name": "Shanghai Metals Market energy storage flash, Dec 25",
+     "url": "https://news.metal.com/newscontent/EPHMCLWSXXUTCD5J6VJMLCGNNG2ZUB5VECPOHXA-smm-ess-flash-germany-adds-1277-gwh-battery-storage-in-2026-as-projects-advance-in-italy-romania-us-and-japan"
+    }
+   ]
+  },
+  {
+   "topic": "AI and security",
+   "headline": "North Korean operatives used four US chatbots in a crypto theft ring tied to more than $400 million",
+   "text": "Operatives behind an FBI case called FaceStealer used ChatGPT, Claude, Gemini and Grok at nearly every step of a crypto theft ring, The Wall Street Journal reported, according to AI Weekly. The FBI ties the ring to more than $400 million stolen from over 1,400 victims. Separately, Spain's BBVA will bar customers from sharing passwords with AI agents from February 24, 2027.",
+   "you": "Hold crypto? Turn on hardware key or app based two factor sign in, and never paste a seed phrase into any website, chatbot or support chat.",
+   "sources": [
+    {
+     "name": "AI Weekly daily edition, Dec 26",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-26"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "Off the Scales",
+   "by": "Aimee Donnellan",
+   "where": "Shortlisted for the 2026 FT Business Book of the Year",
+   "text": "The inside story of GLP-1 weight loss drugs, from their discovery to Novo Nordisk's rise and the wider cultural shift around them. Timely after the FDA's December 17 approval of a weekly combination shot.",
+   "sources": [
+    {
+     "name": "Five Books with Andrew Hill on the FT shortlist",
+     "url": "https://fivebooks.com/best-books/best-business-books-2026-andrew-hill/"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Beyond Society",
+   "by": "J.A. Bayona",
+   "where": "Netflix, from December 18, 2026",
+   "text": "A three part documentary series from the Spanish director on the survivors of Uruguayan Air Force Flight 571 and the 50 years after the Andes crash. A quiet look at how a community rebuilt.",
+   "sources": [
+    {
+     "name": "What's on Netflix, December documentaries",
+     "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "New Zealand's Tongariro Northern Circuit is a full loop again, with a new 28 bunk hut.",
+   "text": "The new Oturere Hut on the Tongariro Northern Circuit took its first walkers on December 18, and track structures damaged by fires in late 2025 have been replaced, so the roughly 45 km circuit can again be walked as a loop over three to four days, Karmactive reports. The solar powered hut sits at 1,360 metres and was designed with Ngāti Hikairo ki Tongariro. Bookings are required; international adults pay NZ$66 a night and New Zealand adults NZ$44. The Great Walks season runs to April 30, 2027.",
+   "you": "Book huts before you fly, and plan to finish by April 30; outside the season there are no wardens or gas cookers and the route needs alpine skills.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Ngauruhoe_01.jpg/1280px-Mount_Ngauruhoe_01.jpg",
+    "alt": "Mount Ngauruhoe, a cone shaped volcano in Tongariro National Park, New Zealand",
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Ngauruhoe_01.jpg"
+   },
+   "sources": [
+    {
+     "name": "Karmactive on the Oturere Hut, Dec 26",
+     "url": "https://karmactive.com/tongariro-northern-circuit-reopens-new-oturere-hut"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Denali's park road reopens past mile 43 in 2027, and Kantishna buses are expected from June 8.",
+   "text": "A 2021 landslide near mile 45 cut the 92 mile Denali Park Road, and buses have turned around at East Fork, about mile 43, ever since. The National Park Service has finished the 475 foot Pretty Rocks Bridge over the slide, and public bus service to the western road is expected to return in 2027, with service to Kantishna expected from June 8, AFAR reports. Private vehicles are limited to the first 15 miles, and the Eielson Visitor Center at mile 66 stays closed in 2027.",
+   "you": "Bus routes and schedules will appear in the 2027 reservation system once final; Wonder Lake Campground reservations opened December 1, so book a campsite and your bus together.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg/1280px-The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg",
+    "alt": "The gravel Denali Park Road climbing toward an alpine pass in Denali National Park, Alaska",
+    "credit": "NPS Photo / Mary Lewandowski",
+    "license": "Public domain",
+    "license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg"
+   },
+   "sources": [
+    {
+     "name": "AFAR on the Denali Park Road, Sep 29",
+     "url": "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Congress passed a parks bill that adds a surcharge for foreign visitors at US national parks.",
+   "text": "The House passed the America the Beautiful Act 408 to 15 on December 16 and the Senate approved it by unanimous consent on December 17, sending $3.6 billion over two years to repair national parks and other public lands, Alabama Political Reporter reports. Part of the money comes from a surcharge on foreign visitors to national parks, Pew says, along with energy revenue and a new lifetime parks pass. No amount or start date for the surcharge has been published, and the bill still needs the president's signature.",
+   "you": "Visiting US parks from abroad in 2027? Budget for a possible extra fee and check nps.gov for the amount before you buy a pass or book a tour.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg/1280px-Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg",
+    "alt": "Visitors at Mather Point overlooking the Grand Canyon on the South Rim",
+    "credit": "Grand Canyon National Park (NPS Photo by Michael Quinn)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg"
+   },
+   "sources": [
+    {
+     "name": "Alabama Political Reporter on the America the Beautiful Act, Dec 23",
+     "url": "https://www.alreporter.com/2026/12/23/congress-passes-america-the-beautiful-act"
+    },
+    {
+     "name": "Senator Daines on Senate passage, Dec 15",
+     "url": "https://www.daines.senate.gov/2026/12/15/daines-king-america-the-beautiful-act-passes-u-s-senate/"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 15",
+     "text": "The coronagraph on NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, enough to image nearby planets.",
+     "source": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+    },
+    {
+     "date": "Dec 17",
+     "text": "The FDA approved Glemway, the first weekly shot combining semaglutide and cagrilintide; its trial showed 22.7% mean weight loss at 68 weeks.",
+     "source": "PharmExec",
+     "url": "https://www.pharmexec.com/view/fda-approves-glemway-weight-loss"
+    },
+    {
+     "date": "Dec 19",
+     "text": "Virat Kohli scored 107 not out against Sri Lanka in Ahmedabad, his 88th international century and 57th in ODIs.",
+     "source": "NewsX",
+     "url": "https://www.newsx.com/sports/virat-kohli-creates-history-becomes-first-player-in-the-world-to-achieve-massive-odi-record-with-88th-international-century-ind-vs-sl-3rd-odi-300165/"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 5",
+     "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
+     "date": "Dec 17",
+     "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+     "source": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    },
+    {
+     "date": "Dec 22",
+     "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Dec 28",
+    "what": "Bank of Japan summary of opinions from the December meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Dec 28",
+    "what": "US goods trade balance for November, advance reading",
+    "where": "US Census Bureau, Washington",
+    "url": "https://www.ndfxbonus.com/china-industrial-profits-us-trade-daily-market-update-dec-27-2026/"
+   },
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Bank of Russia publishes summary of its key rate discussion",
+    "where": "Moscow",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "when": "Dec 30, 11:01 p.m. Kyiv",
+    "what": "Second 48 hour Russia and Ukraine holiday truce begins",
+    "where": "Ukraine and Russia",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Spain and Italy flash inflation for December",
+    "where": "INE, Madrid, and Istat, Rome",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+   },
+   {
+    "when": "Dec 30, 2 p.m. ET",
+    "what": "Minutes of the Federal Reserve's December meeting",
+    "where": "Federal Reserve, Washington",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Dec 31",
+    "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+    "where": "Lebanon",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "US stock markets closed for New Year's Day",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+    "where": "Worldwide, FIFA",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Planned US suspension of South Africa from AGOA",
+    "where": "Washington",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Deadline for President Trump to act on the chip export bill, which he says he will sign",
+    "where": "Washington",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Lula's new term begins; Luiz Carlos Trabuco takes over Brazil's Finance Ministry",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "when": "Jan 3 to 7, 2027",
+    "what": "Third South Africa v England Test",
+    "where": "Cape Town",
+    "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+   },
+   {
+    "when": "Jan 5, 2027",
+    "what": "Comment deadline on proposed Section 301 tariffs on 14 economies",
+    "where": "Online, USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "when": "Jan 5, 2027, 11:01 p.m. Kyiv",
+    "what": "Third 48 hour truce, for Orthodox Christmas, begins",
+    "where": "Ukraine and Russia",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "LVCC, the Venetian and C Space, Las Vegas",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 8, 2027",
+    "what": "Kenya aviation workers' suspended strike notice runs out",
+    "where": "Kenya, airports not named",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+    "where": "The Beverly Hilton, Beverly Hills",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+    "where": "London (UK Takeover Code)",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands",
+    "where": "London, UK Takeover Code",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos, Switzerland",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "when": "Jan 18, 2027",
+    "what": "Daily fines start if Meta keeps selling smart glasses in the Netherlands",
+    "where": "Netherlands, Amsterdam District Court order",
+    "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 21 to 22, 2027",
+    "what": "Bank of Japan policy meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Jan 25, 2027",
+    "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+    "where": "Washington, venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Jan 28, 2027",
+    "what": "Central Bank of Egypt rate decision",
+    "where": "Cairo",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "when": "Feb 4, 2027",
+    "what": "Commerzbank extraordinary general meeting",
+    "where": "Frankfurt, venue not yet listed",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Mar 27 to May 30, 2027",
+    "what": "IPL 2027 season, tentative dates",
+    "where": "India, venues not yet listed",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "when": "Jul 10, 2027",
+    "what": "Extended US and China trade truce expires",
+    "where": "Washington and Beijing",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Produced Water Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "UK edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "11th Annual Permian Basin Conference",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "Sep 15 to 17",
+    "what": "Argentina edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia edition, dates not yet listed",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition, dates not yet listed",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society annual events",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Bureau of Economic Analysis schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "NYSE holiday calendar",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "name": "Bank of Japan meeting schedule",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "name": "Reserve Bank of Australia schedule",
+    "url": "https://www.rba.gov.au/schedules-events/"
+   },
+   {
+    "name": "Federal Reserve meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "World Economic Forum on Davos 2027",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.premierleague.com/en/news/4713230"
+   },
+   {
+    "name": "Event page",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+   },
+   {
+    "name": "Event page",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "name": "Event page",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "name": "Event page",
+    "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+   },
+   {
+    "name": "Event page",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "name": "NDFX daily market update, Dec 27",
+    "url": "https://www.ndfxbonus.com/china-industrial-profits-us-trade-daily-market-update-dec-27-2026/"
+   },
+   {
+    "name": "The Rio Times Europe brief, Dec 26",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+   }
+  ]
+ },
+ "trending": {
+  "label": "Trending online",
+  "items": [
+   {
+    "where": "TikTok and Instagram",
+    "text": "Debate over the Russo brothers' take on Doctor Doom in Avengers: Doomsday was the top trend on December 24, at about 139,000 views an hour, as the film headed for a near record Christmas weekend."
+   },
+   {
+    "where": "TikTok and Instagram",
+    "text": "Reaction to SpaceX's Starship milestone, the first catch of both stages of an orbital rocket, trended in Australia, the US and worldwide on December 24."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Virlo trending topics, Dec 24",
+    "url": "https://virlo.ai/trending/2026-12-24"
+   },
+   {
+    "name": "Spaceflight Now on the double catch, Dec 22",
+    "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+   }
+  ]
+ }
+}
