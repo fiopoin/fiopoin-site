@@ -1,0 +1,37 @@
+Microsoft's West Texas power plant got its air permits on December 16. It plans to cool with brackish groundwater, not treated produced water.
+
+The Texas Commission on Environmental Quality approved the permits for Project Kilby, a 2.67 gigawatt gas plant that Chevron and its partner Joulent are developing near Pecos to power a Microsoft data center under a 20 year agreement. Chevron says the plant will use brackish groundwater in lieu of freshwater, and that it is working on produced water reuse.
+
+On December 21 I showed that AI can afford treated produced water. So why is it not the first choice?
+
+My read: price was never the gate. The gate is a contract that holds through a drought, for 20 years.
+
+Gabriel Collins drafted a model recycled water supply agreement for Texas data centers, adapted from Pioneer's 2014 deal with the City of Odessa. It answers five questions every supplier has to answer:
+
+1. Ramp: 3, then 7, then 10 million gallons a day by year 5.
+2. Take or pay: the buyer pays for 100% of reserved capacity, used or not.
+3. Priority in drought: firm industrial supply, cut only in a public health emergency.
+4. Quality at the meter: a set spec, with relief if TDS stays above 1,000 ppm for 24 hours.
+5. Blowdown: who takes the concentrated water back, and at what price.
+
+Treated produced water can meet all five. A 10 million gallon a day contract would take about 238,000 barrels a day out of disposal.
+
+The fifth term is where our industry has to show its work. Concentrate is salt, and the salt has to go somewhere.
+
+The rules are moving too. Florida can now require large data centers to use some reclaimed water. Brazil ties a data center tax break to using 0.05 liters of water per kWh or less. A bill filed for the 2027 Texas session would count cooling with water derived from oil and gas waste as an approved method.
+
+And the power plant may be the bigger water customer. HARC estimated about 25 million gallons a day at the power plants serving four planned Caldwell County campuses, against 135,600 gallons a day used on site, as the Texas Tribune reported.
+
+Thank you to Gabriel Collins for the model agreement, and to Alejandra Martinez and Alex Ford for the reporting.
+
+A question for the Produced Water Society community and data center supply teams:
+
+Should a data center's water report include the water used at the power plant behind it?
+
+A: Yes, both
+
+B: Site only
+
+A or B?
+
+Follow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/
