@@ -1,0 +1,1497 @@
+{
+ "date": "2026-12-28",
+ "date_long": "Monday, December 28, 2026",
+ "edition": "Morning edition, English.",
+ "hero": {
+  "headline": "The US struck a military facility and shipyard in Havana, and Nasdaq futures fell 1.2% in early trading.",
+  "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+  "chain": [
+   {
+    "label": "The event",
+    "value": "32 bombs",
+    "text": "President Trump said US Southern Command dropped 32 precision guided bombs on military facilities and a naval shipyard at the Port of Havana early Monday. Defense Secretary Pete Hegseth said F-35 jets carried out the strikes, ABC News reports."
+   },
+   {
+    "label": "The cause",
+    "value": "Drones",
+    "text": "Trump said the goal was to \"eliminate\" Cuba's \"offensive drone and missile program.\" A day earlier he told Fox News Cuba was building missiles and drones; Cuba's foreign minister called it a false threat claim."
+   },
+   {
+    "label": "Policy",
+    "value": "FAA",
+    "text": "The FAA barred US airlines from Cuban airspace until 2 p.m. ET Monday. Secretary of State Marco Rubio called the strike \"targeted and successful,\" while Sen. Mike Lee asked why Congress was not asked to authorize it."
+   },
+   {
+    "label": "Markets",
+    "value": "-1.2%",
+    "text": "Nasdaq 100 futures were down 1.2% and S&P 500 futures down 0.6% at 2:40 a.m. ET, StockAnalysis reports. Asian stocks were already lower, with Hong Kong's Hang Seng down 1%."
+   },
+   {
+    "label": "You",
+    "value": "Check",
+    "text": "Booked travel to Cuba or a flight that crosses its airspace? Check your airline before you leave. Long term savers: a one day drop in futures is not a reason to sell; look at your plan, not the headline."
+   }
+  ],
+  "caption": "Sources: ABC News, Dec 28; AFP via Yahoo News, Dec 28; DPA via Yahoo News, Dec 28; StockAnalysis, Dec 28; AP, Dec 28. The chain itself is FIOPO analysis."
+ },
+ "tape": [
+  {
+   "label": "S&P 500 futures",
+   "value": "-0.6%",
+   "note": "2:40 a.m. ET Mon, after the Cuba strike",
+   "dir": "down"
+  },
+  {
+   "label": "Nasdaq 100 futures",
+   "value": "-1.2%",
+   "note": "2:40 a.m. ET Mon (StockAnalysis)",
+   "dir": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "$88.24",
+   "note": "Mon in Asia, +0.1% (AP)",
+   "dir": "up"
+  },
+  {
+   "label": "30 yr mortgage",
+   "value": "7.21%",
+   "note": "Freddie Mac, Dec 24; 6.18% a year ago",
+   "dir": "up"
+  },
+  {
+   "label": "Dollar/yen",
+   "value": "162.24",
+   "note": "Mon, from 161.86 (AP)",
+   "dir": "up"
+  },
+  {
+   "label": "US gas, AAA",
+   "value": "$3.34",
+   "note": "Dec 27, AAA national average",
+   "dir": "flat"
+  }
+ ],
+ "calc": {
+  "gas_now": 3.34,
+  "gas_year_ago": 2.85,
+  "gas_note": "US average $3.34 on December 27, 2026, AAA's daily national average. AAA's December 24 report put prices 50 cents above a year earlier; its next report is January 7, 2027."
+ },
+ "yesterday": {
+  "label": "Sunday, December 27",
+  "items": [
+   {
+    "label": "The Fed",
+    "text": "Trump wrote that the Federal Reserve, \"not China, Russia, or anyone else,\" is the country's \"biggest and most dangerous enemy,\" CNBC reported."
+   },
+   {
+    "label": "Hormuz",
+    "text": "Iran's army and Revolutionary Guards said four tankers struck mines near the Strait of Hormuz; there was no independent confirmation."
+   },
+   {
+    "label": "Caribbean",
+    "text": "CARICOM offered to mediate between Cuba and the US; Trinidad and Tobago distanced itself from the statement."
+   },
+   {
+    "label": "Brazil",
+    "text": "Russia freed Brazilian beach soccer player Leticia Villar in a swap for Sergei Cherkasov, held in Brazil since 2022, The Rio Times reports."
+   },
+   {
+    "label": "Paris",
+    "text": "The BHV department store closed for good after 170 years, along with its Parly 2 store; about 650 employees are affected."
+   },
+   {
+    "label": "Malaysia",
+    "text": "A key coalition partner said its ministers will stay in Prime Minister Anwar Ibrahim's government after a royal order, ending a threatened walkout."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Political Wire (CNBC) on Trump and the Fed, Dec 27",
+    "url": "https://politicalwire.com/2026/12/27/trump-says-fed-is-the-most-dangerous-enemy-of-the-u-s/"
+   },
+   {
+    "name": "Anadolu Agency on three more tankers, Dec 28",
+    "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+   },
+   {
+    "name": "The Guardian via AOL on CARICOM and US lawmakers, Dec 28",
+    "url": "https://www.aol.com/articles/caribbean-countries-offer-mediate-talks-195214000.html"
+   },
+   {
+    "name": "The Rio Times Latin America pulse, Dec 28",
+    "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
+   },
+   {
+    "name": "Anadolu Agency morning briefing, Dec 28",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+   },
+   {
+    "name": "The Standard (Hong Kong) morning recap, Dec 28",
+    "url": "https://www.thestandard.com.hk/news/article/352446/Morning-Recap-December-28-2026"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "world",
+   "topic": "US and Cuba",
+   "headline": "The US bombed military sites at the Port of Havana, and Trump warned of a much bigger attack if Cuba responds.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for travelers, Florida, shipping in the Caribbean and investors facing a new conflict risk"
+   },
+   "happened": "President Trump said early Monday that US Southern Command launched \"a precision strike against Cuba to eliminate its offensive drone and missile program,\" dropping 32 precision guided bombs on military facilities and a naval shipyard at the Port of Havana, ABC News reports. Defense Secretary Pete Hegseth said US F-35 jets hit the shipyard, targeting air and sea attack drones. An AFP reporter in Havana heard six explosions. No casualty figures had been released.",
+   "happening": "Trump said Cuba did not fire back and warned of \"a much more powerful and severe attack\" if it makes offensive moves; Hegseth said any retaliation \"will be met with overwhelming force.\" Cuba's deputy foreign minister Carlos Fernandez de Cossio posted \"Homeland or death, we shall overcome.\" The FAA barred US airlines from Cuban airspace until 2 p.m. ET Monday. Sen. Mike Lee asked for a briefing on why Congress was not asked for authorization; Rep. Pramila Jayapal and Sen. Ruben Gallego criticized the strike, and Florida Reps. Carlos Gimenez, Mario Diaz-Balart and Maria Elvira Salazar backed it. Russia and Iran condemned it; Mexico and Canada called for respect for Cuba's sovereignty.",
+   "could": {
+    "odds": [
+     {
+      "label": "No further US strike on Cuba announced by January 27",
+      "pct": 55
+     },
+     {
+      "label": "Another US strike on Cuba announced by January 27",
+      "pct": 45
+     }
+    ],
+    "text": "Trump framed the strike as a one time action tied to drones, but he also said the US has \"a chance to free Cuba,\" and US aircraft are still massed in Florida.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Flying to Cuba or on a route over it? Check your airline's notices before you leave; the FAA closure ran until 2 p.m. ET Monday and can be extended.",
+    "Investing for the long run? Futures fell early Monday; avoid selling on one day's headline and check that your mix still matches your plan.",
+    "Shipping goods through the Caribbean? Ask your forwarder whether war risk charges or routing changes apply. General information, not financial advice."
+   ],
+   "watch": "US markets open at 8:30 a.m. CT; FAA airspace notice runs to 2 p.m. ET.",
+   "sources": [
+    {
+     "name": "ABC News on the US strike on Cuba, Dec 28",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+     "name": "AFP via Yahoo News on the Havana strike, Dec 28",
+     "url": "https://www.yahoo.com/news/us/articles/trump-announces-us-precision-strike-083247197.html"
+    },
+    {
+     "name": "DPA via Yahoo News on Trump's Cuba warning, Dec 28",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-warns-cuban-missiles-drones-054819174.html"
+    },
+    {
+     "name": "StockAnalysis on futures after the strike, Dec 28",
+     "url": "https://stockanalysis.com/news/us-strikes-cuba-havana-military-facility/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The strike followed a week of visible build up. A US Navy warship was seen off Cuba's north coast on Thursday, December 24, which Southern Command called a training exercise, and more than a dozen US Air Force tanker aircraft moved to Florida on Friday and Saturday, The Guardian reported. The FAA activated a military warning area in the Florida Straits for a third straight night on Sunday, Anadolu Agency reported.",
+       "On Sunday Trump told Fox News that Cuba is \"building missiles and drones\" and that \"we have a chance to free Cuba.\" Foreign Minister Bruno Rodriguez answered on X that Cuba is \"a peaceful nation, a friend of the American people,\" and President Miguel Diaz-Canel wrote, \"We do not want war, but we do not fear it,\" DPA reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Trump put the strike at 32 precision guided bombs. Havana sits about 140 km from the southern tip of Florida, DPA notes. Markets were already soft before the news: AP had S&P 500 futures down 0.3% in the Asian session, and by 2:40 a.m. ET the drop had widened to 0.6%, with Nasdaq 100 futures down 1.2% and Dow futures down 0.2%, StockAnalysis reported. WTI crude was up 0.2%."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Airlines and travelers come first: the FAA closed Cuban airspace to US carriers until 2 p.m. ET Monday. The Caribbean Community offered on Sunday to mediate between Havana and Washington, and Mexico rejected the use of force, The Rio Times reported, so trade and diplomacy in the region are now tied to what Washington does next. In Congress, Democrats and some Republicans, including Sen. Jerry Moran, had said there should be no military action without authorization."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Watch whether Congress takes up a war powers measure when lawmakers return in January, whether the FAA extends the airspace closure past Monday afternoon, and whether Cuba responds. US stock markets open Monday at 8:30 a.m. CT and close Friday for New Year's Day."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian via AOL on CARICOM and US lawmakers, Dec 28",
+      "url": "https://www.aol.com/articles/caribbean-countries-offer-mediate-talks-195214000.html"
+     },
+     {
+      "name": "Anadolu Agency morning briefing, Dec 28",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+     },
+     {
+      "name": "The Rio Times Latin America pulse, Dec 28",
+      "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
+     },
+     {
+      "name": "AP via ClickOnDetroit on Asian markets, Dec 28",
+      "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "money",
+   "topic": "Rates",
+   "headline": "Trump called the Fed the country's \"most dangerous enemy\" as traders put an 85% chance on a January rate hike.",
+   "stake": {
+    "level": "hi",
+    "text": "High stakes for home buyers, borrowers, savers and anyone with a variable rate loan"
+   },
+   "happened": "Trump wrote on Truth Social on Sunday that \"the Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy,\" CNBC reported. CME FedWatch put an 85% chance on a quarter point hike at the January 27 meeting, which would lift the federal funds rate to 4.25% to 4.5%, Cryptopolitan reports. The Fed raised rates to 4.00% to 4.25% on December 9 in a 12 to 0 vote.",
+   "happening": "The average 30 year fixed mortgage rate rose to 7.21% in Freddie Mac's December 24 survey, from 7.15% a week earlier and 6.18% a year ago; the 15 year rate was 6.59%. The Fed's December projections show a median rate of 4.6% for 2027, and 17 of 18 officials expect at least two more hikes. Minutes of the December meeting come out Wednesday at 2 p.m. ET.",
+   "could": {
+    "odds": [
+     {
+      "label": "Freddie Mac 30 year rate at or above 7% on January 21",
+      "pct": 70
+     },
+     {
+      "label": "Freddie Mac 30 year rate below 7% on January 21",
+      "pct": 30
+     }
+    ],
+    "text": "With markets pricing another hike and the Fed projecting more, little points to mortgage rates falling back below 7% within a month. CME FedWatch's 85% is market odds, not a FIOPO call.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Buying a home? On a $400,000 loan, each quarter point matters; get a written rate lock quote from at least three lenders this week.",
+    "Carrying a credit card balance or a variable rate loan? Pay down or refinance before a January hike passes through.",
+    "Saving cash? Compare high yield savings and CD rates; another hike would lift them. General information, not financial advice."
+   ],
+   "watch": "Fed minutes Wednesday 2 p.m. ET; next Fed decision January 27.",
+   "sources": [
+    {
+     "name": "Political Wire (CNBC) on Trump and the Fed, Dec 27",
+     "url": "https://politicalwire.com/2026/12/27/trump-says-fed-is-the-most-dangerous-enemy-of-the-u-s/"
+    },
+    {
+     "name": "Cryptopolitan on CME FedWatch odds, Dec 28",
+     "url": "https://cryptopolitan.com/trump-slams-federal-reserve-interest-rates"
+    },
+    {
+     "name": "Freddie Mac mortgage survey, Dec 24",
+     "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+    },
+    {
+     "name": "J.P. Morgan (Chase) on the Dec 9 Fed decision",
+     "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Fed has raised rates twice in 2026, in September and again on December 9, holding in October between them, J.P. Morgan's summary of the decision shows. Chair Kevin Warsh said \"further action was needed\" to bring inflation down and that \"we don't believe we are behind the curve.\" The December 9 move took the target range from 3.75% to 4.00% up to 4.00% to 4.25%, with all 12 voters in favor, Admirals notes."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Inflation is the reason. PCE prices rose 3.8% from a year earlier in October and core PCE 3.3%. November CPI was 3.7% year on year, and core CPI 2.9%, Admirals reports. Against that, the Fed's median projection for 2027 is a 4.6% policy rate, up from 4.1% in September, and eight officials see three more hikes.",
+       "Borrowers already feel it. Freddie Mac's 30 year average of 7.21% compares with 6.18% a year ago, and the 15 year rate is 6.59% against 5.50%. Right after the December decision, traders priced about a 67% chance of a January hike; that has since risen to 85% on CME FedWatch."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Home buyers and anyone refinancing face the highest mortgage costs in years. Payrolls fell by 6,000 in November even as unemployment dipped to 4.0%, so job security and borrowing costs are moving against households at the same time. Savers in high yield accounts and CDs are the winners from higher rates."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The minutes of the December meeting are due Wednesday, December 30, at 2 p.m. ET and should show how many officials want to move again in January. Freddie Mac publishes its next survey on Thursdays, and the Fed meets January 26 and 27."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "J.P. Morgan (Chase) on the Dec 9 Fed decision",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+     },
+     {
+      "name": "Admirals FOMC minutes preview, Dec 2026",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-preview-30-december-2026"
+     },
+     {
+      "name": "Freddie Mac mortgage survey, Dec 24",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "business",
+   "topic": "Banking deals",
+   "headline": "Japan's SMBC plans to take its Yes Bank stake to about 60% in a deal valued at more than $8.1 billion.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for Yes Bank depositors and shareholders, Indian banking and Japanese lenders expanding abroad"
+   },
+   "happened": "Sumitomo Mitsui Financial Group plans to lift its stake in India's Yes Bank from about 24.99% to roughly 60%, in a deal worth more than ¥1.3 trillion, about $8.1 billion, including its existing investment, Nikkei Asia reported, according to Retail Banker International. SMFG confirmed it is considering buying more shares and said there was nothing yet to disclose. Yes Bank said in a stock exchange filing on Sunday that its board meets December 30 to consider raising equity.",
+   "happening": "The plan reported by Nikkei Asia includes about ¥800 billion through a capital increase and about ¥200 billion of new shares in exchange for SMBC's Indian branches. Moneycontrol reported a target of 60% to 62%, with an open offer for another 24% to 26% valued at just under ₹20,000 crore, Free Press Journal reports. A 60% stake would stay under India's 74% cap on foreign ownership of private banks.",
+   "could": {
+    "odds": [
+     {
+      "label": "SMBC majority stake deal formally announced by January 27",
+      "pct": 70
+     },
+     {
+      "label": "No formal SMBC majority deal by January 27",
+      "pct": 30
+     }
+    ],
+    "text": "The December 30 board meeting is the first test; a deal still needs Reserve Bank of India approval and the open offer rules for a change of control.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "A Yes Bank customer? Deposits stay with the bank whoever owns it; check that your balance sits within India's deposit insurance cover.",
+    "Own Yes Bank shares? Read the December 30 filing for the offer price before acting on reports; a reported ₹18 to ₹19.50 a share is below the 2025 deal price of ₹21.50.",
+    "Watching Asian banks? Japanese lenders are buying abroad as domestic growth stays slow. General information, not investment advice."
+   ],
+   "watch": "Yes Bank board meets December 30 on new equity.",
+   "sources": [
+    {
+     "name": "Retail Banker International (Nikkei Asia) on SMFG and Yes Bank, Dec 28",
+     "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+    },
+    {
+     "name": "Free Press Journal (Moneycontrol) on SMBC and Yes Bank, Dec 28",
+     "url": "https://www.freepressjournal.in/business/japans-smbc-likely-to-raise-stake-in-yes-bank-to-60-62-report"
+    },
+    {
+     "name": "Asia Daily on SMFG's statement, Dec 28",
+     "url": "https://asiadaily.org/news/24076/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "SMBC first bought a 20% stake in Yes Bank in 2025 at ₹21.50 a share and then added shares in the market, taking it to 24.99% by June 2026, Free Press Journal reports. Its Indian subsidiary won a banking licence from the Reserve Bank of India in January 2026, with branch conversion expected by March 2027 and a possible merger with Yes Bank."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The reported deal, more than ¥1.3 trillion including the existing stake, compares with Yes Bank's total assets of about ₹5 trillion, Retail Banker International notes. Other big holders as of June were State Bank of India with 10.8%, Advent International with 8.5% and LIC with just under 4%. Moneycontrol put the new share price at ₹18 to ₹19.50, below the 2025 price."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Minority shareholders face a possible open offer at a price below what SMBC paid in 2025. A pending issue over AT-1 bonds also matters: Yes Bank's disclosures show that reinstating those bonds would turn a ₹1,080 crore quarterly profit into a ₹5,217 crore loss and cut its CET-1 ratio by about 2.4 percentage points, Free Press Journal reports.",
+       "Depositors are less exposed than shareholders: the plan adds capital rather than taking it out. SBI, Advent and LIC, which together held more than 23% as of June, will decide whether to tender shares if an open offer comes."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Yes Bank's board meets December 30 to consider raising funds through equity or equity linked securities; the filing did not name SMBC, Asia Daily notes. Any change of control needs Reserve Bank of India approval.",
+       "SMFG has said only that it is considering buying more shares, so the size and price can still change before any formal offer."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Free Press Journal (Moneycontrol) on SMBC and Yes Bank, Dec 28",
+      "url": "https://www.freepressjournal.in/business/japans-smbc-likely-to-raise-stake-in-yes-bank-to-60-62-report"
+     },
+     {
+      "name": "Asia Daily on SMFG's statement, Dec 28",
+      "url": "https://asiadaily.org/news/24076/"
+     },
+     {
+      "name": "Retail Banker International (Nikkei Asia) on SMFG and Yes Bank, Dec 28",
+      "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "energy",
+   "topic": "Oil and shipping",
+   "headline": "Iran's army said three more tankers hit mines near Hormuz, and Brent held near $88 as the US pushed for talks.",
+   "stake": {
+    "level": "md",
+    "text": "Medium stakes for fuel buyers, airlines, shippers and oil importing economies"
+   },
+   "happened": "Iran's army said three tankers struck sea mines and caught fire east of the Strait of Hormuz between 9 p.m. Sunday and early Monday, after the army and Revolutionary Guards claimed four mine strikes on Sunday, Anadolu Agency reports. The army said the ships ignored warnings and switched off their tracking systems. It did not name the tankers, and there was no independent confirmation.",
+   "happening": "Brent crude was up 0.1% at $88.24 a barrel and WTI at $80.97 in Asian trading Monday, AP reports. Hormuz oil flows are about 30% below pre conflict levels, and Brent is up about 48% this year, its biggest yearly gain since 2021, Eastern Herald reports, citing NDTV Profit. Israel's Channel 12 reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a confidential letter calling for direct talks \"within days.\" The US average for gasoline was $3.34 on Sunday, AAA said.",
+   "could": {
+    "odds": [
+     {
+      "label": "Brent below $95 on January 27",
+      "pct": 65
+     },
+     {
+      "label": "Brent at or above $95 on January 27",
+      "pct": 35
+     }
+    ],
+    "text": "Repeated mine claims keep a floor under prices, but the push for direct talks and rising US output have kept Brent below its early December highs.",
+    "note": "FIOPO read. Judgment, not fact."
+   },
+   "you": [
+    "Driving? US gas is $3.34 on average; fill up on weekdays and compare stations in an app, since prices can move fast if talks fail.",
+    "Flying in January? Airlines pass fuel costs into fares; book sooner rather than later if your dates are fixed.",
+    "Holding energy funds? A 48% rise in a year leaves room for sharp drops if a deal comes. General information, not investment advice."
+   ],
+   "watch": "Watch for Iran's reply to the US talks offer and Brent's year end close Thursday.",
+   "sources": [
+    {
+     "name": "Anadolu Agency on three more tankers, Dec 28",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+    },
+    {
+     "name": "AP via ClickOnDetroit on Asian markets, Dec 28",
+     "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+     "name": "Eastern Herald on oil prices, Dec 28",
+     "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"
+    },
+    {
+     "name": "AAA gas prices, December 2026",
+     "url": "https://gasprices.aaa.com/2026/12/"
+    },
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The conflict began on February 28, 2026, when US and Israeli forces struck Iranian targets and Iran declared the strait closed. Mine claims have come in waves: on December 1 and 2 the Revolutionary Guards said five tankers hit mines, and Brent traded at $95.43 on December 2, Reuters reported. A framework agreement signed in June stalled over freedom of navigation, Anadolu Agency notes."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Brent at $88.24 is down from $95.43 in early December but still well above the roughly $72 it traded at before the February attack, AP notes. The US national average for gasoline, $3.34 on Sunday, was about 50 cents above a year earlier in AAA's December 24 report.",
+       "Supply is still constrained: oil flows through Hormuz are about 30% below pre conflict levels, NDTV Profit estimates, and Brent's gain of about 48% this year would be its largest since 2021. Analyst Sugandha Sachdeva of SS WealthStreet expects Brent to trade between $84 and $102."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Tanker owners and insurers carry the direct risk, and Asian importers that depend on Gulf crude feel it first in prices. Iran has said the US must meet seven conditions before it reopens the strait, Khaleej Times reported in October, citing AFP.",
+       "US drivers are less exposed than a year ago in one way: the national average fell from $3.50 on December 3 to $3.34 on December 27, AAA data show, even as crude stayed high."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Iran has not replied publicly to the reported Vance and Bessent letter. Brent's last trading day of the year is Thursday, December 31, and AAA's next fuel report is January 7."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Investing.com (Reuters) on earlier mine strikes, Dec 2",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+     },
+     {
+      "name": "Khaleej Times (AFP) on the Vance letter, Oct 29",
+      "url": "https://www.khaleejtimes.com/world/asia/iran-received-letter-from-us-vice-president-has-not-responded-yet"
+     },
+     {
+      "name": "AAA gas prices, December 2026",
+      "url": "https://gasprices.aaa.com/2026/12/"
+     },
+     {
+      "name": "AP via ClickOnDetroit on Asian markets, Dec 28",
+      "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+     },
+     {
+      "name": "Eastern Herald on oil prices, Dec 28",
+      "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"
+     }
+    ]
+   }
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the big story",
+  "format": "timeline",
+  "headline": "US strikes Havana port; Nasdaq futures drop 1.2%",
+  "points": [
+   "32 bombs on military sites, Trump says",
+   "FAA bars US airlines from Cuban skies",
+   "Russia and Iran condemn the strike"
+  ],
+  "timeline": [
+   {
+    "when": "Dec 24",
+    "what": "US warship seen off Cuba's north coast",
+    "status": "Done"
+   },
+   {
+    "when": "Dec 26",
+    "what": "More than a dozen US tankers now in Florida",
+    "status": "Done"
+   },
+   {
+    "when": "Dec 27",
+    "what": "Trump says Cuba is building missiles and drones",
+    "status": "Done"
+   },
+   {
+    "when": "Dec 28",
+    "what": "US strikes military sites at Port of Havana",
+    "status": "Today"
+   }
+  ],
+  "chart": {
+   "title": "US stock futures, 2:40 a.m. ET Monday, %",
+   "items": [
+    {
+     "label": "Nasdaq 100",
+     "value": -1.2,
+     "display": "-1.2%"
+    },
+    {
+     "label": "S&P 500",
+     "value": -0.6,
+     "display": "-0.6%"
+    },
+    {
+     "label": "Dow",
+     "value": -0.2,
+     "display": "-0.2%"
+    }
+   ],
+   "source": "StockAnalysis, Dec 28"
+  },
+  "watch": "Nasdaq 100 futures -1.2%, S&P 500 -0.6% early Monday. US markets open 8:30 a.m. CT.",
+  "icon": "globe",
+  "story_id": "world",
+  "caption": "Nasdaq 100 futures fell 1.2% early Monday after the US bombed a military facility and naval shipyard at the Port of Havana.\n\nTrump said 32 precision guided bombs targeted Cuba's drone and missile program; Defense Secretary Hegseth said F-35s flew the mission, ABC News reports.\n\nThe FAA closed Cuban airspace to US airlines until 2 p.m. ET Monday.\n\nMore at fiopoin.com\n\n#FIOPO #Cuba #Markets #Nasdaq #WorldNews"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: business and deals",
+   "format": "question",
+   "headline": "Japan's SMBC plans $8.1bn move to control Yes Bank",
+   "points": [
+    "Stake to rise from 24.99% to about 60%",
+    "Deal worth over ¥1.3 trillion",
+    "Yes Bank board meets Dec 30"
+   ],
+   "question": {
+    "ask": "Would you keep your money at a bank bought by a foreign lender?",
+    "a": "Yes, the owner doesn't change much",
+    "b": "No, I'd move to a local bank",
+    "fact": "SMBC plans to lift its Yes Bank stake to about 60% in a deal worth over $8.1bn, Nikkei Asia reports."
+   },
+   "watch": "Yes Bank's board meets Dec 30 on new equity. India caps foreign bank ownership at 74%.",
+   "icon": "bank",
+   "story_id": "business",
+   "caption": "Japan's SMBC plans a deal worth more than $8.1 billion to take control of India's Yes Bank, lifting its stake from 24.99% to about 60%.\n\nNikkei Asia reported the plan; SMBC confirmed it is considering buying more shares.\n\nYes Bank's board meets December 30 to consider raising equity.\n\nWould you keep your money at a bank bought by a foreign lender?\n\nA: Yes, the owner doesn't change much\nB: No, I'd move to a local bank\n\nA or B?\n\nMore at fiopoin.com\n\n#FIOPO #YesBank #SMBC #Banking #India"
+  },
+  "evening": {
+   "kicker": "Evening: the world and the economy",
+   "format": "versus",
+   "headline": "Trump attacks Fed as a January rate hike looks likely",
+   "points": [
+    "85% odds of a January hike",
+    "30 year mortgage at 7.21%",
+    "Fed minutes due Wednesday"
+   ],
+   "versus": {
+    "title": "30 year mortgage rate, Freddie Mac",
+    "a": {
+     "label": "Dec 2025",
+     "value": "6.18%",
+     "n": 6.18
+    },
+    "b": {
+     "label": "Dec 24, 2026",
+     "value": "7.21%",
+     "n": 7.21
+    },
+    "note": "The Fed raised rates to 4.00% to 4.25% on Dec 9. CME FedWatch puts an 85% chance on another hike Jan 27."
+   },
+   "chart": {
+    "title": "Mortgage rates, Freddie Mac, %",
+    "items": [
+     {
+      "label": "30 yr, year ago",
+      "value": 6.18,
+      "display": "6.18%"
+     },
+     {
+      "label": "30 yr, Dec 24",
+      "value": 7.21,
+      "display": "7.21%"
+     },
+     {
+      "label": "15 yr, year ago",
+      "value": 5.5,
+      "display": "5.50%"
+     },
+     {
+      "label": "15 yr, Dec 24",
+      "value": 6.59,
+      "display": "6.59%"
+     }
+    ],
+    "source": "Freddie Mac, Dec 24, 2026"
+   },
+   "watch": "Fed minutes Wednesday 2 p.m. ET. Tokyo and Hong Kong open tonight; next Fed decision Jan 27.",
+   "icon": "bank",
+   "story_id": "money",
+   "caption": "US 30 year mortgage rates are at 7.21%, up from 6.18% a year ago, and traders now see an 85% chance the Fed hikes again on January 27.\n\nTrump called the Fed the country's \"biggest and most dangerous enemy\" on Sunday, CNBC reported; CME FedWatch has the odds.\n\nMinutes of the December meeting come out Wednesday.\n\nMore at fiopoin.com\n\n#FIOPO #Fed #InterestRates #Mortgages #Economy"
+  }
+ },
+ "regions": [
+  {
+   "region": "China and East Asia",
+   "covers": "China, Japan, Korea, Taiwan",
+   "headline": "Bank of Japan opinions lean toward more hikes as the yen weakens past 162 per dollar",
+   "text": "The Bank of Japan raised its policy rate to 1.5% in December by a 7 to 2 vote, and the summary of opinions released Monday tilts toward further tightening without a timetable, with one member warning of the danger of waiting and another saying fading momentum could justify cuts, FXStreet reports. The dollar bought 162.24 yen Monday, up from 161.86, AP reports. South Korea's Kospi fell 1.6% and the Nikkei 0.4% as chip export curbs weighed on tech shares.",
+   "you": "Planning a trip to Japan? A weak yen stretches dollars further; lock in hotel prices now in case the next hike strengthens the yen.",
+   "sources": [
+    {
+     "name": "FXStreet on the BOJ summary, Dec 28",
+     "url": "https://www.fxstreet.com/news/japanese-yen-steadies-as-boj-summary-signals-split-risks-202612280146"
+    },
+    {
+     "name": "Bank of Japan summary of opinions, December 17 and 18",
+     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+    },
+    {
+     "name": "AP via ClickOnDetroit on Asian markets, Dec 28",
+     "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    }
+   ]
+  },
+  {
+   "region": "India and South Asia",
+   "covers": "India, Pakistan, Bangladesh, Sri Lanka, Nepal",
+   "headline": "Bangladesh's former leader Sheikh Hasina was turned back at the India border",
+   "text": "Sheikh Hasina, 79, reached the zero line at the Petrapole crossing Monday in her first public appearance since fleeing to India in August 2024, then was escorted back by Indian security forces as crowds approached from the Bangladesh side, where authorities had set up truck barricades, Reuters reports. \"They locked the gate,\" she said. Dhaka has said she would be arrested on arrival; a court sentenced her to death in absentia in November 2025. Her son told Reuters she is unlikely to try again until the government changes.",
+   "you": "Traveling between India and Bangladesh by land this week? Check crossing status before you go; Benapole and Petrapole saw heavy security.",
+   "sources": [
+    {
+     "name": "The News (Reuters) on Hasina at the border, Dec 28",
+     "url": "https://www.thenews.pk/story/1457085-ousted-bangladesh-pm-hasina-fails-to-return-home-from-india"
+    },
+    {
+     "name": "AP via WRAL on Hasina's planned return, Dec 28",
+     "url": "https://www.wral.com/news/ap/0792f-bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "covers": "EU, UK, Switzerland, Norway, Ukraine",
+   "headline": "Student backed professor Radomir Saicic won Serbia's presidency with about 85% of the vote",
+   "text": "Radomir Saicic of the Students' List won 84.7% in Sunday's snap presidential election, with Ivica Dacic on 8.5%, according to a near complete tally from the Republic Election Commission, AP reports. Turnout was about 33% of 6.4 million voters after Aleksandar Vucic's Serbian Progressive Party boycotted. The students, who won an early parliamentary election on October 25, named former central bank governor Dejan Soskic as prime minister designate.",
+   "you": "Doing business in Serbia? Expect new ministers and rule changes in early 2027; check permits and contracts with local counsel.",
+   "sources": [
+    {
+     "name": "AP via WSLS on the Serbian vote, Dec 28",
+     "url": "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+    },
+    {
+     "name": "Euronews on Saicic's victory, Dec 28",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "covers": "Gulf, Levant, Iran, Turkey, Egypt",
+   "headline": "Iran unveiled a budget of about $38 billion with almost 13% going to defense",
+   "text": "Iran presented a budget of 110,162 trillion rials, about $38 billion, with almost 13% for defense capabilities, Al Jazeera reports. Iran also said it shot down a US drone south of Qeshm Island, according to Mehr, and its army claimed three more tankers struck mines near Hormuz. In Lebanon, a blast at a Beirut shoe factory caused panic a day after Israel killed Hezbollah commander Mohammed Ali Sharf.",
+   "you": "Shipping to or through the Gulf? Confirm war risk cover and routing with your carrier before booking January cargo.",
+   "sources": [
+    {
+     "name": "Al Jazeera live updates, Dec 28",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+    },
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "region": "Africa",
+   "covers": "Nigeria, South Africa, Kenya, Egypt, Ethiopia and more",
+   "headline": "Sudan recalled its ambassador to Ethiopia and questioned Addis Ababa's role as African Union host",
+   "text": "Sudan recalled its ambassador to Ethiopia, El-Zein Ibrahim Hussein, and accused Ethiopian aircraft of attacking its eastern border, Anadolu Agency reports. Sudan is also questioning Ethiopia's eligibility to host the African Union, which is headquartered in Addis Ababa. In South Sudan, at least 120 people were killed in four days of communal violence in Warrap state, a local official said.",
+   "you": "Trading with or traveling in the Horn of Africa? Check your government's travel advice and your insurer's cover for the Sudan and Ethiopia border region.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "region": "South America",
+   "covers": "Brazil, Argentina, Chile, Colombia, Peru and more",
+   "headline": "Anglo American extended the shutdown of Chile's Los Bronces copper mine by 15 business days",
+   "text": "Anglo American said its suspension at Los Bronces will continue for 15 business days from December 24 while it repairs the cathode plant's water management system, after record snowfall caused several discharges, and the production impact is not yet quantified. Chile's President Jose Antonio Kast blamed the company for the Mapocho river crisis, The Rio Times reports, and criminal proceedings have been brought against two senior executives of its local unit, Share Talk reports.",
+   "you": "Following copper? A long halt at a major Chilean mine can tighten supply; watch Anglo's next update before treating copper prices as settled.",
+   "sources": [
+    {
+     "name": "Anglo American statement, Dec 24",
+     "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
+    },
+    {
+     "name": "The Rio Times Latin America pulse, Dec 28",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/"
+    },
+    {
+     "name": "Share Talk weekly review, Dec 27",
+     "url": "https://share-talk.com/share-talk-weekly-stock-market-news-review-sunday-27th-december-2026"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "topic": "Football",
+   "headline": "Arsenal drew 1 to 1 with Crystal Palace in the Premier League",
+   "text": "Kai Havertz put Arsenal ahead in the 71st minute and Axel Disasi equalized for Crystal Palace in the 80th in Matchweek 17, Anadolu Agency reports.",
+   "you": "Following the title race? Check the table after Monday's games; dropped points at home matter most in the busy holiday schedule.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "topic": "Football",
+   "headline": "Manchester United beat Nottingham Forest 2 to 0 for their first league clean sheet of the season",
+   "text": "The win at home lifted United out of the relegation zone for now, The Standard reports.",
+   "you": "Buying tickets for the next home game? Prices on official resale sites rise after wins; set a price alert rather than buying from unofficial sellers.",
+   "sources": [
+    {
+     "name": "The Standard (Hong Kong) morning recap, Dec 28",
+     "url": "https://www.thestandard.com.hk/news/article/352446/Morning-Recap-December-28-2026"
+    }
+   ]
+  },
+  {
+   "topic": "Volleyball",
+   "headline": "Turkiye's Melissa Vargas was named the best female volleyball player of 2026",
+   "text": "Volleyball World named Vargas the year's best player, with her Turkiye teammate Zehra Gunes second; Vargas scored 33 points in the Nations League final win over Brazil, Anadolu Agency reports.",
+   "you": "New to volleyball? The Nations League final is a good first replay to watch on the official Volleyball World channels.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  }
+ ],
+ "entertainment": [
+  {
+   "topic": "Box office",
+   "headline": "Avengers: Doomsday led the Christmas weekend with $117.9 million and passed $637 million in North America",
+   "text": "Disney's Avengers: Doomsday took $117.9 million from Friday to Sunday for a domestic total of $637.2 million. Sony's Jumanji: Open World opened second with $56 million and Warner Bros.' Dune: Part Three added $39.3 million, Seat42F reports. The top 10 together made $269.5 million.",
+   "you": "Seeing it this week? Weekday matinees cost less than evening shows at most chains; check your theater's discount day.",
+   "sources": [
+    {
+     "name": "Seat42F on the Christmas weekend box office, Dec 27",
+     "url": "https://seat42f.com/avengers-doomsday-christmas-weekend-box-office-december-27-2026/"
+    }
+   ]
+  },
+  {
+   "topic": "Indian film",
+   "headline": "Shah Rukh Khan's King cut a fight scene after complaints, as it opened in North America",
+   "text": "Director Siddharth Anand said the makers will remove an action sequence set during Durga Puja after social media users and a legal notice objected to it, saying \"the last thing we would ever want is to hurt anyone's sentiments,\" Telangana Today reports. The film took $2.64 million in 900 North American theaters over the weekend, Seat42F reports.",
+   "you": "Planning to watch? The revised version runs shorter; check showtimes, since some theaters may still list the original runtime.",
+   "sources": [
+    {
+     "name": "Telangana Today on the King scene, Dec 27",
+     "url": "https://telanganatoday.com/srk-starrer-king-director-siddharth-anand-decides-to-cut-controversial-scene"
+    },
+    {
+     "name": "Seat42F on the Christmas weekend box office, Dec 27",
+     "url": "https://seat42f.com/avengers-doomsday-christmas-weekend-box-office-december-27-2026/"
+    }
+   ]
+  }
+ ],
+ "innovation": [
+  {
+   "topic": "Space",
+   "headline": "Astronauts finished a second spacewalk to fix the space station's cooling pump",
+   "text": "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk completed a 6 hour 9 minute spacewalk on Sunday to repair the ISS cooling system pump, after a stuck clamp stopped the Christmas Eve attempt, Anadolu Agency reports. One of the station's two external cooling loops shut down on December 21; the crew was safe and the second loop kept running.",
+   "you": "Curious? NASA posts spacewalk replays on its website and app; the Christmas Eve outing was the 287th spacewalk supporting the station.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    },
+    {
+     "name": "Anadolu Agency on the first spacewalk, Dec 25",
+     "url": "https://aa.com.tr/en/science-technology/nasa-plans-second-spacewalk-after-christmas-eve-repairs-fall-short/4170804"
+    }
+   ]
+  },
+  {
+   "topic": "AI policy",
+   "headline": "Geoffrey Hinton warned of a \"very bleak future\" without AI regulation",
+   "text": "The Nobel winning AI pioneer told ABC's This Week that unregulated AI risks cyberattacks, engineered viruses and mass unemployment, Anadolu Agency reports.",
+   "you": "Using AI tools at work? Check your employer's policy on what data you can paste into them.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "topic": "AI safety",
+   "headline": "Google DeepMind is tightening Gemini rules against help with breaking encryption",
+   "text": "DeepMind said it will tighten Gemini's rules against requests to break encryption, with the safeguards rolling out on its Carbon and Neon models, Anadolu Agency reports.",
+   "you": "Building on Gemini? Test your security related prompts again after the update in case some are now refused.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing, Dec 28",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  }
+ ],
+ "picks": [
+  {
+   "kind": "Read",
+   "title": "Off the Scales",
+   "by": "Aimee Donnellan",
+   "where": "Shortlisted for the 2026 FT Business Book of the Year",
+   "text": "The inside story of GLP-1 weight loss drugs, from their discovery to Novo Nordisk's rise and the wider cultural shift around them. Timely after the FDA's December 17 approval of a weekly combination shot.",
+   "sources": [
+    {
+     "name": "Five Books with Andrew Hill on the FT shortlist",
+     "url": "https://fivebooks.com/best-books/best-business-books-2026-andrew-hill/"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Beyond Society",
+   "by": "J.A. Bayona",
+   "where": "Netflix, from December 18, 2026",
+   "text": "A three part documentary series from the Spanish director on the survivors of Uruguayan Air Force Flight 571 and the 50 years after the Andes crash. A quiet look at how a community rebuilt.",
+   "sources": [
+    {
+     "name": "What's on Netflix, December documentaries",
+     "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "tag": "Hidden treasure",
+   "headline": "New Zealand's Tongariro Northern Circuit is a full loop again, with a new 28 bunk hut.",
+   "text": "The new Oturere Hut on the Tongariro Northern Circuit took its first walkers on December 18, and track structures damaged by fires in late 2025 have been replaced, so the roughly 45 km circuit can again be walked as a loop over three to four days, Karmactive reports. The solar powered hut sits at 1,360 metres and was designed with Ngāti Hikairo ki Tongariro. Bookings are required; international adults pay NZ$66 a night and New Zealand adults NZ$44. The Great Walks season runs to April 30, 2027.",
+   "you": "Book huts before you fly, and plan to finish by April 30; outside the season there are no wardens or gas cookers and the route needs alpine skills.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Ngauruhoe_01.jpg/1280px-Mount_Ngauruhoe_01.jpg",
+    "alt": "Mount Ngauruhoe, a cone shaped volcano in Tongariro National Park, New Zealand",
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Ngauruhoe_01.jpg"
+   },
+   "sources": [
+    {
+     "name": "Karmactive on the Oturere Hut, Dec 26",
+     "url": "https://karmactive.com/tongariro-northern-circuit-reopens-new-oturere-hut"
+    }
+   ]
+  },
+  {
+   "tag": "Famous, done smarter",
+   "headline": "Denali's park road reopens past mile 43 in 2027, and Kantishna buses are expected from June 8.",
+   "text": "A 2021 landslide near mile 45 cut the 92 mile Denali Park Road, and buses have turned around at East Fork, about mile 43, ever since. The National Park Service has finished the 475 foot Pretty Rocks Bridge over the slide, and public bus service to the western road is expected to return in 2027, with service to Kantishna expected from June 8, AFAR reports. Private vehicles are limited to the first 15 miles, and the Eielson Visitor Center at mile 66 stays closed in 2027.",
+   "you": "Bus routes and schedules will appear in the 2027 reservation system once final; Wonder Lake Campground reservations opened December 1, so book a campsite and your bus together.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg/1280px-The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg",
+    "alt": "The gravel Denali Park Road climbing toward an alpine pass in Denali National Park, Alaska",
+    "credit": "NPS Photo / Mary Lewandowski",
+    "license": "Public domain",
+    "license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg"
+   },
+   "sources": [
+    {
+     "name": "AFAR on the Denali Park Road, Sep 29",
+     "url": "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
+    }
+   ]
+  },
+  {
+   "tag": "Travel money",
+   "headline": "Congress passed a parks bill that adds a surcharge for foreign visitors at US national parks.",
+   "text": "The House passed the America the Beautiful Act 408 to 15 on December 16 and the Senate approved it by unanimous consent on December 17, sending $3.6 billion over two years to repair national parks and other public lands, Alabama Political Reporter reports. Part of the money comes from a surcharge on foreign visitors to national parks, Pew says, along with energy revenue and a new lifetime parks pass. No amount or start date for the surcharge has been published, and the bill still needs the president's signature.",
+   "you": "Visiting US parks from abroad in 2027? Budget for a possible extra fee and check nps.gov for the amount before you buy a pass or book a tour.",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg/1280px-Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg",
+    "alt": "Visitors at Mather Point overlooking the Grand Canyon on the South Rim",
+    "credit": "Grand Canyon National Park (NPS Photo by Michael Quinn)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg"
+   },
+   "sources": [
+    {
+     "name": "Alabama Political Reporter on the America the Beautiful Act, Dec 23",
+     "url": "https://www.alreporter.com/2026/12/23/congress-passes-america-the-beautiful-act"
+    },
+    {
+     "name": "Senator Daines on Senate passage, Dec 15",
+     "url": "https://www.daines.senate.gov/2026/12/15/daines-king-america-the-beautiful-act-passes-u-s-senate/"
+    }
+   ]
+  }
+ ],
+ "highlights": {
+  "week": {
+   "label": "Last week",
+   "items": [
+    {
+     "date": "Dec 22",
+     "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+     "source": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+    },
+    {
+     "date": "Dec 27",
+     "text": "Astronauts Anil Menon and Joshua Kutryk completed a second spacewalk in four days, 6 hours 9 minutes, to repair the space station's cooling pump.",
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    },
+    {
+     "date": "Dec 27",
+     "text": "Turkiye's Melissa Vargas was named 2026's best female volleyball player after scoring 33 points in the Nations League final win over Brazil.",
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  "month": {
+   "label": "December",
+   "items": [
+    {
+     "date": "Dec 5",
+     "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    },
+    {
+     "date": "Dec 17",
+     "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+     "source": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    },
+    {
+     "date": "Dec 22",
+     "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+    }
+   ]
+  },
+  "year": {
+   "label": "2026",
+   "items": [
+    {
+     "date": "Apr 10",
+     "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+     "source": "GV Wire",
+     "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+    },
+    {
+     "date": "Oct",
+     "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    },
+    {
+     "date": "Sep",
+     "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+     "source": "The Planetary Society",
+     "url": "https://www.planetary.org/best-of-2026"
+    }
+   ]
+  }
+ },
+ "events": {
+  "global": [
+   {
+    "when": "Dec 29",
+    "what": "China's export licenses for legged robots take effect",
+    "where": "China",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Yes Bank board meets on raising equity as SMBC weighs a majority stake",
+    "where": "Mumbai, venue not yet listed",
+    "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Bank of Russia publishes summary of its key rate discussion",
+    "where": "Moscow",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "when": "Dec 30, 11:01 p.m. Kyiv",
+    "what": "Second 48 hour Russia and Ukraine holiday truce begins",
+    "where": "Ukraine and Russia",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "when": "Dec 30",
+    "what": "Spain and Italy flash inflation for December",
+    "where": "INE, Madrid, and Istat, Rome",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+   },
+   {
+    "when": "Dec 30, 2 p.m. ET",
+    "what": "Minutes of the Federal Reserve's December meeting",
+    "where": "Federal Reserve, Washington",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Dec 31",
+    "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+    "where": "Lebanon",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "US stock markets closed for New Year's Day",
+    "where": "NYSE, New York",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+    "where": "Worldwide, FIFA",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Planned US suspension of South Africa from AGOA",
+    "where": "Washington",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Deadline for President Trump to act on the chip export bill, which he says he will sign",
+    "where": "Washington",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "when": "Jan 1, 2027",
+    "what": "Lula's new term begins; Luiz Carlos Trabuco takes over Brazil's Finance Ministry",
+    "where": "Brasília",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "when": "Jan 3 to 7, 2027",
+    "what": "Third South Africa v England Test",
+    "where": "Cape Town",
+    "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+   },
+   {
+    "when": "Jan 5, 2027",
+    "what": "Comment deadline on proposed Section 301 tariffs on 14 economies",
+    "where": "Online, USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "when": "Jan 5, 2027, 11:01 p.m. Kyiv",
+    "what": "Third 48 hour truce, for Orthodox Christmas, begins",
+    "where": "Ukraine and Russia",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "when": "Jan 6 to 9, 2027",
+    "what": "CES 2027",
+    "where": "LVCC, the Venetian and C Space, Las Vegas",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "when": "Jan 6, 2027, 5 p.m. UK",
+    "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+    "where": "London, UK Takeover Panel rules",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "when": "Jan 8, 2027",
+    "what": "Kenya aviation workers' suspended strike notice runs out",
+    "where": "Kenya, airports not named",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "when": "Jan 10, 2027",
+    "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+    "where": "The Beverly Hilton, Beverly Hills",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "when": "Jan 11 to 31, 2027",
+    "what": "Australian Open tennis",
+    "where": "Melbourne Park, Melbourne",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+    "where": "London (UK Takeover Code)",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "when": "Jan 15, 2027, 5 p.m. UK",
+    "what": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands",
+    "where": "London, UK Takeover Code",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "when": "Jan 18 to 22, 2027",
+    "what": "World Economic Forum Annual Meeting",
+    "where": "Davos, Switzerland",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "when": "Jan 18, 2027",
+    "what": "Daily fines start if Meta keeps selling smart glasses in the Netherlands",
+    "where": "Netherlands, Amsterdam District Court order",
+    "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+   },
+   {
+    "when": "Jan 19, 2027",
+    "what": "Comment deadline for Medicare's CRUSH audit rule",
+    "where": "Online, regulations.gov",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "when": "Jan 21 to 22, 2027",
+    "what": "Bank of Japan policy meeting",
+    "where": "Bank of Japan, Tokyo",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "when": "Jan 25, 2027",
+    "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+    "where": "Washington, venue not yet listed",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "when": "Jan 26 to 27, 2027",
+    "what": "US Federal Reserve meeting",
+    "where": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "when": "Jan 27, 2027",
+    "what": "Bank of Canada rate decision",
+    "where": "Ottawa",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "when": "Jan 28, 2027",
+    "what": "Central Bank of Egypt rate decision",
+    "where": "Cairo",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "when": "Feb 4, 2027",
+    "what": "Commerzbank extraordinary general meeting",
+    "where": "Frankfurt, venue not yet listed",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "when": "Feb 7, 2027",
+    "what": "Grammy Awards",
+    "where": "Los Angeles",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "when": "Feb 14, 2027",
+    "what": "Super Bowl LXI",
+    "where": "SoFi Stadium, Inglewood, California",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "when": "Mar 18, 2027",
+    "what": "FIFA presidential election at the FIFA Congress",
+    "where": "Rabat, Morocco",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "when": "Mar 24, 2027",
+    "what": "MLB Opening Day, if the lockout ends in time",
+    "where": "United States",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "when": "Mar 27 to May 30, 2027",
+    "what": "IPL 2027 season, tentative dates",
+    "where": "India, venues not yet listed",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "when": "Jun 6, 2027",
+    "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+    "where": "Venue not yet listed",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "when": "Jul 10, 2027",
+    "what": "Extended US and China trade truce expires",
+    "where": "Washington and Beijing",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   }
+  ],
+  "industry_title": "Industry: Produced Water Society 2027",
+  "industry": [
+   {
+    "when": "Feb 8 to 11",
+    "what": "37th Annual Conference",
+    "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "when": "Apr 11 to 15",
+    "what": "Dammam edition",
+    "where": "Dammam, Saudi Arabia, venue not yet listed",
+    "url": "https://producedwatersociety.com/dammam/"
+   },
+   {
+    "when": "Apr 19 to 21",
+    "what": "4th Annual African Produced Water Conference",
+    "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+    "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+   },
+   {
+    "when": "May 31 to Jun 2",
+    "what": "UK edition",
+    "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+    "url": "https://producedwatersociety.com/aberdeen-2027/"
+   },
+   {
+    "when": "Aug 3 to 5",
+    "what": "11th Annual Permian Basin Conference",
+    "where": "Bush Convention Center, Midland, Texas",
+    "url": "https://producedwatersociety.com/midland-texas-2027/"
+   },
+   {
+    "when": "Sep 15 to 17",
+    "what": "Argentina edition",
+    "where": "Neuquén, Argentina, venue not yet listed",
+    "url": "https://producedwatersociety.com/argentina-edition-2027/"
+   },
+   {
+    "when": "November",
+    "what": "Asia edition, dates not yet listed",
+    "where": "City and venue not yet listed",
+    "url": "https://producedwatersociety.com/asia-edition/"
+   },
+   {
+    "when": "December",
+    "what": "United Arab Emirates edition, dates not yet listed",
+    "where": "UAE, venue not yet listed",
+    "url": "https://producedwatersociety.com/united-arab-emirates/"
+   }
+  ],
+  "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+  "sources": [
+   {
+    "name": "Produced Water Society annual events",
+    "url": "https://producedwatersociety.com/annual-events/"
+   },
+   {
+    "name": "Bureau of Economic Analysis schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "NYSE holiday calendar",
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+   },
+   {
+    "name": "Bank of Japan meeting schedule",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   },
+   {
+    "name": "Reserve Bank of Australia schedule",
+    "url": "https://www.rba.gov.au/schedules-events/"
+   },
+   {
+    "name": "Federal Reserve meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "World Economic Forum on Davos 2027",
+    "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cbr.ru/eng/press/keypr/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+   },
+   {
+    "name": "Event page",
+    "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.premierleague.com/en/news/4713230"
+   },
+   {
+    "name": "Event page",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+   },
+   {
+    "name": "Event page",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   },
+   {
+    "name": "Event page",
+    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   },
+   {
+    "name": "Event page",
+    "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+   },
+   {
+    "name": "Event page",
+    "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+   },
+   {
+    "name": "The Rio Times Europe brief, Dec 26",
+    "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+   },
+   {
+    "name": "Event page",
+    "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+   }
+  ]
+ }
+}
