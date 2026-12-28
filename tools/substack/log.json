@@ -492,6 +492,14 @@
       "blocked": "Ninth day: run fired 2:37 PM CT (scheduled 7:41 AM). Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, nothing emailed.",
       "new_drafts": 0,
       "_note": "last_run_at unchanged so the first clean run covers the backlog."
+    },
+    "2026-12-27": {
+      "status": "blocked_wrong_account",
+      "checked_at": "2026-12-27T21:48:00-06:00",
+      "handle": "rajendraghimire",
+      "blocked": "Tenth day: run fired 9:47 PM CT Sunday (scheduled 7:41 AM). Chrome Substack session is Raj's personal account, not social@fiopoin.com. Stopped at the BROWSER SPLIT check; no publication opened, no drafts, no weekly emails sent.",
+      "new_drafts": 0,
+      "_note": "last_run_at unchanged so the first clean run covers the backlog."
     }
   },
   "weeks": {
@@ -502,6 +510,10 @@
     "2026-12-20": {
       "status": "not_sent",
       "reason": "Chrome signed in to Substack as Raj's personal account; brand publishing disabled by Substack"
+    },
+    "2026-12-27": {
+      "status": "not_sent",
+      "reason": "Chrome signed in to Substack as Raj's personal account (rajendraghimire), not social@fiopoin.com"
     }
   },
   "notes_policy": "Substack Notes post as the signed in user (FIOPO Intelligence); no option to post as a publication, so Notes are only posted for FIOPO Intelligence.",
