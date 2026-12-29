@@ -1,0 +1,42 @@
+Three of every four gallons behind a U.S. data center are used at the power plant, not in the server hall.
+
+A 2021 @Berkeley Lab study put about 101 billion gallons a year, in 2018, at the power plants serving data centers, against about 34 billion used on site.
+
+Yesterday I asked whether a data center's water report should count its power plant. Most of you said yes.
+
+Steve Coffee went further: we may be missing produced water reuse by looking at data centers instead of the power plants that supply them. I think he is right.
+
+A gas combined cycle plant with wet cooling towers withdraws about 255 gallons per megawatt hour, the median in a National Renewable Energy Laboratory review. One gigawatt at full output needs about 6.1 million gallons a day, or about 146,000 barrels. Robert Ballantyne cited about 145,000 from the National Petroleum Council.
+
+Supplied with treated produced water at 50% recovery, per gigawatt:
+
+1. Produced water in: about 12.2 million gallons a day.
+2. Treated water to the towers: about 6.1 million.
+3. Concentrate back to disposal: about 6.1 million.
+4. Net cut in disposal: about 6.1 million.
+
+Mark Patton added the design point: a power plant tower needs cooling grade water, not the ultra pure water chips need. Design the tower and the treatment as one system.
+
+The salt does not go away. Concentrate goes back down, and the tower concentrates what salt is left in its makeup into blowdown. Robert asked who holds that salt. The question applies to brackish groundwater too.
+
+One more gate. The Texas Tribune reported on December 22 that regulators have not settled whether treated produced water can be classed as non-waste for industrial uses like data centers. The same report says the website for @Chevron's Project Kilby, which will power a @Microsoft data center, aims to use treated produced water "over the coming years."
+
+My read: the first large Permian buyer of treated produced water is more likely a power plant than a server hall. Price and contract terms look workable. Waste status and salt ownership remain.
+
+Thank you to Steve Coffee, Mark Patton, Robert Ballantyne and Dave Nickerson for the comments, to Arman Shehabi, Landon Marston and Md Abu Bakar Siddik for the Berkeley Lab work, to Jordan Macknick for the water factors, and to Brandon Mulder of @The Texas Tribune for the reporting.
+
+A question for the @Produced Water Society community and power developers:
+
+When treated produced water cools a power plant, who should own the salt?
+
+A: The producer or its water midstream company
+
+B: The power plant that buys the water
+
+C: Something else. Tell us in the comments.
+
+A, B or C?
+
+Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
+
+#ProducedWater #DataCenters #PowerGeneration #WaterSecurity #EnergyExpansion
