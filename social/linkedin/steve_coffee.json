@@ -117,5 +117,39 @@
     "sources": [
       "Steve Coffee's post (WSJ interview)"
     ]
+  },
+  {
+    "post_urn": "urn:li:share:7543296920816103424",
+    "author": "Steve Coffee",
+    "date": "2026-12-28",
+    "url": "https://www.linkedin.com/posts/stevecoffee_gulf-producers-are-pushing-exports-back-toward-share-7543296920816103424-Xjg3/",
+    "comment_text": "Steve Coffee, well said. In the Gulf, the water plan is the production plan.\n\nAs fields mature, every barrel of oil brings more water with it. Reinjection for pressure is the first and best home for most of it. Yet the same region relies on desalination for much of its drinking water.\n\nProduced water and desalination meet at the same problem: salt. Plan for the concentrate, and produced water can become an alternative source that supports the water balance, not only the reservoir.\n\nWhich Gulf producer will be first to move part of its water from reinjection to reuse?",
+    "status": "drafted",
+    "sources": [
+      "Raj's stated positions: salt management, plan for the concentrate, produced water as an alternative source (VOICE.md)"
+    ]
+  },
+  {
+    "post_urn": "urn:li:share:7543285930753982464",
+    "author": "Steve Coffee",
+    "date": "2026-12-28",
+    "url": "https://www.linkedin.com/posts/stevecoffee_petrobras-122-billion-plan-signals-renewed-share-7543285930753982464-8-Ay/",
+    "comment_text": "Steve Coffee, good point. Offshore, deck space and weight set the design, and the water cut sets the load.\n\nBrazil's bar is clear. CONAMA Resolution 393 of 2007 limits oil and grease in discharged produced water to a monthly average of 29 mg/L, with a daily maximum of 42 mg/L. Mature fields like Albacora lift more water every year to hold the same barrels.\n\nThat makes reinjection part of the reservoir plan and the water plan at the same time.\n\nAs FPSOs age, where is the bigger gain: better separation on deck, or more water kept in the reservoir?",
+    "status": "drafted",
+    "sources": [
+      "https://www.normasbrasil.com.br/norma/resolucao-393-2007_104649.html",
+      "https://comunidadeambiental.com.br/decisao/trf2-anula-auto-infracao-ambiental-condicionante-norma-revogada/"
+    ]
+  },
+  {
+    "post_urn": "urn:li:activity:7543290187905286144",
+    "author": "Alejandro Sturniolo (reposted by Steve Coffee)",
+    "date": "2026-12-28",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543290187905286144/",
+    "comment_text": "Alejandro Sturniolo, Steve Coffee, this is the right order: understand the basin first, then the product.\n\nOne thing I look for in a national plan is whether it counts every source. In my experience, produced water is often missing. In the Permian alone, the Texas Produced Water Consortium counts 1,063 million gallons a day in 2025, and 722 million of it went to disposal. That is water already lifted, sitting outside most supply plans.\n\nHow many of the 140 strategies count produced water or industrial reuse as a source?",
+    "status": "drafted",
+    "sources": [
+      "Texas Produced Water Consortium 2026 report (1,063 MGD produced, 722 MGD disposal, 2025)"
+    ]
   }
 ]
