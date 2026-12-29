@@ -768,6 +768,22 @@
         "emailed": false,
         "note": "No 11:05 AM run entry recorded for Dec 27; found as a missed candidate by the 4:05 PM run (fired 9:47 PM CT). Chrome Substack still rajendraghimire; nothing posted. Retry at 10:34 PM CT: Chrome extension not reachable; nothing posted."
       }
+    },
+    "2026-12-28": {
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhgxwJflPOq/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-28.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 7:34 PM CT. Dec 28 Time Fixers found on Instagram (6:21 PM CT, Margaret Knight's paper bag machine, 1871). Chrome Substack session still Raj's personal account (rajendraghimire), twelfth day. Nothing drafted or published. One send_later retry at about 8:20 PM CT."
+      },
+      "joke": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/Dhf_UB_jTfK/",
+        "image": "https://evanaama.com/social/daily/2026-12-28.png",
+        "emailed": false,
+        "note": "No 11:05 AM run entry recorded for Dec 28; found as a missed candidate by the 4:05 PM run (fired 7:34 PM CT). Chrome Substack session still Raj's personal account (rajendraghimire), twelfth day. Nothing drafted or published."
+      }
     }
   },
   "ea_retry": {
@@ -786,6 +802,7 @@
     "2026-12-25timefixers_chrome": true,
     "2026-12-26joke_chrome": true,
     "2026-12-26timefixers_chrome": true,
-    "2026-12-27timefixers_chrome": true
+    "2026-12-27timefixers_chrome": true,
+    "2026-12-28timefixers_chrome": true
   }
 }
