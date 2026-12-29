@@ -2,7 +2,7 @@ Three of every four gallons behind a U.S. data center are used at the power plan
 
 A 2021 @Berkeley Lab study put about 101 billion gallons a year, in 2018, at the power plants serving data centers, against about 34 billion used on site.
 
-Yesterday I asked whether a data center's water report should count its power plant. Most of you said yes.
+In my last post I asked whether a data center's water report should count its power plant. Most said yes.
 
 Steve Coffee went further: we may be missing produced water reuse by looking at data centers instead of the power plants that supply them. I think he is right.
 
