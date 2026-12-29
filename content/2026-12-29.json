@@ -1,0 +1,1482 @@
+{
+  "date": "2026-12-29",
+  "date_long": "Tuesday, December 29, 2026",
+  "edition": "Morning edition, English.",
+  "hero": {
+    "headline": "The 10 year Treasury yield rose to 5.096% ahead of Fed minutes, keeping loan and mortgage rates high.",
+    "dek": "Every story on FIOPO is traced to where it lands: your fuel, your rent, your savings, your job. Here is how today's biggest story travels.",
+    "chain": [
+      {
+        "label": "The event",
+        "value": "5.096%",
+        "text": "The benchmark 10 year Treasury yield rose 6 basis points to 5.096% on Tuesday, and the 30 year yield climbed to 5.5%, CNBC reports. Investors are waiting for a $44 billion sale of seven year notes."
+      },
+      {
+        "label": "The cause",
+        "value": "3.8%",
+        "text": "November PCE inflation came in at 3.8%, above the 3.7% forecast, and core PCE rose to 3.4% from 3.3%. Monday's $69 billion two year and $70 billion five year auctions sold at higher yields than expected, a sign of weak demand."
+      },
+      {
+        "label": "Policy",
+        "value": "83%",
+        "text": "The Fed raised its range to 4% to 4.25% in December and signaled at least two more hikes in 2027. CME FedWatch puts an 83% chance on another quarter point hike in January. The December minutes come out Wednesday."
+      },
+      {
+        "label": "Markets",
+        "value": "-0.16%",
+        "text": "The S&P 500 closed Monday at 7,418.97, down 0.16%, and the Nasdaq fell 0.37% to 25,093.78, FinanceFeeds reports. Asian stocks bounced on Tuesday, with Japan's Nikkei up 1.35%."
+      },
+      {
+        "label": "You",
+        "value": "7.21%",
+        "text": "The average 30 year mortgage was 7.21% in Freddie Mac's December 24 survey, against 6.18% a year ago. Higher Treasury yields usually keep mortgage and car loan rates up, so shopping lenders matters more than timing the market."
+      }
+    ],
+    "caption": "Sources: CNBC, Dec 29; FinanceFeeds, Dec 28; MLQ.ai, Dec 29; Freddie Mac, Dec 24. The chain itself is FIOPO analysis."
+  },
+  "tape": [
+    {
+      "label": "S&P 500",
+      "value": "7,418.97",
+      "note": "Mon close, -0.16% (FinanceFeeds)",
+      "dir": "down"
+    },
+    {
+      "label": "10 yr Treasury",
+      "value": "5.096%",
+      "note": "Tue, +6 basis points (CNBC)",
+      "dir": "up"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$90.89",
+      "note": "Tue 0724 GMT, +0.8% (Reuters)",
+      "dir": "up"
+    },
+    {
+      "label": "Nikkei 225",
+      "value": "60,755.81",
+      "note": "Tue close, +1.35% (MLQ.ai)",
+      "dir": "up"
+    },
+    {
+      "label": "Dollar/yen",
+      "value": "162.7",
+      "note": "Tue, near July intervention highs (Reuters)",
+      "dir": "up"
+    },
+    {
+      "label": "US gas, AAA",
+      "value": "$3.33",
+      "note": "Dec 28, AAA national average",
+      "dir": "flat"
+    }
+  ],
+  "calc": {
+    "gas_now": 3.33,
+    "gas_year_ago": 2.85,
+    "gas_note": "US average $3.33 on December 28, 2026, AAA's daily national average. AAA's December 24 report put prices 50 cents above a year earlier; its next report is January 7, 2027."
+  },
+  "yesterday": {
+    "label": "Monday, December 28",
+    "items": [
+      {
+        "label": "Wall Street",
+        "text": "The S&P 500 slipped 0.16% to 7,418.97 and the Nasdaq 0.37% to 25,093.78 after the Cuba strike and the chip bill news; the Dow lost 56.85 points."
+      },
+      {
+        "label": "Cuba",
+        "text": "Cuba's foreign minister said Havana was cutting diplomatic ties with Washington, and American Airlines paused Cuba flights until January 1."
+      },
+      {
+        "label": "Chips",
+        "text": "Micron fell 3.2% and Nvidia about 2.3% in early trading as the chip export bill headed into law."
+      },
+      {
+        "label": "Deals",
+        "text": "Global M&A topped $5.1 trillion in 2026 through December 23, the second highest total since 2002, The New York Times reported, citing LSEG."
+      },
+      {
+        "label": "Europe",
+        "text": "The STOXX 600 closed at 661.52, up from 657.07 before the Christmas break."
+      },
+      {
+        "label": "Bonds",
+        "text": "The $69 billion two year and $70 billion five year Treasury auctions sold at higher yields than expected, CNBC reported."
+      }
+    ],
+    "sources": [
+      {
+        "name": "FinanceFeeds on Monday's close, Dec 28",
+        "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+      },
+      {
+        "name": "ABC News Cuba live updates, Dec 28 to 29",
+        "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+      },
+      {
+        "name": "Quartz (Reuters, NYT, LSEG) on 2026 deals, Dec 28",
+        "url": "https://qz.com/global-merger-deal-value-tops-5-trillion-ai-deals-lead-122826"
+      },
+      {
+        "name": "Yahoo Finance STOXX 600 history",
+        "url": "https://finance.yahoo.com/quote/%5ESTOXX/history/"
+      },
+      {
+        "name": "CNBC on Treasury yields, Dec 29",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "money",
+      "topic": "Rates",
+      "headline": "The 10 year Treasury yield hit 5.096% after weak bond auctions, a day before the Fed's December minutes.",
+      "stake": {
+        "level": "hi",
+        "text": "High stakes for home buyers, car buyers, borrowers and savers"
+      },
+      "happened": "The 10 year Treasury yield rose 6 basis points to 5.096% on Tuesday, the 30 year to 5.5% and the 2 year to 4.893%, CNBC reports. Monday's $69 billion two year and $70 billion five year auctions both sold at higher yields than expected just before the sale, which signals weak demand. November PCE inflation was 3.8%, above the 3.7% forecast, and core PCE rose to 3.4%.",
+      "happening": "The Treasury sells $44 billion of seven year notes on Tuesday. CME FedWatch puts an 83% chance on another quarter point hike in January, after the Fed lifted its range to 4% to 4.25% in December and signaled at least two more hikes in 2027. The average 30 year mortgage rate was 7.21% in Freddie Mac's December 24 survey, against 6.18% a year ago.",
+      "could": {
+        "odds": [
+          {
+            "label": "10 year Treasury yield at or above 5% on January 28",
+            "pct": 65
+          },
+          {
+            "label": "10 year Treasury yield below 5% on January 28",
+            "pct": 35
+          }
+        ],
+        "text": "With inflation running above forecasts and the Fed signaling more hikes, a quick drop below 5% looks less likely than not. A sharp risk off move from the Cuba or Hormuz conflicts could still pull yields down. CME FedWatch's 83% is market odds, not a FIOPO call.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Shopping for a mortgage or car loan? Get written quotes from at least three lenders this week; a lock protects you if yields keep rising.",
+        "Carrying a credit card balance or a variable rate loan? Pay it down first, because a January hike would raise those rates within weeks.",
+        "Holding cash? Treasury bills, high yield savings and CDs now pay more; compare rates before money sits idle. General information, not financial advice."
+      ],
+      "watch": "Seven year note auction Tuesday; Fed minutes Wednesday 2 p.m. ET; Fed decision January 27.",
+      "sources": [
+        {
+          "name": "CNBC on Treasury yields, Dec 29",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+        },
+        {
+          "name": "Freddie Mac mortgage survey, Dec 24",
+          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The Fed has raised rates twice in 2026, in September and on December 9, when it moved its target range from 3.75% to 4.00% up to 4.00% to 4.25%, J.P. Morgan's summary of the decision shows. Chair Kevin Warsh said further action was needed to bring inflation down.",
+              "Inflation data since then have not helped. November PCE prices rose 3.8% from a year earlier against a 3.7% forecast, and core PCE sped up to 3.4% from 3.3%, CNBC reports."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The 10 year yield at 5.096% sits above the 4.893% two year yield, so longer loans cost more than short ones. The 30 year bond yields 5.5%.",
+              "Mortgage borrowers feel it most. Freddie Mac's 30 year average of 7.21% on December 24 compares with 6.18% a year earlier, and the 15 year rate was 6.59%. The Fed's December projections put the median policy rate at 4.6% for 2027, up from 4.1% in September, Admirals notes."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Home buyers, people refinancing and anyone with a variable rate loan pay more as yields rise. Stock investors are exposed too: the S&P 500 fell 0.16% Monday and the Nasdaq 0.37%, with chip stocks leading the drop, FinanceFeeds reports. Savers in Treasury bills, CDs and high yield accounts benefit from higher rates."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "The seven year auction on Tuesday is the next test of demand. The minutes of the December meeting come out Wednesday, December 30, at 2 p.m. ET and should show how many officials want to move again in January. US markets close Friday for New Year's Day, and the Fed meets January 26 and 27."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "J.P. Morgan (Chase) on the Dec 9 Fed decision",
+            "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+          },
+          {
+            "name": "Admirals FOMC minutes preview, Dec 2026",
+            "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-preview-30-december-2026"
+          },
+          {
+            "name": "FinanceFeeds on Monday's close, Dec 28",
+            "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "world",
+      "topic": "US and Cuba",
+      "headline": "Cuba cut diplomatic ties with the US after the Havana strikes, and Trump warned of a much bigger attack.",
+      "stake": {
+        "level": "hi",
+        "text": "High stakes for travelers, Florida, Caribbean trade and investors watching a new conflict"
+      },
+      "happened": "The US struck military facilities and a naval shipyard at the Port of Havana early Monday, the most direct US military confrontation with Cuba since the Bay of Pigs 65 years ago, NBC News reports. Trump said the aim was to eliminate a drone and missile program; NBC says it is not clear such a program exists, and President Miguel Diaz-Canel said Cuba has no offensive weapons. Cuba's foreign minister announced Monday that Havana was severing diplomatic relations, ABC News reports.",
+      "happening": "Trump called the strikes a \"complete success\" and warned of \"a much more powerful and severe attack\" if Cuba acts. Sources told ABC that officials told lawmakers Cuba was not planning an imminent attack; House Democratic leader Hakeem Jeffries said the House would take up a war powers resolution. The State Department raised its Cuba advisory to Level 3, and American Airlines paused Cuba flights until January 1. Asian stocks rose Tuesday as investors bet the clash would stay limited, Business Standard and MLQ.ai report.",
+      "could": {
+        "odds": [
+          {
+            "label": "No further US strike on Cuba announced by January 27",
+            "pct": 55
+          },
+          {
+            "label": "Another US strike on Cuba announced by January 27",
+            "pct": 45
+          }
+        ],
+        "text": "Trump framed the strike as a one time action tied to drones, but he also said the US has \"a chance to free Cuba,\" and US aircraft are still massed in Florida.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Traveling to or through Cuba? Check your airline daily; American plans to resume January 2 only if the FAA reopens Cuban airspace.",
+        "Have family in Cuba? Register with the State Department's STEP program for alerts while the advisory is at Level 3.",
+        "Investing for the long term? Monday's 0.16% dip in the S&P 500 is small; review your plan, not the headline. General information, not financial advice."
+      ],
+      "watch": "A House war powers vote, any Cuban response, and whether the FAA reopens Cuban airspace.",
+      "sources": [
+        {
+          "name": "NBC News on the Cuba strike, updated Dec 29",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "name": "ABC News Cuba live updates, Dec 28 to 29",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        },
+        {
+          "name": "Al Jazeera Cuba live, Dec 29",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The strike came after months of threats, economic sanctions and repeated suggestions by Trump that he could take over the island, NBC News reports. In the days before, a US Navy warship appeared off Cuba's north coast and more than a dozen US tanker aircraft moved to Florida, The Guardian reported. Trump said on Monday morning that the danger to the US homeland was not \"remote or theoretical.\""
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Trump said the strike used 32 precision guided bombs, ABC News reported Monday. Markets took it calmly: the S&P 500 closed down 0.16% and the Dow lost 56.85 points, FinanceFeeds reports, and on Tuesday Japan's Nikkei rose 1.35% and India's Sensex was up 0.22% in early trade. Brent crude settled down 65 cents on Monday at $90.15, Reuters reports, since Cuba supplies little to world oil markets."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Travelers and airlines come first. The US Embassy told Americans in Cuba to shelter in place, and the State Department says its team is safe. The Caribbean Community had offered on December 27 to mediate between Havana and Washington, so regional trade and diplomacy now hang on the next US move. In Congress, Rep. Ro Khanna called for impeachment, while Florida Republicans backed the strike."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "The administration is in contact with Havana about the departure of US personnel, with no deadline set, ABC reports. Watch for a House vote on a war powers resolution, any Cuban response, and whether American Airlines restarts flights on January 2. Al Jazeera reports that President Diaz-Canel has said his government will make no concessions under US pressure, and that protests against the strikes took place in several cities, including New York."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "FinanceFeeds on Monday's close, Dec 28",
+            "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+          },
+          {
+            "name": "Business Recorder (Reuters) on oil, Dec 29",
+            "url": "https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns"
+          },
+          {
+            "name": "Business Standard markets live, Dec 29",
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+          },
+          {
+            "name": "The Guardian via AOL on CARICOM and US lawmakers, Dec 28",
+            "url": "https://www.aol.com/articles/caribbean-countries-offer-mediate-talks-195214000.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chips",
+      "topic": "Chips and China",
+      "headline": "Trump said a chip export bill will become law without his signature, ending Nvidia Blackwell sales to China from January 1.",
+      "stake": {
+        "level": "md",
+        "text": "Medium stakes for chip makers, AI buyers, US farm exporters and US and China trade"
+      },
+      "happened": "Trump wrote on Sunday that he would not sign the Export Controls Modernization Act of 2026 because it \"does serious damage to our relationship with China,\" but that he would let it become law, NBC News reports. Three days earlier he had told NBC he would sign it. The bill passed the Senate unanimously and the House 331 to 0 and was sent to him on December 21.",
+      "happening": "The law bars Commerce from licensing Nvidia's Blackwell class chips to China; less advanced chips such as the H200 could still be approved with 15 days' notice to Congress, IBTimes reports. It also targets access through cloud services and raises penalties. Micron fell 3.2%, Nvidia about 2.3% and Intel 1.8% in early trading Monday. Asian chip stocks rebounded Tuesday: Taiwan's Taiex rose 2.39%, led by MediaTek.",
+      "could": {
+        "odds": [
+          {
+            "label": "China announces new export curbs or other formal retaliation against the US chip law by January 28",
+            "pct": 40
+          },
+          {
+            "label": "No formal Chinese retaliation by January 28",
+            "pct": 60
+          }
+        ],
+        "text": "Beijing has threatened retaliation, but the US and China extended their trade truce by six months on December 23, and both sides have reasons to keep it. A measured protest looks more likely than new curbs within a month.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Hold chip stocks or a tech fund? Check how much of it depends on China sales; Nvidia has lost $2.9 trillion in value since October 6, Reuters reports.",
+        "Run a business that buys AI computing? Expect tighter rules on cloud access for Chinese customers; ask your provider what changes on January 1.",
+        "Farmer or ag exporter? Trump warned the law could hurt Chinese purchases of US wheat and soybeans; watch for buying changes. General information, not financial advice."
+      ],
+      "watch": "The bill becomes law January 1; watch Beijing's response and Nvidia's next China guidance.",
+      "sources": [
+        {
+          "name": "NBC News on Trump's reversal, Dec 27",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+        },
+        {
+          "name": "IBTimes via Yahoo Finance on the chip bill, Dec 28",
+          "url": "https://finance.yahoo.com/technology/ai/articles/trump-refused-sign-ai-chip-154635711.html"
+        },
+        {
+          "name": "Yahoo Finance on Trump and the chip bill, Dec 27",
+          "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "Congress moved fast after bipartisan criticism of Commerce Secretary Howard Lutnick over advanced Nvidia technology that reached China, IBTimes reports. The bill cleared both chambers without a single no vote and reached the White House on December 21. On December 23 the US and China agreed to extend their trade truce by six months; under it, Washington agreed not to impose new tech restrictions and China resumed rare earth exports, NBC News reports."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Because Trump neither signs nor vetoes it within 10 days, excluding Sundays, the bill becomes law on January 1, before the current Congress ends January 3. The House vote was 331 to 0.",
+              "Chip stocks were already weak. Nvidia has lost $2.9 trillion in market value since the Nasdaq and S&P 500 last peaked on October 6, Reuters reports via Quartz, and Marvell and Lumentum have each lost about a third since their $115 billion deal was announced on November 2."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Nvidia loses its path to sell Blackwell chips in China. Memory makers and equipment suppliers face the bill's tighter controls on chip making tools. Asia's chip names held up on Tuesday: MediaTek rose about 5.8%, Advantest 3.26% and Tokyo Electron 2.92%, MLQ.ai reports. US farmers are exposed if China cuts wheat and soybean purchases, a risk Trump himself raised."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "The law takes effect January 1. Beijing has warned it could disrupt chip supply chains, so watch for a formal response from China's commerce ministry. The trade truce runs to July 10, 2027. For Nvidia, the next test is whether the Commerce Department keeps approving H200 sales to China under the 15 day notice rule, which would show how much of the China business survives."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Quartz (Reuters, NYT, LSEG) on 2026 deals, Dec 28",
+            "url": "https://qz.com/global-merger-deal-value-tops-5-trillion-ai-deals-lead-122826"
+          },
+          {
+            "name": "MLQ.ai on Asian markets, Dec 29",
+            "url": "https://mlq.ai/news/taiex-jumps-24-and-nikkei-14-as-asian-chip-stocks-rebound/"
+          },
+          {
+            "name": "Al Jazeera on the extended US and China truce, Dec 24",
+            "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+          }
+        ]
+      }
+    },
+    {
+      "id": "energy",
+      "topic": "Oil and shipping",
+      "headline": "Brent climbed back above $90 after two tankers were hit near Oman, and the US oil reserve fell to a record low.",
+      "stake": {
+        "level": "md",
+        "text": "Medium stakes for fuel buyers, airlines, shippers and oil importing countries"
+      },
+      "happened": "Two tankers were struck on Monday near Oman while passing through the Strait of Hormuz, the UK Maritime Trade Operations agency said, and the US military said it destroyed an Iranian sea drone suspected of trying to lay mines, Reuters reports. Iran said it will not negotiate unless sanctions are lifted and the US naval blockade ends; Washington had offered direct talks that left out both.",
+      "happening": "Brent rose 74 cents, or 0.8%, to $90.89 a barrel by 0724 GMT Tuesday, and WTI rose 93 cents to $80.81. Brent settled at $90.15 on Monday and is up nearly 50% this year. US Strategic Petroleum Reserve stocks fell to 255.7 million barrels last week, the lowest in records dating to 1982, Energy Department data show. The US average for gasoline was $3.33 on December 28, AAA says.",
+      "could": {
+        "odds": [
+          {
+            "label": "Brent below $95 on January 27",
+            "pct": 65
+          },
+          {
+            "label": "Brent at or above $95 on January 27",
+            "pct": 35
+          }
+        ],
+        "text": "Repeated mine claims keep a floor under prices, but the push for direct talks and rising US output have kept Brent below its early December highs.",
+        "note": "FIOPO read. Judgment, not fact."
+      },
+      "you": [
+        "Drive a lot? Gas is $3.33 on average but follows crude with a lag; fill up when you see a good local price rather than waiting.",
+        "Booking flights for early 2027? Fuel is a big airline cost; lock fares you are sure about.",
+        "Heat with oil or propane? Ask your supplier about a fixed price or budget plan before January. General information, not financial advice."
+      ],
+      "watch": "Brent's last trading day of 2026 is Thursday; watch for Iran's response to the US talks offer.",
+      "sources": [
+        {
+          "name": "Business Recorder (Reuters) on oil, Dec 29",
+          "url": "https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns"
+        },
+        {
+          "name": "Business Today Malaysia (Reuters) on oil, Dec 29",
+          "url": "https://www.businesstoday.com.my/2026/12/29/hormuz-tensions-keep-oil-prices-near-us90-a-barrel/"
+        },
+        {
+          "name": "AAA state gas price averages, Dec 28",
+          "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The conflict began on February 28, 2026, when US and Israeli forces struck Iranian targets and Iran declared the strait closed. Mine claims have come in waves since: the Revolutionary Guards said five tankers hit mines on December 1 and 2, and Brent traded at $95.43 on December 2, Reuters reported. Iran's army said three more tankers struck mines between Sunday night and Monday morning, Anadolu Agency reported."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "Brent at about $90 is below its December 2 level of $95.43 but well above the roughly $72 it traded at before the February attack, AP noted. Its gain of nearly 50% this year reflects the Iran war and Ukrainian strikes on Russian energy sites, Reuters reports.",
+              "The US cushion is thinner: the Strategic Petroleum Reserve held 255.7 million barrels last week, its lowest on record. Pump prices have not followed crude up yet; AAA's national average was $3.33 on December 28, down from $3.50 on December 3."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Tanker owners and insurers carry the direct risk, and Asian importers that rely on Gulf crude feel it first. Airlines and shippers pay more for fuel. On the supply side, the UAE central bank says its crude output reached 4 million barrels a day in October, up 19.3% from a year earlier, Gulf Business reports."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Watch whether Iran and the US find terms for talks, any new UKMTO incident reports, and Brent's year end close on Thursday, December 31. AAA's next fuel report is January 7. Analysts at KCM Trade say the market has largely shrugged off the Cuba strikes, with crude supported by two unresolved conflicts involving major producers, Reuters reports."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Investing.com (Reuters) on earlier mine strikes, Dec 2",
+            "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+          },
+          {
+            "name": "Anadolu Agency on three more tankers, Dec 28",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+          },
+          {
+            "name": "AP via ClickOnDetroit on Asian markets, Dec 28",
+            "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+          },
+          {
+            "name": "AAA gas prices, December 2026",
+            "url": "https://gasprices.aaa.com/2026/12/"
+          },
+          {
+            "name": "Gulf Business on the UAE outlook, Dec 29",
+            "url": "https://gulfbusiness.com/en/2026/economy/uae-economy-to-grow-9-4-in-2027-central-bank-forecasts/"
+          }
+        ]
+      }
+    }
+  ],
+  "social": {
+    "kicker": "Morning: the big story",
+    "format": "number",
+    "headline": "10 year Treasury yield climbs to 5.096% before Fed minutes",
+    "points": [
+      "Up 6 basis points on Tuesday",
+      "Weak 2 and 5 year auctions Monday",
+      "83% odds of a January Fed hike"
+    ],
+    "stat": {
+      "value": "5.096%",
+      "label": "The US 10 year Treasury yield on Tuesday, up 6 basis points, CNBC reports."
+    },
+    "chart": {
+      "title": "US Treasury yields Tuesday, %",
+      "items": [
+        {
+          "label": "2 year",
+          "value": 4.891,
+          "display": "4.89%"
+        },
+        {
+          "label": "10 year",
+          "value": 5.097,
+          "display": "5.10%"
+        },
+        {
+          "label": "30 year",
+          "value": 5.505,
+          "display": "5.51%"
+        }
+      ],
+      "source": "CNBC, Dec 29"
+    },
+    "watch": "30 year mortgage at 7.21%. Seven year auction today, Fed minutes Wednesday 2 p.m. ET.",
+    "icon": "bank",
+    "story_id": "money",
+    "caption": "The 10 year Treasury yield hit 5.096% Tuesday, keeping mortgages near 7.21% and pressure on every loan tied to it.\n\nWeak demand at Monday's $69 billion two year and $70 billion five year auctions pushed yields up, CNBC reports.\n\nCME FedWatch puts an 83% chance on a January rate hike, and the Fed's December minutes come out Wednesday.\n\nMore at fiopoin.com\n\n#FIOPO #Treasuries #Fed #InterestRates #Mortgages"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: business and deals",
+      "format": "timeline",
+      "headline": "Chip law will end Nvidia Blackwell sales to China",
+      "points": [
+        "House passed it 331 to 0",
+        "Trump will let it pass unsigned",
+        "Takes effect January 1"
+      ],
+      "timeline": [
+        {
+          "when": "Dec 21",
+          "what": "Congress sends bill to Trump",
+          "status": "Done"
+        },
+        {
+          "when": "Dec 24",
+          "what": "Trump tells NBC he will sign it",
+          "status": "Done"
+        },
+        {
+          "when": "Dec 27",
+          "what": "Trump says he won't sign it",
+          "status": "Done"
+        },
+        {
+          "when": "Jan 1",
+          "what": "Law and Blackwell ban start",
+          "status": "Next"
+        }
+      ],
+      "chart": {
+        "title": "Asian chip rebound Tuesday, index change %",
+        "items": [
+          {
+            "label": "Taiex",
+            "value": 2.39,
+            "display": "+2.39%"
+          },
+          {
+            "label": "Kospi",
+            "value": 1.93,
+            "display": "+1.93%"
+          },
+          {
+            "label": "Nikkei",
+            "value": 1.35,
+            "display": "+1.35%"
+          },
+          {
+            "label": "Hang Seng",
+            "value": 0.47,
+            "display": "+0.47%"
+          }
+        ],
+        "source": "MLQ.ai, Dec 29"
+      },
+      "watch": "Nvidia is down $2.9 trillion in value since Oct 6. Watch Beijing's reply before Jan 1.",
+      "icon": "chip",
+      "story_id": "chips",
+      "caption": "Nvidia loses its path to sell Blackwell chips in China on January 1, when a chip export bill becomes law.\n\nTrump said Sunday he will not sign the bill, which passed the House 331 to 0, but will let it take effect, NBC News reports.\n\nMicron fell 3.2% and Nvidia about 2.3% in early trading Monday, while Taiwan's Taiex rebounded 2.39% on Tuesday.\n\nMore at fiopoin.com\n\n#FIOPO #Nvidia #Semiconductors #China #Trade"
+    },
+    "evening": {
+      "kicker": "Evening: the world and the economy",
+      "format": "question",
+      "headline": "Brent tops $90 as US oil reserve hits a record low",
+      "points": [
+        "Brent $90.89, up 0.8% Tuesday",
+        "Reserve at 255.7 million barrels",
+        "Lowest in records back to 1982"
+      ],
+      "question": {
+        "ask": "If fuel costs rise in 2027, where will you cut back first?",
+        "a": "Driving and travel",
+        "b": "Other household spending",
+        "fact": "Brent is up nearly 50% this year, and US reserve stocks fell to 255.7 million barrels, Reuters reports."
+      },
+      "chart": {
+        "title": "Oil, Tuesday 0724 GMT, $ a barrel",
+        "items": [
+          {
+            "label": "Brent",
+            "value": 90.89,
+            "display": "$90.89"
+          },
+          {
+            "label": "WTI",
+            "value": 80.81,
+            "display": "$80.81"
+          }
+        ],
+        "source": "Reuters, Dec 29"
+      },
+      "watch": "US gas $3.33 (AAA). Brent's last trade of 2026 is Thursday; Asia opens tonight.",
+      "icon": "oil",
+      "story_id": "energy",
+      "caption": "Brent crude rose to $90.89 Tuesday, and the US emergency oil reserve fell to 255.7 million barrels, its lowest in records back to 1982.\n\nTwo tankers were struck near Oman on Monday, the UK Maritime Trade Operations agency said, and Iran rejected US talks without sanctions relief, Reuters reports.\n\nIf fuel costs rise in 2027, where will you cut back first?\n\nA: Driving and travel\nB: Other household spending\n\nA or B?\n\nMore at fiopoin.com\n\n#FIOPO #OilPrices #Brent #Energy #Economy"
+    }
+  },
+  "regions": [
+    {
+      "region": "China and East Asia",
+      "covers": "China, Japan, Korea, Taiwan",
+      "headline": "China's export licenses for heavy robot dogs and key robot parts took effect on December 29",
+      "text": "China's Commerce Ministry and customs agency added legged and wheel legged robots of at least 80 kg, or meeting set limits on operating temperature, communications and speed, to the dual use export control list, The Times of India reports. Joints are covered only above 200 newton meters of torque and 100 newton meters per kilogram. The rules require prior approval rather than a ban, and the ministry said compliant applications will be approved.",
+      "you": "Buy Chinese robots or robot parts for your business? Ask suppliers now how long export licenses take, and build delay into delivery dates.",
+      "sources": [
+        {
+          "name": "Times of India on China's robot export rules, Dec 29",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/starting-december-29-china-restricts-export-of-legged-robots-and-related-technologies-on-chinese-armys-request-heres-what-national-security-rules-on-robot-dogs-say/articleshow/137125858.cms"
+        }
+      ]
+    },
+    {
+      "region": "India and South Asia",
+      "covers": "India, Pakistan, Bangladesh, Sri Lanka",
+      "headline": "Japan's SMFG plans more than 1 trillion yen to take control of Yes Bank, its largest overseas bank deal",
+      "text": "Sumitomo Mitsui Financial Group plans to lift its total investment to more than 1 trillion yen, about $6.14 billion, to own at least 60% of Yes Bank, mainly through new shares, The Asahi Shimbun reports. It would be the largest overseas bank acquisition by a Japanese financial institution. Yes Bank has more than 1,300 branches, and its board meets December 30 on raising capital.",
+      "you": "A Yes Bank customer or shareholder? Watch the December 30 board meeting; a large new share issue would dilute existing holders.",
+      "sources": [
+        {
+          "name": "The Asahi Shimbun on SMFG and Yes Bank, Dec 29",
+          "url": "https://www.asahi.com/ajw/articles/17171953"
+        }
+      ]
+    },
+    {
+      "region": "Europe",
+      "covers": "EU, UK, Switzerland, Norway",
+      "headline": "The EU paid its final 33 billion euros of pandemic recovery money, closing the recovery fund",
+      "text": "The European Commission disbursed 33 billion euros in final payments to Italy, Romania and Slovakia, including 28.4 billion euros to Italy, which now has 100% of its allocation, and 4.2 billion euros to Romania, The European Sting reports, reprinting the Commission's release. In all, 567.6 billion euros of the 573 billion euro envelope has been paid. The rest is held back for targets not yet shown to be met.",
+      "you": "Work for a firm that lives on public projects in Italy or Romania? Plan for fewer EU funded tenders in 2027.",
+      "sources": [
+        {
+          "name": "The European Sting (European Commission release), Dec 29",
+          "url": "https://europeansting.com/2026/12/29/commission-disburses-more-than-e33-billion-in-final-payments-to-italy-romania-and-slovakia-closing-a-landmark-chapter-in-europes-recovery-and-transformation/"
+        }
+      ]
+    },
+    {
+      "region": "Middle East",
+      "covers": "Gulf, Levant, Iran, Turkiye, Egypt",
+      "headline": "The UAE central bank forecasts 9.4% growth in 2027, up from an estimated 1.3% in 2026",
+      "text": "In its December review, the Central Bank of the UAE forecasts non oil growth of 6.2% in 2027, against 0.9% this year, and hydrocarbon growth of 19%, Gulf Business reports. Crude output averaged about 3.8 million barrels a day in the third quarter, up 44% from the quarter before, and reached 4 million barrels a day in October, 19.3% above a year earlier.",
+      "you": "Looking at Gulf jobs or contracts? Hiring and project spending usually follow a rebound like this; 2027 could open more doors.",
+      "sources": [
+        {
+          "name": "Gulf Business on the UAE outlook, Dec 29",
+          "url": "https://gulfbusiness.com/en/2026/economy/uae-economy-to-grow-9-4-in-2027-central-bank-forecasts/"
+        }
+      ]
+    },
+    {
+      "region": "Africa",
+      "covers": "Sub Saharan Africa and North Africa",
+      "headline": "South African factories still lack settled African free trade tariffs as US AGOA access ends",
+      "text": "Of 587 textile tariff lines in South Africa's customs schedule, 345, or 58.8%, are still listed as \"yet to be agreed\" under the African Continental Free Trade Area, so those goods pay the general duty rate, a Trade Law Centre report cited by Business Day finds. South Africa is expected to lose US AGOA access on January 1. Its AfCFTA exports to countries outside SADC reached R3.5 billion from January 2024 to July 2026.",
+      "you": "Trade with southern Africa? Check whether your products have an agreed AfCFTA rule before counting on lower tariffs in 2027.",
+      "sources": [
+        {
+          "name": "Business Day on AfCFTA tariffs, Dec 29",
+          "url": "https://www.businessday.co.za/news/2026-12-29-sa-manufacturers-face-afcfta-uncertainty-despite-conclusion-of-trade-talks/"
+        }
+      ]
+    },
+    {
+      "region": "South America",
+      "covers": "Brazil, Argentina, Chile, Colombia, Peru",
+      "headline": "Argentina's unemployment reached 8.3%, the highest since the pandemic, IDESA estimates",
+      "text": "Private sector salaried jobs fell for a 16th straight month in September, down 7,500, official SIPA data show, and fell by 31,800 in the third quarter while self employed registrations rose by 30,400, the Buenos Aires Herald reports. The think tank IDESA puts third quarter unemployment at 8.3% and says Argentina is in a technical recession.",
+      "you": "Sell to Argentine customers? Plan for soft demand in early 2027 and keep pricing flexible.",
+      "sources": [
+        {
+          "name": "Buenos Aires Herald on Argentina's job market, Dec 28",
+          "url": "https://buenosairesherald.com/economics/despite-labor-reform-argentinas-job-market-continues-to-deteriorate"
+        }
+      ]
+    }
+  ],
+  "sports": [
+    {
+      "topic": "Cricket",
+      "headline": "David Bedingham's career best 182 put South Africa 385 runs ahead of England at Centurion",
+      "text": "Bedingham's second Test century broke Jacques Kallis's 2005 mark of 136 not out for the highest second innings score at Centurion, IOL reports. South Africa reached 405 for 9 at stumps on day three. England lead the three Test series 1 to 0 after a 218 run win at the Wanderers.",
+      "you": "Following the series? A South Africa win would set up a deciding third Test in Cape Town from January 3.",
+      "sources": [
+        {
+          "name": "IOL on Bedingham's 182, Dec 29",
+          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-29-probably-my-last-chance-david-bedingham-opens-up-on-pressure-behind-england-demolition/"
+        }
+      ]
+    },
+    {
+      "topic": "Cricket business",
+      "headline": "The Boxing Day Test drew 83,620 fans on day one, a record for Australia against New Zealand",
+      "text": "The day one crowd at the MCG on December 26 topped the 82,745 admissions for the whole 1980 Boxing Day Test and the previous single day record for this matchup, 80,473 in 2019, Open Magazine reports. Another 72,503 came on day two. New Zealand lead the four Test series 1 to 0.",
+      "you": "Big Test crowds support the value of cricket's ticket and TV deals; if you plan to go next year, book early.",
+      "sources": [
+        {
+          "name": "Open Magazine on the MCG crowd, Dec 26",
+          "url": "https://openthemagazine.com/sports/who-says-test-cricket-is-dying-how-melbourne-got-83620-fans-to-turn-up-on-boxing-day"
+        },
+        {
+          "name": "Khaleej Times on the Boxing Day Test, Dec 27",
+          "url": "https://www.khaleejtimes.com/sports/cricket/australia-fight-back-as-third-test-against-kiwis-hangs-in-the-balance"
+        }
+      ]
+    },
+    {
+      "topic": "Football",
+      "headline": "Joao Pedro scored a hat trick as Chelsea won 3 to 1 at Coventry",
+      "text": "Joao Pedro scored in the 7th, 56th and 62nd minutes on December 27, lifting Chelsea to eighth after 17 games, two points off fifth, Sky Sports reports. He has 8 goals in 7 league games but went off with a knee problem.",
+      "you": "Chelsea's push for European places, and the prize money that comes with them, may hinge on that knee.",
+      "sources": [
+        {
+          "name": "Sky Sports on Coventry 1 Chelsea 3, Dec 27",
+          "url": "https://www.skysports.com/football/news/13626808/coventry-1-3-chelsea-joao-pedro-marked-his-return-with-a-hat-trick-as-cole-palmer-also-starred-for-the-blues"
+        }
+      ]
+    }
+  ],
+  "entertainment": [
+    {
+      "topic": "Box office",
+      "headline": "Dune: Part Three reached $348.8 million worldwide after its second weekend",
+      "text": "As of December 28 the film had $156.1 million in North America and $192.7 million overseas, The Week reports, with the UK, France and Germany its top foreign markets. IMAX screens have taken $116.2 million, the fastest IMAX run to $100 million, Seeking Alpha reports. It opens in China on December 31.",
+      "you": "Want the IMAX version? Premium screens are selling out at peak times; book a weekday showing.",
+      "sources": [
+        {
+          "name": "The Week on Dune: Part Three, Dec 28",
+          "url": "https://www.theweek.in/news/entertainment/2026/12/28/dune-part-three-box-office-348-million.html"
+        },
+        {
+          "name": "Seeking Alpha on IMAX, Dec 28",
+          "url": "https://seekingalpha.com/news/4686836-imaxs-dune-part-three-box-office-reaches-116m-sets-christmas-weekend-record"
+        }
+      ]
+    },
+    {
+      "topic": "Korean film",
+      "headline": "The King's Warden topped South Korea's 2026 box office with 16.9 million admissions",
+      "text": "KOBIS figures reported by the Korea Times show low budget horror film Salmokji, made for about 3 billion won, drew 3.24 million and broke even within a week, while Hope, the most expensive Korean film ever at 50 billion won, drew 4.61 million and fell short of its estimated 5 million break even.",
+      "you": "Like Korean film? Many 2026 hits reach streaming services within months; check your apps for release dates.",
+      "sources": [
+        {
+          "name": "Korea Times on Korea's 2026 box office, Dec 27",
+          "url": "https://www.koreatimes.co.kr/entertainment/films/20261227/fear-sold-at-koreas-box-office-in-2026"
+        }
+      ]
+    }
+  ],
+  "innovation": [
+    {
+      "topic": "AI hardware",
+      "headline": "SK hynix started mass production of HBM4E memory for AI chips ahead of schedule",
+      "text": "SK hynix said on December 27 it has begun mass producing 8 layer, 32 GB HBM4E, originally planned for early 2027, the Korea Times reports. The chips run at more than 16 Gbps per pin with over 20% better power efficiency than HBM4.",
+      "you": "Memory is a bottleneck for AI servers; faster supply could ease prices for cloud computing over 2027.",
+      "sources": [
+        {
+          "name": "Korea Times on SK hynix HBM4E, Dec 27",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+        }
+      ]
+    },
+    {
+      "topic": "Space",
+      "headline": "Rocket Lab closed 2026 with a record 26th Electron launch",
+      "text": "The Fast And The Curious mission lifted off from New Zealand on December 28 local time with an Earth observation satellite, Rocket Lab's 105th mission overall, the company said. It is the company's fifth straight annual launch record, with a backlog of more than 100 launches.",
+      "you": "More small rockets mean cheaper, faster satellite data for farming, insurance and mapping services.",
+      "sources": [
+        {
+          "name": "Rocket Lab release, Dec 27",
+          "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th"
+        }
+      ]
+    },
+    {
+      "topic": "Robotics",
+      "headline": "China made more than 90% of the humanoid robots shipped worldwide in 2026",
+      "text": "China's output is expected to top 100,000 units this year, CCID figures reported by CCTV and TechNode show. In the first half alone China had more than 400 humanoid robot models and built over 40,000 units, using more domestic motors, reducers and sensors.",
+      "you": "Robot hardware prices could fall fast; businesses weighing automation should compare Chinese and other suppliers in 2027.",
+      "sources": [
+        {
+          "name": "TechNode on humanoid robot shipments, Dec 28",
+          "url": "https://technode.com/2026/12/28/china-accounts-for-over-90-of-global-humanoid-robot-shipments"
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "kind": "Read",
+      "title": "Off the Scales",
+      "by": "Aimee Donnellan",
+      "where": "Shortlisted for the 2026 FT Business Book of the Year",
+      "text": "The inside story of GLP-1 weight loss drugs, from their discovery to Novo Nordisk's rise and the wider cultural shift around them. Timely after the FDA's December 17 approval of a weekly combination shot.",
+      "sources": [
+        {
+          "name": "Five Books with Andrew Hill on the FT shortlist",
+          "url": "https://fivebooks.com/best-books/best-business-books-2026-andrew-hill/"
+        }
+      ]
+    },
+    {
+      "kind": "Watch",
+      "title": "Beyond Society",
+      "by": "J.A. Bayona",
+      "where": "Netflix, from December 18, 2026",
+      "text": "A three part documentary series from the Spanish director on the survivors of Uruguayan Air Force Flight 571 and the 50 years after the Andes crash. A quiet look at how a community rebuilt.",
+      "sources": [
+        {
+          "name": "What's on Netflix, December documentaries",
+          "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026/"
+        }
+      ]
+    }
+  ],
+  "travel": [
+    {
+      "tag": "Hidden treasure",
+      "headline": "New Zealand's Tongariro Northern Circuit is a full loop again, with a new 28 bunk hut.",
+      "text": "The new Oturere Hut on the Tongariro Northern Circuit took its first walkers on December 18, and track structures damaged by fires in late 2025 have been replaced, so the roughly 45 km circuit can again be walked as a loop over three to four days, Karmactive reports. The solar powered hut sits at 1,360 metres and was designed with Ngāti Hikairo ki Tongariro. Bookings are required; international adults pay NZ$66 a night and New Zealand adults NZ$44. The Great Walks season runs to April 30, 2027.",
+      "you": "Book huts before you fly, and plan to finish by April 30; outside the season there are no wardens or gas cookers and the route needs alpine skills.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Ngauruhoe_01.jpg/1280px-Mount_Ngauruhoe_01.jpg",
+        "alt": "Mount Ngauruhoe, a cone shaped volcano in Tongariro National Park, New Zealand",
+        "credit": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Ngauruhoe_01.jpg"
+      },
+      "sources": [
+        {
+          "name": "Karmactive on the Oturere Hut, Dec 26",
+          "url": "https://karmactive.com/tongariro-northern-circuit-reopens-new-oturere-hut"
+        }
+      ]
+    },
+    {
+      "tag": "Famous, done smarter",
+      "headline": "Denali's park road reopens past mile 43 in 2027, and Kantishna buses are expected from June 8.",
+      "text": "A 2021 landslide near mile 45 cut the 92 mile Denali Park Road, and buses have turned around at East Fork, about mile 43, ever since. The National Park Service has finished the 475 foot Pretty Rocks Bridge over the slide, and public bus service to the western road is expected to return in 2027, with service to Kantishna expected from June 8, AFAR reports. Private vehicles are limited to the first 15 miles, and the Eielson Visitor Center at mile 66 stays closed in 2027.",
+      "you": "Bus routes and schedules will appear in the 2027 reservation system once final; Wonder Lake Campground reservations opened December 1, so book a campsite and your bus together.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg/1280px-The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg",
+        "alt": "The gravel Denali Park Road climbing toward an alpine pass in Denali National Park, Alaska",
+        "credit": "NPS Photo / Mary Lewandowski",
+        "license": "Public domain",
+        "license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Denali_Park_Road_travels_up_through_several_alpine_passes_%28a60ac117-9243-457c-a116-0a484e1783fc%29.jpg"
+      },
+      "sources": [
+        {
+          "name": "AFAR on the Denali Park Road, Sep 29",
+          "url": "https://www.afar.com/magazine/denali-national-parks-only-road-to-fully-reopen"
+        }
+      ]
+    },
+    {
+      "tag": "Travel money",
+      "headline": "Congress passed a parks bill that adds a surcharge for foreign visitors at US national parks.",
+      "text": "The House passed the America the Beautiful Act 408 to 15 on December 16 and the Senate approved it by unanimous consent on December 17, sending $3.6 billion over two years to repair national parks and other public lands, Alabama Political Reporter reports. Part of the money comes from a surcharge on foreign visitors to national parks, Pew says, along with energy revenue and a new lifetime parks pass. No amount or start date for the surcharge has been published, and the bill still needs the president's signature.",
+      "you": "Visiting US parks from abroad in 2027? Budget for a possible extra fee and check nps.gov for the amount before you buy a pass or book a tour.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg/1280px-Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg",
+        "alt": "Visitors at Mather Point overlooking the Grand Canyon on the South Rim",
+        "credit": "Grand Canyon National Park (NPS Photo by Michael Quinn)",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_NP_Mather_Point_0545_%285446230979%29.jpg"
+      },
+      "sources": [
+        {
+          "name": "Alabama Political Reporter on the America the Beautiful Act, Dec 23",
+          "url": "https://www.alreporter.com/2026/12/23/congress-passes-america-the-beautiful-act"
+        },
+        {
+          "name": "Senator Daines on Senate passage, Dec 15",
+          "url": "https://www.daines.senate.gov/2026/12/15/daines-king-america-the-beautiful-act-passes-u-s-senate/"
+        }
+      ]
+    }
+  ],
+  "highlights": {
+    "week": {
+      "label": "Last week",
+      "items": [
+        {
+          "date": "Dec 22",
+          "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+        },
+        {
+          "date": "Dec 26",
+          "text": "China ended 2026 with a national record 99 orbital launch attempts after three launches in three days.",
+          "source": "SatNews",
+          "url": "https://satnews.com/2026/12/28/china-closes-2026-with-record-99-orbital-launch-attempts/"
+        },
+        {
+          "date": "Dec 28",
+          "text": "Rocket Lab flew its 26th Electron mission of the year, its fifth straight annual launch record.",
+          "source": "Rocket Lab",
+          "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th"
+        }
+      ]
+    },
+    "month": {
+      "label": "December",
+      "items": [
+        {
+          "date": "Dec 5",
+          "text": "China's Tianwen-2 collected a sample from Kamo'oalewa, a quasi moon asteroid about 20 meters long, making China the third country to sample an asteroid.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+        },
+        {
+          "date": "Dec 17",
+          "text": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year and listed the first nuclear clocks, built by teams in Europe and China, among its runners up.",
+          "source": "China Daily (Xinhua)",
+          "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+        },
+        {
+          "date": "Dec 22",
+          "text": "SpaceX caught both Starship stages on Flight 16, the first full recovery of an orbital launch system.",
+          "source": "Gizmodo",
+          "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+        }
+      ]
+    },
+    "year": {
+      "label": "2026",
+      "items": [
+        {
+          "date": "Apr 10",
+          "text": "Artemis II splashed down off San Diego after a 10 day trip around the Moon, the first crewed lunar voyage in more than 50 years.",
+          "source": "GV Wire",
+          "url": "https://gvwire.com/2026/04/10/splashdown-artemis-ii-astronauts-conclude-10-day-moon-mission/"
+        },
+        {
+          "date": "Oct",
+          "text": "NASA's Perseverance set the record for distance driven on another world, more than 45 km on Mars.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/best-of-2026"
+        },
+        {
+          "date": "Sep",
+          "text": "The Hubble Space Telescope completed its 200,000th orbit of Earth.",
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/best-of-2026"
+        }
+      ]
+    }
+  },
+  "events": {
+    "global": [
+      {
+        "when": "Dec 29",
+        "what": "$44 billion US seven year note auction",
+        "where": "US Treasury, Washington",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      },
+      {
+        "when": "Dec 30",
+        "what": "Yes Bank board meets on raising equity as SMBC weighs a majority stake",
+        "where": "Mumbai, venue not yet listed",
+        "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+      },
+      {
+        "when": "Dec 30",
+        "what": "Bank of Russia publishes summary of its key rate discussion",
+        "where": "Moscow",
+        "url": "https://www.cbr.ru/eng/press/keypr/"
+      },
+      {
+        "when": "Dec 30, 11:01 p.m. Kyiv",
+        "what": "Second 48 hour Russia and Ukraine holiday truce begins",
+        "where": "Ukraine and Russia",
+        "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
+      {
+        "when": "Dec 30",
+        "what": "Spain and Italy flash inflation for December",
+        "where": "INE, Madrid, and Istat, Rome",
+        "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+      },
+      {
+        "when": "Dec 30, 2 p.m. ET",
+        "what": "Minutes of the Federal Reserve's December meeting",
+        "where": "Federal Reserve, Washington",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "when": "Dec 31",
+        "what": "UNIFIL's current mandate in Lebanon expires; phased withdrawal begins",
+        "where": "Lebanon",
+        "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+      },
+      {
+        "when": "Dec 31",
+        "what": "Dune: Part Three opens in China",
+        "where": "China, cinemas nationwide",
+        "url": "https://www.theweek.in/news/entertainment/2026/12/28/dune-part-three-box-office-348-million.html"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "US stock markets closed for New Year's Day",
+        "where": "NYSE, New York",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "FIFA Forward 4.0 takes effect, $2.7 billion for football development through 2030",
+        "where": "Worldwide, FIFA",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "Planned US suspension of South Africa from AGOA",
+        "where": "Washington",
+        "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "Chip export bill becomes law without Trump's signature; Blackwell sales to China barred",
+        "where": "Washington",
+        "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      },
+      {
+        "when": "Jan 1, 2027",
+        "what": "Lula's new term begins; Luiz Carlos Trabuco takes over Brazil's Finance Ministry",
+        "where": "Brasília",
+        "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+      },
+      {
+        "when": "Jan 3 to 7, 2027",
+        "what": "Third South Africa v England Test",
+        "where": "Cape Town",
+        "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+      },
+      {
+        "when": "Jan 5, 2027",
+        "what": "Comment deadline on proposed Section 301 tariffs on 14 economies",
+        "where": "Online, USTR",
+        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+      },
+      {
+        "when": "Jan 5, 2027, 11:01 p.m. Kyiv",
+        "what": "Third 48 hour truce, for Orthodox Christmas, begins",
+        "where": "Ukraine and Russia",
+        "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
+      {
+        "when": "Jan 6 to 9, 2027",
+        "what": "CES 2027",
+        "where": "LVCC, the Venetian and C Space, Las Vegas",
+        "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+      },
+      {
+        "when": "Jan 6, 2027, 5 p.m. UK",
+        "what": "Deadline for Advent and Bain to bid for Melrose or walk away",
+        "where": "London, UK Takeover Panel rules",
+        "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "when": "Jan 8, 2027",
+        "what": "Kenya aviation workers' suspended strike notice runs out",
+        "where": "Kenya, airports not named",
+        "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+      },
+      {
+        "when": "Jan 10, 2027",
+        "what": "84th Golden Globe Awards, 7:30 p.m. ET on CBS and Paramount+",
+        "where": "The Beverly Hilton, Beverly Hills",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+      },
+      {
+        "when": "Jan 11 to 31, 2027",
+        "what": "Australian Open tennis",
+        "where": "Melbourne Park, Melbourne",
+        "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+      },
+      {
+        "when": "Jan 15, 2027, 5 p.m. UK",
+        "what": "Deadline for MTU Aero Engines to bid for Melrose or walk away",
+        "where": "London (UK Takeover Code)",
+        "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+      },
+      {
+        "when": "Jan 15, 2027, 5 p.m. UK",
+        "what": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands",
+        "where": "London, UK Takeover Code",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+      },
+      {
+        "when": "Jan 18 to 22, 2027",
+        "what": "World Economic Forum Annual Meeting",
+        "where": "Davos, Switzerland",
+        "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+      },
+      {
+        "when": "Jan 18, 2027",
+        "what": "Daily fines start if Meta keeps selling smart glasses in the Netherlands",
+        "where": "Netherlands, Amsterdam District Court order",
+        "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+      },
+      {
+        "when": "Jan 19, 2027",
+        "what": "Comment deadline for Medicare's CRUSH audit rule",
+        "where": "Online, regulations.gov",
+        "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+      },
+      {
+        "when": "Jan 21 to 22, 2027",
+        "what": "Bank of Japan policy meeting",
+        "where": "Bank of Japan, Tokyo",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      },
+      {
+        "when": "Jan 25, 2027",
+        "what": "US hearings begin on proposed tariffs on 14 economies, including China",
+        "where": "Washington, venue not yet listed",
+        "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+      },
+      {
+        "when": "Jan 26 to 27, 2027",
+        "what": "US Federal Reserve meeting",
+        "where": "Washington, D.C.",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "when": "Jan 27, 2027",
+        "what": "Bank of Canada rate decision",
+        "where": "Ottawa",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "when": "Jan 28, 2027",
+        "what": "Central Bank of Egypt rate decision",
+        "where": "Cairo",
+        "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+      },
+      {
+        "when": "Feb 4, 2027",
+        "what": "Commerzbank extraordinary general meeting",
+        "where": "Frankfurt, venue not yet listed",
+        "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+      },
+      {
+        "when": "Feb 7, 2027",
+        "what": "Grammy Awards",
+        "where": "Los Angeles",
+        "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+      },
+      {
+        "when": "Feb 14, 2027",
+        "what": "Super Bowl LXI",
+        "where": "SoFi Stadium, Inglewood, California",
+        "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+      },
+      {
+        "when": "Mar 18, 2027",
+        "what": "FIFA presidential election at the FIFA Congress",
+        "where": "Rabat, Morocco",
+        "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+      },
+      {
+        "when": "Mar 24, 2027",
+        "what": "MLB Opening Day, if the lockout ends in time",
+        "where": "United States",
+        "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+      },
+      {
+        "when": "Mar 27 to May 30, 2027",
+        "what": "IPL 2027 season, tentative dates",
+        "where": "India, venues not yet listed",
+        "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+      },
+      {
+        "when": "Jun 6, 2027",
+        "what": "43rd OPEC and non-OPEC Ministerial Meeting",
+        "where": "Venue not yet listed",
+        "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+      },
+      {
+        "when": "Jul 10, 2027",
+        "what": "Extended US and China trade truce expires",
+        "where": "Washington and Beijing",
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      }
+    ],
+    "industry_title": "Industry: Produced Water Society 2027",
+    "industry": [
+      {
+        "when": "Feb 8 to 11",
+        "what": "37th Annual Conference",
+        "where": "Houston Marriott Sugar Land, Sugar Land, Texas",
+        "url": "https://producedwatersociety.com/annual-events/"
+      },
+      {
+        "when": "Apr 11 to 15",
+        "what": "Dammam edition",
+        "where": "Dammam, Saudi Arabia, venue not yet listed",
+        "url": "https://producedwatersociety.com/dammam/"
+      },
+      {
+        "when": "Apr 19 to 21",
+        "what": "4th Annual African Produced Water Conference",
+        "where": "Lagos Oriental Hotel, Lagos, Nigeria",
+        "url": "https://producedwatersociety.com/4th-annual-african-conference/"
+      },
+      {
+        "when": "May 31 to Jun 2",
+        "what": "UK edition",
+        "where": "Ardoe House Hotel and Spa Resort, Aberdeen, Scotland",
+        "url": "https://producedwatersociety.com/aberdeen-2027/"
+      },
+      {
+        "when": "Aug 3 to 5",
+        "what": "11th Annual Permian Basin Conference",
+        "where": "Bush Convention Center, Midland, Texas",
+        "url": "https://producedwatersociety.com/midland-texas-2027/"
+      },
+      {
+        "when": "Sep 15 to 17",
+        "what": "Argentina edition",
+        "where": "Neuquén, Argentina, venue not yet listed",
+        "url": "https://producedwatersociety.com/argentina-edition-2027/"
+      },
+      {
+        "when": "November",
+        "what": "Asia edition, dates not yet listed",
+        "where": "City and venue not yet listed",
+        "url": "https://producedwatersociety.com/asia-edition/"
+      },
+      {
+        "when": "December",
+        "what": "United Arab Emirates edition, dates not yet listed",
+        "where": "UAE, venue not yet listed",
+        "url": "https://producedwatersociety.com/united-arab-emirates/"
+      }
+    ],
+    "industry_note": "Dates and venues are from the Produced Water Society's annual events page; the UAE page's upcoming events box shows November 30, 2027, but describes a December event. Each link goes to the official event page.",
+    "sources": [
+      {
+        "name": "Produced Water Society annual events",
+        "url": "https://producedwatersociety.com/annual-events/"
+      },
+      {
+        "name": "Bureau of Economic Analysis schedule",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "name": "NYSE holiday calendar",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+      },
+      {
+        "name": "Bank of Japan meeting schedule",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      },
+      {
+        "name": "Reserve Bank of Australia schedule",
+        "url": "https://www.rba.gov.au/schedules-events/"
+      },
+      {
+        "name": "Federal Reserve meeting calendar",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "World Economic Forum on Davos 2027",
+        "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/response-to-possible-offer-for-imperial-brands"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.cbr.ru/eng/press/keypr/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/16/soccer-clubs-get-250m-as-fifa-council-backs-development-funds"
+      },
+      {
+        "name": "Event page",
+        "url": "https://finimize.com/content/south-africas-rand-holds-steady-as-agoa-suspension-looms"
+      },
+      {
+        "name": "Event page",
+        "url": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.newsquawk.com/headlines/ustr-to-hold-hearings-on-tariff-investigations-on-january-25th-2027-and-will-continue-as-appropriate-according-to-a-statement"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.complex.com/music/a/alex-ocho/lisa-grammy-nomination-blackpink-asian-pop"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.aljazeera.com/sports/2026/11/16/uefa-backs-frances-philippe-diallo-to-challenge-infantino-in-fifa-election"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.clickondetroit.com/sports/2026/12/02/what-happens-next-after-major-league-baseball-lockout-begins-how-it-compares-to-last-work-stoppage/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://sports.yahoo.com/cricket/articles/australia-host-ipl-match-adelaide-094800454.html"
+      },
+      {
+        "name": "Event page",
+        "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.insideworldfootball.com/2026/12/22/whoop-to-sponsor-soccer-saturday-in-sky-shake-up/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-23-2026/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.premierleague.com/en/news/4713230"
+      },
+      {
+        "name": "Event page",
+        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+      },
+      {
+        "name": "Event page",
+        "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+      },
+      {
+        "name": "Event page",
+        "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+      },
+      {
+        "name": "Event page",
+        "url": "https://newcastletimes.co.uk/national/south-africa-england-second-test-centurion-day-one/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.cnbcafrica.com/2026/kenya-aviation-workers-suspend-strike-threat-until-january-8"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/about/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.thebusinessdesk.com/westmidlands/news/2120736-bidding-war-looms-for-gkn-aerospace-owner-melrose-as-mtu-eyes-rival-offer"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+      },
+      {
+        "name": "Event page",
+        "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/"
+      },
+      {
+        "name": "The Rio Times Europe brief, Dec 26",
+        "url": "https://www.riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+      },
+      {
+        "name": "CNBC on Treasury yields, Dec 29",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      },
+      {
+        "name": "NBC News on Trump's reversal, Dec 27",
+        "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      },
+      {
+        "name": "Event page",
+        "url": "https://www.theweek.in/news/entertainment/2026/12/28/dune-part-three-box-office-348-million.html"
+      }
+    ]
+  },
+  "trending": {
+    "label": "Trending online",
+    "items": [
+      {
+        "where": "TikTok",
+        "text": "Users are typing \"My 2026 exit song\" into TikTok search to get a random song for a video of their year, and a \"2027 intro song\" follow up has started, Fast Company reports."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Fast Company on the TikTok trend, Dec 28",
+        "url": "https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours"
+      }
+    ]
+  }
+}
