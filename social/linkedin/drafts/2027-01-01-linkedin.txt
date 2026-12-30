@@ -1,0 +1,47 @@
+Three of every four gallons behind a U.S. data center are used at the power plant, not in the server hall.
+
+A 2021 @Berkeley Lab study put about 101 billion gallons a year, in 2018, at the power plants serving data centers, against about 34 billion used on site.
+
+On December 28 I asked whether a data center's water report should count its power plant. Most said yes.
+
+Steve Coffee went further: we may be missing produced water reuse by looking at data centers instead of the power plants behind them.
+
+A wet-cooled gas combined cycle plant withdraws about 255 gallons per megawatt hour, the median in a National Renewable Energy Laboratory review. One gigawatt needs about 6.1 million gallons a day, or about 146,000 barrels.
+
+Supplied with treated produced water at 50% recovery, per gigawatt:
+
+1. Produced water in: about 12.2 million gallons a day.
+2. Treated water to the towers: about 6.1 million.
+3. Concentrate back to disposal: about 6.1 million.
+
+The market is moving this way. On December 17, @NGL Energy Partners LP and @The Energy and Minerals Group (EMG) announced plans for a joint venture in Andrews and Reeves counties that pairs desalinated produced water with behind-the-meter power, for data center and power plant cooling.
+
+The salt does not go away. Robert Ballantyne asked who holds it, even on Project Kilby's brackish route.
+
+Texas law answers part of that. Since 2015, the @Texas Commission on Environmental Quality can authorize desalination brine to go down an oil field disposal well permitted by the @Railroad Commission of Texas. The well needs both permits, and its operator reports twice a year. Credit to @Sitebraid. for the pointer.
+
+So a 20 year contract can name the well that takes the salt.
+
+The harder gate is waste status. The Texas Tribune reported on December 22 that Texas has no clear trigger for when treated produced water stops being waste.
+
+My read: the first large Permian buyer of treated produced water is more likely a power plant than a server hall.
+
+Thank you to Steve Coffee, Robert Ballantyne, Mark Patton and Dave Nickerson for the comments, to Zacariah Hildenbrand, Ph.D. for flagging the joint venture, and to Brandon Mulder of @The Texas Tribune for the reporting.
+
+A question for the @Produced Water Society community and power developers:
+
+When treated produced water cools a power plant, who should own the salt?
+
+A: The producer or its water midstream company
+
+B: The power plant that buys the water
+
+C: Something else. Tell us in the comments.
+
+A, B or C?
+
+Happy New Year. May 2027 be the year permits turn into projects.
+
+Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
+
+#HappyNewYear #ProducedWater #PowerGeneration #DataCenters #EnergyExpansion
