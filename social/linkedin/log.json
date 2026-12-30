@@ -1036,8 +1036,12 @@
    "Second comment: Trace Wohlfahrt, TJ Bussiere, Maher Tleimat, Eric Willman"
   ],
   "posted": true,
-  "pending": [
-   "Substack Note for the recap not posted"
-  ]
+  "pending": [],
+  "substack_note": {
+   "id": 425830393,
+   "url": "https://substack.com/@rajendraghimire/note/c-425830393",
+   "posted_at_utc": "2026-12-30T02:42:56Z",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/83b171a3-9798-4a10-95be-a7b4ca6627f3_1080x1350.jpeg"
+  }
  }
 ]
