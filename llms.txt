@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [The 10 year Treasury yield rose to 5.096% ahead of Fed minutes, keeping loan and mortgage rates high.](https://fiopoin.com/): Tuesday, December 29, 2026. The 10 year Treasury yield hit 5.096% Tuesday, keeping mortgages near 7.21% and pressure on every loan tied to it.
-- [Rates: The 10 year Treasury yield hit 5.096% after weak bond auctions, a day before the Fed's December minutes.](https://fiopoin.com/news/2026-12-29/the-10-year-treasury-yield-hit-5-096-percent-after-weak-bond-auctions-a.html)
-- [US and Cuba: Cuba cut diplomatic ties with the US after the Havana strikes, and Trump warned of a much bigger attack.](https://fiopoin.com/news/2026-12-29/cuba-cut-diplomatic-ties-with-the-us-after-the-havana-strikes-and-trump.html)
-- [Chips and China: Trump said a chip export bill will become law without his signature, ending Nvidia Blackwell sales to China from January 1.](https://fiopoin.com/news/2026-12-29/trump-said-a-chip-export-bill-will-become-law-without-his-signature.html)
-- [Oil and shipping: Brent climbed back above $90 after two tankers were hit near Oman, and the US oil reserve fell to a record low.](https://fiopoin.com/news/2026-12-29/brent-climbed-back-above-90-after-two-tankers-were-hit-near-oman-and.html)
+- [Brent fell to $88 as a big US stock build outweighed a strike on a tanker at a Saudi Red Sea refinery.](https://fiopoin.com/): Wednesday, December 30, 2026. Brent fell 1.4% to $88.12 Wednesday, down 6.16% since December 22, a cushion for drivers and airlines heading into 2027.
+- [Oil and shipping: Brent fell to $88 after an 8.5 million barrel US stock build, even as a projectile hit a tanker at a Saudi refinery.](https://fiopoin.com/news/2026-12-30/brent-fell-to-88-after-an-8-5-million-barrel-us-stock-build-even-as-a.html)
+- [Rates: The Fed's December minutes land today with markets pricing an 85% chance of a January hike, after a weak seven year auction.](https://fiopoin.com/news/2026-12-30/the-fed-s-december-minutes-land-today-with-markets-pricing-an-85.html)
+- [US and Cuba: The US and Cuba clashed at an emergency UN Security Council session over the strike on a Havana shipyard.](https://fiopoin.com/news/2026-12-30/the-us-and-cuba-clashed-at-an-emergency-un-security-council-session.html)
+- [Autos and batteries: Stellantis will sell its 49% stake in its Indiana battery venture to Samsung SDI for $812 million.](https://fiopoin.com/news/2026-12-30/stellantis-will-sell-its-49-percent-stake-in-its-indiana-battery.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Wednesday, December 30, 2026: Brent fell to $88 as a big US stock build outweighed a strike on a tanker at a Saudi Red Sea refinery.](https://fiopoin.com/archive/2026-12-30.html)
 - [Tuesday, December 29, 2026: The 10 year Treasury yield rose to 5.096% ahead of Fed minutes, keeping loan and mortgage rates high.](https://fiopoin.com/archive/2026-12-29.html)
 - [Monday, December 28, 2026: The US struck a military facility and shipyard in Havana, and Nasdaq futures fell 1.2% in early trading.](https://fiopoin.com/archive/2026-12-28.html)
 - [Sunday, December 27, 2026: China's 10 year bond yield hit a record low of 1.49% as factory profit growth slowed to 4.9% in November.](https://fiopoin.com/archive/2026-12-27.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
 - [Wednesday, December 2, 2026: The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/archive/2026-12-02.html)
 - [Tuesday, December 1, 2026: Euro area inflation cools to 3.7%, yet the ECB and the Fed are still expected to raise rates this month.](https://fiopoin.com/archive/2026-12-01.html)
-- [Monday, November 30, 2026: OPEC+ delays 2027 oil quotas to June as Iran says mines hit three tankers near Hormuz.](https://fiopoin.com/archive/2026-11-30.html)
