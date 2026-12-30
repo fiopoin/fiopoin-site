@@ -792,6 +792,22 @@
         "emailed": false,
         "note": "No 11:05 AM run entry recorded for Dec 28; found as a missed candidate by the 4:05 PM run (fired 7:34 PM CT). Chrome Substack session still Raj's personal account (rajendraghimire), twelfth day. Nothing drafted or published. Retry at 8:21 PM CT: Chrome extension not reachable; nothing posted; Raj notified."
       }
+    },
+    "2026-12-29": {
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhjGcJ6EjuI/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-29.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 7:29 PM CT. Dec 29 Time Fixers found on Instagram (4:00 PM CT, Caroline Herschel's first comet, 1786). Chrome Substack session still Raj's personal account (rajendraghimire), thirteenth day. Nothing drafted or published. One send_later retry at about 8:15 PM CT."
+      },
+      "joke": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhikGe-DJ12/",
+        "image": "https://evanaama.com/social/daily/2026-12-29.png",
+        "emailed": false,
+        "note": "No 11:05 AM run entry recorded for Dec 29; found as a missed candidate by the 4:05 PM run (fired 7:29 PM CT). Chrome Substack still rajendraghimire; nothing posted."
+      }
     }
   },
   "ea_retry": {
@@ -811,6 +827,7 @@
     "2026-12-26joke_chrome": true,
     "2026-12-26timefixers_chrome": true,
     "2026-12-27timefixers_chrome": true,
-    "2026-12-28timefixers_chrome": true
+    "2026-12-28timefixers_chrome": true,
+    "2026-12-29timefixers_chrome": true
   }
 }
