@@ -1145,10 +1145,9 @@
   "posted": true,
   "replaces": "urn:li:share:7544420287228960768 (deleted, old graphic)",
   "posted_at": "2026-12-31 about 15:50 UTC via Zapier (lock re-claimed; bytes 160,855 match)",
-  "pending": [
-   "person_tags",
-   "community_comment",
-   "messages_to_engagers"
-  ]
+  "pending": [],
+  "person_tags_done": "Gabriel Rio, Adam Haecker, P.G., Robert Weber (Chrome editor, confirmed after reload)",
+  "community_comment": "Posted once, same 13 tags as on the deleted post",
+  "messages_to_engagers": "DM sent once to Geoffrey Thyne (only commenter besides Raj). The 4 people who reacted to the deleted post could not be identified: the list was not saved before deletion and LinkedIn notifications do not show it."
  }
 ]

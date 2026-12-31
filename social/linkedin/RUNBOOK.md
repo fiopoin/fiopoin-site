@@ -52,3 +52,6 @@ Raj's LinkedIn person URN (Zapier publish result, Dec 28, 2026): urn:li:person:F
 
 ## Standing reference corrected: disposal capacity (Raj, Dec 31, 2026)
 Raj: "basin wide capacity is not the gap is not the right wording" and "b3 said we will be running out of space". This replaces the task prompt's standing reference "basin-wide capacity is not the gap" (the RUNBOOK wins where it differs). Use instead: B3 Insight's 1H 2026 Permian Water Market Outlook (release Nov 23, 2026, https://www.b3insight.com/permian-water-market-faces-shifting-disposal-capacity-and-investment-needs-through-2036/) projects Delaware Basin disposal demand will exceed available capacity beginning in 2029, with a shortfall of 7.9 million bpd by 2036; the Midland Basin keeps substantial capacity overall with localized constraints. Pressure and seismicity limits are already local. Re-check for a newer B3 or TXPWC figure before reuse.
+
+## Lesson (Dec 31, 2026): before deleting a post, save who reacted and commented
+When a post is deleted and reposted, first open its reactions list and comments and save every name to the day's log.json entry. Once a post is deleted, LinkedIn no longer shows who reacted, so they cannot be told about the repost.
