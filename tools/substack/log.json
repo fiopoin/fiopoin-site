@@ -808,6 +808,22 @@
         "emailed": false,
         "note": "No 11:05 AM run entry recorded for Dec 29; found as a missed candidate by the 4:05 PM run (fired 7:29 PM CT). Chrome Substack still rajendraghimire; nothing posted. Retry at 8:16 PM CT: still rajendraghimire; nothing posted."
       }
+    },
+    "2026-12-30": {
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhlrQUSDUkJ/",
+        "image": "https://evanaama.com/social/timefixers/2026-12-30.png",
+        "emailed": false,
+        "note": "4:05 PM run fired 7:32 PM CT. Dec 30 Time Fixers found on Instagram (4:00 PM CT, Building the Taj Mahal, 1632). Chrome Substack session still Raj's personal account (rajendraghimire), fourteenth day. Nothing drafted or published. One send_later retry at about 8:19 PM CT."
+      },
+      "joke": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhlI5yInSCw/",
+        "image": "https://evanaama.com/social/daily/2026-12-30.png",
+        "emailed": false,
+        "note": "No 11:05 AM run entry recorded for Dec 30; found as a missed candidate by the 4:05 PM run (fired 7:32 PM CT). Chrome Substack still rajendraghimire; nothing posted. Retry at about 8:19 PM CT."
+      }
     }
   },
   "ea_retry": {
@@ -828,6 +844,7 @@
     "2026-12-26timefixers_chrome": true,
     "2026-12-27timefixers_chrome": true,
     "2026-12-28timefixers_chrome": true,
-    "2026-12-29timefixers_chrome": true
+    "2026-12-29timefixers_chrome": true,
+    "2026-12-30timefixers_chrome": true
   }
 }
