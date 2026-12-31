@@ -36,6 +36,10 @@
   {
    "date": "2026-12-27",
    "count": 7633
+  },
+  {
+   "date": "2026-12-30",
+   "count": 7647
   }
  ],
  "posts": [
@@ -235,6 +239,24 @@
    "comments": 6,
    "reposts": 2,
    "as_of": "2026-12-27 evening"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "data center contract terms, Project Kilby, power plant water",
+   "format": "five-term card plus bar",
+   "impressions": 1137,
+   "reactions": 21,
+   "as_of": "2026-12-30 evening"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "2026 year in review and thank-yous",
+   "format": "photo collage, month list",
+   "impressions": 573,
+   "reactions": 27,
+   "comments": 8,
+   "reposts": 1,
+   "as_of": "2026-12-30 evening (about 23 hours)"
   }
  ],
  "lessons": [
@@ -297,6 +319,11 @@
    "date": "2026-12-27",
    "lesson": "The Dec 21 gross vs net price post kept growing through the holiday pause (1,223 to 1,747 impressions in five days). The Dec 23 Christmas recap reached 410 in four days. A recap with no new number and no A/B/C choice drew a quarter of the reach.",
    "experiment": "Dec 28 returns with a news hook (Project Kilby permits) and an A/B/C question; compare its 24 hour impressions and comments with Dec 21."
+  },
+  {
+   "date": "2026-12-30",
+   "lesson": "The Dec 29 recap drew 573 impressions and 8 comments in 23 hours, about half the Dec 28 news post, but 5 of 6 outside comments answered the A/B/C question with a reason. A recap with a choice question still pulls answers.",
+   "experiment": "Dec 31 pairs two fresh hooks (a carbon storage permit and a jury verdict) with a pressure-budget A/B/C question aimed at carbon storage developers, a new audience; compare 24 hour impressions with Dec 28."
   }
  ]
 }
