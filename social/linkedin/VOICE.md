@@ -7,7 +7,7 @@ Every LinkedIn, Substack and brand task reads this file before drafting, and add
 ## 1. How Raj thinks (his stated positions; keep consistent)
 - Produced water is a salt management problem first. Salt does not burn off or break down; it goes somewhere. The "salinity wall" is his concept: desalination leaves concentrate that still needs a home.
 - Data first and both sides of it: raw and treated, cost and benefit, what we know and what we still do not know.
-- Disposal: basin-wide capacity is not the gap; local pressure and seismicity limits are. He stays open to the solid salt route as pressure, rules and salinity rise.
+- Disposal (corrected by Raj, Dec 31, 2026): never write "basin-wide capacity is not the gap". B3 Insight (Nov 23, 2026) projects Delaware Basin disposal demand will exceed capacity from 2029, a 7.9 million bpd shortfall by 2036; the Midland Basin keeps capacity overall with local limits. Pressure and seismicity limits are already local. He stays open to the solid salt route as pressure, rules and salinity rise.
 - Halving Permian disposal is his own benchmark ("my goal"), never attributed to anyone else.
 - The industry serves everyone: safe, affordable, secure energy and water for our children and grandchildren. Not us versus them. Regulators, researchers, communities, reporters and critics are part of the same work.
 - Trust is earned by showing the work: plain language, open data, early listening, honesty about open questions.
