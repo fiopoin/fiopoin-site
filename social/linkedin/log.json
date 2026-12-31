@@ -1086,13 +1086,20 @@
   "post_urn": "urn:li:share:7544420287228960768",
   "image_urn": "urn:li:image:D4E10AQGsWzdKoM75Ng",
   "image_url": "https://fiopoin.com/social/linkedin/2026-12-31.png",
-  "posted": true,
+  "posted": false,
   "posted_at": "2026-12-31T15:1xZ via Zapier on Raj's 'post now' (lock, scheduled-task and live checks passed; bytes 156,928 match)",
   "pending": [],
   "note_url": "https://substack.com/@rajendraghimire/note/c-427224028",
   "person_tags_done": "Gabriel Rio, Adam Haecker, P.G., Robert Weber tagged via Chrome editor; confirmed after reload",
   "community_comment": "Posted once, 13 tags: Ted Wooten, Geoffrey Thyne, Robert Weber, Laura Capper, Teddy S. Everidge, Ira Yates, Zacariah Hildenbrand, Ph.D., Steve Coffee, Robert Ballantyne, Ben Lucas, Jonna D Smoot, Mike Hightower, Zachary Stoll: one pressure budget per well, or one for the area? A, B or C?",
   "replies_dec29_post": "Posted once each in Chrome under the right comments: Patricia E Carreras, Ben Lucas, Robert Weber, Dr Blessing Enakimio, Mike Bhatnagar, Jonna D Smoot (prefilled mention removed so the approved text ran word for word)",
-  "correction_2026-12-31": "Raj: 'basin wide capacity is not the gap' is wrong (B3 projects running out of space). After his 'ok': live post edited in the browser editor (tags kept) to the B3 Insight line; Note c-427213338 deleted and reposted as c-427224028 with the corrected text and chart; chart file updated (the image on the live LinkedIn post keeps the original bottom line); VOICE.md and RUNBOOK.md standing reference corrected."
+  "correction_2026-12-31": "Raj: 'basin wide capacity is not the gap' is wrong (B3 projects running out of space). After his 'ok': live post edited in the browser editor (tags kept) to the B3 Insight line; Note c-427213338 deleted and reposted as c-427224028 with the corrected text and chart; chart file updated (the image on the live LinkedIn post keeps the original bottom line); VOICE.md and RUNBOOK.md standing reference corrected.",
+  "deleted_comment_saved": {
+   "who": "Geoffrey Thyne (Research Scientist in Wyoming)",
+   "text": "I think the best plan is to integrate water into the overall basin development.  Unconventional wells have changed the system but it seems reasonable to assume that removal of fluids ultimately lowers pressures.  The devil is in the details.  Personally I think this new challenge will drive the industry kicking and screaming into the 21 century.  About time."
+  },
+  "stats_before_delete": "about 15 min: 52 impressions, 4 reactions, 2 comments",
+  "deleted": true,
+  "deleted_note": "Deleted 2026-12-31 about 15:45 UTC on Raj's 'yes' to delete and repost with the updated graphic (LinkedIn cannot swap a live post's image). Replacement logged as a new entry."
  }
 ]
