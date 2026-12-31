@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Brent fell to $88 as a big US stock build outweighed a strike on a tanker at a Saudi Red Sea refinery.](https://fiopoin.com/): Wednesday, December 30, 2026. Brent fell 1.4% to $88.12 Wednesday, down 6.16% since December 22, a cushion for drivers and airlines heading into 2027.
-- [Oil and shipping: Brent fell to $88 after an 8.5 million barrel US stock build, even as a projectile hit a tanker at a Saudi refinery.](https://fiopoin.com/news/2026-12-30/brent-fell-to-88-after-an-8-5-million-barrel-us-stock-build-even-as-a.html)
-- [Rates: The Fed's December minutes land today with markets pricing an 85% chance of a January hike, after a weak seven year auction.](https://fiopoin.com/news/2026-12-30/the-fed-s-december-minutes-land-today-with-markets-pricing-an-85.html)
-- [US and Cuba: The US and Cuba clashed at an emergency UN Security Council session over the strike on a Havana shipyard.](https://fiopoin.com/news/2026-12-30/the-us-and-cuba-clashed-at-an-emergency-un-security-council-session.html)
-- [Autos and batteries: Stellantis will sell its 49% stake in its Indiana battery venture to Samsung SDI for $812 million.](https://fiopoin.com/news/2026-12-30/stellantis-will-sell-its-49-percent-stake-in-its-indiana-battery.html)
+- [US copper jumped 14% after Trump set a 15% tariff on refined copper imports starting January 1.](https://fiopoin.com/): Thursday, December 31, 2026. US copper futures jumped 14.2% to $6.30 a pound after the White House set a 15% tariff on refined copper imports from January 1, a cost for builders and appliance makers.
+- [Trade and metals: Trump put a 15% tariff on refined copper imports from January 1, and US copper futures jumped 14.2%.](https://fiopoin.com/news/2026-12-31/trump-put-a-15-percent-tariff-on-refined-copper-imports-from-january-1.html)
+- [Rates: Fed minutes show almost all officials expect more rate rises, and stocks fell for a third day.](https://fiopoin.com/news/2026-12-31/fed-minutes-show-almost-all-officials-expect-more-rate-rises-and-stocks.html)
+- [Gulf and oil: Brent jumped 3.8% to $87.56 after the Houthis claimed attacks on four Saudi sites and Trump weighed new strikes on Iran.](https://fiopoin.com/news/2026-12-31/brent-jumped-3-8-percent-to-87-56-after-the-houthis-claimed-attacks-on.html)
+- [Chips and China: A US law barring Nvidia's Blackwell chips from China takes effect January 1, and chip stocks slid ahead of it.](https://fiopoin.com/news/2026-12-31/a-us-law-barring-nvidia-s-blackwell-chips-from-china-takes-effect.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Thursday, December 31, 2026: US copper jumped 14% after Trump set a 15% tariff on refined copper imports starting January 1.](https://fiopoin.com/archive/2026-12-31.html)
 - [Wednesday, December 30, 2026: Brent fell to $88 as a big US stock build outweighed a strike on a tanker at a Saudi Red Sea refinery.](https://fiopoin.com/archive/2026-12-30.html)
 - [Tuesday, December 29, 2026: The 10 year Treasury yield rose to 5.096% ahead of Fed minutes, keeping loan and mortgage rates high.](https://fiopoin.com/archive/2026-12-29.html)
 - [Monday, December 28, 2026: The US struck a military facility and shipyard in Havana, and Nasdaq futures fell 1.2% in early trading.](https://fiopoin.com/archive/2026-12-28.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
 - [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
 - [Wednesday, December 2, 2026: The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/archive/2026-12-02.html)
-- [Tuesday, December 1, 2026: Euro area inflation cools to 3.7%, yet the ECB and the Fed are still expected to raise rates this month.](https://fiopoin.com/archive/2026-12-01.html)
