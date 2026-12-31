@@ -1,0 +1,44 @@
+A carbon storage permit and a $50 million jury verdict, six weeks apart, asked the same question: who owns the pressure underground?
+
+On December 22, a Reeves County jury found a Texas producer liable for trespass and negligence. Another operator argued that water injected into disposal wells in Loving County, Texas migrated into oil-bearing rock under its lease in Eddy County, New Mexico. The producer disputes the verdict and plans to appeal, Bloomberg and The New Mexico News reported.
+
+The @[Produced Water Society](urn:li:organization:15980345) asked its community on Wednesday what the Permian should do first. Its point: pressure does not stop at a lease line or a state line.
+
+Some of your sharpest questions this year were about who owns the pressure under a neighbor's land. A jury has given one answer. An appeal may give another.
+
+On November 13, the @[Railroad Commission of Texas](urn:li:organization:1395385) issued @[Milestone Environmental](urn:li:organization:6647510) a Class VI permit to store up to 1 million metric tons of carbon dioxide a year in Upton County, 11.9 million in all. Milestone already runs Permian waste and saltwater disposal sites.
+
+The well injects at about 12,200 to 13,849 feet, into the Siluro-Devonian and Ellenburger. That is the depth range the Commission called deep disposal in its 2022 seismic plan for northern Culberson and Reeves counties, where it ordered deep disposal volumes cut in half.
+
+The carbon permit is built around the pressure front:
+
+1. A modeled plume and pressure area of about 5 square miles.
+2. A review of that area every 5 years.
+3. Continuous pressure monitoring.
+4. 50 years of monitoring after injection stops.
+
+The @[Texas Produced Water Consortium](urn:li:organization:112149139) counted about 722 million gallons a day of Permian produced water going to disposal in 2025.
+
+B3 Insight projects that Delaware Basin disposal demand will exceed capacity beginning in 2029, with a shortfall of 7.9 million barrels a day by 2036. The pressure limits are already here, lease by lease. In 2026 that pressure got a permit model on one side and a court price on the other.
+
+My read: in 2027, pore space will be run like a reservoir, with a pressure budget, monitoring and an owner for every barrel that goes down.
+
+Tomorrow I will look at the other half: the salt we bring up and desalinate.
+
+Credit to Gabriel Rio and Adam Haecker of Milestone Environmental for the permit work, and to Robert Weber for reminding us that the work starts when the lines run every day.
+
+A question for the @[Produced Water Society](urn:li:organization:15980345) community and carbon storage developers:
+
+When saltwater disposal and carbon storage share deep rock, who should set the pressure budget?
+
+A: Each well's own permit, one well at a time
+
+B: The regulator, as one budget for the area
+
+C: Something else. Tell us in the comments.
+
+A, B or C?
+
+Read more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/
+
+{hashtag|\#|ProducedWater} {hashtag|\#|CarbonStorage} {hashtag|\#|PoreSpace} {hashtag|\#|Permian} {hashtag|\#|EnergyExpansion}

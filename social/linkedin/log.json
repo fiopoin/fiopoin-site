@@ -1101,5 +1101,54 @@
   "stats_before_delete": "about 15 min: 52 impressions, 4 reactions, 2 comments",
   "deleted": true,
   "deleted_note": "Deleted 2026-12-31 about 15:45 UTC on Raj's 'yes' to delete and repost with the updated graphic (LinkedIn cannot swap a live post's image). Replacement logged as a new entry."
+ },
+ {
+  "date": "2026-12-31",
+  "theme": "Thursday innovation: pore space; Milestone Class VI CO2 permit (Nov 13) and Reeves County $50M verdict (Dec 22), pressure budget",
+  "hook": "A carbon storage permit and a $50 million jury verdict, six weeks apart, asked the same question: who owns the pressure underground?",
+  "main_figure": "$50 million verdict; 1 Mt CO2 a year at 12,200 to 13,849 ft; 722 MGD to disposal",
+  "text": "A carbon storage permit and a $50 million jury verdict, six weeks apart, asked the same question: who owns the pressure underground?\n\nOn December 22, a Reeves County jury found a Texas producer liable for trespass and negligence. Another operator argued that water injected into disposal wells in Loving County, Texas migrated into oil-bearing rock under its lease in Eddy County, New Mexico. The producer disputes the verdict and plans to appeal, Bloomberg and The New Mexico News reported.\n\nThe @Produced Water Society asked its community on Wednesday what the Permian should do first. Its point: pressure does not stop at a lease line or a state line.\n\nSome of your sharpest questions this year were about who owns the pressure under a neighbor's land. A jury has given one answer. An appeal may give another.\n\nOn November 13, the @Railroad Commission of Texas issued @Milestone Environmental a Class VI permit to store up to 1 million metric tons of carbon dioxide a year in Upton County, 11.9 million in all. Milestone already runs Permian waste and saltwater disposal sites.\n\nThe well injects at about 12,200 to 13,849 feet, into the Siluro-Devonian and Ellenburger. That is the depth range the Commission called deep disposal in its 2022 seismic plan for northern Culberson and Reeves counties, where it ordered deep disposal volumes cut in half.\n\nThe carbon permit is built around the pressure front:\n\n1. A modeled plume and pressure area of about 5 square miles.\n2. A review of that area every 5 years.\n3. Continuous pressure monitoring.\n4. 50 years of monitoring after injection stops.\n\nThe @Texas Produced Water Consortium counted about 722 million gallons a day of Permian produced water going to disposal in 2025.\n\nB3 Insight projects that Delaware Basin disposal demand will exceed capacity beginning in 2029, with a shortfall of 7.9 million barrels a day by 2036. The pressure limits are already here, lease by lease. In 2026 that pressure got a permit model on one side and a court price on the other.\n\nMy read: in 2027, pore space will be run like a reservoir, with a pressure budget, monitoring and an owner for every barrel that goes down.\n\nTomorrow I will look at the other half: the salt we bring up and desalinate.\n\nCredit to Gabriel Rio and Adam Haecker of Milestone Environmental for the permit work, and to Robert Weber for reminding us that the work starts when the lines run every day.\n\nA question for the @Produced Water Society community and carbon storage developers:\n\nWhen saltwater disposal and carbon storage share deep rock, who should set the pressure budget?\n\nA: Each well's own permit, one well at a time\n\nB: The regulator, as one budget for the area\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#ProducedWater #CarbonStorage #PoreSpace #Permian #EnergyExpansion",
+  "note_text": "A carbon storage permit and a $50 million jury verdict, six weeks apart, asked the same question: who owns the pressure underground?\n\nOn December 22, a Reeves County jury found a Texas producer liable for trespass and negligence. Another operator argued that water injected into disposal wells in Loving County, Texas migrated into oil-bearing rock under its lease in Eddy County, New Mexico. The producer disputes the verdict and plans to appeal, Bloomberg and The New Mexico News reported.\n\nThe Produced Water Society asked its community on Wednesday what the Permian should do first. Its point: pressure does not stop at a lease line or a state line.\n\nSome of your sharpest questions this year were about who owns the pressure under a neighbor's land. A jury has given one answer. An appeal may give another.\n\nOn November 13, the Railroad Commission of Texas issued Milestone Environmental a Class VI permit to store up to 1 million metric tons of carbon dioxide a year in Upton County, 11.9 million in all. Milestone already runs Permian waste and saltwater disposal sites.\n\nThe well injects at about 12,200 to 13,849 feet, into the Siluro-Devonian and Ellenburger. That is the depth range the Commission called deep disposal in its 2022 seismic plan for northern Culberson and Reeves counties, where it ordered deep disposal volumes cut in half.\n\nThe carbon permit is built around the pressure front:\n\n1. A modeled plume and pressure area of about 5 square miles.\n2. A review of that area every 5 years.\n3. Continuous pressure monitoring.\n4. 50 years of monitoring after injection stops.\n\nThe Texas Produced Water Consortium counted about 722 million gallons a day of Permian produced water going to disposal in 2025.\n\nB3 Insight projects that Delaware Basin disposal demand will exceed capacity beginning in 2029, with a shortfall of 7.9 million barrels a day by 2036. The pressure limits are already here, lease by lease. In 2026 that pressure got a permit model on one side and a court price on the other.\n\nMy read: in 2027, pore space will be run like a reservoir, with a pressure budget, monitoring and an owner for every barrel that goes down.\n\nTomorrow I will look at the other half: the salt we bring up and desalinate.\n\nCredit to Gabriel Rio and Adam Haecker of Milestone Environmental for the permit work, and to Robert Weber for reminding us that the work starts when the lines run every day.\n\nA question for the Produced Water Society community and carbon storage developers:\n\nWhen saltwater disposal and carbon storage share deep rock, who should set the pressure budget?\n\nA: Each well's own permit, one well at a time\n\nB: The regulator, as one budget for the area\n\nC: Something else. Tell us in the comments.\n\nA, B or C?\n\nFollow me on LinkedIn: https://www.linkedin.com/in/rajendraghimire/",
+  "figures": [
+   "$50M verdict Dec 22, 2026",
+   "1 Mt/yr, 11.9 Mt total, permit Nov 13, 2026",
+   "12,200 to 13,849 ft Siluro-Devonian and Ellenburger",
+   "AoR about 5 sq mi, reviewed every 5 years, 50 yr post-injection monitoring",
+   "deep disposal 11,000 to 16,000 ft cut 50% (RRC 2022)",
+   "722 MGD disposal 2025 (TXPWC)",
+   "B3 Insight: Delaware disposal demand exceeds capacity from 2029; 7.9 million bpd shortfall by 2036"
+  ],
+  "sources": [
+   "https://www.milestone-es.com/About-Us/News-and-Events/Milestone-Environmental-Receives-Class-VI-Permit-to-Permanently-Store-Carbon-Dioxide-in-the-Permian-Basin/",
+   "https://www.rrc.texas.gov/media/tmihj4dv/milestone-south-middland-fact-sheet-english.pdf",
+   "https://rrc.texas.gov/news/030722-northern-culberson-reeves-seismic-response-plan/",
+   "https://www.claimsjournal.com/news/national/2026/12/28/341999.htm",
+   "https://nm.news/2026/12/29/cross-border-oil-dispute-ends-in-50m-verdict-over-texas-wastewater-migrating-into-new-mexico/",
+   "TXPWC 2026 Report to the Texas Legislature",
+   "https://www.b3insight.com/permian-water-market-faces-shifting-disposal-capacity-and-investment-needs-through-2036/"
+  ],
+  "tags": [
+   "Produced Water Society 15980345",
+   "Railroad Commission of Texas 1395385",
+   "Milestone Environmental 6647510",
+   "Texas Produced Water Consortium 112149139"
+  ],
+  "person_tags": [
+   "Gabriel Rio",
+   "Adam Haecker, P.G.",
+   "Robert Weber"
+  ],
+  "note_url": "https://substack.com/@rajendraghimire/note/c-427224028",
+  "post_urn": "urn:li:share:7544425675663904769",
+  "image_urn": "urn:li:image:D4E10AQGM33bGGryQKw",
+  "image_url": "https://fiopoin.com/social/linkedin/2026-12-31.png",
+  "posted": true,
+  "replaces": "urn:li:share:7544420287228960768 (deleted, old graphic)",
+  "posted_at": "2026-12-31 about 15:50 UTC via Zapier (lock re-claimed; bytes 160,855 match)",
+  "pending": [
+   "person_tags",
+   "community_comment",
+   "messages_to_engagers"
+  ]
  }
 ]
