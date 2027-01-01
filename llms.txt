@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [US copper jumped 14% after Trump set a 15% tariff on refined copper imports starting January 1.](https://fiopoin.com/): Thursday, December 31, 2026. US copper futures jumped 14.2% to $6.30 a pound after the White House set a 15% tariff on refined copper imports from January 1, a cost for builders and appliance makers.
-- [Trade and metals: Trump put a 15% tariff on refined copper imports from January 1, and US copper futures jumped 14.2%.](https://fiopoin.com/news/2026-12-31/trump-put-a-15-percent-tariff-on-refined-copper-imports-from-january-1.html)
-- [Rates: Fed minutes show almost all officials expect more rate rises, and stocks fell for a third day.](https://fiopoin.com/news/2026-12-31/fed-minutes-show-almost-all-officials-expect-more-rate-rises-and-stocks.html)
-- [Gulf and oil: Brent jumped 3.8% to $87.56 after the Houthis claimed attacks on four Saudi sites and Trump weighed new strikes on Iran.](https://fiopoin.com/news/2026-12-31/brent-jumped-3-8-percent-to-87-56-after-the-houthis-claimed-attacks-on.html)
-- [Chips and China: A US law barring Nvidia's Blackwell chips from China takes effect January 1, and chip stocks slid ahead of it.](https://fiopoin.com/news/2026-12-31/a-us-law-barring-nvidia-s-blackwell-chips-from-china-takes-effect.html)
+- [Brent ended 2026 at $90.33, up about 48%, its biggest yearly gain since 2021, as Iran strike talk returned.](https://fiopoin.com/): Friday, January 1, 2027. Brent crude ended 2026 at $90.33 a barrel, up about 48%, its best year since 2021, a cost that reaches drivers, airlines and shippers.
+- [Energy: Brent settled at $90.33 on the last day of 2026, capping a 48% yearly gain as Iran strike talk returned.](https://fiopoin.com/news/2027-01-01/brent-settled-at-90-33-on-the-last-day-of-2026-capping-a-48-percent.html)
+- [Rates and markets: The 10 year Treasury yield ended 2026 at 5.21%, its highest year end since 1999, as stocks slid for a fourth day.](https://fiopoin.com/news/2027-01-01/the-10-year-treasury-yield-ended-2026-at-5-21-percent-its-highest-year.html)
+- [Russia and Ukraine: Russia and Ukraine began a 48 hour New Year ceasefire and swapped 700 prisoners, the largest exchange of the war.](https://fiopoin.com/news/2027-01-01/russia-and-ukraine-began-a-48-hour-new-year-ceasefire-and-swapped-700.html)
+- [New rules for 2027: Minimum wages rise in 16 US states today as 2027 laws take effect, with Michigan reaching $15 an hour.](https://fiopoin.com/news/2027-01-01/minimum-wages-rise-in-16-us-states-today-as-2027-laws-take-effect-with.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Friday, January 1, 2027: Brent ended 2026 at $90.33, up about 48%, its biggest yearly gain since 2021, as Iran strike talk returned.](https://fiopoin.com/archive/2027-01-01.html)
 - [Thursday, December 31, 2026: US copper jumped 14% after Trump set a 15% tariff on refined copper imports starting January 1.](https://fiopoin.com/archive/2026-12-31.html)
 - [Wednesday, December 30, 2026: Brent fell to $88 as a big US stock build outweighed a strike on a tanker at a Saudi Red Sea refinery.](https://fiopoin.com/archive/2026-12-30.html)
 - [Tuesday, December 29, 2026: The 10 year Treasury yield rose to 5.096% ahead of Fed minutes, keeping loan and mortgage rates high.](https://fiopoin.com/archive/2026-12-29.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Saturday, December 5, 2026: The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/archive/2026-12-05.html)
 - [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
 - [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
-- [Wednesday, December 2, 2026: The 10 year Treasury yield tops 5% as oil jumps and strong US data keep a Fed hike in view.](https://fiopoin.com/archive/2026-12-02.html)
