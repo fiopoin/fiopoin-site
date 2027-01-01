@@ -864,6 +864,15 @@
         "emailed": false,
         "note": "No 11:05 AM run entry recorded for Dec 31; found as a missed candidate by the 4:05 PM run (fired 7:46 PM CT). Chrome Substack still rajendraghimire; nothing posted. Retry at about 8:33 PM CT. Retry at 8:33 PM CT: Chrome extension not reachable (before that, at 7:46 PM, Substack was still rajendraghimire); nothing posted; Raj notified."
       }
+    },
+    "2027-01-01": {
+      "joke": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhqSe6yjrlB/",
+        "image": "https://evanaama.com/social/daily/2027-01-01.png",
+        "emailed": false,
+        "note": "11:05 AM run fired 3:42 PM CT. Jan 1 joke found on Instagram (11:00 AM CT, Happy CHEW Year). Chrome Substack session still Raj's personal account (rajendraghimire), sixteenth day. Nothing drafted or published. Dec 31 joke and Time Fixers also still pending. One send_later retry at about 4:28 PM CT."
+      }
     }
   },
   "ea_retry": {
@@ -886,6 +895,7 @@
     "2026-12-28timefixers_chrome": true,
     "2026-12-29timefixers_chrome": true,
     "2026-12-30timefixers_chrome": true,
-    "2026-12-31timefixers_chrome": true
+    "2026-12-31timefixers_chrome": true,
+    "2027-01-01joke_chrome": true
   }
 }
