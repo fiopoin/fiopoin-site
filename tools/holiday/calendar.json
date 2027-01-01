@@ -31,7 +31,8 @@
       "slug": "new-year-2027",
       "name": "New Year's Day",
       "headline": "Happy New Year",
-      "motif": "fireworks"
+      "motif": "fireworks",
+      "posted": true
     },
     {
       "date": "2027-02-06",
