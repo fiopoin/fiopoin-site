@@ -872,6 +872,13 @@
         "image": "https://evanaama.com/social/daily/2027-01-01.png",
         "emailed": false,
         "note": "11:05 AM run fired 3:42 PM CT. Jan 1 joke found on Instagram (11:00 AM CT, Happy CHEW Year). Chrome Substack session still Raj's personal account (rajendraghimire), sixteenth day. Nothing drafted or published. Dec 31 joke and Time Fixers also still pending. One send_later retry at about 4:28 PM CT."
+      },
+      "timefixers": {
+        "status": "blocked_wrong_account",
+        "source": "https://www.instagram.com/p/DhqzqLtjfM4/",
+        "image": "https://evanaama.com/social/timefixers/2027-01-01.png",
+        "emailed": false,
+        "note": "4:05 PM run fired on time (4:05 PM CT). Jan 1 Time Fixers found on Instagram (3:50 PM CT, Nepal Sambat, the kind calendar, 879). Chrome Substack session still Raj's personal account (rajendraghimire), sixteenth day. Nothing drafted or published. Dec 31 joke and Time Fixers and Jan 1 joke also still pending. One send_later retry at about 4:52 PM CT."
       }
     }
   },
@@ -896,6 +903,7 @@
     "2026-12-29timefixers_chrome": true,
     "2026-12-30timefixers_chrome": true,
     "2026-12-31timefixers_chrome": true,
-    "2027-01-01joke_chrome": true
+    "2027-01-01joke_chrome": true,
+    "2027-01-01timefixers_chrome": true
   }
 }
