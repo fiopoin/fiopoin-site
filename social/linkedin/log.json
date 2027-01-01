@@ -1176,13 +1176,12 @@
     "image_urn": "urn:li:image:D4E10AQEc5KDFUgzFbQ",
     "image_url": "https://fiopoin.com/social/linkedin/2026-12-31-newyear.jpg",
     "posted": true,
-    "pending": [
-      "note (Substack Note assumed wanted; built-in browser offline Dec 31 evening, Note text sent to Raj)"
-    ],
+    "pending": [],
     "note": "Power plant post (approved for Jan 1) moved to Monday Jan 4, 7:25 AM CT by Raj; trigger trig_01TopQUdwyYv4o4fWE3yhRiE rescheduled.",
     "replaced_by": "urn:li:share:7544609109472432128",
     "deleted": true,
-    "deleted_note": "Deleted about 15 min after posting on Raj's instruction, to swap in v2 graphic (original faces for Shikha and Evan); 0 reactions, 0 comments at delete."
+    "deleted_note": "Deleted about 15 min after posting on Raj's instruction, to swap in v2 graphic (original faces for Shikha and Evan); 0 reactions, 0 comments at delete.",
+    "pending_cleared": "2027-01-01 catch-up: Note already posted from the replacement post (see urn:li:share:7544609109472432128 note_url c-427781723)"
   },
   {
     "date": "2026-12-31",
