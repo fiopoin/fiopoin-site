@@ -1148,7 +1148,8 @@
     "pending": [],
     "person_tags_done": "Gabriel Rio, Adam Haecker, P.G., Robert Weber (Chrome editor, confirmed after reload)",
     "community_comment": "Posted once, same 13 tags as on the deleted post",
-    "messages_to_engagers": "DM sent once to Geoffrey Thyne (only commenter besides Raj). The 4 people who reacted to the deleted post could not be identified: the list was not saved before deletion and LinkedIn notifications do not show it."
+    "messages_to_engagers": "DM sent once to Geoffrey Thyne (only commenter besides Raj). The 4 people who reacted to the deleted post could not be identified: the list was not saved before deletion and LinkedIn notifications do not show it.",
+    "replies_2026-12-31_evening": "Raj approved in chat; posted once each in Chrome: Jonna D Smoot, Robert Ballantyne, Geoffrey Thyne, Robert Weber. New comment from Doug Walser (Hydraulic Fracturing Group) still unanswered."
   },
   {
     "date": "2026-12-31",
@@ -1178,6 +1179,40 @@
     "pending": [
       "note (Substack Note assumed wanted; built-in browser offline Dec 31 evening, Note text sent to Raj)"
     ],
-    "note": "Power plant post (approved for Jan 1) moved to Monday Jan 4, 7:25 AM CT by Raj; trigger trig_01TopQUdwyYv4o4fWE3yhRiE rescheduled."
+    "note": "Power plant post (approved for Jan 1) moved to Monday Jan 4, 7:25 AM CT by Raj; trigger trig_01TopQUdwyYv4o4fWE3yhRiE rescheduled.",
+    "replaced_by": "urn:li:share:7544609109472432128",
+    "deleted": true,
+    "deleted_note": "Deleted about 15 min after posting on Raj's instruction, to swap in v2 graphic (original faces for Shikha and Evan); 0 reactions, 0 comments at delete."
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "New Year 2027 family greeting (second post of Dec 31, posted on Raj's explicit 'post the new Year Post now' in chat); community engagement as part of operational efficiency, first raised at the PWS Argentina Edition in Neuquen, Oct 2026",
+    "hook": "Happy New Year 2027!",
+    "main_figure": null,
+    "text": "Happy New Year 2027!\n\nFrom our family to yours, we wish peace, prosperity and good health to all our friends and family.\n\nFor our industry, 2027 is about water security and energy security together. Water stewardship, disruptive innovation and the circular economy will shape the energy expansion and transition.\n\nOne theme I want to carry into 2027: community engagement as part of operational efficiency. I first made this case at the Produced Water Society Argentina Edition in Neuquén in October 2026. When neighbors are heard early and kept informed, permits, projects and operations run smoother.\n\nThank you to @Produced Water Society, @Badwater Alchemy and @FIOPO Intelligence, and to the regulators and consortiums we learn from every day: @Texas Commission on Environmental Quality, @Railroad Commission of Texas, @Texas Water Development Board, @New Mexico Environment Department, @US Environmental Protection Agency (EPA), @U.S. Department of Energy (DOE), @Ground Water Protection Council, @Texas Produced Water Consortium and @New Mexico Produced Water Research Consortium.\n\nRead more on my Substack, Ghimire Wall: https://rajendraghimire.substack.com/\n\n#HappyNewYear #WaterSecurity #EnergySecurity #CommunityEngagement #CircularEconomy",
+    "tags": [
+      "Produced Water Society 15980345",
+      "Badwater Alchemy 103759455",
+      "FIOPO Intelligence 89727570",
+      "TCEQ 2955",
+      "Railroad Commission of Texas 1395385",
+      "Texas Water Development Board 433604",
+      "New Mexico Environment Department 66766192",
+      "US EPA 4495",
+      "US DOE 5556",
+      "Ground Water Protection Council 952734",
+      "Texas Produced Water Consortium 112149139",
+      "New Mexico Produced Water Research Consortium 97470421"
+    ],
+    "person_tags": [],
+    "post_urn": "urn:li:share:7544609109472432128",
+    "image_urn": "urn:li:image:D4E10AQEmNrWsl0o65g",
+    "image_url": "https://fiopoin.com/social/linkedin/2026-12-31-newyear-v2.jpg",
+    "posted": true,
+    "pending": [
+      "note (Substack Note assumed wanted; built-in browser offline Dec 31 evening, Note text sent to Raj)"
+    ],
+    "note": "Power plant post (approved for Jan 1) moved to Monday Jan 4, 7:25 AM CT by Raj; trigger trig_01TopQUdwyYv4o4fWE3yhRiE rescheduled.",
+    "replaces": "urn:li:share:7544605064754130944"
   }
 ]
