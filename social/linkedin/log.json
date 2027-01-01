@@ -1209,10 +1209,15 @@
     "image_urn": "urn:li:image:D4E10AQEmNrWsl0o65g",
     "image_url": "https://fiopoin.com/social/linkedin/2026-12-31-newyear-v2.jpg",
     "posted": true,
-    "pending": [
-      "note (Substack Note assumed wanted; built-in browser offline Dec 31 evening, Note text sent to Raj)"
-    ],
+    "pending": [],
     "note": "Power plant post (approved for Jan 1) moved to Monday Jan 4, 7:25 AM CT by Raj; trigger trig_01TopQUdwyYv4o4fWE3yhRiE rescheduled.",
-    "replaces": "urn:li:share:7544605064754130944"
+    "replaces": "urn:li:share:7544605064754130944",
+    "note_url": "https://substack.com/@rajendraghimire/note/c-427781723",
+    "community_comments": [
+      "PWS board and chapter leaders (13): Steve Coffee, Joe de Almeida, Michael Grossman, Laura Capper, Rick McCurdy, Vrajesh Mehta, Ph.D., EIT, Elena Athwal, Saada Al-Shukaili, Hani Khalifa, Jonna D Smoot, Guillermo Aversano, Zacariah Hildenbrand, Ph.D., Dr Blessing Enakimio",
+      "Badwater family and friends (12): Geoff Deane, William Walker, PhD, Olivia Lenz, Sanchita Upreti, Ted Wooten, Shane Walker, Mike Hightower, Zachary Stoll, Wrye Mauldin, Adrianne Lopez Billings, Chad Unrau, Pei Xu",
+      "Engaged friends (11): Robert Ballantyne, Geoffrey Thyne, Robert Weber, Teddy S. Everidge, Ira Yates, Cameron Penn, Patricia E Carreras, Mark Patton, John Saylor, John Pantano, Michael Stoltz"
+    ],
+    "not_tagged": "No clear LinkedIn match: Traci Lee, Reyhan Walker, Shikha Upreti, Ben Lucas, Joy Rosen-Mioduchowski; Clear Road (two similar pages) and Backstage Digital (no page found) left out"
   }
 ]
