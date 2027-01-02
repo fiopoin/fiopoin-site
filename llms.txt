@@ -5,11 +5,11 @@
 Please credit FIOPO Intelligence and link to the edition you cite. Contact: hello@fiopoin.com
 
 ## Today's edition
-- [Brent ended 2026 at $90.33, up about 48%, its biggest yearly gain since 2021, as Iran strike talk returned.](https://fiopoin.com/): Friday, January 1, 2027. Brent crude ended 2026 at $90.33 a barrel, up about 48%, its best year since 2021, a cost that reaches drivers, airlines and shippers.
-- [Energy: Brent settled at $90.33 on the last day of 2026, capping a 48% yearly gain as Iran strike talk returned.](https://fiopoin.com/news/2027-01-01/brent-settled-at-90-33-on-the-last-day-of-2026-capping-a-48-percent.html)
-- [Rates and markets: The 10 year Treasury yield ended 2026 at 5.21%, its highest year end since 1999, as stocks slid for a fourth day.](https://fiopoin.com/news/2027-01-01/the-10-year-treasury-yield-ended-2026-at-5-21-percent-its-highest-year.html)
-- [Russia and Ukraine: Russia and Ukraine began a 48 hour New Year ceasefire and swapped 700 prisoners, the largest exchange of the war.](https://fiopoin.com/news/2027-01-01/russia-and-ukraine-began-a-48-hour-new-year-ceasefire-and-swapped-700.html)
-- [New rules for 2027: Minimum wages rise in 16 US states today as 2027 laws take effect, with Michigan reaching $15 an hour.](https://fiopoin.com/news/2027-01-01/minimum-wages-rise-in-16-us-states-today-as-2027-laws-take-effect-with.html)
+- [Iran barred tankers from Gulf oil terminals after new US and Israeli strikes, and traders now eye $100 oil.](https://fiopoin.com/): Saturday, January 2, 2027. Tankers are barred from Gulf and Gulf of Oman oil terminals from 5 p.m. Tehran time Saturday, a direct threat to the world's oil supply.
+- [Energy: Iran's Guards banned tankers from Gulf oil terminals from Saturday evening, and analysts see Brent near $95 to $100 on Monday.](https://fiopoin.com/news/2027-01-02/iran-s-guards-banned-tankers-from-gulf-oil-terminals-from-saturday.html)
+- [Iran war: The US and Israel relaunched strikes on Iran and targeted its top leaders, a day before Democrats take control of Congress.](https://fiopoin.com/news/2027-01-02/the-us-and-israel-relaunched-strikes-on-iran-and-targeted-its-top.html)
+- [Trade and chips: South Korea's exports hit a record $1.19 trillion in 2026 as chip sales tripled, giving it a $404.8 billion trade surplus.](https://fiopoin.com/news/2027-01-02/south-korea-s-exports-hit-a-record-1-19-trillion-in-2026-as-chip-sales.html)
+- [Cybersecurity: Five US states have declared cyber emergencies as AI-driven attacks hit benefit systems, with Virginia the latest on December 31.](https://fiopoin.com/news/2027-01-02/five-us-states-have-declared-cyber-emergencies-as-ai-driven-attacks-hit.html)
 
 ## Archive and feeds
 - [Past editions](https://fiopoin.com/archive/): every edition, kept so readers can check FIOPO calls against what happened
@@ -17,6 +17,7 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sitemap](https://fiopoin.com/sitemap.xml)
 
 ## Recent editions
+- [Saturday, January 2, 2027: Iran barred tankers from Gulf oil terminals after new US and Israeli strikes, and traders now eye $100 oil.](https://fiopoin.com/archive/2027-01-02.html)
 - [Friday, January 1, 2027: Brent ended 2026 at $90.33, up about 48%, its biggest yearly gain since 2021, as Iran strike talk returned.](https://fiopoin.com/archive/2027-01-01.html)
 - [Thursday, December 31, 2026: US copper jumped 14% after Trump set a 15% tariff on refined copper imports starting January 1.](https://fiopoin.com/archive/2026-12-31.html)
 - [Wednesday, December 30, 2026: Brent fell to $88 as a big US stock build outweighed a strike on a tanker at a Saudi Red Sea refinery.](https://fiopoin.com/archive/2026-12-30.html)
@@ -46,4 +47,3 @@ Please credit FIOPO Intelligence and link to the edition you cite. Contact: hell
 - [Sunday, December 6, 2026: Iran says five tankers caught fire near Hormuz, and an Indian tanker is hit off the UAE.](https://fiopoin.com/archive/2026-12-06.html)
 - [Saturday, December 5, 2026: The US loses 6,000 jobs in November as chip stocks and bitcoin slide; a Fed hike is still expected.](https://fiopoin.com/archive/2026-12-05.html)
 - [Friday, December 4, 2026: Bitcoin hits a two-year low on an encryption warning as AI jitters sink Asian stocks before US jobs data.](https://fiopoin.com/archive/2026-12-04.html)
-- [Thursday, December 3, 2026: Nvidia's Huang faces senators today after agreeing some chips were diverted to China; tech stocks slide.](https://fiopoin.com/archive/2026-12-03.html)
